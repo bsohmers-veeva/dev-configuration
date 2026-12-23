@@ -1,0 +1,16 @@
+RECREATE Picklist document_change_type__c (
+   label('Document Change Type'),
+   active(true),
+   Picklistentry major__v(
+      value('Major'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry minor__v(
+      value('Minor'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

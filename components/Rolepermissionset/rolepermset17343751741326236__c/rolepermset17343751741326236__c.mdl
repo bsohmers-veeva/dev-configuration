@@ -1,0 +1,6 @@
+RECREATE Rolepermissionset rolepermset17343751741326236__c (
+   label('Batch Disposition Owner'),
+   active(true),
+   application_role('batch_disposition_owner__c'),
+   permission_sets('Permissionset.vault_owner_actions__v')
+);

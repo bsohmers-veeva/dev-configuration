@@ -1,0 +1,16 @@
+RECREATE Picklist revise_obsolete__v (
+   label('Revise or Obsolete'),
+   active(true),
+   Picklistentry needs_revision__v(
+      value('Needs Revision'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry make_obsolete__v(
+      value('Make Obsolete'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

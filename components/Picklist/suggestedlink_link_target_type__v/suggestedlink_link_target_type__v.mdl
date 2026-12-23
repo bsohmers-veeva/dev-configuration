@@ -1,0 +1,21 @@
+RECREATE Picklist suggestedlink_link_target_type__v (
+   label('Reference Type'),
+   active(true),
+   Picklistentry anchor__v(
+      value('Anchor'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry document__v(
+      value('Document'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry permalink__v(
+      value('Permalink'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

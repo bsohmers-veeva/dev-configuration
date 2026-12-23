@@ -1,0 +1,11 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.batch_genealogy__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="batch__v" />
+            <vault:field reference="input_batch__v" />
+            <vault:field reference="immediate_output_batch__v" />
+            <vault:field reference="material__v" />
+            <vault:field reference="status__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

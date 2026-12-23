@@ -1,0 +1,25 @@
+RECREATE Layoutrule related_event_detail_page_layout__v.source_quality_event__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('(
+        Id(source_change_control__v) != '''' ||
+        Id(source_change_plan__v) != '''' ||
+        Id(source_continuous_improvement__v) != '''' ||
+        Id(source_deviation__v) != '''' ||
+        Id(source_finding__v) != '''' ||
+        Id(source_lab_investigation__v) != '''' ||
+        Id(source_medtech_capa__v) != '''' ||
+        Id(source_nonconformance__v) != '''' ||
+        Id(source_complaint__v) != ''''
+    )'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('source_quality_event__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Source Field for Quality Event'),
+   order(200)
+);

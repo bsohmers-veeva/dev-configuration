@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_scn_impact_assessment_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_scn_impact_assessment_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.scn_impact_assessment__v'),
+      picklist(),
+      type('OBJECT')
+   )
+);

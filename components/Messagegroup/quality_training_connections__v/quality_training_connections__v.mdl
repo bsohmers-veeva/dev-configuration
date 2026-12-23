@@ -1,0 +1,28 @@
+RECREATE Messagegroup quality_training_connections__v (
+   label('Quality Training Connections'),
+   active(true),
+   Message cross_study__v(
+      label(),
+      active(true),
+      default_value('Cross-Study'),
+      system_managed(true)
+   ),
+   Message cross_study_substitute_prefix__v(
+      label(),
+      active(true),
+      default_value('Cross-Study-Substitute'),
+      system_managed(true)
+   ),
+   Message missing_mapping_error_msg__v(
+      label(),
+      active(true),
+      default_value('No Clinical Mapping found for source key [${sourceKey}].'),
+      system_managed(true)
+   ),
+   Message multi_study_rule_reason__v(
+      label(),
+      active(true),
+      default_value('Cross-Study Substitute Rule created by system based on Document Study metadata. A completion for ${study} may be used to complete assignments for other studies.'),
+      system_managed(true)
+   )
+);

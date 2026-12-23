@@ -1,0 +1,298 @@
+RECREATE Messagegroup qms_record_suggestion__v (
+   label('Record Suggestion'),
+   active(true),
+   Message accepted__v(
+      label(),
+      active(true),
+      default_value('Accepted'),
+      system_managed(true)
+   ),
+   Message action_error_try_again__v(
+      label(),
+      active(true),
+      default_value('An error occurred during the Generate Record Suggestions action and it was cancelled. Please try again.'),
+      system_managed(true)
+   ),
+   Message allow_match_term_override__v(
+      label(),
+      active(true),
+      default_value('Allow user to override discovered match terms'),
+      system_managed(true)
+   ),
+   Message cannot_accept_in_edit_mode__v(
+      label(),
+      active(true),
+      default_value('Cannot accept related record suggestions while in Edit mode'),
+      system_managed(true)
+   ),
+   Message click_refresh_or_cancel__v(
+      label(),
+      active(true),
+      default_value('A Record Suggestion initiated by User ''${username}'' is currently in progress. Click ''Refresh'' to replace current suggestions or ''Cancel'' to retain them.'),
+      system_managed(true)
+   ),
+   Message close_field_suggestion_overlay__v(
+      label(),
+      active(true),
+      default_value('Close Field Suggestion Overlay'),
+      system_managed(true)
+   ),
+   Message create_record_suggestion_configuration__v(
+      label(),
+      active(true),
+      default_value('Create Record Suggestion Configuration'),
+      system_managed(true)
+   ),
+   Message date_comparison_between__v(
+      label(),
+      active(true),
+      default_value('${dateComparisonField} between ${startDate} - ${endDate}'),
+      system_managed(true)
+   ),
+   Message date_comparison_must_be_populated__v(
+      label(),
+      active(true),
+      default_value('${dateComparisonField} must be populated'),
+      system_managed(true)
+   ),
+   Message dismiss__v(
+      label(),
+      active(true),
+      default_value('Dismiss'),
+      system_managed(true)
+   ),
+   Message dismiss_all__v(
+      label(),
+      active(true),
+      default_value('Dismiss All'),
+      system_managed(true)
+   ),
+   Message dismissed__v(
+      label(),
+      active(true),
+      default_value('Dismissed'),
+      system_managed(true)
+   ),
+   Message display_field__v(
+      label(),
+      active(true),
+      default_value('Display Field'),
+      system_managed(true)
+   ),
+   Message do_you_wish_to_start_another__v(
+      label(),
+      active(true),
+      default_value('A prior Record Suggestion has been completed on this record. Do you wish to start another?'),
+      system_managed(true)
+   ),
+   Message field_suggestion_count_exceeded__v(
+      label(),
+      active(true),
+      default_value('Select at most ${maxFields} fields for Field Suggestions.'),
+      system_managed(true)
+   ),
+   Message field_suggestions__v(
+      label(),
+      active(true),
+      default_value('Field Suggestions'),
+      system_managed(true)
+   ),
+   Message field_value__v(
+      label(),
+      active(true),
+      default_value('Field Value'),
+      system_managed(true)
+   ),
+   Message generate_record_suggestions__v(
+      label(),
+      active(true),
+      default_value('Generate Record Suggestions'),
+      system_managed(true)
+   ),
+   Message incorrect_object_or_type__v(
+      label(),
+      active(true),
+      default_value('The Record Suggestion Configuration does not have the correct object type. Please contact your Vault Administrator.'),
+      system_managed(true)
+   ),
+   Message invalid_record_suggestion_config__v(
+      label(),
+      active(true),
+      default_value('The Generate Record Suggestions action is missing a valid Record Suggestion Configuration.  Please contact your Vault Administrator.'),
+      system_managed(true)
+   ),
+   Message invalid_rsid_state_verdict__v(
+      label(),
+      active(true),
+      default_value('The system could not update this suggestion. Suggestions can only be accepted or dismissed when their Record Suggestion is in the Generated lifecycle state and they do not already have a Verdict.'),
+      system_managed(true)
+   ),
+   Message label_already_exists__v(
+      label(),
+      active(true),
+      default_value('A Record Suggestion configuration already exists with label: [${label}].  Please enter a different label.'),
+      system_managed(true)
+   ),
+   Message last_updated_date_time__v(
+      label(),
+      active(true),
+      default_value('Last updated: ${dateTime}'),
+      system_managed(true)
+   ),
+   Message max_field_suggestion_count__v(
+      label(),
+      active(true),
+      default_value('Suggest values for the following fields (up to ${maxFields} fields)'),
+      system_managed(true)
+   ),
+   Message max_related_object_count__v(
+      label(),
+      active(true),
+      default_value('Suggest related records for the following objects (up to ${maxObjects} related objects)'),
+      system_managed(true)
+   ),
+   Message months__v(
+      label(),
+      active(true),
+      default_value('Months'),
+      system_managed(true)
+   ),
+   Message no_interesting_terms__v(
+      label(),
+      active(true),
+      default_value('No interesting terms were identified'),
+      system_managed(true)
+   ),
+   Message no_similar_records_identified__v(
+      label(),
+      active(true),
+      default_value('The system was unable to identify similar records for calculating suggested values.'),
+      system_managed(true)
+   ),
+   Message no_suggestions_found__v(
+      label(),
+      active(true),
+      default_value('No Suggestions Found'),
+      system_managed(true)
+   ),
+   Message no_suggestions_items_calculated__v(
+      label(),
+      active(true),
+      default_value('The system calculated but did not identify any suggestions based on similar records.'),
+      system_managed(true)
+   ),
+   Message obsolete_suggestions__v(
+      label(),
+      active(true),
+      default_value('Record Suggestions were obsolete. Please retry.'),
+      system_managed(true)
+   ),
+   Message open_field_suggestion_overlay__v(
+      label(),
+      active(true),
+      default_value('Open Field Suggestion Overlay'),
+      system_managed(true)
+   ),
+   Message prior_record_suggestion_completed__v(
+      label(),
+      active(true),
+      default_value('Prior Record Suggestion Completed'),
+      system_managed(true)
+   ),
+   Message record_count__v(
+      label(),
+      active(true),
+      default_value('Record Count'),
+      system_managed(true)
+   ),
+   Message record_suggestion__v(
+      label(),
+      active(true),
+      default_value('Record Suggestion'),
+      system_managed(true)
+   ),
+   Message record_suggestion_configuration__v(
+      label(),
+      active(true),
+      default_value('Record Suggestion Configuration'),
+      system_managed(true)
+   ),
+   Message record_suggestion_configurations__v(
+      label(),
+      active(true),
+      default_value('Record Suggestion Configurations'),
+      system_managed(true)
+   ),
+   Message record_suggestion_in_progress__v(
+      label(),
+      active(true),
+      default_value('Record Suggestion In Progress'),
+      system_managed(true)
+   ),
+   Message reference_count__v(
+      label(),
+      active(true),
+      default_value('Reference Count'),
+      system_managed(true)
+   ),
+   Message refresh__v(
+      label(),
+      active(true),
+      default_value('Refresh'),
+      system_managed(true)
+   ),
+   Message related_record_suggestions__v(
+      label(),
+      active(true),
+      default_value('Related Record Suggestions'),
+      system_managed(true)
+   ),
+   Message statistics__v(
+      label(),
+      active(true),
+      default_value('Statistics'),
+      system_managed(true)
+   ),
+   Message statistics_description__v(
+      label(),
+      active(true),
+      default_value('${statistics}: This table presents a breakdown of field values across ${total} similar records:'),
+      system_managed(true)
+   ),
+   Message suggestion__v(
+      label(),
+      active(true),
+      default_value('SUGGESTION'),
+      system_managed(true)
+   ),
+   Message suggestions_required__v(
+      label(),
+      active(true),
+      default_value('There must be at least one entry between Related Record Suggestions and Field Suggestions.'),
+      system_managed(true)
+   ),
+   Message text_comparison_fields__v(
+      label(),
+      active(true),
+      default_value('Text Comparison Fields'),
+      system_managed(true)
+   ),
+   Message unacceptable_suggestion_controlled__v(
+      label(),
+      active(true),
+      default_value('This field suggestion cannot be accepted because the ${fieldLabel} field is a controlled field.'),
+      system_managed(true)
+   ),
+   Message unacceptable_suggestion_dynamic_ref__v(
+      label(),
+      active(true),
+      default_value('This field suggestion cannot be accepted because the ${fieldLabel} field is using a dynamic reference constraint.'),
+      system_managed(true)
+   ),
+   Message update_field_to_value__v(
+      label(),
+      active(true),
+      default_value('Update ${fieldLabel} to ${fieldValue}'),
+      system_managed(true)
+   )
+);

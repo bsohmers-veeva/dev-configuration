@@ -1,0 +1,101 @@
+RECREATE Objecttype val_test_step_change_svo__v.base__v (
+   label('Base Test Step Change'),
+   label_plural('Base Test Step Changes'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield change_justification__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield change_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield field_changed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield new_value__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield original_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield test_script__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_step__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_step_additional_prompt__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield validation_inventory_item__v(
+      source('standard'),
+      required(false)
+   )
+);

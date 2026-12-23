@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype discarded_state_type__v (
+   label('Discarded'),
+   active(true),
+   description(),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

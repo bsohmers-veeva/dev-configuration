@@ -1,0 +1,11 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.batch_disposition_plan_country__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="country__v" />
+            <vault:field reference="disposition_plan__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

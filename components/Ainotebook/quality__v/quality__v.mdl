@@ -1,0 +1,16 @@
+RECREATE Ainotebook quality__v (
+   label('Quality'),
+   active(false),
+   allow_connections(true),
+   description('Use when the question is about the foundational documents defining a company''s overall quality system structure, intent, and data reliability standards, or about GxP quality system processes, compliance workflows, and quality oversight activities (not manufacturing execution, laboratory testing, or product development). Covers: Quality Manual, scope of quality systems, documented quality approach, Quality Policy, company quality intentions, compliance direction, regulatory requirements alignment, Data Integrity, physical data reliability, electronic data accuracy, data trustworthiness, QMS framework, GxP governance, quality system description, overarching quality documentation, CAPA, corrective actions, preventive actions, Change Control, change evaluation and approval, Document Management & Control, Records Management & Retention, Document Expiration, Good Documentation Practices, ALCOA+ principles, Risk Management, risk assessment and control, Complaints, Regulatory Surveillance, complaint investigation, Deviations, deviation documentation and investigation, Biological Product Deviation Report, Product Recall, recall initiation and notification, Audits & Inspections, internal audits, external audits, regulatory inspections, Training Management, personnel training, Continuous Improvement, process improvement, quality improvements, SOP, GMP, document retention, document distribution.'),
+   notebook_type('LOCAL'),
+   runtime_code('Ainotebookmembershipeventhandler.com.veeva.vault.app.quality.ai.processnavigator.notebookingestion.notebook.ProcessHierarchyManagedNotebookRuntime'),
+   source_connection(),
+   source_notebook(),
+   system_managed(false),
+   Notebookfield doc_type__v(
+      label('Document Type'),
+      active(true),
+      docfield('Docfield.type__v')
+   )
+);

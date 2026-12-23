@@ -1,0 +1,12 @@
+RECREATE Jobmetadata study_training_geo_migration__v (
+   label('Study Training Geographic Assignment Migration'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.connections.clinops.matrixautomation.migration.geotraining.GeoTrainingMigrationJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

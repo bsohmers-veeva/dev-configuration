@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qrm_recompute_risk_matrix_success__v (
+   label('QRM Recompute Risk Matrix Success'),
+   active(true),
+   description('This notification is sent to a user when their request to recompute a Risk Matrix is successful and all associated risks are updated successfully.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Recompute Risk Matrix ${Custom.riskMatrixNames} Successful'),
+   notification('<p>Your Risk Matrix was recomputed successfully. To view which specific Risks were updated, view the <a href="${Custom.jobLogLink}">job log file</a>'),
+   email_body('<p>Your Risk Matrix was recomputed successfully. To view which specific Risks were updated, view the <a href="${Custom.jobLogLink}">job log file</a>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

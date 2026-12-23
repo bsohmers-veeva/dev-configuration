@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate generate_apqr_job_failure__v (
+   label('QMS Generate APQR Record Job Failed'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component('Object.apqr_program__v'),
+   subject('Notification: The Generate APQR Record Job failed for ${Custom.apqrProgramName}'),
+   notification('<p>The Generate APQR Record job failed for ${Custom.apqrProgramName} with the following error(s):</p>
+<p>${Custom.failureReason}</p>
+<p>Access your job log here: ${Custom.jobLogLink}</p>'),
+   email_body('<p>${recipientName},</p>${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

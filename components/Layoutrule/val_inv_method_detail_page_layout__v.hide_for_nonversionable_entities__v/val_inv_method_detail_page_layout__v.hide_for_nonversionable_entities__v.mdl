@@ -1,0 +1,21 @@
+RECREATE Layoutrule val_inv_method_detail_page_layout__v.hide_for_nonversionable_entities__v (
+   active(true),
+   description('Hides fields and sections relating to Entity Versions when the Entity is not versionable'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('versionable__v=FALSE'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('in_use_entity__v',
+      'latest_entity__v'),
+   hide_sections('method_versions__c',
+      'req_help_content_section_control__c',
+      'user_requirements__c',
+      'functional_requirements__c',
+      'design_specifications__c',
+      'validation_activities_vers__c'),
+   hide_layout(false),
+   label('Hide for Non-versionable Entities'),
+   order(200)
+);

@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype val_superseded_state_type__v (
+   label('Superseded'),
+   active(true),
+   description('This state type identifies Entity Versions which are Superseded within Validation Management.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

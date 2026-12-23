@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<securityOptions>
+    <enableDAC>true</enableDAC>
+    <allowedGroup>all_users_and_groups__v</allowedGroup>
+    <defaultingRules>
+        <defaultingRule>noDefaulting</defaultingRule>
+    </defaultingRules>
+</securityOptions>

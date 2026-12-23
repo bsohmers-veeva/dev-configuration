@@ -1,0 +1,273 @@
+RECREATE Objecttype health_hazard_evaluation__v.base__v (
+   label('Base Health Hazard Evaluation'),
+   label_plural('Base Health Hazard Evaluations'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield analysis_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cancelation_justification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield capa_summary__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_factors_mitigating_risk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield closure_summary__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_closed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_initiated__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_issue_identified__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield defect_description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield department__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield design_factors_mitigating_risk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield design_failures_recognizable__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_defect_lifetime_no__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_defect_no__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_injury_no__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield estimate_derive_comment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_collaborator__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield factors_contributing_to_risk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield fda_comments__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield field_action_required__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hazards_explain__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hazards_overall_pop__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hazards_pop_risk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hazards_prob_explain__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_risk_conclusion__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield issue_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield long_range_health_consequences__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield no_complaints__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield no_death_non_us__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield no_death_us__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield no_injuries_non_us__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield no_injuries_us__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield no_malfunction_reports__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield population_most_at_risk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_variant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield public_health_impact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reported_complaints_injuries__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield root_cause__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield serious_consq_at_risk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield serious_consq_overall_pop__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield total_devices__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield total_devices_non_us__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield total_devices_us__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield transient_consq_at_risk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield transient_consq_overall_pop__v(
+      source('standard'),
+      required(false)
+   )
+);

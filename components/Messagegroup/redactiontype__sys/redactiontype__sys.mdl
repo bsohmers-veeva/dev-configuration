@@ -1,0 +1,40 @@
+RECREATE Messagegroup redactiontype__sys (
+   label('Redaction Type Messages'),
+   active(true),
+   Message fill_color__sys(
+      label(),
+      active(true),
+      default_value('Fill Color'),
+      system_managed(false)
+   ),
+   Message outline_color__sys(
+      label(),
+      active(true),
+      default_value('Outline Color'),
+      system_managed(false)
+   ),
+   Message overlay_text__sys(
+      label(),
+      active(true),
+      default_value('Overlay Text'),
+      system_managed(false)
+   ),
+   Message redactiontype__sys(
+      label(),
+      active(true),
+      default_value('Redaction Type'),
+      system_managed(false)
+   ),
+   Message redactiontype_plural__sys(
+      label(),
+      active(true),
+      default_value('Redaction Types'),
+      system_managed(false)
+   ),
+   Message text_color__sys(
+      label(),
+      active(true),
+      default_value('Text Color'),
+      system_managed(false)
+   )
+);

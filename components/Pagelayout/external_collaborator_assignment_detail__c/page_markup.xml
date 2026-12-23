@@ -1,0 +1,33 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.external_collaborator_assignment__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="assignment_activity__v" />
+            <vault:field reference="capa_action__v" />
+            <vault:field reference="quality_event__v" />
+            <vault:field reference="scar__v" />
+            <vault:field reference="user__v" />
+            <vault:field reference="effectiveness_check__v" />
+            <vault:field reference="investigation__v" />
+            <vault:field reference="supplier_change_notification__v" />
+            <vault:field reference="change_plan__v" />
+            <vault:field reference="change_control__v" />
+            <vault:field reference="deviation__v" />
+            <vault:field reference="finding__v" />
+            <vault:field reference="nonconformance__v" />
+            <vault:field reference="audit__v" />
+            <vault:field reference="health_hazard_evaluation__v" />
+            <vault:field reference="impact_assessment__v" />
+            <vault:field reference="change_action__v" />
+            <vault:field reference="organization__v" />
+            <vault:field reference="qualification__v" />
+            <vault:field reference="inspection_request__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,20 @@
+RECREATE Report controlled_copies_by_document_version__c (
+   label('Controlled Copies by Document / Version'),
+   active(true),
+   description('Displays information about all of the controlled copies which have been issued against a particular document version.'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Distribution'),
+   report_type(),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags(),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

@@ -1,0 +1,54 @@
+RECREATE Objectworkflow vt_gcp_certification_resubmit__v (
+   label('VT: GCP Certification Resubmit'),
+   active(true),
+   object_lifecycles('Objectlifecycle.training_assignment_lifecycle__v'),
+   document_content_lifecycle(),
+   record_content_lifecycle(),
+   description('Workflow used for Learners to resubmit Training Requirements where Training Requirement Transfer Type = Site GCP Collection'),
+   auto_start(true),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('One'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep change_state_to_in_verification__c(
+      label('Change State To In Verification'),
+      type('changestate'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_to_in_verification__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep resubmit_external_training_assignment__c(
+      label('Resubmit External Training Assignment'),
+      type('usertask'),
+      next_steps('Objectworkflowstep.change_state_to_in_verification__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.resubmit_external_training_assignment__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.resubmit_external_training_assignment__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   )
+);

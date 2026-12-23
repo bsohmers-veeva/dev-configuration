@@ -1,0 +1,9 @@
+RECREATE Objectvalidation training_requirement__v.quiz_not_allowed_classroom_training__v (
+   label('Quiz Design not allowed on Classroom TR'),
+   active(true),
+   expression('Not(And(Or(require_quiz__v=true, Not(isBlank(quiz_design__vr.name__v))), object_type__vr.api_name__v = "classroom_training_requirement__v"))'),
+   description('This validation rule ensures that a Quiz Design has not been associated with a Classroom Training Requirement.'),
+   error_message('You cannot associate a Quiz Design to a Classroom Training Requirement. Instead, add a Quiz to a Classroom Training Session.'),
+   error_location('quiz_design__v',
+      'require_quiz__v')
+);

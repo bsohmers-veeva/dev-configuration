@@ -1,0 +1,21 @@
+RECREATE Picklist scoring_method__v (
+   label('Scoring Method'),
+   active(true),
+   Picklistentry sum__v(
+      value('Sum'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry average__v(
+      value('Average'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry multiply__v(
+      value('Multiply'),
+      order(2),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

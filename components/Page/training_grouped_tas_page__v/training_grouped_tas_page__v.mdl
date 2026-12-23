@@ -1,0 +1,14 @@
+RECREATE Page training_grouped_tas_page__v (
+   label('Veeva Training: Grouped Training Assignments Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('training_grouped_tas_page__v'),
+   description('The Grouped Training Assignments Page shows Training Assignments grouped by some data.'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.groupedtaspage.page.GroupedTasPageController'),
+   url_path_name('training-group-by-page')
+);

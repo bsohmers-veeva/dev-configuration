@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qdocs_extcollab_doc_link__v (
+   label('QDocs External Collab Document Link'),
+   active(true),
+   description('The email sent to a 3rd party collaborator after they complete collaborating on a document review or approval workflow with a link to view and download the document.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Link to the document you reviewed in Veeva Vault'),
+   notification('A link to the document you reviewed in Veeva Vault has been created successfully.'),
+   email_body('<p>Thank you for your collaboration with MyCompany. A link to the document you reviewed in Veeva Vault has been created successfully.</p> <p>You have ${Custom.palExpiry} days to download the document you collaborated on with MyCompany by clicking the link below:</p> <p><a href="${Custom.palLink}">Click here to download the file ${Custom.palDocName}</a></p> <p>If you experience problems with the above link, or believe this email was sent in error, contact your contact team at MyCompany.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

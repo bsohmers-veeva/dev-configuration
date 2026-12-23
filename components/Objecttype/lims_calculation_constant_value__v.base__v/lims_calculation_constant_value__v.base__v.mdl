@@ -1,0 +1,65 @@
+RECREATE Objecttype lims_calculation_constant_value__v.base__v (
+   label('Base Lab Calculation Constant Value'),
+   label_plural('Base Lab Calculation Constant Values'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield calculation_constant__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield constant_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield constant_value__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield material__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

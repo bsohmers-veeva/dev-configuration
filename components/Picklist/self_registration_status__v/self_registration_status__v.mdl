@@ -1,0 +1,26 @@
+RECREATE Picklist self_registration_status__v (
+   label('Self-Registration Status'),
+   active(true),
+   Picklistentry pending_tr_allows_self_registration__v(
+      value('Pending, Training Requirement allows self-registration'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry pending_tr_disallows_self_registration__v(
+      value('Pending, Training Requirement does not allow self-registration'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry open_for_self_registration__v(
+      value('Open for self-registration'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry closed_for_self_registration__v(
+      value('Closed for self-registration'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

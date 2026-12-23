@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qms_issue_escalation_max_failure__v (
+   label('QMS Issue Escalation Max Recipients'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.issue_escalation__v'),
+   subject('Notification:  Issue Escalation Notification failed to send for ${Object.name__v}.'),
+   notification('The Issue Escalation Notification failed to send for ${Object.name__v}.  The number of recipients to be notified exceeded the allowed maximum.  Please contact Veeva Support.'),
+   email_body('<p>${recipientName},</p> <p>Issue Escalation Notification failed to send for ${Object.name__v}.  The number of recipients to be notified exceeded the allowed maximum.  Please contact Veeva Support. </p> <p>Access your vault here: <a href="${uiBaseExtUrl}">${vaultName}</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

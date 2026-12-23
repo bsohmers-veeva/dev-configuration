@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="documentLifecycleEntryAction.all.updateReferencingObjectState">
+                <relationshipField>Object.batch_disposition_item__v.document__v</relationshipField>
+                <state>Objectlifecycle.bd_item_lifecycle__v.closed_state__v</state>
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetNewMajorVersion" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetPropertyToCurrentDateIfNull" property="Document.final_date__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

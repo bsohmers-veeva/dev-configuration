@@ -1,0 +1,8 @@
+RECREATE Pagelayout external_collaboration_reassign_tasks_de__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Ext Collab Reassign Tasks User Input Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

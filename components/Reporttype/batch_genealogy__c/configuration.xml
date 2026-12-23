@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="batch_genealogy_with_batch__c.batch_genealogy__v.name__v" joinKey="batch_with_disposition__c.quality_batch__v.name__v" nameRef="join_ref_1__v" joinType="outer">
+            <vrt:joinRelationships>
+                <vrt:joinRelationship key="batch_with_disposition__c.quality_batch__v.name__v" joinKey="batch_with_qe__c.quality_batch__v.name__v" nameRef="join_ref_2__v" joinType="outer" />
+            </vrt:joinRelationships>
+        </vrt:joinRelationship>
+    </vrt:joinRelationships>
+</vrt:reportType>

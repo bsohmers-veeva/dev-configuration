@@ -1,0 +1,14 @@
+RECREATE Page recurrence_check_insight_page__v (
+   label('Recurrence Check Insights'),
+   active(true),
+   client_distribution(),
+   default_client_code('recurrence_check_insight_page__v'),
+   description('The Recurrence Check Insights App Page allows users to get a detailed look at related record data.'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qms.recordcheck.page.controller.QualityRecordCheckInsightsAppPageController'),
+   url_path_name('recurrence-check-insights')
+);

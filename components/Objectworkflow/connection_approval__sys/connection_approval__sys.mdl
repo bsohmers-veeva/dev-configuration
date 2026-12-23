@@ -1,0 +1,70 @@
+RECREATE Objectworkflow connection_approval__sys (
+   label('Connection Approval'),
+   active(true),
+   object_lifecycles('Objectlifecycle.connection_lifecycle__sys'),
+   document_content_lifecycle(),
+   record_content_lifecycle(),
+   description(),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('One'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep change_to_approved_state__sys(
+      label('Change to Approved State'),
+      type('changestate'),
+      next_steps('Objectworkflowstep.end__sys'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_to_approved_state__sys.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_to_rejected_state__sys(
+      label('Change to Rejected State'),
+      type('changestate'),
+      next_steps('Objectworkflowstep.end__sys'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_to_rejected_state__sys.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep decision__sys(
+      label('Decision'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.decision__sys.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__sys(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__sys.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__sys(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.task__sys'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__sys.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep task__sys(
+      label('Task'),
+      type('usertask'),
+      next_steps('Objectworkflowstep.decision__sys'),
+      tags(),
+      step_detail(@Objectworkflowstep.task__sys.step_detail.xml),
+      description()
+   )
+);

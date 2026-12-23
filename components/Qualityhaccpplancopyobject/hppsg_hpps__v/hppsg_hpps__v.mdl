@@ -1,0 +1,12 @@
+RECREATE Qualityhaccpplancopyobject hppsg_hpps__v (
+   label('HPPSG - HPPS'),
+   active(true),
+   create_order(60),
+   create_stage(60),
+   join_field('Field.haccp_plan_process_step__v'),
+   join_reference_object('Object.haccp_plan_process_step__v'),
+   object('Object.hppsg_hpps__v'),
+   reference_field('Field.haccp_plan_process_step_group__v'),
+   reference_object('Object.haccp_plan_process_step_group__v'),
+   self_reference_field()
+);

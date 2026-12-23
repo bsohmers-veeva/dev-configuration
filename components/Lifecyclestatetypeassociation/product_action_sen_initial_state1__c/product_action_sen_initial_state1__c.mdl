@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation product_action_sen_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.product_action_sent_notif_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.sent_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

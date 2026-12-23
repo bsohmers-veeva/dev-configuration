@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_change_analysis__v.lims_ca_completion_action__v (
+   label('Change Analysis Completion Action'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.versioning.changeanalysis.actions.changeanalysiscompletionaction.ChangeAnalysisCompletionAction'),
+   active(true),
+   available_all_states(false)
+);

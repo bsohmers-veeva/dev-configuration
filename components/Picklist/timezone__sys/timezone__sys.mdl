@@ -1,0 +1,1581 @@
+RECREATE Picklist timezone__sys (
+   label('Timezone'),
+   active(true),
+   Picklistentry pacific_niue__sys(
+      value('(GMT-11:00) Niue Time (Pacific/Niue)'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry pacific_pago_pago__sys(
+      value('(GMT-11:00) Samoa Standard Time (Pacific/Pago_Pago)'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry pacific_rarotonga__sys(
+      value('(GMT-10:00) Cook Island Time (Pacific/Rarotonga)'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry america_adak__sys(
+      value('(GMT-10:00) Hawaii Standard Time (America/Adak)'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry pacific_honolulu__sys(
+      value('(GMT-10:00) Hawaii Standard Time (Pacific/Honolulu)'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry pacific_tahiti__sys(
+      value('(GMT-10:00) Tahiti Time (Pacific/Tahiti)'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry pacific_marquesas__sys(
+      value('(GMT-09:30) Marquesas Time (Pacific/Marquesas)'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry america_anchorage__sys(
+      value('(GMT-09:00) Alaska Standard Time (America/Anchorage)'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry america_juneau__sys(
+      value('(GMT-09:00) Alaska Standard Time (America/Juneau)'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry america_metlakatla__sys(
+      value('(GMT-09:00) Alaska Standard Time (America/Metlakatla)'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry america_nome__sys(
+      value('(GMT-09:00) Alaska Standard Time (America/Nome)'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry america_sitka__sys(
+      value('(GMT-09:00) Alaska Standard Time (America/Sitka)'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry america_yakutat__sys(
+      value('(GMT-09:00) Alaska Standard Time (America/Yakutat)'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry pacific_gambier__sys(
+      value('(GMT-09:00) Gambier Time (Pacific/Gambier)'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry america_los_angeles__sys(
+      value('(GMT-08:00) Pacific Standard Time (America/Los_Angeles)'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry america_tijuana__sys(
+      value('(GMT-08:00) Pacific Standard Time (America/Tijuana)'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry pacific_pitcairn__sys(
+      value('(GMT-08:00) Pitcairn Standard Time (Pacific/Pitcairn)'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry america_boise__sys(
+      value('(GMT-07:00) Mountain Standard Time (America/Boise)'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry america_cambridge_bay__sys(
+      value('(GMT-07:00) Mountain Standard Time (America/Cambridge_Bay)'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry america_dawson__sys(
+      value('(GMT-07:00) Mountain Standard Time (America/Dawson)'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry america_dawson_creek__sys(
+      value('(GMT-07:00) Mountain Standard Time (America/Dawson_Creek)'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry america_denver__sys(
+      value('(GMT-07:00) Mountain Standard Time (America/Denver)'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry america_fort_nelson__sys(
+      value('(GMT-07:00) Mountain Standard Time (America/Fort_Nelson)'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry america_hermosillo__sys(
+      value('(GMT-07:00) Mountain Standard Time (America/Hermosillo)'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry america_mazatlan__sys(
+      value('(GMT-07:00) Mountain Standard Time (America/Mazatlan)'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry america_phoenix__sys(
+      value('(GMT-07:00) Mountain Standard Time (America/Phoenix)'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry america_whitehorse__sys(
+      value('(GMT-07:00) Mountain Standard Time (America/Whitehorse)'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry america_vancouver__sys(
+      value('(GMT-07:00) Pacific Standard Time (America/Vancouver)'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry america_bahia_banderas__sys(
+      value('(GMT-06:00) Central Standard Time (America/Bahia_Banderas)'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry america_belize__sys(
+      value('(GMT-06:00) Central Standard Time (America/Belize)'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry america_chicago__sys(
+      value('(GMT-06:00) Central Standard Time (America/Chicago)'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry america_chihuahua__sys(
+      value('(GMT-06:00) Central Standard Time (America/Chihuahua)'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry america_costa_rica__sys(
+      value('(GMT-06:00) Central Standard Time (America/Costa_Rica)'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry america_el_salvador__sys(
+      value('(GMT-06:00) Central Standard Time (America/El_Salvador)'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry america_guatemala__sys(
+      value('(GMT-06:00) Central Standard Time (America/Guatemala)'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry america_indiana_knox__sys(
+      value('(GMT-06:00) Central Standard Time (America/Indiana/Knox)'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry america_indiana_tell_city__sys(
+      value('(GMT-06:00) Central Standard Time (America/Indiana/Tell_City)'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry america_managua__sys(
+      value('(GMT-06:00) Central Standard Time (America/Managua)'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry america_matamoros__sys(
+      value('(GMT-06:00) Central Standard Time (America/Matamoros)'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry america_menominee__sys(
+      value('(GMT-06:00) Central Standard Time (America/Menominee)'),
+      order(39),
+      active(true)
+   ),
+   Picklistentry america_merida__sys(
+      value('(GMT-06:00) Central Standard Time (America/Merida)'),
+      order(40),
+      active(true)
+   ),
+   Picklistentry america_mexico_city__sys(
+      value('(GMT-06:00) Central Standard Time (America/Mexico_City)'),
+      order(41),
+      active(true)
+   ),
+   Picklistentry america_monterrey__sys(
+      value('(GMT-06:00) Central Standard Time (America/Monterrey)'),
+      order(42),
+      active(true)
+   ),
+   Picklistentry america_north_dakota_beulah__sys(
+      value('(GMT-06:00) Central Standard Time (America/North_Dakota/Beulah)'),
+      order(43),
+      active(true)
+   ),
+   Picklistentry america_north_dakota_center__sys(
+      value('(GMT-06:00) Central Standard Time (America/North_Dakota/Center)'),
+      order(44),
+      active(true)
+   ),
+   Picklistentry america_north_dakota_new_salem__sys(
+      value('(GMT-06:00) Central Standard Time (America/North_Dakota/New_Salem)'),
+      order(45),
+      active(true)
+   ),
+   Picklistentry america_ojinaga__sys(
+      value('(GMT-06:00) Central Standard Time (America/Ojinaga)'),
+      order(46),
+      active(true)
+   ),
+   Picklistentry america_rankin_inlet__sys(
+      value('(GMT-06:00) Central Standard Time (America/Rankin_Inlet)'),
+      order(47),
+      active(true)
+   ),
+   Picklistentry america_regina__sys(
+      value('(GMT-06:00) Central Standard Time (America/Regina)'),
+      order(48),
+      active(true)
+   ),
+   Picklistentry america_resolute__sys(
+      value('(GMT-06:00) Central Standard Time (America/Resolute)'),
+      order(49),
+      active(true)
+   ),
+   Picklistentry america_swift_current__sys(
+      value('(GMT-06:00) Central Standard Time (America/Swift_Current)'),
+      order(50),
+      active(true)
+   ),
+   Picklistentry america_tegucigalpa__sys(
+      value('(GMT-06:00) Central Standard Time (America/Tegucigalpa)'),
+      order(51),
+      active(true)
+   ),
+   Picklistentry pacific_easter__sys(
+      value('(GMT-06:00) Easter Island Standard Time (Pacific/Easter)'),
+      order(52),
+      active(true)
+   ),
+   Picklistentry pacific_galapagos__sys(
+      value('(GMT-06:00) Galapagos Time (Pacific/Galapagos)'),
+      order(53),
+      active(true)
+   ),
+   Picklistentry america_edmonton__sys(
+      value('(GMT-06:00) Mountain Standard Time (America/Edmonton)'),
+      order(54),
+      active(true)
+   ),
+   Picklistentry america_inuvik__sys(
+      value('(GMT-06:00) Mountain Standard Time (America/Inuvik)'),
+      order(55),
+      active(true)
+   ),
+   Picklistentry america_eirunepe__sys(
+      value('(GMT-05:00) Acre Time (America/Eirunepe)'),
+      order(56),
+      active(true)
+   ),
+   Picklistentry america_rio_branco__sys(
+      value('(GMT-05:00) Acre Time (America/Rio_Branco)'),
+      order(57),
+      active(true)
+   ),
+   Picklistentry america_winnipeg__sys(
+      value('(GMT-05:00) Central Standard Time (America/Winnipeg)'),
+      order(58),
+      active(true)
+   ),
+   Picklistentry america_bogota__sys(
+      value('(GMT-05:00) Colombia Time (America/Bogota)'),
+      order(59),
+      active(true)
+   ),
+   Picklistentry america_havana__sys(
+      value('(GMT-05:00) Cuba Standard Time (America/Havana)'),
+      order(60),
+      active(true)
+   ),
+   Picklistentry america_cancun__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Cancun)'),
+      order(61),
+      active(true)
+   ),
+   Picklistentry america_detroit__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Detroit)'),
+      order(62),
+      active(true)
+   ),
+   Picklistentry america_grand_turk__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Grand_Turk)'),
+      order(63),
+      active(true)
+   ),
+   Picklistentry america_indianapolis__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Indiana/Indianapolis)'),
+      order(64),
+      active(true)
+   ),
+   Picklistentry america_indiana_marengo__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Indiana/Marengo)'),
+      order(65),
+      active(true)
+   ),
+   Picklistentry america_indiana_petersburg__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Indiana/Petersburg)'),
+      order(66),
+      active(true)
+   ),
+   Picklistentry america_indiana_vevay__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Indiana/Vevay)'),
+      order(67),
+      active(true)
+   ),
+   Picklistentry america_indiana_vincennes__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Indiana/Vincennes)'),
+      order(68),
+      active(true)
+   ),
+   Picklistentry america_indiana_winamac__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Indiana/Winamac)'),
+      order(69),
+      active(true)
+   ),
+   Picklistentry america_iqaluit__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Iqaluit)'),
+      order(70),
+      active(true)
+   ),
+   Picklistentry america_jamaica__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Jamaica)'),
+      order(71),
+      active(true)
+   ),
+   Picklistentry america_kentucky_louisville__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Kentucky/Louisville)'),
+      order(72),
+      active(true)
+   ),
+   Picklistentry america_kentucky_monticello__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Kentucky/Monticello)'),
+      order(73),
+      active(true)
+   ),
+   Picklistentry america_new_york__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/New_York)'),
+      order(74),
+      active(true)
+   ),
+   Picklistentry america_panama__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Panama)'),
+      order(75),
+      active(true)
+   ),
+   Picklistentry america_port_au_prince__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Port-au-Prince)'),
+      order(76),
+      active(true)
+   ),
+   Picklistentry america_toronto__sys(
+      value('(GMT-05:00) Eastern Standard Time (America/Toronto)'),
+      order(77),
+      active(true)
+   ),
+   Picklistentry america_guayaquil__sys(
+      value('(GMT-05:00) Ecuador Time (America/Guayaquil)'),
+      order(78),
+      active(true)
+   ),
+   Picklistentry america_lima__sys(
+      value('(GMT-05:00) Peru Time (America/Lima)'),
+      order(79),
+      active(true)
+   ),
+   Picklistentry america_boa_vista__sys(
+      value('(GMT-04:00) Amazon Time (America/Boa_Vista)'),
+      order(80),
+      active(true)
+   ),
+   Picklistentry america_campo_grande__sys(
+      value('(GMT-04:00) Amazon Time (America/Campo_Grande)'),
+      order(81),
+      active(true)
+   ),
+   Picklistentry america_cuiaba__sys(
+      value('(GMT-04:00) Amazon Time (America/Cuiaba)'),
+      order(82),
+      active(true)
+   ),
+   Picklistentry america_manaus__sys(
+      value('(GMT-04:00) Amazon Time (America/Manaus)'),
+      order(83),
+      active(true)
+   ),
+   Picklistentry america_porto_velho__sys(
+      value('(GMT-04:00) Amazon Time (America/Porto_Velho)'),
+      order(84),
+      active(true)
+   ),
+   Picklistentry america_barbados__sys(
+      value('(GMT-04:00) Atlantic Standard Time (America/Barbados)'),
+      order(85),
+      active(true)
+   ),
+   Picklistentry america_glace_bay__sys(
+      value('(GMT-04:00) Atlantic Standard Time (America/Glace_Bay)'),
+      order(86),
+      active(true)
+   ),
+   Picklistentry america_goose_bay__sys(
+      value('(GMT-04:00) Atlantic Standard Time (America/Goose_Bay)'),
+      order(87),
+      active(true)
+   ),
+   Picklistentry america_halifax__sys(
+      value('(GMT-04:00) Atlantic Standard Time (America/Halifax)'),
+      order(88),
+      active(true)
+   ),
+   Picklistentry america_martinique__sys(
+      value('(GMT-04:00) Atlantic Standard Time (America/Martinique)'),
+      order(89),
+      active(true)
+   ),
+   Picklistentry america_moncton__sys(
+      value('(GMT-04:00) Atlantic Standard Time (America/Moncton)'),
+      order(90),
+      active(true)
+   ),
+   Picklistentry america_puerto_rico__sys(
+      value('(GMT-04:00) Atlantic Standard Time (America/Puerto_Rico)'),
+      order(91),
+      active(true)
+   ),
+   Picklistentry america_santo_domingo__sys(
+      value('(GMT-04:00) Atlantic Standard Time (America/Santo_Domingo)'),
+      order(92),
+      active(true)
+   ),
+   Picklistentry america_thule__sys(
+      value('(GMT-04:00) Atlantic Standard Time (America/Thule)'),
+      order(93),
+      active(true)
+   ),
+   Picklistentry atlantic_bermuda__sys(
+      value('(GMT-04:00) Atlantic Standard Time (Atlantic/Bermuda)'),
+      order(94),
+      active(true)
+   ),
+   Picklistentry america_la_paz__sys(
+      value('(GMT-04:00) Bolivia Time (America/La_Paz)'),
+      order(95),
+      active(true)
+   ),
+   Picklistentry america_santiago__sys(
+      value('(GMT-04:00) Chile Time (America/Santiago)'),
+      order(96),
+      active(true)
+   ),
+   Picklistentry america_guyana__sys(
+      value('(GMT-04:00) Guyana Time (America/Guyana)'),
+      order(97),
+      active(true)
+   ),
+   Picklistentry america_caracas__sys(
+      value('(GMT-04:00) Venezuela Time (America/Caracas)'),
+      order(98),
+      active(true)
+   ),
+   Picklistentry america_st_johns__sys(
+      value('(GMT-03:30) Newfoundland Standard Time (America/St_Johns)'),
+      order(99),
+      active(true)
+   ),
+   Picklistentry america_buenos_aires__sys(
+      value('(GMT-03:00) Argentine Time (America/Argentina/Buenos_Aires)'),
+      order(100),
+      active(true)
+   ),
+   Picklistentry america_argentina_catamarca__sys(
+      value('(GMT-03:00) Argentine Time (America/Argentina/Catamarca)'),
+      order(101),
+      active(true)
+   ),
+   Picklistentry america_argentina_cordoba__sys(
+      value('(GMT-03:00) Argentine Time (America/Argentina/Cordoba)'),
+      order(102),
+      active(true)
+   ),
+   Picklistentry america_argentina_jujuy__sys(
+      value('(GMT-03:00) Argentine Time (America/Argentina/Jujuy)'),
+      order(103),
+      active(true)
+   ),
+   Picklistentry america_argentina_la_rioja__sys(
+      value('(GMT-03:00) Argentine Time (America/Argentina/La_Rioja)'),
+      order(104),
+      active(true)
+   ),
+   Picklistentry america_argentina_mendoza__sys(
+      value('(GMT-03:00) Argentine Time (America/Argentina/Mendoza)'),
+      order(105),
+      active(true)
+   ),
+   Picklistentry america_argentina_rio_gallegos__sys(
+      value('(GMT-03:00) Argentine Time (America/Argentina/Rio_Gallegos)'),
+      order(106),
+      active(true)
+   ),
+   Picklistentry america_argentina_salta__sys(
+      value('(GMT-03:00) Argentine Time (America/Argentina/Salta)'),
+      order(107),
+      active(true)
+   ),
+   Picklistentry america_argentina_san_juan__sys(
+      value('(GMT-03:00) Argentine Time (America/Argentina/San_Juan)'),
+      order(108),
+      active(true)
+   ),
+   Picklistentry america_argentina_san_luis__sys(
+      value('(GMT-03:00) Argentine Time (America/Argentina/San_Luis)'),
+      order(109),
+      active(true)
+   ),
+   Picklistentry america_argentina_tucuman__sys(
+      value('(GMT-03:00) Argentine Time (America/Argentina/Tucuman)'),
+      order(110),
+      active(true)
+   ),
+   Picklistentry america_argentina_ushuaia__sys(
+      value('(GMT-03:00) Argentine Time (America/Argentina/Ushuaia)'),
+      order(111),
+      active(true)
+   ),
+   Picklistentry antarctica_palmer__sys(
+      value('(GMT-03:00) Argentine Time (Antarctica/Palmer)'),
+      order(112),
+      active(true)
+   ),
+   Picklistentry antarctica_rothera__sys(
+      value('(GMT-03:00) Argentine Time (Antarctica/Rothera)'),
+      order(113),
+      active(true)
+   ),
+   Picklistentry america_araguaina__sys(
+      value('(GMT-03:00) Brasilia Time (America/Araguaina)'),
+      order(114),
+      active(true)
+   ),
+   Picklistentry america_bahia__sys(
+      value('(GMT-03:00) Brasilia Time (America/Bahia)'),
+      order(115),
+      active(true)
+   ),
+   Picklistentry america_belem__sys(
+      value('(GMT-03:00) Brasilia Time (America/Belem)'),
+      order(116),
+      active(true)
+   ),
+   Picklistentry america_fortaleza__sys(
+      value('(GMT-03:00) Brasilia Time (America/Fortaleza)'),
+      order(117),
+      active(true)
+   ),
+   Picklistentry america_maceio__sys(
+      value('(GMT-03:00) Brasilia Time (America/Maceio)'),
+      order(118),
+      active(true)
+   ),
+   Picklistentry america_recife__sys(
+      value('(GMT-03:00) Brasilia Time (America/Recife)'),
+      order(119),
+      active(true)
+   ),
+   Picklistentry america_santarem__sys(
+      value('(GMT-03:00) Brasilia Time (America/Santarem)'),
+      order(120),
+      active(true)
+   ),
+   Picklistentry america_sao_paulo__sys(
+      value('(GMT-03:00) Brasilia Time (America/Sao_Paulo)'),
+      order(121),
+      active(true)
+   ),
+   Picklistentry america_punta_arenas__sys(
+      value('(GMT-03:00) Chile Time (America/Punta_Arenas)'),
+      order(122),
+      active(true)
+   ),
+   Picklistentry atlantic_stanley__sys(
+      value('(GMT-03:00) Falkland Is. Time (Atlantic/Stanley)'),
+      order(123),
+      active(true)
+   ),
+   Picklistentry america_cayenne__sys(
+      value('(GMT-03:00) French Guiana Time (America/Cayenne)'),
+      order(124),
+      active(true)
+   ),
+   Picklistentry america_asuncion__sys(
+      value('(GMT-03:00) Paraguay Time (America/Asuncion)'),
+      order(125),
+      active(true)
+   ),
+   Picklistentry america_miquelon__sys(
+      value('(GMT-03:00) Pierre & Miquelon Standard Time (America/Miquelon)'),
+      order(126),
+      active(true)
+   ),
+   Picklistentry america_paramaribo__sys(
+      value('(GMT-03:00) Suriname Time (America/Paramaribo)'),
+      order(127),
+      active(true)
+   ),
+   Picklistentry america_montevideo__sys(
+      value('(GMT-03:00) Uruguay Time (America/Montevideo)'),
+      order(128),
+      active(true)
+   ),
+   Picklistentry america_nuuk__sys(
+      value('(GMT-03:00) West Greenland Time (America/Nuuk)'),
+      order(129),
+      active(true)
+   ),
+   Picklistentry america_noronha__sys(
+      value('(GMT-02:00) Fernando de Noronha Time (America/Noronha)'),
+      order(130),
+      active(true)
+   ),
+   Picklistentry atlantic_south_georgia__sys(
+      value('(GMT-02:00) South Georgia Standard Time (Atlantic/South_Georgia)'),
+      order(131),
+      active(true)
+   ),
+   Picklistentry atlantic_azores__sys(
+      value('(GMT-01:00) Azores Time (Atlantic/Azores)'),
+      order(132),
+      active(true)
+   ),
+   Picklistentry atlantic_cape_verde__sys(
+      value('(GMT-01:00) Cape Verde Time (Atlantic/Cape_Verde)'),
+      order(133),
+      active(true)
+   ),
+   Picklistentry america_scoresbysund__sys(
+      value('(GMT-01:00) East Greenland Time (America/Scoresbysund)'),
+      order(134),
+      active(true)
+   ),
+   Picklistentry africa_abidjan__sys(
+      value('(GMT+00:00) Greenwich Mean Time (Africa/Abidjan)'),
+      order(135),
+      active(true)
+   ),
+   Picklistentry africa_bissau__sys(
+      value('(GMT+00:00) Greenwich Mean Time (Africa/Bissau)'),
+      order(136),
+      active(true)
+   ),
+   Picklistentry africa_monrovia__sys(
+      value('(GMT+00:00) Greenwich Mean Time (Africa/Monrovia)'),
+      order(137),
+      active(true)
+   ),
+   Picklistentry africa_sao_tome__sys(
+      value('(GMT+00:00) Greenwich Mean Time (Africa/Sao_Tome)'),
+      order(138),
+      active(true)
+   ),
+   Picklistentry america_danmarkshavn__sys(
+      value('(GMT+00:00) Greenwich Mean Time (America/Danmarkshavn)'),
+      order(139),
+      active(true)
+   ),
+   Picklistentry europe_dublin__sys(
+      value('(GMT+00:00) Greenwich Mean Time (Europe/Dublin)'),
+      order(140),
+      active(true)
+   ),
+   Picklistentry europe_london__sys(
+      value('(GMT+00:00) Greenwich Mean Time (Europe/London)'),
+      order(141),
+      active(true)
+   ),
+   Picklistentry antarctica_troll__sys(
+      value('(GMT+00:00) Troll Station Time (Antarctica/Troll)'),
+      order(142),
+      active(true)
+   ),
+   Picklistentry gmt__sys(
+      value('(GMT+00:00) UTC'),
+      order(143),
+      active(true)
+   ),
+   Picklistentry africa_casablanca__sys(
+      value('(GMT+00:00) Western Africa Time (Africa/Casablanca)'),
+      order(144),
+      active(true)
+   ),
+   Picklistentry africa_el_aaiun__sys(
+      value('(GMT+00:00) Western European Time (Africa/El_Aaiun)'),
+      order(145),
+      active(true)
+   ),
+   Picklistentry atlantic_canary__sys(
+      value('(GMT+00:00) Western European Time (Atlantic/Canary)'),
+      order(146),
+      active(true)
+   ),
+   Picklistentry atlantic_faroe__sys(
+      value('(GMT+00:00) Western European Time (Atlantic/Faroe)'),
+      order(147),
+      active(true)
+   ),
+   Picklistentry atlantic_madeira__sys(
+      value('(GMT+00:00) Western European Time (Atlantic/Madeira)'),
+      order(148),
+      active(true)
+   ),
+   Picklistentry europe_lisbon__sys(
+      value('(GMT+00:00) Western European Time (Europe/Lisbon)'),
+      order(149),
+      active(true)
+   ),
+   Picklistentry africa_algiers__sys(
+      value('(GMT+01:00) Central European Time (Africa/Algiers)'),
+      order(150),
+      active(true)
+   ),
+   Picklistentry africa_ceuta__sys(
+      value('(GMT+01:00) Central European Time (Africa/Ceuta)'),
+      order(151),
+      active(true)
+   ),
+   Picklistentry africa_tunis__sys(
+      value('(GMT+01:00) Central European Time (Africa/Tunis)'),
+      order(152),
+      active(true)
+   ),
+   Picklistentry europe_amsterdam__sys(
+      value('(GMT+01:00) Central European Time (Europe/Amsterdam)'),
+      order(153),
+      active(true)
+   ),
+   Picklistentry europe_andorra__sys(
+      value('(GMT+01:00) Central European Time (Europe/Andorra)'),
+      order(154),
+      active(true)
+   ),
+   Picklistentry europe_belgrade__sys(
+      value('(GMT+01:00) Central European Time (Europe/Belgrade)'),
+      order(155),
+      active(true)
+   ),
+   Picklistentry europe_berlin__sys(
+      value('(GMT+01:00) Central European Time (Europe/Berlin)'),
+      order(156),
+      active(true)
+   ),
+   Picklistentry europe_brussels__sys(
+      value('(GMT+01:00) Central European Time (Europe/Brussels)'),
+      order(157),
+      active(true)
+   ),
+   Picklistentry europe_budapest__sys(
+      value('(GMT+01:00) Central European Time (Europe/Budapest)'),
+      order(158),
+      active(true)
+   ),
+   Picklistentry europe_gibraltar__sys(
+      value('(GMT+01:00) Central European Time (Europe/Gibraltar)'),
+      order(159),
+      active(true)
+   ),
+   Picklistentry europe_madrid__sys(
+      value('(GMT+01:00) Central European Time (Europe/Madrid)'),
+      order(160),
+      active(true)
+   ),
+   Picklistentry europe_malta__sys(
+      value('(GMT+01:00) Central European Time (Europe/Malta)'),
+      order(161),
+      active(true)
+   ),
+   Picklistentry europe_paris__sys(
+      value('(GMT+01:00) Central European Time (Europe/Paris)'),
+      order(162),
+      active(true)
+   ),
+   Picklistentry europe_prague__sys(
+      value('(GMT+01:00) Central European Time (Europe/Prague)'),
+      order(163),
+      active(true)
+   ),
+   Picklistentry europe_rome__sys(
+      value('(GMT+01:00) Central European Time (Europe/Rome)'),
+      order(164),
+      active(true)
+   ),
+   Picklistentry europe_vienna__sys(
+      value('(GMT+01:00) Central European Time (Europe/Vienna)'),
+      order(165),
+      active(true)
+   ),
+   Picklistentry europe_warsaw__sys(
+      value('(GMT+01:00) Central European Time (Europe/Warsaw)'),
+      order(166),
+      active(true)
+   ),
+   Picklistentry europe_zurich__sys(
+      value('(GMT+01:00) Central European Time (Europe/Zurich)'),
+      order(167),
+      active(true)
+   ),
+   Picklistentry africa_lagos__sys(
+      value('(GMT+01:00) Western Africa Time (Africa/Lagos)'),
+      order(168),
+      active(true)
+   ),
+   Picklistentry africa_ndjamena__sys(
+      value('(GMT+01:00) Western Africa Time (Africa/Ndjamena)'),
+      order(169),
+      active(true)
+   ),
+   Picklistentry africa_juba__sys(
+      value('(GMT+02:00) Central Africa Time (Africa/Juba)'),
+      order(170),
+      active(true)
+   ),
+   Picklistentry africa_khartoum__sys(
+      value('(GMT+02:00) Central Africa Time (Africa/Khartoum)'),
+      order(171),
+      active(true)
+   ),
+   Picklistentry africa_maputo__sys(
+      value('(GMT+02:00) Central Africa Time (Africa/Maputo)'),
+      order(172),
+      active(true)
+   ),
+   Picklistentry africa_windhoek__sys(
+      value('(GMT+02:00) Central Africa Time (Africa/Windhoek)'),
+      order(173),
+      active(true)
+   ),
+   Picklistentry africa_cairo__sys(
+      value('(GMT+02:00) Eastern European Time (Africa/Cairo)'),
+      order(174),
+      active(true)
+   ),
+   Picklistentry africa_tripoli__sys(
+      value('(GMT+02:00) Eastern European Time (Africa/Tripoli)'),
+      order(175),
+      active(true)
+   ),
+   Picklistentry asia_beirut__sys(
+      value('(GMT+02:00) Eastern European Time (Asia/Beirut)'),
+      order(176),
+      active(true)
+   ),
+   Picklistentry asia_famagusta__sys(
+      value('(GMT+02:00) Eastern European Time (Asia/Famagusta)'),
+      order(177),
+      active(true)
+   ),
+   Picklistentry asia_gaza__sys(
+      value('(GMT+02:00) Eastern European Time (Asia/Gaza)'),
+      order(178),
+      active(true)
+   ),
+   Picklistentry asia_hebron__sys(
+      value('(GMT+02:00) Eastern European Time (Asia/Hebron)'),
+      order(179),
+      active(true)
+   ),
+   Picklistentry asia_nicosia__sys(
+      value('(GMT+02:00) Eastern European Time (Asia/Nicosia)'),
+      order(180),
+      active(true)
+   ),
+   Picklistentry europe_athens__sys(
+      value('(GMT+02:00) Eastern European Time (Europe/Athens)'),
+      order(181),
+      active(true)
+   ),
+   Picklistentry europe_bucharest__sys(
+      value('(GMT+02:00) Eastern European Time (Europe/Bucharest)'),
+      order(182),
+      active(true)
+   ),
+   Picklistentry europe_chisinau__sys(
+      value('(GMT+02:00) Eastern European Time (Europe/Chisinau)'),
+      order(183),
+      active(true)
+   ),
+   Picklistentry europe_helsinki__sys(
+      value('(GMT+02:00) Eastern European Time (Europe/Helsinki)'),
+      order(184),
+      active(true)
+   ),
+   Picklistentry europe_kaliningrad__sys(
+      value('(GMT+02:00) Eastern European Time (Europe/Kaliningrad)'),
+      order(185),
+      active(true)
+   ),
+   Picklistentry europe_kyiv__sys(
+      value('(GMT+02:00) Eastern European Time (Europe/Kyiv)'),
+      order(186),
+      active(true)
+   ),
+   Picklistentry europe_riga__sys(
+      value('(GMT+02:00) Eastern European Time (Europe/Riga)'),
+      order(187),
+      active(true)
+   ),
+   Picklistentry europe_sofia__sys(
+      value('(GMT+02:00) Eastern European Time (Europe/Sofia)'),
+      order(188),
+      active(true)
+   ),
+   Picklistentry europe_tallinn__sys(
+      value('(GMT+02:00) Eastern European Time (Europe/Tallinn)'),
+      order(189),
+      active(true)
+   ),
+   Picklistentry europe_tirane__sys(
+      value('(GMT+02:00) Eastern European Time (Europe/Tirane)'),
+      order(190),
+      active(true)
+   ),
+   Picklistentry europe_vilnius__sys(
+      value('(GMT+02:00) Eastern European Time (Europe/Vilnius)'),
+      order(191),
+      active(true)
+   ),
+   Picklistentry asia_jerusalem__sys(
+      value('(GMT+02:00) Israel Standard Time (Asia/Jerusalem)'),
+      order(192),
+      active(true)
+   ),
+   Picklistentry africa_johannesburg__sys(
+      value('(GMT+02:00) South Africa Standard Time (Africa/Johannesburg)'),
+      order(193),
+      active(true)
+   ),
+   Picklistentry asia_amman__sys(
+      value('(GMT+03:00) Arabia Standard Time (Asia/Amman)'),
+      order(194),
+      active(true)
+   ),
+   Picklistentry asia_baghdad__sys(
+      value('(GMT+03:00) Arabia Standard Time (Asia/Baghdad)'),
+      order(195),
+      active(true)
+   ),
+   Picklistentry asia_damascus__sys(
+      value('(GMT+03:00) Arabia Standard Time (Asia/Damascus)'),
+      order(196),
+      active(true)
+   ),
+   Picklistentry asia_kuwait__sys(
+      value('(GMT+03:00) Arabia Standard Time (Asia/Kuwait)'),
+      order(197),
+      active(true)
+   ),
+   Picklistentry asia_qatar__sys(
+      value('(GMT+03:00) Arabia Standard Time (Asia/Qatar)'),
+      order(198),
+      active(true)
+   ),
+   Picklistentry asia_riyadh__sys(
+      value('(GMT+03:00) Arabia Standard Time (Asia/Riyadh)'),
+      order(199),
+      active(true)
+   ),
+   Picklistentry africa_nairobi__sys(
+      value('(GMT+03:00) Eastern African Time (Africa/Nairobi)'),
+      order(200),
+      active(true)
+   ),
+   Picklistentry europe_kirov__sys(
+      value('(GMT+03:00) Moscow Standard Time (Europe/Kirov)'),
+      order(201),
+      active(true)
+   ),
+   Picklistentry europe_minsk__sys(
+      value('(GMT+03:00) Moscow Standard Time (Europe/Minsk)'),
+      order(202),
+      active(true)
+   ),
+   Picklistentry europe_moscow__sys(
+      value('(GMT+03:00) Moscow Standard Time (Europe/Moscow)'),
+      order(203),
+      active(true)
+   ),
+   Picklistentry europe_simferopol__sys(
+      value('(GMT+03:00) Moscow Standard Time (Europe/Simferopol)'),
+      order(204),
+      active(true)
+   ),
+   Picklistentry europe_volgograd__sys(
+      value('(GMT+03:00) Moscow Standard Time (Europe/Volgograd)'),
+      order(205),
+      active(true)
+   ),
+   Picklistentry europe_istanbul__sys(
+      value('(GMT+03:00) Turkey Time (Europe/Istanbul)'),
+      order(206),
+      active(true)
+   ),
+   Picklistentry asia_tehran__sys(
+      value('(GMT+03:30) Iran Standard Time (Asia/Tehran)'),
+      order(207),
+      active(true)
+   ),
+   Picklistentry asia_yerevan__sys(
+      value('(GMT+04:00) Armenia Time (Asia/Yerevan)'),
+      order(208),
+      active(true)
+   ),
+   Picklistentry asia_baku__sys(
+      value('(GMT+04:00) Azerbaijan Time (Asia/Baku)'),
+      order(209),
+      active(true)
+   ),
+   Picklistentry asia_tbilisi__sys(
+      value('(GMT+04:00) Georgia Time (Asia/Tbilisi)'),
+      order(210),
+      active(true)
+   ),
+   Picklistentry asia_dubai__sys(
+      value('(GMT+04:00) Gulf Standard Time (Asia/Dubai)'),
+      order(211),
+      active(true)
+   ),
+   Picklistentry indian_mauritius__sys(
+      value('(GMT+04:00) Mauritius Time (Indian/Mauritius)'),
+      order(212),
+      active(true)
+   ),
+   Picklistentry europe_astrakhan__sys(
+      value('(GMT+04:00) Samara Time (Europe/Astrakhan)'),
+      order(213),
+      active(true)
+   ),
+   Picklistentry europe_samara__sys(
+      value('(GMT+04:00) Samara Time (Europe/Samara)'),
+      order(214),
+      active(true)
+   ),
+   Picklistentry europe_saratov__sys(
+      value('(GMT+04:00) Samara Time (Europe/Saratov)'),
+      order(215),
+      active(true)
+   ),
+   Picklistentry europe_ulyanovsk__sys(
+      value('(GMT+04:00) Samara Time (Europe/Ulyanovsk)'),
+      order(216),
+      active(true)
+   ),
+   Picklistentry asia_kabul__sys(
+      value('(GMT+04:30) Afghanistan Time (Asia/Kabul)'),
+      order(217),
+      active(true)
+   ),
+   Picklistentry asia_aqtobe__sys(
+      value('(GMT+05:00) Aqtobe Time (Asia/Aqtobe)'),
+      order(218),
+      active(true)
+   ),
+   Picklistentry asia_aqtau__sys(
+      value('(GMT+05:00) Kazakhstan Time (Asia/Aqtau)'),
+      order(219),
+      active(true)
+   ),
+   Picklistentry asia_atyrau__sys(
+      value('(GMT+05:00) Kazakhstan Time (Asia/Atyrau)'),
+      order(220),
+      active(true)
+   ),
+   Picklistentry indian_maldives__sys(
+      value('(GMT+05:00) Maldives Time (Indian/Maldives)'),
+      order(221),
+      active(true)
+   ),
+   Picklistentry antarctica_mawson__sys(
+      value('(GMT+05:00) Mawson Time (Antarctica/Mawson)'),
+      order(222),
+      active(true)
+   ),
+   Picklistentry asia_oral__sys(
+      value('(GMT+05:00) Oral Time (Asia/Oral)'),
+      order(223),
+      active(true)
+   ),
+   Picklistentry asia_karachi__sys(
+      value('(GMT+05:00) Pakistan Time (Asia/Karachi)'),
+      order(224),
+      active(true)
+   ),
+   Picklistentry asia_qyzylorda__sys(
+      value('(GMT+05:00) Pakistan Time (Asia/Qyzylorda)'),
+      order(225),
+      active(true)
+   ),
+   Picklistentry asia_dushanbe__sys(
+      value('(GMT+05:00) Tajikistan Time (Asia/Dushanbe)'),
+      order(226),
+      active(true)
+   ),
+   Picklistentry asia_ashgabat__sys(
+      value('(GMT+05:00) Turkmenistan Time (Asia/Ashgabat)'),
+      order(227),
+      active(true)
+   ),
+   Picklistentry asia_samarkand__sys(
+      value('(GMT+05:00) Uzbekistan Time (Asia/Samarkand)'),
+      order(228),
+      active(true)
+   ),
+   Picklistentry asia_tashkent__sys(
+      value('(GMT+05:00) Uzbekistan Time (Asia/Tashkent)'),
+      order(229),
+      active(true)
+   ),
+   Picklistentry antarctica_vostok__sys(
+      value('(GMT+05:00) Vostok Station Time (Antarctica/Vostok)'),
+      order(230),
+      active(true)
+   ),
+   Picklistentry asia_yekaterinburg__sys(
+      value('(GMT+05:00) Yekaterinburg Time (Asia/Yekaterinburg)'),
+      order(231),
+      active(true)
+   ),
+   Picklistentry asia_colombo__sys(
+      value('(GMT+05:30) India Standard Time (Asia/Colombo)'),
+      order(232),
+      active(true)
+   ),
+   Picklistentry asia_calcutta__sys(
+      value('(GMT+05:30) India Standard Time (Asia/Kolkata)'),
+      order(233),
+      active(true)
+   ),
+   Picklistentry asia_katmandu__sys(
+      value('(GMT+05:45) Nepal Time (Asia/Kathmandu)'),
+      order(234),
+      active(true)
+   ),
+   Picklistentry asia_almaty__sys(
+      value('(GMT+06:00) Alma-Ata Time (Asia/Almaty)'),
+      order(235),
+      active(true)
+   ),
+   Picklistentry asia_dacca__sys(
+      value('(GMT+06:00) Bangladesh Time (Asia/Dhaka)'),
+      order(236),
+      active(true)
+   ),
+   Picklistentry asia_omsk__sys(
+      value('(GMT+06:00) Bangladesh Time (Asia/Omsk)'),
+      order(237),
+      active(true)
+   ),
+   Picklistentry indian_chagos__sys(
+      value('(GMT+06:00) Bangladesh Time (Indian/Chagos)'),
+      order(238),
+      active(true)
+   ),
+   Picklistentry asia_thimphu__sys(
+      value('(GMT+06:00) Bhutan Time (Asia/Thimphu)'),
+      order(239),
+      active(true)
+   ),
+   Picklistentry asia_qostanay__sys(
+      value('(GMT+06:00) Kazakhstan Time (Asia/Qostanay)'),
+      order(240),
+      active(true)
+   ),
+   Picklistentry asia_bishkek__sys(
+      value('(GMT+06:00) Kyrgyzstan Time (Asia/Bishkek)'),
+      order(241),
+      active(true)
+   ),
+   Picklistentry asia_urumqi__sys(
+      value('(GMT+06:00) Xinjiang Time (Asia/Urumqi)'),
+      order(242),
+      active(true)
+   ),
+   Picklistentry asia_rangoon__sys(
+      value('(GMT+06:30) Myanmar Time (Asia/Yangon)'),
+      order(243),
+      active(true)
+   ),
+   Picklistentry antarctica_davis__sys(
+      value('(GMT+07:00) Davis Time (Antarctica/Davis)'),
+      order(244),
+      active(true)
+   ),
+   Picklistentry asia_hovd__sys(
+      value('(GMT+07:00) Hovd Time (Asia/Hovd)'),
+      order(245),
+      active(true)
+   ),
+   Picklistentry asia_bangkok__sys(
+      value('(GMT+07:00) Indochina Time (Asia/Bangkok)'),
+      order(246),
+      active(true)
+   ),
+   Picklistentry asia_barnaul__sys(
+      value('(GMT+07:00) Indochina Time (Asia/Barnaul)'),
+      order(247),
+      active(true)
+   ),
+   Picklistentry asia_saigon__sys(
+      value('(GMT+07:00) Indochina Time (Asia/Ho_Chi_Minh)'),
+      order(248),
+      active(true)
+   ),
+   Picklistentry asia_krasnoyarsk__sys(
+      value('(GMT+07:00) Krasnoyarsk Time (Asia/Krasnoyarsk)'),
+      order(249),
+      active(true)
+   ),
+   Picklistentry asia_novokuznetsk__sys(
+      value('(GMT+07:00) Krasnoyarsk Time (Asia/Novokuznetsk)'),
+      order(250),
+      active(true)
+   ),
+   Picklistentry asia_novosibirsk__sys(
+      value('(GMT+07:00) Krasnoyarsk Time (Asia/Novosibirsk)'),
+      order(251),
+      active(true)
+   ),
+   Picklistentry asia_tomsk__sys(
+      value('(GMT+07:00) Krasnoyarsk Time (Asia/Tomsk)'),
+      order(252),
+      active(true)
+   ),
+   Picklistentry asia_jakarta__sys(
+      value('(GMT+07:00) West Indonesia Time (Asia/Jakarta)'),
+      order(253),
+      active(true)
+   ),
+   Picklistentry asia_pontianak__sys(
+      value('(GMT+07:00) West Indonesia Time (Asia/Pontianak)'),
+      order(254),
+      active(true)
+   ),
+   Picklistentry australia_perth__sys(
+      value('(GMT+08:00) Australian Western Standard Time (Australia/Perth)'),
+      order(255),
+      active(true)
+   ),
+   Picklistentry asia_makassar__sys(
+      value('(GMT+08:00) Central Indonesia Time (Asia/Makassar)'),
+      order(256),
+      active(true)
+   ),
+   Picklistentry asia_macau__sys(
+      value('(GMT+08:00) China Standard Time (Asia/Macau)'),
+      order(257),
+      active(true)
+   ),
+   Picklistentry asia_shanghai__sys(
+      value('(GMT+08:00) China Standard Time (Asia/Shanghai)'),
+      order(258),
+      active(true)
+   ),
+   Picklistentry asia_taipei__sys(
+      value('(GMT+08:00) China Standard Time (Asia/Taipei)'),
+      order(259),
+      active(true)
+   ),
+   Picklistentry asia_choibalsan__sys(
+      value('(GMT+08:00) Choibalsan Time (Asia/Choibalsan)'),
+      order(260),
+      active(true)
+   ),
+   Picklistentry asia_hongkong__sys(
+      value('(GMT+08:00) Hong Kong Time (Asia/Hong_Kong)'),
+      order(261),
+      active(true)
+   ),
+   Picklistentry asia_irkutsk__sys(
+      value('(GMT+08:00) Irkutsk Time (Asia/Irkutsk)'),
+      order(262),
+      active(true)
+   ),
+   Picklistentry asia_kuala_lumpur__sys(
+      value('(GMT+08:00) Malaysia Time (Asia/Kuala_Lumpur)'),
+      order(263),
+      active(true)
+   ),
+   Picklistentry asia_kuching__sys(
+      value('(GMT+08:00) Malaysia Time (Asia/Kuching)'),
+      order(264),
+      active(true)
+   ),
+   Picklistentry asia_manila__sys(
+      value('(GMT+08:00) Philippines Standard Time (Asia/Manila)'),
+      order(265),
+      active(true)
+   ),
+   Picklistentry asia_singapore__sys(
+      value('(GMT+08:00) Singapore Time (Asia/Singapore)'),
+      order(266),
+      active(true)
+   ),
+   Picklistentry asia_ulaanbaatar__sys(
+      value('(GMT+08:00) Ulaanbaatar Time (Asia/Ulaanbaatar)'),
+      order(267),
+      active(true)
+   ),
+   Picklistentry australia_eucla__sys(
+      value('(GMT+08:45) Central Western Time (Australia/Eucla)'),
+      order(268),
+      active(true)
+   ),
+   Picklistentry asia_jayapura__sys(
+      value('(GMT+09:00) Eastern Indonesia Time (Asia/Jayapura)'),
+      order(269),
+      active(true)
+   ),
+   Picklistentry asia_tokyo__sys(
+      value('(GMT+09:00) Japan Standard Time (Asia/Tokyo)'),
+      order(270),
+      active(true)
+   ),
+   Picklistentry asia_dili__sys(
+      value('(GMT+09:00) Korea Standard Time (Asia/Dili)'),
+      order(271),
+      active(true)
+   ),
+   Picklistentry asia_pyongyang__sys(
+      value('(GMT+09:00) Korea Standard Time (Asia/Pyongyang)'),
+      order(272),
+      active(true)
+   ),
+   Picklistentry australia_seoul__sys(
+      value('(GMT+09:00) Korea Standard Time (Asia/Seoul)'),
+      order(273),
+      active(true)
+   ),
+   Picklistentry pacific_palau__sys(
+      value('(GMT+09:00) Palau Time (Pacific/Palau)'),
+      order(274),
+      active(true)
+   ),
+   Picklistentry asia_chita__sys(
+      value('(GMT+09:00) Yakutsk Time (Asia/Chita)'),
+      order(275),
+      active(true)
+   ),
+   Picklistentry asia_khandyga__sys(
+      value('(GMT+09:00) Yakutsk Time (Asia/Khandyga)'),
+      order(276),
+      active(true)
+   ),
+   Picklistentry asia_yakutsk__sys(
+      value('(GMT+09:00) Yakutsk Time (Asia/Yakutsk)'),
+      order(277),
+      active(true)
+   ),
+   Picklistentry australia_broken_hill__sys(
+      value('(GMT+09:30) Australian Central Standard Time (Australia/Broken_Hill)'),
+      order(278),
+      active(true)
+   ),
+   Picklistentry australia_darwin__sys(
+      value('(GMT+09:30) Australian Central Standard Time (Northern Territory) (Australia/Darwin)'),
+      order(279),
+      active(true)
+   ),
+   Picklistentry australia_adelaide__sys(
+      value('(GMT+09:30) Australian Central Standard Time (South Australia) (Australia/Adelaide)'),
+      order(280),
+      active(true)
+   ),
+   Picklistentry antarctica_macquarie__sys(
+      value('(GMT+10:00) Australian Eastern Standard Time (Antarctica/Macquarie)'),
+      order(281),
+      active(true)
+   ),
+   Picklistentry australia_hobart__sys(
+      value('(GMT+10:00) Australian Eastern Standard Time (Australia/Hobart)'),
+      order(282),
+      active(true)
+   ),
+   Picklistentry australia_lindeman__sys(
+      value('(GMT+10:00) Australian Eastern Standard Time (Australia/Lindeman)'),
+      order(283),
+      active(true)
+   ),
+   Picklistentry australia_melbourne__sys(
+      value('(GMT+10:00) Australian Eastern Standard Time (Australia/Melbourne)'),
+      order(284),
+      active(true)
+   ),
+   Picklistentry australia_sydney__sys(
+      value('(GMT+10:00) Australian Eastern Standard Time (New South Wales) (Australia/Sydney)'),
+      order(285),
+      active(true)
+   ),
+   Picklistentry australia_brisbane__sys(
+      value('(GMT+10:00) Australian Eastern Standard Time (Queensland) (Australia/Brisbane)'),
+      order(286),
+      active(true)
+   ),
+   Picklistentry pacific_guam__sys(
+      value('(GMT+10:00) Chamorro Standard Time (Pacific/Guam)'),
+      order(287),
+      active(true)
+   ),
+   Picklistentry pacific_port_moresby__sys(
+      value('(GMT+10:00) Papua New Guinea Time (Pacific/Port_Moresby)'),
+      order(288),
+      active(true)
+   ),
+   Picklistentry asia_ust_nera__sys(
+      value('(GMT+10:00) Ust-Nera Time (Asia/Ust-Nera)'),
+      order(289),
+      active(true)
+   ),
+   Picklistentry asia_vladivostok__sys(
+      value('(GMT+10:00) Vladivostok Time (Asia/Vladivostok)'),
+      order(290),
+      active(true)
+   ),
+   Picklistentry australia_lord_howe__sys(
+      value('(GMT+10:30) Lord Howe Standard Time (Australia/Lord_Howe)'),
+      order(291),
+      active(true)
+   ),
+   Picklistentry pacific_bougainville__sys(
+      value('(GMT+11:00) Bougainville Time (Pacific/Bougainville)'),
+      order(292),
+      active(true)
+   ),
+   Picklistentry antarctica_casey__sys(
+      value('(GMT+11:00) Casey Time (Antarctica/Casey)'),
+      order(293),
+      active(true)
+   ),
+   Picklistentry pacific_kosrae__sys(
+      value('(GMT+11:00) Kosrae Time (Pacific/Kosrae)'),
+      order(294),
+      active(true)
+   ),
+   Picklistentry asia_magadan__sys(
+      value('(GMT+11:00) Magadan Time (Asia/Magadan)'),
+      order(295),
+      active(true)
+   ),
+   Picklistentry pacific_noumea__sys(
+      value('(GMT+11:00) New Caledonia Time (Pacific/Noumea)'),
+      order(296),
+      active(true)
+   ),
+   Picklistentry pacific_norfolk__sys(
+      value('(GMT+11:00) Norfolk Time (Pacific/Norfolk)'),
+      order(297),
+      active(true)
+   ),
+   Picklistentry asia_sakhalin__sys(
+      value('(GMT+11:00) Sakhalin Time (Asia/Sakhalin)'),
+      order(298),
+      active(true)
+   ),
+   Picklistentry pacific_guadalcanal__sys(
+      value('(GMT+11:00) Solomon Is. Time (Pacific/Guadalcanal)'),
+      order(299),
+      active(true)
+   ),
+   Picklistentry asia_srednekolymsk__sys(
+      value('(GMT+11:00) Srednekolymsk Time (Asia/Srednekolymsk)'),
+      order(300),
+      active(true)
+   ),
+   Picklistentry pacific_efate__sys(
+      value('(GMT+11:00) Vanuatu Time (Pacific/Efate)'),
+      order(301),
+      active(true)
+   ),
+   Picklistentry asia_anadyr__sys(
+      value('(GMT+12:00) Anadyr Time (Asia/Anadyr)'),
+      order(302),
+      active(true)
+   ),
+   Picklistentry pacific_fiji__sys(
+      value('(GMT+12:00) Fiji Time (Pacific/Fiji)'),
+      order(303),
+      active(true)
+   ),
+   Picklistentry pacific_tarawa__sys(
+      value('(GMT+12:00) Gilbert Island Time (Pacific/Tarawa)'),
+      order(304),
+      active(true)
+   ),
+   Picklistentry pacific_kwajalein__sys(
+      value('(GMT+12:00) Marshall Islands Time (Pacific/Kwajalein)'),
+      order(305),
+      active(true)
+   ),
+   Picklistentry pacific_nauru__sys(
+      value('(GMT+12:00) Nauru Time (Pacific/Nauru)'),
+      order(306),
+      active(true)
+   ),
+   Picklistentry pacific_auckland__sys(
+      value('(GMT+12:00) New Zealand Standard Time (Pacific/Auckland)'),
+      order(307),
+      active(true)
+   ),
+   Picklistentry asia_kamchatka__sys(
+      value('(GMT+12:00) Petropavlovsk-Kamchatski Time (Asia/Kamchatka)'),
+      order(308),
+      active(true)
+   ),
+   Picklistentry pacific_chatham__sys(
+      value('(GMT+12:45) Chatham Standard Time (Pacific/Chatham)'),
+      order(309),
+      active(true)
+   ),
+   Picklistentry pacific_enderbury__sys(
+      value('(GMT+13:00) Phoenix Is. Time (Pacific/Enderbury)'),
+      order(310),
+      active(true)
+   ),
+   Picklistentry pacific_apia__sys(
+      value('(GMT+13:00) Samoa Time (Pacific/Apia)'),
+      order(311),
+      active(true)
+   ),
+   Picklistentry pacific_fakaofo__sys(
+      value('(GMT+13:00) Tokelau Time (Pacific/Fakaofo)'),
+      order(312),
+      active(true)
+   ),
+   Picklistentry pacific_tongatapu__sys(
+      value('(GMT+13:00) Tonga Time (Pacific/Tongatapu)'),
+      order(313),
+      active(true)
+   ),
+   Picklistentry pacific_kiritimati__sys(
+      value('(GMT+14:00) Line Is. Time (Pacific/Kiritimati)'),
+      order(314),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,31 @@
+RECREATE Picklist patient_sex__v (
+   label('Patient’s Sex'),
+   active(true),
+   Picklistentry male__v(
+      value('Male'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry female__v(
+      value('Female'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry undifferentiated__v(
+      value('Undifferentiated'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry decline_to_answer__v(
+      value('Decline to answer'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry unknown__v(
+      value('Unknown'),
+      order(4),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,25 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.audit_cycle_time_metric__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="actual_end_date__v" />
+            <vault:field reference="actual_start_date__v" />
+            <vault:field reference="audit__v" />
+            <vault:field reference="audit_preparation_cycle_time__v" />
+            <vault:field reference="audit_reporting_response_cycle_time__v" />
+            <vault:field reference="cycle_time__v" />
+            <vault:field reference="cycle_time_start_date__v" />
+            <vault:field reference="cycle_time_stop_date__v" />
+            <vault:field reference="planned_actual_audit_duration_delta__v" />
+            <vault:field reference="planned_actual_audit_start_delta__v" />
+            <vault:field reference="scheduled_end_date__v" />
+            <vault:field reference="scheduled_start_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

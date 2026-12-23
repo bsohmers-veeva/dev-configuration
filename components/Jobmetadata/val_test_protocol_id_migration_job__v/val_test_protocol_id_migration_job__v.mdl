@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_test_protocol_id_migration_job__v (
+   label('VAL: Test Protocol ID Migration'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Migrates Test Protocol records to use the new naming scheme.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.testprotocol.TestProtocolIdMigrationJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

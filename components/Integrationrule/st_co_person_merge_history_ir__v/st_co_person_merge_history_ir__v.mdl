@@ -1,0 +1,58 @@
+RECREATE Integrationrule st_co_person_merge_history_ir__v (
+   label('Study Training ClinOps: Person Merge History'),
+   active(true),
+   connection('study_training_to_clinops_connection__v'),
+   integration_point('st_co_person_merge_history_inbound_ip__v'),
+   primary_query_object('global_directory_merge_history__v'),
+   Fieldrule link__v(
+      label('Clinical Link'),
+      active(true),
+      query_object('global_directory_merge_history__v'),
+      query_field('global_id__sys'),
+      target_object('Object.person_merge_history__v'),
+      target_object_field('Field.link__sys'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_text__sys'),
+      target_field_lookup()
+   ),
+   Fieldrule source_duplicate_person__v(
+      label('Clinical Duplicate Person'),
+      active(true),
+      query_object('global_directory_merge_history__v'),
+      query_field('duplicate_record_id__v'),
+      target_object('Object.person_merge_history__v'),
+      target_object_field('Field.source_duplicate_person__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_text__sys'),
+      target_field_lookup()
+   ),
+   Fieldrule source_main_person__v(
+      label('Clinical Main Person'),
+      active(true),
+      query_object('global_directory_merge_history__v'),
+      query_field('main_person_record__v'),
+      target_object('Object.person_merge_history__v'),
+      target_object_field('Field.source_main_person__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_text__sys'),
+      target_field_lookup()
+   ),
+   Queryobjectrule person_merge_history_records__v(
+      label('Person Merge History Records'),
+      active(true),
+      filter_clause([merged_object_type__v = 'person__v']),
+      query_object('global_directory_merge_history__v')
+   )
+);

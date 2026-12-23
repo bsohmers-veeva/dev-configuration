@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation ia_template_approved_template_assn__v (
+   label('Approved Template Type Association'),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.impact_assessment_template_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.approved_state__v'),
+   state_type('Lifecyclestatetype.ia_template_approved_template__v')
+);

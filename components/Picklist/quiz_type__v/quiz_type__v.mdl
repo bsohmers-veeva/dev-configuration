@@ -1,0 +1,16 @@
+RECREATE Picklist quiz_type__v (
+   label('Quiz Type'),
+   active(true),
+   Picklistentry regular_quiz__v(
+      value('Regular Quiz'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry pre_quiz__v(
+      value('Pre-Quiz'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

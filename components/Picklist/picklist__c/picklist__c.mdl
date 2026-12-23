@@ -1,0 +1,31 @@
+RECREATE Picklist picklist__c (
+   label('Picklist'),
+   active(true),
+   Picklistentry a__c(
+      value('a'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry b__c(
+      value('b'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry c__c(
+      value('c'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry d__c(
+      value('d'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry e__c(
+      value('e'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

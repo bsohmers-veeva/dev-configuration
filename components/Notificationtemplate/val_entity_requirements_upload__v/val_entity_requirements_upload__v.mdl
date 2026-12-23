@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_entity_requirements_upload__v (
+   label('Val: Entity Requirements Upload'),
+   active(true),
+   description('The notification is sent to a user after upload of entity requirements.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_inventory_item__v'),
+   subject('Notification: Requirements for ${Object.name__v} have been uploaded'),
+   notification('Requirements for ${Object.name__v} have been uploaded via the file ${Custom.fileName} <br>${Custom.numReqCreated} requirements created <br>${Custom.numReqUpdated} requirements updated <br>${Custom.numReqSkipped} rows in the file were skipped <br>${Custom.numReqFailed} rows in the file failed <br><p> <a href="${Custom.linkUrl}">Click here</a> to download a copy of the template with errors. If there are no errors, the template will be empty. </p>'),
+   email_body('<p>Dear ${recipientName},</p><p> Requirements for ${Object.name__v} have been uploaded via the file ${Custom.fileName} </p>${Custom.numReqCreated} requirements created <br>${Custom.numReqUpdated} requirements updated <br>${Custom.numReqSkipped} rows in the file were skipped <br>${Custom.numReqFailed} rows in the file failed <br><p> <a href="${Custom.linkUrl}">Click here</a> to download a copy of the template with errors. If there are no errors, the template will be empty. </p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

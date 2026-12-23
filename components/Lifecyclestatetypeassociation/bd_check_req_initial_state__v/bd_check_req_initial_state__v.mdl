@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation bd_check_req_initial_state__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.bd_check_req_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.in_design_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

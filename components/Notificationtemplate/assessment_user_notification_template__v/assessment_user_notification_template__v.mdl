@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate assessment_user_notification_template__v (
+   label('Reportability Assessment Notification'),
+   active(true),
+   description('The notification sent to a user after a reportability assessment is closed'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.reportability_assessment__v'),
+   subject('Reportability Assessment has been closed'),
+   notification('<p>${Custom.message}</p>'),
+   email_body('<p>${Custom.message}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

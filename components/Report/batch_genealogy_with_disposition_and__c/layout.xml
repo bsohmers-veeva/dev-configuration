@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveFields>false</vrp:showInactiveFields>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="batch_genealogy_with_batch__c.batch_genealogy__v.input_batch__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="batch_genealogy_with_batch__c.batch_genealogy__v___batch__v.manufacture_date__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.batch_disposition__v___batch__v.name__v" type="documentProperty" index="2" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.batch_disposition__v___batch__v.decision__v" type="documentProperty" index="3" columnWidth="187" />
+        <vrp:column key="join_ref_1__v.batch_disposition__v___batch__v.state__v" type="documentProperty" index="4" columnWidth="218" />
+        <vrp:column key="join_ref_2__v.quality_event_batches__v___quality_event__v.name__v" type="documentProperty" index="5" columnWidth="200" />
+        <vrp:column key="join_ref_2__v.quality_event_batches__v___quality_event__v.object_type__v" type="documentProperty" index="6" columnWidth="216" />
+        <vrp:column key="join_ref_2__v.quality_event_batches__v___quality_event__v.severity__qdm" type="documentProperty" index="7" columnWidth="161" />
+    </vrp:columns>
+</vrp:reportFormat>

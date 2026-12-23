@@ -1,0 +1,21 @@
+RECREATE Picklist field_action_type__v (
+   label('Field Action Type'),
+   active(true),
+   Picklistentry safety_notification__v(
+      value('Safety Notification'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry product_return__v(
+      value('Product Return'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry service_request__v(
+      value('Service Request'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

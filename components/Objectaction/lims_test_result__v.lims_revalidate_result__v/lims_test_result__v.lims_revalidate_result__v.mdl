@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_test_result__v.lims_revalidate_result__v (
+   label('Revalidate Result'),
+   description('Revalidate the result.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.retesting.actions.RevalidateResult'),
+   active(true),
+   available_all_states(true)
+);

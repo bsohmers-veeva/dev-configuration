@@ -1,0 +1,11 @@
+RECREATE Pagelink val_test_script_page_redirect__v (
+   label('VAL: Test Script Redirect'),
+   description('Redirects the Test Script record to the appropriate Test Script user interface based on lifecycle state and a task assignment.'),
+   url('https://{{Vault.domain}}/ui/#app/page/{{Page.url_path_name}}?recordId={{Object.id}}&objectName={{Metadata.name}}'),
+   mode('View'),
+   page_type('Object'),
+   object('Object.val_test_script_svo__v'),
+   active(false),
+   disable_type_select(false),
+   page('Page.val_navigation_redirect_page__v')
+);

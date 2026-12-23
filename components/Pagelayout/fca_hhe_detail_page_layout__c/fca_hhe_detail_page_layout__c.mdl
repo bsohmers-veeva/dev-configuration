@@ -1,0 +1,8 @@
+RECREATE Pagelayout fca_hhe_detail_page_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('FCA - HHE Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

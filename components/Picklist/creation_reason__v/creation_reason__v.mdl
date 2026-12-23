@@ -1,0 +1,26 @@
+RECREATE Picklist creation_reason__v (
+   label('Creation Reason'),
+   active(true),
+   Picklistentry training_matrix_updates__v(
+      value('Training Matrix Updates'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry recurrence__v(
+      value('Recurrence'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry document_updates__v(
+      value('Document Updates'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry retraining__v(
+      value('Retraining'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

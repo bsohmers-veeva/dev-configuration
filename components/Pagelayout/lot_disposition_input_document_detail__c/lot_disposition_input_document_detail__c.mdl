@@ -1,0 +1,8 @@
+RECREATE Pagelayout lot_disposition_input_document_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Lot Disposition Input - Document Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

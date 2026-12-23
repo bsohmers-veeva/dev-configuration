@@ -1,0 +1,105 @@
+RECREATE Objecttype curriculum_training_rule__v.base__v (
+   label('Base Curriculum Training Rule'),
+   label_plural('Base Curriculum Training Rules'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield application_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield creation_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield curriculum_prerequisite_rule_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield curriculum_training_rule_set__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield dependent_curriculum__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield group__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learner_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learner_role_to_assign__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield outcome_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_curriculum__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield time_based_unlock_duration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield time_based_unlock_duration_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield time_based_unlock_start_date_setting__v(
+      source('standard'),
+      required(false)
+   )
+);

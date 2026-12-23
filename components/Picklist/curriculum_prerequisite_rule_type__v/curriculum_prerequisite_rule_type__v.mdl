@@ -1,0 +1,16 @@
+RECREATE Picklist curriculum_prerequisite_rule_type__v (
+   label('Curriculum Prerequisite Rule Type'),
+   active(true),
+   Picklistentry completion_based_prerequisite__v(
+      value('Completion Based Prerequisite'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry time_based_prerequisite__v(
+      value('Time Based Prerequisite'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

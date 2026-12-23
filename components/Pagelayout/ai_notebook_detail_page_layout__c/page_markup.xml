@@ -1,0 +1,20 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.ai_notebook__sys">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="last_initiated_by__sys" />
+            <vault:field reference="api_name__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="AI Notebook Documents" name="ai_notebook_documents__c">
+        <vault:relatedObject relationship="ai_notebook_document__sysr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="document__sys" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+</vault:page>

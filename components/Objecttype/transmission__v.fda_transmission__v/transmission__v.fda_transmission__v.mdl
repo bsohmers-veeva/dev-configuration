@@ -1,0 +1,116 @@
+RECREATE Objecttype transmission__v.fda_transmission__v (
+   label('FDA Transmission'),
+   label_plural('FDA Transmissions'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield adverse_event_report__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield destination__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield destination_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield file__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield file_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield most_recent_response__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield origin__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield origin_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason__v(
+      source('standard'),
+      required(false),
+      pickentries('Picklist.type_of_report_urgency__v.5day__v',
+         'Picklist.type_of_report_urgency__v.30day__v',
+         'Picklist.type_of_report_urgency__v.followup__v')
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield transmission_profile__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,207 @@
+RECREATE Objectlifecycle session_lifecycle__v (
+   label('Session Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.in_planning_state__v'),
+   description(),
+   Objectlifecyclestate in_planning_state__v(
+      label('In Planning'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__v(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate session_cancelled_state__v(
+      label('Session Cancelled'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate session_completed_state__v(
+      label('Session Completed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate session_in_progress_state__v(
+      label('Session In Progress'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate session_scheduled_state__v(
+      label('Session Scheduled'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclerole direct_manager__v(
+      active(true),
+      application_role('Applicationrole.direct_manager__v'),
+      permissions()
+   ),
+   Objectlifecyclerole instructor__v(
+      active(true),
+      application_role('Applicationrole.instructor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole learner__v(
+      active(true),
+      application_role('Applicationrole.learner__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.in_planning_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.session_cancelled_state__v',
+         'Objectlifecyclestate.session_completed_state__v',
+         'Objectlifecyclestate.session_in_progress_state__v',
+         'Objectlifecyclestate.session_scheduled_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.in_planning_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.session_cancelled_state__v',
+         'Objectlifecyclestate.session_completed_state__v',
+         'Objectlifecyclestate.session_in_progress_state__v',
+         'Objectlifecyclestate.session_scheduled_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.in_planning_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.session_cancelled_state__v',
+         'Objectlifecyclestate.session_completed_state__v',
+         'Objectlifecyclestate.session_in_progress_state__v',
+         'Objectlifecyclestate.session_scheduled_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.in_planning_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.session_cancelled_state__v',
+         'Objectlifecyclestate.session_completed_state__v',
+         'Objectlifecyclestate.session_in_progress_state__v',
+         'Objectlifecyclestate.session_scheduled_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.in_planning_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.session_cancelled_state__v',
+         'Objectlifecyclestate.session_completed_state__v',
+         'Objectlifecyclestate.session_in_progress_state__v',
+         'Objectlifecyclestate.session_scheduled_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.in_planning_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.session_cancelled_state__v',
+         'Objectlifecyclestate.session_completed_state__v',
+         'Objectlifecyclestate.session_in_progress_state__v',
+         'Objectlifecyclestate.session_scheduled_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.in_planning_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.session_cancelled_state__v',
+         'Objectlifecyclestate.session_completed_state__v',
+         'Objectlifecyclestate.session_in_progress_state__v',
+         'Objectlifecyclestate.session_scheduled_state__v'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission instructor_read__c(
+      states('Objectlifecyclestate.in_planning_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.session_cancelled_state__v',
+         'Objectlifecyclestate.session_completed_state__v',
+         'Objectlifecyclestate.session_in_progress_state__v',
+         'Objectlifecyclestate.session_scheduled_state__v'),
+      role('Objectlifecyclerole.instructor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission instructor_edit__c(
+      states('Objectlifecyclestate.in_planning_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.session_cancelled_state__v',
+         'Objectlifecyclestate.session_completed_state__v',
+         'Objectlifecyclestate.session_in_progress_state__v',
+         'Objectlifecyclestate.session_scheduled_state__v'),
+      role('Objectlifecyclerole.instructor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission instructor_delete__c(
+      states('Objectlifecyclestate.in_planning_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.session_cancelled_state__v',
+         'Objectlifecyclestate.session_completed_state__v',
+         'Objectlifecyclestate.session_in_progress_state__v',
+         'Objectlifecyclestate.session_scheduled_state__v'),
+      role('Objectlifecyclerole.instructor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission learner_read__c(
+      states('Objectlifecyclestate.in_planning_state__v',
+         'Objectlifecyclestate.session_cancelled_state__v',
+         'Objectlifecyclestate.session_completed_state__v',
+         'Objectlifecyclestate.session_in_progress_state__v',
+         'Objectlifecyclestate.session_scheduled_state__v'),
+      role('Objectlifecyclerole.learner__v'),
+      permission('Read')
+   )
+);

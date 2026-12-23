@@ -1,0 +1,12 @@
+RECREATE Jobmetadata clinical_mapping_migration__v (
+   label('Clinical Mapping Migration'),
+   active(true),
+   chunk_size(50),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.connections.clinops.responsibilitybasedtraining.job.StudyTrainingClinicalMappingMigrationJob'),
+   queue(),
+   single_instance_states('running'),
+   timeout_duration()
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate inspection_group_assignment__v (
+   label('Inspection Request – Group Assignment'),
+   active(true),
+   description('Notification utilized in the Audit Room.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.inspection_request__v'),
+   subject('Inspection Request – Group Assignment'),
+   notification('<p> You have been group assigned Inspection Request <a href=${Custom.inspectionRequestRecordUrl}>${Custom.inspectionRequestRecordName}</a>. Please review your assigned Inspection Request and complete the related task.</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

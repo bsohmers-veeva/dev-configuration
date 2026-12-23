@@ -1,0 +1,26 @@
+RECREATE Picklist region__v (
+   label('Region'),
+   active(true),
+   Picklistentry country_of_incident__v(
+      value('Country of Incident'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry eea_ch_tr__v(
+      value('EEA + CH + TR'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry world__v(
+      value('World'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry eea_tr_xi__v(
+      value('EEA + TR + XI'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

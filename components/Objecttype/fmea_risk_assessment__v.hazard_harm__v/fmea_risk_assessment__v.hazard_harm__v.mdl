@@ -1,0 +1,116 @@
+RECREATE Objecttype fmea_risk_assessment__v.hazard_harm__v (
+   label('Hazard - Harm'),
+   label_plural('Hazard - Harm'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield business_process__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_retired__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield fmea_scoring_matrix__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield last_review_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield next_review_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield original_fmea_risk_assessment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield review_frequency__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_assessment_report__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_assessment_report_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typeaction delete_record_and_related_signatures__sys(
+      action('fmea_risk_assessment__v.delete_record_and_related_signatures__sys')
+   )
+);

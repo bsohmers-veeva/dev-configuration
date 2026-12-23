@@ -1,0 +1,9 @@
+RECREATE Reporttype assignment_detail__v (
+   label('Assignment Detail'),
+   active(true),
+   description('Assignment Detail'),
+   primary_object('assignment_detail__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

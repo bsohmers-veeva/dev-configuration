@@ -1,0 +1,21 @@
+RECREATE Picklist substitute_due_date_override__v (
+   label('Substitute Due Date Override'),
+   active(true),
+   Picklistentry use_earliest_due_date__v(
+      value('Use Earliest Due Date'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry keep_existing_due_date__v(
+      value('Keep Existing Due Date'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry use_last_due_date__v(
+      value('Use Last Due Date '),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

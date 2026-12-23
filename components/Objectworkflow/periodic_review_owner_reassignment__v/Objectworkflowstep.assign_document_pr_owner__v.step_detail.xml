@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="task">
+        <vwf:label>Choose New Owner</vwf:label>
+        <vwf:hideHomePageLink>false</vwf:hideHomePageLink>
+        <vwf:controls>
+            <vwf:control name="reassign_periodic_review_to_new_owner__v" label="Reassign Periodic Review to new Owner." type="instructions">
+                <vwf:instructions>Reassign Periodic Review to new Owner.</vwf:instructions>
+            </vwf:control>
+            <vwf:control name="participant_prompt_control__v" type="participantprompt">
+                <vwf:participant reference="part_new_owner__v" />
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+    <vwf:assignment participant="part_periodic_review_owner_reassigners__v" excludeowner="false" />
+    <vwf:assignmentType type="any" />
+    <vwf:notifications />
+    <vwf:reminders />
+    <vwf:completeWithoutViewing value="false" />
+    <vwf:taskRequirement requirement="required" />
+</vwf:stepdetails>

@@ -1,0 +1,21 @@
+RECREATE Picklist ae_future_response__v (
+   label('AE Future Response'),
+   active(true),
+   Picklistentry recall__v(
+      value('Recall (repair)'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry information_provision__v(
+      value('Information Provision'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

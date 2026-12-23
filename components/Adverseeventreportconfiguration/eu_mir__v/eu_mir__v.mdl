@@ -1,0 +1,8 @@
+RECREATE Adverseeventreportconfiguration eu_mir__v (
+   label('EU MIR'),
+   active(true),
+   aer_type('Objecttype.adverse_event_report__v.eu_mir__v'),
+   block_transitive_field_edits(false),
+   description(),
+   use_rpa()
+);

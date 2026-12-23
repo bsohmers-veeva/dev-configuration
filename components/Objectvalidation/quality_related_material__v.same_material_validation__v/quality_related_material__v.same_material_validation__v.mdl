@@ -1,0 +1,9 @@
+RECREATE Objectvalidation quality_related_material__v.same_material_validation__v (
+   label('Same Material Validation'),
+   active(true),
+   expression('primary_material__vr.global_id__sys!=related_material__vr.global_id__sys'),
+   description(),
+   error_message('Primary and Related Materials cannot be the same.'),
+   error_location('primary_material__v',
+      'related_material__v')
+);

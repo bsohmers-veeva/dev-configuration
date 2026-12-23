@@ -1,0 +1,28 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.adverse_event_report_validation__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="adverse_event_report__v" />
+            <vault:field reference="field_label__v" />
+            <vault:field reference="field_name__v" />
+            <vault:field reference="ha_field_name__v" />
+            <vault:field reference="ha_section__v" />
+            <vault:field reference="mapped_value__v" />
+            <vault:field reference="object_label__v" />
+            <vault:field reference="object_name__v" />
+            <vault:field reference="validation_type__v" />
+            <vault:field reference="reason__v" />
+            <vault:field reference="source_value__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

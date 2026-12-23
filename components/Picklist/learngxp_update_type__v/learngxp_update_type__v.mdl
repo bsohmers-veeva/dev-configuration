@@ -1,0 +1,16 @@
+RECREATE Picklist learngxp_update_type__v (
+   label('LearnGxP Update Type'),
+   active(true),
+   Picklistentry minor_update__v(
+      value('Minor Update'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry major_update__v(
+      value('Major Update'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

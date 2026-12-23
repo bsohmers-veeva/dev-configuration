@@ -1,0 +1,26 @@
+RECREATE Picklist initial_reporter_role__v (
+   label('Role of Initial Reporter'),
+   active(true),
+   Picklistentry healthcare_professional__v(
+      value('Healthcare professional'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry patient__v(
+      value('Patient'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry lay_user__v(
+      value('Lay User'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(3),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

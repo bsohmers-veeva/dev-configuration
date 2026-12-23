@@ -1,0 +1,51 @@
+RECREATE Picklist report_source__v (
+   label('Report Source'),
+   active(true),
+   Picklistentry foreign__v(
+      value('Foreign'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry study__v(
+      value('Study'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry literature__v(
+      value('Literature'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry consumer__v(
+      value('Consumer'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry health_professional__v(
+      value('Health Professional'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry user_facility__v(
+      value('User Facility'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry company_rep__v(
+      value('Company Rep'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry distributorimporter__v(
+      value('Distributor/Importer'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(8),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

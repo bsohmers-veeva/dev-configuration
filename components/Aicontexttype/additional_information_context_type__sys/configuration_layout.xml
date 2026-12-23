@@ -1,0 +1,3 @@
+<vault:layoutProperties xmlns:vault="VeevaVault">
+    <vault:control reference="additional_info_context_config_control__sys"/>
+</vault:layoutProperties>

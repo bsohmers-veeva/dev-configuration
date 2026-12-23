@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate batch_dispo_ready_for_review__c (
+   label('Batch Dispo: Ready for Review'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.batch_disposition__v'),
+   subject('Batch Disposition ${Object.name__v} is Ready for Review.'),
+   notification('Batch Disposition ${Object.name__v} is Ready for Review.'),
+   email_body('All Disposition Checks are marked as Complete. Batch Disposition ${Object.name__v} is now ready for review.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation rae_pending_review__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.rep_assessment_effects_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.pending_review__v'),
+   state_type('Lifecyclestatetype.rae_pending_review__v')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout lab_protocol_result_variable_target_deta__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Lab Protocol Result Variable Target Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

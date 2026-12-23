@@ -1,0 +1,83 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.learner_role__v.learner_role__v">
+    <vault:page label="Learner Role Overview" name="learner_role_overview__c">
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="name__v" />
+                <vault:field reference="employee_type__v" />
+                <vault:field reference="job_level__v" />
+                <vault:field reference="job_title__v" />
+                <vault:field reference="learner_homepage_card_image__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Learner Role Ownership" name="learner_role_ownership__c">
+        <vault:section title="Ownership Details" name="ownership_details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="owning_organization__v" />
+                <vault:field reference="owning_site__v" />
+                <vault:field reference="owning_department__v" />
+                <vault:field reference="owning_sub_department__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Learner Role Structure" name="learner_role_structure__c">
+        <vault:section title="Curricula" name="curricula__c">
+            <vault:relatedObject relationship="curriculum_learner_roles__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="curriculum__vr.name__v" width="200px" />
+                <vault:field reference="curriculum__vr.description__v" width="200px" />
+                <vault:field reference="curriculum__vr.state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Learners" name="learners__c">
+            <vault:relatedObject relationship="learner_role_persons__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="learner_role__v" width="200px" />
+                <vault:field reference="person__v" width="200px" />
+                <vault:field reference="person__vr.email__sys" width="200px" />
+                <vault:field reference="person__vr.department__v" width="200px" />
+                <vault:field reference="person__vr.manager__sys" width="200px" />
+                <vault:field reference="person__vr.training_eligibility__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Learner Role Assignment Rules" name="learner_role_assignment_rules__c">
+        <vault:section title="Dynamic Enrollment" name="dynamic_enrollment__c">
+            <vault:detailform type="One-Column">
+                <vault:control reference="help_content_control__sys" name="help_content_control__c">
+                    <vault:bind property="content" value="&lt;p&gt;The Dynamic Enrollment feature allows Vault Training to automatically assign Learner Roles to a Person, based on structured data available on the Person and Learner Role records. &amp;nbsp;&lt;a href=&quot;https://quality.veevavault.help/en/gr/56334513/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Learn More.&lt;/a&gt;&lt;/p&gt;" />
+                    <vault:bind property="contentOnly" value="true" />
+                </vault:control>
+                <vault:control reference="training_impact_alert_toggle_de__v" name="training_impact_alert_toggle_de__c" />
+                <vault:field reference="allow_dynamic_enrollment__v" />
+                <vault:control reference="training_impact_alert_update_de_config__v" name="training_impact_alert_update_de_config__c" />
+                <vault:control reference="training_dynamic_enrollment_config_field__v" name="training_dynamic_enrollment_config_field__c" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Curriculum Matching" name="curriculum_matching__c">
+            <vault:detailform type="One-Column">
+                <vault:control reference="help_content_control__sys" name="help_content_control1__c">
+                    <vault:bind property="content" value="&lt;p&gt;Using Curriculum Matching, you can choose which Curricula for a given Learner Role are assigned intelligently: Instead of all Curricula in the Learner Role being assigned for training, you can set up Curriculum Matching to assign only a subset of Curricula within the Learner Role. &amp;nbsp;&lt;a href=&quot;https://quality.veevavault.help/en/gr/56334514/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Learn More.&lt;/a&gt;&lt;/p&gt;" />
+                    <vault:bind property="contentOnly" value="true" />
+                </vault:control>
+                <vault:control reference="training_impact_alert_smartmatch_lr__v" name="training_impact_alert_smartmatch_lr__c" />
+                <vault:field reference="smartmatch_enabled__v" />
+                <vault:control reference="training_smartmatch_configuration__v" name="training_smartmatch_configuration__c" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="id" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:spacer />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

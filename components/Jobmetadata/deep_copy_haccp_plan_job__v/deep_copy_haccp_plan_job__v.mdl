@@ -1,0 +1,12 @@
+RECREATE Jobmetadata deep_copy_haccp_plan_job__v (
+   label('Deep Copy HACCP Plan'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Deep Copy HACCP Plan record tree.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.haccp.core.jobs.DeepCopyHaccpPlanJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

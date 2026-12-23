@@ -1,0 +1,8 @@
+RECREATE Pagelayout complaint_intake_followup_email_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Complaint Intake Follow-Up Email Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

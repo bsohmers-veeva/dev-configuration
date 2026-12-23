@@ -1,0 +1,14 @@
+RECREATE Page training_mobile_learner_task_page__v (
+   label('Veeva Training Mobile: Learner Task Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('training_mobile_learner_task_page__v'),
+   description(),
+   disable_chrome(true),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.taskcompletion.page.vaultdocument.mobile.MobileLearnerTaskPageController'),
+   url_path_name('learner-task-page')
+);

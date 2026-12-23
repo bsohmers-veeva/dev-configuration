@@ -1,0 +1,16 @@
+RECREATE Picklist source_version_event__sys (
+   label('Source Version Event'),
+   active(true),
+   Picklistentry created__sys(
+      value('Created'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry updated__sys(
+      value('Updated'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

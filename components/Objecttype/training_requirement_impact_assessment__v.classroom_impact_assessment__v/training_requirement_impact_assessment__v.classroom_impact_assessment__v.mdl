@@ -1,0 +1,205 @@
+RECREATE Objecttype training_requirement_impact_assessment__v.classroom_impact_assessment__v (
+   label('Classroom Impact Assessment'),
+   label_plural('Classroom Impact Assessments'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield allow_document_participant_credit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cancel_open_ta_on_update__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield child_training_change_request__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield content_count__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield current_pre_quiz_design__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_revision_training_due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield exclude_pre_quiz_for_document_revision__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield execution_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield impact_assessment_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield is_a_substitute_tr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield learngxp_course_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learngxp_document__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learngxp_functional_area__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learngxp_regulatory_region__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learngxp_update_definition__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learngxp_update_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield move_to_completed_state__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield new_pre_quiz_design__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reissue_training_on_update__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield require_updated_pre_quiz__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield tr_content_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield tr_rules_properties__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_assignments_assigned__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_audience_impacted__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_content_set_reviewed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_content_set_to_review__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_impact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_impact_description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_requirement__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield training_requirement_impact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_requirement_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield tria_creation_context__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield tria_initiation_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield uniqueness_key__v(
+      source('standard'),
+      required(false)
+   )
+);

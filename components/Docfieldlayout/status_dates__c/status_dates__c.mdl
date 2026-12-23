@@ -1,0 +1,16 @@
+RECREATE Docfieldlayout status_dates__c (
+   label('Status Dates'),
+   active(true),
+   icon('UNDEFINED'),
+   order(5),
+   fields('Docfield.approved_date__c',
+      'Docfield.proposed_effective_date__c',
+      'Docfield.effective_date__v',
+      'Docfield.executed_date__c',
+      'Docfield.superseded_date__c',
+      'Docfield.proposed_obsolescence_date__c',
+      'Docfield.obsolescence_approved__c',
+      'Docfield.obsolete_date__c',
+      'Docfield.final_date__c'),
+   panel('Documentpanel.doc_info_information__sys')
+);

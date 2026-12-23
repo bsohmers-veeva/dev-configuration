@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="distribution.dist_doc_name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="distribution.dist_created_date__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="distribution.dist_created_by__v" type="documentProperty" index="2" columnWidth="280" />
+        <vrp:column key="distribution.dist_recipient__v" type="documentProperty" index="3" columnWidth="280" />
+        <vrp:column key="distribution.dist_audience_details__v" type="documentProperty" index="4" columnWidth="200" />
+        <vrp:column key="distribution.dist_reason_justification__v" type="documentProperty" index="5" columnWidth="210" />
+        <vrp:column key="distribution.dist_copy_id__v" type="documentProperty" index="6" columnWidth="200" />
+        <vrp:column key="distribution.dist_status__v" type="documentProperty" index="7" columnWidth="200" />
+        <vrp:column key="distribution.REPORT_ACTION_COLUMN" type="documentProperty" index="8" columnWidth="85" />
+        <vrp:column key="distribution.dist_modified_by__v" type="documentProperty" index="9" columnWidth="200" />
+        <vrp:column key="distribution.dist_event__v" type="documentProperty" index="10" columnWidth="200" />
+    </vrp:columns>
+</vrp:reportFormat>

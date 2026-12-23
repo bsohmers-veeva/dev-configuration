@@ -1,0 +1,8 @@
+RECREATE Pagelayout template_req_template_req_set_detail_p__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Template Req - Template Req Set Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

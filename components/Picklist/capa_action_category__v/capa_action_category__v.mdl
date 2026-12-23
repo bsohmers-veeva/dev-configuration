@@ -1,0 +1,46 @@
+RECREATE Picklist capa_action_category__v (
+   label('CAPA Action Category'),
+   active(true),
+   Picklistentry additional_monitoring__v(
+      value('Additional Monitoring'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry calibration__v(
+      value('Calibration'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry change_policy__v(
+      value('Change Policy'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry change_procedure__v(
+      value('Change Procedure'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry equipment_maintenance__v(
+      value('Equipment Maintenance'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry facility_maintenance__v(
+      value('Facility Maintenance'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry inspection__v(
+      value('Inspection'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry retrain__v(
+      value('Re-train'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,22 @@
+RECREATE Integrationrule qms_rim_completed_regulatory_assessment__v (
+   label('QMS RIM: Completed Regulatory Assessment'),
+   active(true),
+   connection('qms_to_rim__v'),
+   integration_point('regulatory_impact_complete__v'),
+   primary_query_object(),
+   Fieldrule impacted_countries_rim_activity_id__v(
+      label('RIM Activity ID on Impacted Country'),
+      active(true),
+      query_object('activity__rim'),
+      query_field('id'),
+      target_object('Object.impacted_country__v'),
+      target_object_field('Field.rim_activity_guid__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type(),
+      target_field_lookup()
+   )
+);

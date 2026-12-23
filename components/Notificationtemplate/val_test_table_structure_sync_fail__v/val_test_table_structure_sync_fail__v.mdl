@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_test_table_structure_sync_fail__v (
+   label('Val Test Table Structure Sync Failure'),
+   active(true),
+   description('The notification sent to a user after an unsuccessful syncing of the structure of test step tables.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_test_script_svo__v'),
+   subject('${Custom.ValTestScriptObjectLabel} ${Custom.ValTriggeringScriptName} step table structure syncing was unsuccessful.'),
+   notification('<p>Unable to sync test step table structures. Contact your admin.</p> <p>Job ID: ${Custom.JobIdLink}</p>'),
+   email_body('<p>Unable to sync test step table structures.</p><p>Please Contact your admin to check job logs and try again.</p><p>Job ID: ${Custom.JobIdLink}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

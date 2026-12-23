@@ -1,0 +1,7 @@
+RECREATE Checklisttype quality_event_checklisttype__v (
+   label('Quality Event Checklist Type'),
+   active(true),
+   target_object('Object.quality_event__qdm'),
+   target_object_type('Objecttype.quality_event__qdm.base__v'),
+   version_controlled()
+);

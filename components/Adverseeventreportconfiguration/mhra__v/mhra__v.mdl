@@ -1,0 +1,8 @@
+RECREATE Adverseeventreportconfiguration mhra__v (
+   label('MHRA'),
+   active(true),
+   aer_type('Objecttype.adverse_event_report__v.mhra__v'),
+   block_transitive_field_edits(false),
+   description(),
+   use_rpa(false)
+);

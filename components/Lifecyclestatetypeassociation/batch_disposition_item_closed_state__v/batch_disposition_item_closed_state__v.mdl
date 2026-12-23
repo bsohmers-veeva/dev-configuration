@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation batch_disposition_item_closed_state__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.bd_item_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.closed_state__v'),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

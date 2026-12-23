@@ -1,0 +1,38 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.haccp_hazard_control__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="action_criteria__v" />
+            <vault:field reference="ccp_library__v" />
+            <vault:field reference="ccp_library_translation__v" />
+            <vault:field reference="comparison_id__v" />
+            <vault:field reference="corrective_action__v" />
+            <vault:field reference="corrective_record__v" />
+            <vault:field reference="critical_limit__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="haccp_plan__v" />
+            <vault:field reference="hazard_classification__v" />
+            <vault:field reference="hazard_classification_group__v" />
+            <vault:field reference="monitoring_action__v" />
+            <vault:field reference="monitoring_frequency__v" />
+            <vault:field reference="monitoring_how__v" />
+            <vault:field reference="monitoring_record__v" />
+            <vault:field reference="monitoring_what__v" />
+            <vault:field reference="optional__v" />
+            <vault:field reference="validation_action__v" />
+            <vault:field reference="verification_action__v" />
+            <vault:field reference="verification_frequency__v" />
+            <vault:field reference="verification_how__v" />
+            <vault:field reference="verification_record__v" />
+            <vault:field reference="who__v" />
+            <vault:field reference="display_label__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

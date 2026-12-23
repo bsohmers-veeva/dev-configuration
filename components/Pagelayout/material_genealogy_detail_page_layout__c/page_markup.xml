@@ -1,0 +1,10 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.material_genealogy__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="material__v" />
+            <vault:field reference="input_material__v" />
+            <vault:field reference="immediate_output_material__v" />
+            <vault:field reference="status__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

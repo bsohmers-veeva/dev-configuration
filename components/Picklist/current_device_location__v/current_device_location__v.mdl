@@ -1,0 +1,51 @@
+RECREATE Picklist current_device_location__v (
+   label('Current Location of Device'),
+   active(true),
+   Picklistentry healthcare_facilitycarer__v(
+      value('Healthcare facility/carer'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry distributor__v(
+      value('Distributor'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry patientuser__v(
+      value('Patient/user'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry discarded__v(
+      value('Discarded'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry in_transit_to_manufacturer__v(
+      value('In transit to manufacturer'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry remains_implanted__v(
+      value('Remains implanted'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry manufacturer__v(
+      value('Manufacturer'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry unknown__v(
+      value('Unknown'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(8),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

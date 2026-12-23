@@ -1,0 +1,21 @@
+RECREATE Picklist health_authority_type__v (
+   label('Health Authority Type'),
+   active(true),
+   Picklistentry national_competent_authority__v(
+      value('National Competent Authority'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry notified_body__v(
+      value('Notified Body'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry national_health_authority__v(
+      value('National Health Authority'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

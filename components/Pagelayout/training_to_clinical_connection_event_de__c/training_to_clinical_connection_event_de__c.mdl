@@ -1,0 +1,8 @@
+RECREATE Pagelayout training_to_clinical_connection_event_de__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Training to Clinical Connection Event Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,21 @@
+RECREATE Picklist lab_result_change_reason__v (
+   label('Change Reason'),
+   active(true),
+   Picklistentry changed_before_commit__v(
+      value('Changed Before Commit'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry change_discarded__v(
+      value('Change Discarded'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry change_reverted__v(
+      value('Change Reverted'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

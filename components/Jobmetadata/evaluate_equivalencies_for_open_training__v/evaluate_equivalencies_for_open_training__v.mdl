@@ -1,0 +1,12 @@
+RECREATE Jobmetadata evaluate_equivalencies_for_open_training__v (
+   label('Evaluate Equivalent Rules For Open Training Assignments'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Evaluates new Equivalent rules on existing open Training Assignments'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.substitute.job.EvaluateEquivalencyRulesForOpenPrimariesJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata matrix_section_migration__v (
+   label('Matrix Section Migration'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('One-time job that migrates Training Requirement Classifications to Matrix Section-Training Requirement records'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.beyondquality.studytraining.ui.systemaidedmatrix.matrixsection.migration.job.MatrixSectionMigrationJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

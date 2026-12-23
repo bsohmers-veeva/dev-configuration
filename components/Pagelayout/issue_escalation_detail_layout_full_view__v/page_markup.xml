@@ -1,0 +1,81 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.issue_escalation__v">
+    <vault:page label="Responsible People and Tasks" name="responsible_people_tasks_page__c">
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+        <vault:section title="Team" name="quality_team__c">
+            <vault:uiwidget name="quality_team_widget__v" />
+        </vault:section>
+    </vault:page>
+    <vault:page label="Issue Escalation Details" name="issue_escalation_details_page__c">
+        <vault:section title="Issue Escalation Details" name="issue_escalation_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="title__v" />
+                <vault:field reference="description__v" />
+                <vault:field reference="occurrence_date__v" />
+                <vault:field reference="organization__v" />
+                <vault:field reference="department__v" />
+                <vault:field reference="issue_type__v" />
+                <vault:field reference="issue_subtype__v" />
+                <vault:field reference="is_product_impacted__v" />
+                <vault:field reference="is_product_onhold__v" />
+                <vault:field reference="requires_ha_notification__v" />
+                <vault:field reference="issue_source__v" />
+                <vault:field reference="related_external_event__v" />
+                <vault:field reference="triggering_audit__v" />
+                <vault:field reference="triggering_complaint__v" />
+                <vault:field reference="triggering_deviation__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Notification Recipients" name="notification_recipients_section__c" reference="notification_recipients_section__v" />
+    </vault:page>
+    <vault:page label="Scope" name="scope_page__c">
+        <vault:section title="Impacted Countries" name="impacted_countries__c">
+            <vault:relatedObject relationship="issue_escalation_countries__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="country__vr.name__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Related Organizations" name="related_organizations__c">
+            <vault:relatedObject relationship="issue_escalation_organizations__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="organization__vr.name__v" width="200px" />
+                <vault:field reference="organization__vr.object_type__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Related Products" name="related_products__c">
+            <vault:relatedObject relationship="issue_escalation_products__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="product__vr.name__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Attachments &amp; References" name="attachments_references_page__c">
+        <vault:section title="Attachments" name="attachments__v">
+            <vault:attachments />
+        </vault:section>
+        <vault:section title="Sent Notifications" name="sent_notifications__c">
+            <vault:relatedObject relationship="sent_notifications__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+                <vault:field reference="sent_date__v" width="200px" />
+                <vault:field reference="sent_by_user__v" width="200px" />
+                <vault:field reference="recipient__v" width="200px" />
+                <vault:field reference="distribution_group_recipients__v" width="200px" />
+                <vault:field reference="role_recipients__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information_page__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="closed_date__v" />
+                <vault:field reference="notification_error_reason__v" />
+                <vault:field reference="amendment_date__v" />
+                <vault:field reference="amendment_summary__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

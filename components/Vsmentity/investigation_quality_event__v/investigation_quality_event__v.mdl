@@ -1,0 +1,35 @@
+RECREATE Vsmentity investigation_quality_event__v (
+   label('Investigation - Quality Event'),
+   active(false),
+   description('Represents the linkage between an investigation and a quality event in a quality management system. This junction object associates investigations that were triggered from other quality events with other similar or related quality events. It is used by teams to track which existing investigations are indirectly connected to specific quality events.'),
+   synonyms('related investigation'),
+   target('Object.investigation_quality_event__v'),
+   target_label('Investigation - Quality Event'),
+   Vsmfield investigation__v(
+      label('Investigation'),
+      active(false),
+      description('Reference to the Investigation record associated with this quality event. Use this field to identify which investigation was initiated or linked in response to a specific quality event, or to navigate between the two records.'),
+      example_values(),
+      synonyms('linked investigation',
+         'related investigation',
+         'investigation record'),
+      target('investigation__v'),
+      target_label('Investigation'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield quality_event__v(
+      label('Quality Event'),
+      active(false),
+      description('Reference to the Quality Event record that this investigation is associated with. Use this field to trace an investigation back to its originating quality event, or to find all investigations tied to a particular quality issue.'),
+      example_values(),
+      synonyms('QE',
+         'linked quality event',
+         'related QE',
+         'source quality event'),
+      target('quality_event__v'),
+      target_label('Quality Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

@@ -1,0 +1,36 @@
+RECREATE Picklist risk_register_type__v (
+   label('Risk Register Type'),
+   active(true),
+   Picklistentry customer_risk_register__c(
+      value('Customer Risk Register'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry enterprise_risk_register__c(
+      value('Enterprise Risk Register'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry new_product_risk_register__c(
+      value('New Product Risk Register'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry operational_risk_register__c(
+      value('Operational Risk Register'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry project_risk_register__c(
+      value('Project Risk Register'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry supplier_risk_register__c(
+      value('Supplier Risk Register'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

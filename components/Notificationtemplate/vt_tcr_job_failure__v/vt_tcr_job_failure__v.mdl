@@ -1,0 +1,19 @@
+RECREATE Notificationtemplate vt_tcr_job_failure__v (
+   label('VT: Training Change Request Job Failure'),
+   active(true),
+   description('Notification sent to owners of Training Change Requests if the Process Training Change Requests job fails to implement them.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Training Change Request Job Failure: ${Custom.jobId}'),
+   notification('
+            <p>You are receiving this notification because a Training Change Request you were involved in failed to complete. Please contact an administrator or update the Training Change Request appropriately.</p>
+            <p>Details:
+                <ul>
+                    <li>Job URL: ${Custom.jobPageLink}
+                </ul>
+            </p>
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

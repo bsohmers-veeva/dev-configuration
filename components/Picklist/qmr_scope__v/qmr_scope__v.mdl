@@ -1,0 +1,6 @@
+RECREATE Picklist qmr_scope__v (
+   label('QMR Scope'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

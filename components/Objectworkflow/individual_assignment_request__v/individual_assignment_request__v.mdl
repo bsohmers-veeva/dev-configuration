@@ -1,0 +1,46 @@
+RECREATE Objectworkflow individual_assignment_request__v (
+   label('VT: Individual Assignment Request'),
+   active(false),
+   object_lifecycles('Objectlifecycle.individual_assignment_request_lc__v'),
+   document_content_lifecycle(),
+   record_content_lifecycle(),
+   description(),
+   auto_start(true),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('One'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.requested__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep requested__c(
+      label('State Change: Requested'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.requested__c.step_detail.xml),
+      description()
+   )
+);

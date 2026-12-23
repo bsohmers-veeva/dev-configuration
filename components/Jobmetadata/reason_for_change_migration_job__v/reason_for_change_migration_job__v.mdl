@@ -1,0 +1,12 @@
+RECREATE Jobmetadata reason_for_change_migration_job__v (
+   label('Reason for Change Migration'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Migrates Reason for Change Records Created prior to 25R1 to the new data model.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.reasonforchange.job.ReasonForChangeMigrationJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,25 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.historical_curriculum_completion_status__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="learner__v" />
+            <vault:field reference="learner_role__v" />
+            <vault:field reference="curriculum__v" />
+            <vault:field reference="completion_status__v" />
+            <vault:field reference="initial_assigned_date__v" />
+            <vault:field reference="initial_completion_date__v" />
+            <vault:field reference="last_assigned_date__v" />
+            <vault:field reference="last_completion_date__v" />
+            <vault:field reference="latest_automation_update__v" />
+            <vault:field reference="completion_percentage__v" />
+            <vault:field reference="archive_datetime__v" />
+            <vault:field reference="uniqueness_key__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

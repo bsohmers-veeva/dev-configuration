@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate dcc_ready_update_failed__v (
+   label('MDCCReadyUpdateFailed'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: ${changeControlObjectLabel} "${changeControlObjectRecordName}" Documents ready for approval, ${changeControlObjectLabel} update failed'),
+   notification('<p>The documents associated with ${changeControlObjectLabel} "${changeControlObjectRecordName}" are all ready to be routed for approval, but Vault was unable to update the ${changeControlObjectLabel} automatically.</p>'),
+   email_body('<p>${recipientName},</p>
+<p>The documents associated with ${changeControlObjectLabel} "${changeControlObjectRecordName}" are all ready to be routed for approval, but Vault was unable to update the ${changeControlObjectLabel} automatically.</p>
+<p>Access your vault here: <a href="${uiBaseExtUrl}">${vaultName}</a></p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

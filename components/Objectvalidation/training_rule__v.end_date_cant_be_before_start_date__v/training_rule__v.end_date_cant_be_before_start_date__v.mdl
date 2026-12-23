@@ -1,0 +1,8 @@
+RECREATE Objectvalidation training_rule__v.end_date_cant_be_before_start_date__v (
+   label('End Date can’t be before Start Date'),
+   active(true),
+   expression('Not(end_date__v < start_date__v)'),
+   description('This validation rule ensures that End Date cannot be set to a value before Start Date.'),
+   error_message('End Date cannot be before Start Date. Update End Date to continue.'),
+   error_location('end_date__v')
+);

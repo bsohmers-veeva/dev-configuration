@@ -1,0 +1,21 @@
+RECREATE Picklist preserve_prior_results__v (
+   label('Preserve Prior Results'),
+   active(true),
+   Picklistentry preserve__v(
+      value('Preserve'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry supersede_latest__v(
+      value('Supersede Latest'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry supersede_all__v(
+      value('Supersede All'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation qual_to_complete_in_requal_state__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.qualification_to_complete_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.in_requalification_state__v'),
+   state_type('Lifecyclestatetype.in_requalification_state__v')
+);

@@ -1,0 +1,9 @@
+RECREATE Objectvalidation training_requirement__v.initial_duration_is_required__v (
+   label('Initial Duration fields are required'),
+   active(true),
+   expression('Or(And(IsBlank(initial_duration__v), IsBlank(initial_duration_unit__v)), And(Not(IsBlank(initial_duration__v)), Not(IsBlank(initial_duration_unit__v))))'),
+   description('This validation rule ensures that if ‘Duration: Initial‘ has a value, a value is also entered for ‘Duration Unit: Initial’. Similarly, if ‘Duration Unit: Initial’ has a value, a value must be entered for ‘Duration: Initial’.'),
+   error_message('Missing value for Duration Unit: Initial/Duration: Initial. Ensure both fields are empty or both are populated to continue.'),
+   error_location('initial_duration__v',
+      'initial_duration_unit__v')
+);

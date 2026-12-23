@@ -1,0 +1,21 @@
+RECREATE Picklist regional_product_attribute__v (
+   label('Regional Product Attribute'),
+   active(true),
+   Picklistentry brand_name__v(
+      value('Brand Name'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry generic_name__v(
+      value('Generic Name'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry product_description__v(
+      value('Product Description'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,19 @@
+RECREATE Qualityhaccpplancopyobject process_hazard_analysis__v (
+   label('Process Hazard Analysis'),
+   active(true),
+   create_order(90),
+   create_stage(90),
+   join_field(),
+   join_reference_object(),
+   object('Object.process_hazard_analysis__v'),
+   reference_field('Field.haccp_plan__v'),
+   reference_object('Object.haccp_plan__v'),
+   self_reference_field(),
+   Qualityhaccpplancopyobjectfield haccp_plan_process_step_group__v(
+      label('HACCP Plan Process Step Group'),
+      active(true),
+      copy_behaviour('SWAP_VALUE'),
+      field('haccp_plan_process_step_group__v'),
+      reference_object('Object.haccp_plan_process_step_group__v')
+   )
+);

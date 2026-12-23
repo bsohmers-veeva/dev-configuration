@@ -1,0 +1,21 @@
+RECREATE Picklist glossary_definition_match_type__sys (
+   label('Glossary Definition Match Type'),
+   active(true),
+   Picklistentry precise__sys(
+      value('Precise'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry fuzzy__sys(
+      value('Fuzzy'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry none__sys(
+      value('None'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

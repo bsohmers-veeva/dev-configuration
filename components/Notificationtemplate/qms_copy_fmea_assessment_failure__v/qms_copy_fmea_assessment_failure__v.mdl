@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qms_copy_fmea_assessment_failure__v (
+   label('QMS Copy FMEA Risk Assessment Failure'),
+   active(true),
+   description('This notification is sent to a user when their request to copy an FMEA Risk Assessment via the Application feature has failed.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Copy FMEA Risk Assessment Failed'),
+   notification('<p>Vault was unable to complete your request to make a Risk Assessment copy of the "${Custom.fmeaRiskAssessmentNames}" FMEA Risk Assessment. The following information is available; more information may be available in Vault''s Job History:</p><p>Copy Job ID: ${Custom.jobId}</p><p>Status: ${Custom.jobStatus}</p> <p>Error Log: <a href="${Custom.errorLogLink}">Download</a></p>'),
+   email_body('<p>Vault was unable to complete your request to make a Risk Assessment copy of the "${Custom.fmeaRiskAssessmentNames}" FMEA Risk Assessment. The following information is available; more information may be available in Vault''s Job History:</p><p>Copy Job ID: ${Custom.jobId}</p><p>Status: ${Custom.jobStatus}</p> <p>Error Log: <a href="${Custom.errorLogLink}">Download</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

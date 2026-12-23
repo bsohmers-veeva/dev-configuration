@@ -1,0 +1,175 @@
+RECREATE Objecttype val_requirement_svo__v.configuration_specification__v (
+   label('Configuration Specification'),
+   label_plural('Configuration Specifications'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield backlog__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield cancellation_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield cancellation_justification__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield effective_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield has_reference_table__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield legacy_requirement_id__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield obsolete_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield original_requirement_definition__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield previous_requirement_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield requirement_category__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield requirement_owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield requirement_risk_assessment__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield requirement_risk_justification__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield requirement_source__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield requirement_source_details__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield requirement_suffix__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield requirement_type_acronym__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield requirement_version__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield template_requirement__v(
+      source('custom'),
+      required(false),
+      relationship_criteria([object_type__vr.api_name__v = 'configuration_specification__v'])
+   ),
+   Typefield test_strategy__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield uniqueness_key__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield validation_inventory_item__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield workflow_status__v(
+      source('custom'),
+      required(false)
+   ),
+   Typeaction val_add_reference_table__v(
+      action('val_requirement_svo__v.val_add_reference_table__v')
+   ),
+   Typeaction val_create_requirement_version__v(
+      action('val_requirement_svo__v.val_create_requirement_version__v')
+   ),
+   Typeaction val_sync_entity_family_requirement__v(
+      action('val_requirement_svo__v.val_sync_entity_family_requirement__v')
+   )
+);

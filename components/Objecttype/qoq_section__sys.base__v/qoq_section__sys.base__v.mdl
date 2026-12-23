@@ -1,0 +1,121 @@
+RECREATE Objecttype qoq_section__sys.base__v (
+   label('Base Qualification Section'),
+   label_plural('Base Qualification Sections'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield ad_hoc__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield checklist__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield checklist_section_status__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield conditional__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_dynamic_questions__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dynamic_questions_in_checklist_section__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield enabled__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield header__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield order__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield points__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield randomize_questions__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield score__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield section_condition__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield sub_checklist__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sum_score__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield weight__sys(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,75 @@
+RECREATE Vsmentity ccp_library__v (
+   label('CCP Library'),
+   active(true),
+   description('A library of reusable control entries for HACCP: its object types include CCP, OPRP, Control Measure and Prerequisite Program; which ones are active can differ by Vault. Use it to list the available library entries by type. To see which entries a plan uses, start from the hazard control (haccp_hazard_control__v) or from PRP/CM - Hazard Analysis (prp_cm_hazard_analysis__v) and read the library entry through ccp_library__vr. IMPORTANT: HACCP Hazard Control (haccp_hazard_control__v) is the control on a specific plan; this object is the library entry.'),
+   synonyms('control library',
+      'library of controls'),
+   target('Object.ccp_library__v'),
+   target_label('CCP Library'),
+   Vsmfield ccp__v(
+      label('CCP'),
+      active(true),
+      description('A free-text field labeled CCP on the library entry. Its meaning is not defined by the application, so do not use it for the entry''s name (use name__v). IMPORTANT: this is text here, unlike the CCP checkbox on HACCP Plan Process Step (ccp__v).'),
+      example_values(),
+      synonyms(),
+      target('ccp__v'),
+      target_label('CCP'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield critical_limit__v(
+      label('Critical Limit'),
+      active(true),
+      description('The critical limit recorded on the library entry: the value a monitored measure must stay within. IMPORTANT: this is the library entry''s own value, and it may not match what a plan uses. For the critical limit on a plan, read critical_limit__v on the hazard control (haccp_hazard_control__v).'),
+      example_values(),
+      synonyms('limit'),
+      target('critical_limit__v'),
+      target_label('Critical Limit'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield description__v(
+      label('Description'),
+      active(true),
+      description('Free-text description of the library entry.'),
+      example_values(),
+      synonyms(),
+      target('description__v'),
+      target_label('Description'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield name__v(
+      label('Name'),
+      active(true),
+      description('The unique name of the library entry. Use it to find an entry by name, or to show which library entry a hazard control or a PRP/CM record refers to (through ccp_library__vr.name__v).'),
+      example_values(),
+      synonyms('library entry name'),
+      target('name__v'),
+      target_label('Name'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield object_type__v(
+      label('CCP Library Type'),
+      active(true),
+      description('The kind of library entry. To filter, use object_type__vr.api_name__v with one of: ccp__v (CCP), oprp__v (OPRP), control_measure__v (Control Measure), prerequisite_program__v (Prerequisite Program). Not every type is active in every Vault.'),
+      example_values(),
+      synonyms('entry type'),
+      target('object_type__v'),
+      target_label('CCP Library Type'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield status__v(
+      label('Status'),
+      active(true),
+      description('Whether the library entry is Active or Inactive. Use this field, not state__v.'),
+      example_values(),
+      synonyms(),
+      target('status__v'),
+      target_label('Status'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

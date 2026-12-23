@@ -1,0 +1,287 @@
+RECREATE Objectlifecycle batch_disposition_lifecycle__v (
+   label('Batch Disposition Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.open_state__v'),
+   description(),
+   Objectlifecyclestate canceled_state__v(
+      label('Canceled'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate closed_state__v(
+      label('Closed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_review_state__v(
+      label('In Review'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__v(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate open_state__v(
+      label('Open'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate ready_for_review_state__c(
+      label('Ready for Review'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateentrycriterion closed_state__v.entrycriteria26__c(
+      rule(@Objectlifecyclestateentrycriterion.closed_state__v.entrycriteria26__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentrycriterion in_review_state__v.entrycriteria27__c(
+      rule(@Objectlifecyclestateentrycriterion.in_review_state__v.entrycriteria27__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentrycriterion in_review_state__v.entrycriteria31__c(
+      rule(@Objectlifecyclestateentrycriterion.in_review_state__v.entrycriteria31__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateentryaction canceled_state__v.entryaction31__c(
+      rule(@Objectlifecyclestateentryaction.canceled_state__v.entryaction31__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction closed_state__v.entryaction33__c(
+      rule(@Objectlifecyclestateentryaction.closed_state__v.entryaction33__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction ready_for_review_state__c.entryaction32__c(
+      rule(@Objectlifecyclestateentryaction.ready_for_review_state__c.entryaction32__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction canceled_state__v.share_useraction1__c(
+      label('Share'),
+      rule(@Objectlifecyclestateuseraction.canceled_state__v.share_useraction1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction canceled_state__v.download_documents_useraction1__c(
+      label('Download Documents'),
+      rule(@Objectlifecyclestateuseraction.canceled_state__v.download_documents_useraction1__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction closed_state__v.change_state_to_open_useraction7__c(
+      label('Change State to Open'),
+      rule(@Objectlifecyclestateuseraction.closed_state__v.change_state_to_open_useraction7__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction closed_state__v.share_useraction2__c(
+      label('Share'),
+      rule(@Objectlifecyclestateuseraction.closed_state__v.share_useraction2__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction closed_state__v.download_documents_useraction2__c(
+      label('Download Documents'),
+      rule(@Objectlifecyclestateuseraction.closed_state__v.download_documents_useraction2__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction closed_state__v.amend_useraction__c(
+      label('Amend'),
+      rule(@Objectlifecyclestateuseraction.closed_state__v.amend_useraction__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction in_review_state__v.change_state_to_open_useraction6__c(
+      label('Change State to Open'),
+      rule(@Objectlifecyclestateuseraction.in_review_state__v.change_state_to_open_useraction6__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction inactive_state__v.change_state_to_open_useraction2__c(
+      label('Change State to Open'),
+      rule(@Objectlifecyclestateuseraction.inactive_state__v.change_state_to_open_useraction2__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction open_state__v.start_disposition_useraction__c(
+      label('Start Disposition'),
+      rule(@Objectlifecyclestateuseraction.open_state__v.start_disposition_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction open_state__v.change_state_to_in_review_useraction1__c(
+      label('Review'),
+      rule(@Objectlifecyclestateuseraction.open_state__v.change_state_to_in_review_useraction1__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction open_state__v.cancel_disposition_useraction__c(
+      label('Cancel Disposition'),
+      rule(@Objectlifecyclestateuseraction.open_state__v.cancel_disposition_useraction__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction open_state__v.change_state_to_canceled_useraction__c(
+      label('Cancel'),
+      rule(@Objectlifecyclestateuseraction.open_state__v.change_state_to_canceled_useraction__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction open_state__v.share_useraction__c(
+      label('Share'),
+      rule(@Objectlifecyclestateuseraction.open_state__v.share_useraction__c.rule.xml),
+      order(1004)
+   ),
+   Objectlifecyclestateuseraction open_state__v.download_documents_useraction__c(
+      label('Download Documents'),
+      rule(@Objectlifecyclestateuseraction.open_state__v.download_documents_useraction__c.rule.xml),
+      order(1005)
+   ),
+   Objectlifecyclestateuseraction open_state__v.add_markets_useraction__c(
+      label('Add Markets'),
+      rule(@Objectlifecyclestateuseraction.open_state__v.add_markets_useraction__c.rule.xml),
+      order(1006)
+   ),
+   Objectlifecyclestateuseraction open_state__v.close_useraction1__c(
+      label('Close'),
+      rule(@Objectlifecyclestateuseraction.open_state__v.close_useraction1__c.rule.xml),
+      order(1007)
+   ),
+   Objectlifecyclestateuseraction ready_for_review_state__c.change_state_to_open_useraction__c(
+      label('Change State to Open'),
+      rule(@Objectlifecyclestateuseraction.ready_for_review_state__c.change_state_to_open_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction ready_for_review_state__c.send_for_review_useraction2__c(
+      label('Send for Review'),
+      rule(@Objectlifecyclestateuseraction.ready_for_review_state__c.send_for_review_useraction2__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclerole approver1__c(
+      active(true),
+      application_role('Applicationrole.approver__c'),
+      permissions()
+   ),
+   Objectlifecyclerole batch_disposition_owner__c(
+      active(true),
+      application_role('Applicationrole.batch_disposition_owner__c'),
+      permissions()
+   ),
+   Objectlifecyclerole qa__c(
+      active(true),
+      application_role('Applicationrole.qa__c'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.canceled_state__v',
+         'Objectlifecyclestate.closed_state__v',
+         'Objectlifecyclestate.in_review_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.open_state__v',
+         'Objectlifecyclestate.ready_for_review_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.open_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.canceled_state__v',
+         'Objectlifecyclestate.closed_state__v',
+         'Objectlifecyclestate.in_review_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.open_state__v',
+         'Objectlifecyclestate.ready_for_review_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.open_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.canceled_state__v',
+         'Objectlifecyclestate.closed_state__v',
+         'Objectlifecyclestate.in_review_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.open_state__v',
+         'Objectlifecyclestate.ready_for_review_state__c'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission approver1_read__c(
+      states('Objectlifecyclestate.canceled_state__v',
+         'Objectlifecyclestate.closed_state__v',
+         'Objectlifecyclestate.in_review_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.open_state__v',
+         'Objectlifecyclestate.ready_for_review_state__c'),
+      role('Objectlifecyclerole.approver1__c'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission batch_disposition_owner_read__c(
+      states('Objectlifecyclestate.canceled_state__v',
+         'Objectlifecyclestate.closed_state__v',
+         'Objectlifecyclestate.in_review_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.open_state__v',
+         'Objectlifecyclestate.ready_for_review_state__c'),
+      role('Objectlifecyclerole.batch_disposition_owner__c'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission batch_disposition_owner_edit__c(
+      states('Objectlifecyclestate.open_state__v'),
+      role('Objectlifecyclerole.batch_disposition_owner__c'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission qa_read__c(
+      states('Objectlifecyclestate.canceled_state__v',
+         'Objectlifecyclestate.closed_state__v',
+         'Objectlifecyclestate.in_review_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.open_state__v',
+         'Objectlifecyclestate.ready_for_review_state__c'),
+      role('Objectlifecyclerole.qa__c'),
+      permission('Read')
+   )
+);

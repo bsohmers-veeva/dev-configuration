@@ -1,0 +1,11 @@
+RECREATE Picklist activity_type__v (
+   label('Activity Type'),
+   active(true),
+   Picklistentry view__v(
+      value('View'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

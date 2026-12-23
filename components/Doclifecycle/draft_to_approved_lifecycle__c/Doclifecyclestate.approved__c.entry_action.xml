@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetNewMajorVersion" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetPreviouslyApprovedToSuperseded" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetPropertyToCurrentDateIfNull" property="Document.approved_date__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

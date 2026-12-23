@@ -1,0 +1,9 @@
+RECREATE Reporttype tcsd_with_trainingcontentset_and_doc__v (
+   label('TCSD w TCS & Document'),
+   active(true),
+   description('TrainingContentSet-Document with Document (Document) and Training Content Set (Parent)'),
+   primary_object('training_content_set_doc__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

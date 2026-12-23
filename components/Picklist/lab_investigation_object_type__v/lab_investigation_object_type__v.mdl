@@ -1,0 +1,21 @@
+RECREATE Picklist lab_investigation_object_type__v (
+   label('Lab Investigation Object Type'),
+   active(true),
+   Picklistentry out_of_specification__v(
+      value('Out of Specification (OOS)'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry out_of_tolerance__v(
+      value('Out of Tolerance (OOT)'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry out_of_trend__v(
+      value('Out of Trend'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

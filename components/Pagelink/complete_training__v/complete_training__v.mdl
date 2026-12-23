@@ -1,0 +1,9 @@
+RECREATE Pagelink complete_training__v (
+   label('Complete Training'),
+   url('https://{{Vault.domain}}/ui/complete_training/{{Object.id}}'),
+   mode('View'),
+   page_type('Object'),
+   object('Object.training_assignment__v'),
+   active(true),
+   disable_type_select(false)
+);

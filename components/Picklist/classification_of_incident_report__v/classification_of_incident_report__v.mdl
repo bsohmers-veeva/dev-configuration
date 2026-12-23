@@ -1,0 +1,16 @@
+RECREATE Picklist classification_of_incident_report__v (
+   label('Classification of Incident - Report'),
+   active(true),
+   Picklistentry 10_day__v(
+      value('10 - Day'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry 30_day__v(
+      value('30 - Day'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

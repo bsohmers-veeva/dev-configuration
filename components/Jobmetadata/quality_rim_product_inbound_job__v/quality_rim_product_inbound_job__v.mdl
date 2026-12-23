@@ -1,0 +1,13 @@
+RECREATE Jobmetadata quality_rim_product_inbound_job__v (
+   label('Quality/RIM Product Inbound job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Creates worker jobs and blocks new jobs until worker jobs are complete'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.rimintegration.producttransfer.jobs.QMSRIMProductTransferInboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

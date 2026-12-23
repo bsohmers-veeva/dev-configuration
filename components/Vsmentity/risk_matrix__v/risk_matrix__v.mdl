@@ -1,0 +1,11 @@
+RECREATE Vsmentity risk_matrix__v (
+   label('Risk Matrix'),
+   active(true),
+   description('A structured framework used to evaluate and categorize risks based on their detectability, severity, and occurrence. The Risk Matrix defines the scoring system and thresholds that guide risk assessment decisions across quality, regulatory, and operational processes. It can be either qualitative i.e. user assigns final risk scores or quantitative i.e. system calculates final risk score based on assigned detectability, severity, and occurrence. It is typically used by quality teams to standardize how risks are classified (e.g., low, medium, high, critical) and to ensure consistent risk-based decision-making throughout the organization.'),
+   synonyms('risk matrix',
+      'risk grid',
+      'probability impact matrix',
+      'risk assessment matrix'),
+   target('Object.risk_matrix__v'),
+   target_label('Risk Matrix')
+);

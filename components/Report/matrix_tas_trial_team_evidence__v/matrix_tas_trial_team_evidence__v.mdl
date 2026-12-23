@@ -1,0 +1,21 @@
+RECREATE Report matrix_tas_trial_team_evidence__v (
+   label('Matrix Assignments: Trial Team Evidence of Training'),
+   active(true),
+   description('Report for the feature: Study Training Logs to eTMF'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('MultiPass'),
+   report_type('Reporttype.matrix_training_assignments__v'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('training__v',
+      'veeva__sys'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

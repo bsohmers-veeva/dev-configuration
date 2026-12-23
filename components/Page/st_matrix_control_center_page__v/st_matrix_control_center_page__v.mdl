@@ -1,0 +1,14 @@
+RECREATE Page st_matrix_control_center_page__v (
+   label('Study Training Matrix Control Center'),
+   active(true),
+   client_distribution(),
+   default_client_code('st_matrix_control_center__v'),
+   description(),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.beyondquality.studytraining.matrixcontrolcenter.ui.StudyTrainingMatrixControlCenterPageController'),
+   url_path_name('st-matrix-control-center')
+);

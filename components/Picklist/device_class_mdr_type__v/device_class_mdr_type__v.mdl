@@ -1,0 +1,61 @@
+RECREATE Picklist device_class_mdr_type__v (
+   label('Device Class - MDR Type'),
+   active(true),
+   Picklistentry implantable__v(
+      value('implantable'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry active_device__v(
+      value('active device'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry intended_to_administer_andor_remove_a_m__v(
+      value('intended to administer and/or remove a medicinal product'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry sterile_conditions__v(
+      value('sterile conditions'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry measuring_function__v(
+      value('measuring function'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry reusable_surgical_instruments__v(
+      value('reusable surgical instruments'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry software__v(
+      value('software'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry systems__v(
+      value('systems'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry procedure_packs__v(
+      value('procedure packs'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry custommade__v(
+      value('custom-made'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry nonmedical_purpose__v(
+      value('non-medical purpose'),
+      order(10),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction disposition_plan__v.validate__c (
+   label('Validate'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.batchrelease.core.action.ValidateAction'),
+   active(true),
+   available_all_states(false)
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_requirements_file_upload__v (
+   label('Val: Requirements File Upload'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Processes an uploaded requirements file'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.requirement.RequirementFileUploadJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

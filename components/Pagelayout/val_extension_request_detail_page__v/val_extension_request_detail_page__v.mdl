@@ -1,0 +1,8 @@
+RECREATE Pagelayout val_extension_request_detail_page__v (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Validation Extension Request Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

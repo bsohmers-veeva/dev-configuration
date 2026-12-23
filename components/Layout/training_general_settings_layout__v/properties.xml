@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layoutProperties xmlns="https://www.veevavault.com/schema/vault-sdk/view-model" version="3">
+    <propertyDefinition name="defaultGroupBy" label="Default Group By" description="Select the default group for the Open tab.">
+        <dataType type="String" required="false"/>
+        <editor>
+            <control reference="picklist_list_control__sys">
+                <property name="picklistName" value="lhp_default_group_by_picklist__v"/>
+            </control>
+        </editor>
+    </propertyDefinition>
+</layoutProperties>

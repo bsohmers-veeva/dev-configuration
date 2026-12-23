@@ -1,0 +1,12 @@
+RECREATE Jobmetadata migrate_quality_team_to_sdk_group_job__v (
+   label('Migrate Quality Teams to SDK Group'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Migrates existing Quality Teams onto the shared SDK Object Group. Kicked off by the Quality Team to SDK Group migration upgrade task; enables the migration feature flag on success.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.easyroleassignment.jobs.QualityTeamToSdkGroupMigrationJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

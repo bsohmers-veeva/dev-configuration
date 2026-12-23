@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_change_analysis__v.lims_ca_effectiveness_check__v (
+   label('Change Analysis Effectiveness Check'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.versioning.changeanalysis.actions.EffectivenessCheckAction'),
+   active(true),
+   available_all_states(false)
+);

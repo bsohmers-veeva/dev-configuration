@@ -1,0 +1,77 @@
+RECREATE Vsmentity prp_cm_hazard_analysis__v (
+   label('PRP/CM - Hazard Analysis'),
+   active(true),
+   description('Links a Process Hazard Analysis to a CCP Library entry that acts as a Prerequisite Program (PRP) or Control Measure (CM) for it. Its types are Prerequisite Program and Control Measure. It has no plan field, so do not filter it by plan. To list the PRPs or control measures of a plan''s analyses, start from the hazard analysis and read prp_cm_hazard_analyses__vr. To find which analyses use a given library entry, start here and filter on ccp_library__vr.name__v.'),
+   synonyms('prerequisite program link',
+      'control measure link',
+      'PRP/CM'),
+   target('Object.prp_cm_hazard_analysis__v'),
+   target_label('PRP/CM - Hazard Analysis'),
+   Vsmfield description__v(
+      label('Description'),
+      active(true),
+      description('Optional free text describing this link between the hazard analysis and the library entry. It can be empty; use CONTAINS to search it. IMPORTANT: the description of the library entry itself is description__v on the CCP Library entry (ccp_library__vr.description__v).'),
+      example_values(),
+      synonyms(),
+      target('description__v'),
+      target_label('Description'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield name__v(
+      label('Record ID'),
+      active(true),
+      description('The system-generated name of the link, built from the record IDs of the two linked records (format PHA_PRP_CM-<analysis id>-<library entry id>). It is not a readable name; read process_hazard_analysis__vr and ccp_library__vr to see the analysis and the prerequisite program or control measure.'),
+      example_values(),
+      synonyms('link name',
+         'record name'),
+      target('name__v'),
+      target_label('Record ID'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield object_type__v(
+      label('PRP/CM - Hazard Analysis Type'),
+      active(true),
+      description('Whether the link is a Prerequisite Program or a Control Measure. To filter, use object_type__vr.api_name__v with prerequisite_program__v (Prerequisite Program) or control_measure__v (Control Measure). Prerequisite Program is the default type. Use it to split the two kinds.'),
+      example_values(),
+      synonyms('link type'),
+      target('object_type__v'),
+      target_label('PRP/CM - Hazard Analysis Type'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield status__v(
+      label('Status'),
+      active(true),
+      description('Whether the link record is Active or Inactive. Use this field, not state__v. Inactive links still appear when reading prp_cm_hazard_analyses__vr, so filter on status__v = ''active__v'' when only current links should count.'),
+      example_values(),
+      synonyms(),
+      target('status__v'),
+      target_label('Status'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmrelationship ccp_library__v(
+      label('CCP Library'),
+      active(true),
+      cardinality('MANY_TO_ONE'),
+      description('The CCP Library entry used as the prerequisite program or control measure (required). Read its name through ccp_library__vr.name__v. The kind of link is object_type__v on this record; the library entry''s own type is not reachable from here.'),
+      join_object(),
+      synonyms('library entry'),
+      target('ccp_library__vr'),
+      target_label('CCP Library'),
+      target_object('ccp_library__v')
+   ),
+   Vsmrelationship process_hazard_analysis__v(
+      label('Process Hazard Analysis'),
+      active(true),
+      cardinality('MANY_TO_ONE'),
+      description('The Process Hazard Analysis on this link (required). Read the analysis name through process_hazard_analysis__vr.name__v.'),
+      join_object(),
+      synonyms(),
+      target('process_hazard_analysis__vr'),
+      target_label('Process Hazard Analysis'),
+      target_object('process_hazard_analysis__v')
+   )
+);

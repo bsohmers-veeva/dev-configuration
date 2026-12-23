@@ -1,0 +1,8 @@
+RECREATE Pagelayout cdms_training_public_access_link_pal__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('CDMS Training: Public Access Link (PAL) Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

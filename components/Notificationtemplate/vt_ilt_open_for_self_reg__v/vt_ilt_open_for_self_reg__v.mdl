@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate vt_ilt_open_for_self_reg__v (
+   label('Class Open for Self-Registration'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.training_assignment__v'),
+   subject('Self-Registration open for Class: ${Custom.className}'),
+   notification('A Class has opened for Self-Registration. Click here to go to the Self-Registration page for ${Custom.taLink}'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

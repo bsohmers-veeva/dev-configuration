@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype qdocs_approved_state__v (
+   label('Approved State'),
+   active(true),
+   description('This state type will be assigned to the object record when it is approved.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

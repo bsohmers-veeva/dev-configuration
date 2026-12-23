@@ -1,0 +1,96 @@
+RECREATE Objecttype person__sys.from_email_address__v (
+   label('From Email Address'),
+   label_plural('From Email Addresses'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield email__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield first_name__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield language__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield last_name__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield locale__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield middle_name__sys(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield outbound_email_status__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield prefix__sys(
+      source('custom'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield suffix__sys(
+      source('custom'),
+      required(false)
+   ),
+   Typefield timezone__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typeaction verify_outbound_email__sys(
+      action('person__sys.verify_outbound_email__sys')
+   )
+);

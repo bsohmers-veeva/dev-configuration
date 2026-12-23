@@ -1,0 +1,6 @@
+RECREATE Picklist facilitated_training_request_sig_type__sys (
+   label('Facilitated Training Requ Signature Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

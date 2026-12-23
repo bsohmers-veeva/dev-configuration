@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation supplier_change_notification_initial__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.supplier_change_notification_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.define_team_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

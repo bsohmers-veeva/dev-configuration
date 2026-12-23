@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="and">
+        <expression operator="isBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.ta_checklist__sys.quiz_issuance_tracker__v</value>
+            </expression>
+        </expression>
+        <expression operator="ne" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.ta_checklist__sys.quiz_type__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>pre_quiz__v</value>
+            </expression>
+        </expression>
+    </expression>
+    <actions>
+        <action type="platform.all.updateRelatedRecordAction">
+            <relationshipField>Object.ta_checklist__sys.target_object__v</relationshipField>
+            <direction>OUTBOUND</direction>
+            <targetField>Object.training_assignment__v.learner_percentage__v</targetField>
+            <updateType>formula_builder</updateType>
+            <expression>learner_percentage__v</expression>
+        </action>
+    </actions>
+</rule>

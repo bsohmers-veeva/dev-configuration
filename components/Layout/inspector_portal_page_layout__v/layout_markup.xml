@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layout xmlns="https://www.veevavault.com/schema/vault-sdk/view-model" version="3">
+    <property name="titleField" value="audit__qdm.title__v"/>
+    <property name="summaryFields">
+        <list>
+            <item value="audit__qdm.scope__v"/>
+            <item value="audit__qdm.purpose__v"/>
+        </list>
+    </property>
+</layout>

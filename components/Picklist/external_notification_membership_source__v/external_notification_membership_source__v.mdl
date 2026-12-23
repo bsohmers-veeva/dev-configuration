@@ -1,0 +1,21 @@
+RECREATE Picklist external_notification_membership_source__v (
+   label('External Notification Membership Source'),
+   active(true),
+   Picklistentry manual__v(
+      value('Manual'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry system__v(
+      value('System'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry custom__v(
+      value('Custom'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

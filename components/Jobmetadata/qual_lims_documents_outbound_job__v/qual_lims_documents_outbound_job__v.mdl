@@ -1,0 +1,13 @@
+RECREATE Jobmetadata qual_lims_documents_outbound_job__v (
+   label('Quality-LIMS Documents Outbound Job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Deliver Document Integration outbound messages to LIMS Documents Outbound Queue'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qualitydocs.connections.limsintegration.jobs.QualityLimsDocumentTransferOutboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout ehs_event_intake_pal_context_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('EHS Event Intake PAL Context Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

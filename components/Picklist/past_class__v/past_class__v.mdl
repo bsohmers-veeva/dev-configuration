@@ -1,0 +1,16 @@
+RECREATE Picklist past_class__v (
+   label('Past Class'),
+   active(true),
+   Picklistentry past_class__v(
+      value('Past'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry new_class__v(
+      value('New'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

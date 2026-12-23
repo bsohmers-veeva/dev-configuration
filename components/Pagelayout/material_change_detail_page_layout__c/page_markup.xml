@@ -1,0 +1,16 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.regulatory_change_item__v.material_change__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="object_type__v" />
+            <vault:field reference="material__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Regulatory Activity Item" name="regulatory_activity_item__c">
+        <vault:relatedObject relationship="reg_activity_item__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

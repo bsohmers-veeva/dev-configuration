@@ -1,0 +1,170 @@
+RECREATE Doclifecycle initial_to_final_lifecycle__c (
+   label('Initial to Final Lifecycle'),
+   active(true),
+   description('For use with Records (Initial -> In QC -> Final)'),
+   state_labels('base:general:planned',
+      'base:general:starting',
+      'base:general:steady'),
+   labeled_states('Doclifecyclestate.planned__v',
+      'Doclifecyclestate.initial__c',
+      'Doclifecyclestate.final__c'),
+   expiration(),
+   signature_pages(),
+   overlays(),
+   Doclifecyclerole approver__c(
+      label('Approver'),
+      active(true),
+      description('System Provided Role'),
+      application_role('approver__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.approver__c.security_options.xml)
+   ),
+   Doclifecyclerole consumer__c(
+      label('Consumer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('consumer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.consumer__c.security_options.xml)
+   ),
+   Doclifecyclerole coordinator__c(
+      label('Coordinator'),
+      active(true),
+      description('System Provided Role'),
+      application_role('coordinator__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.coordinator__c.security_options.xml)
+   ),
+   Doclifecyclerole document_change_control_approver__v(
+      label('Document Change Control Approver'),
+      active(true),
+      description('System Provided Role'),
+      application_role('document_change_control_approver__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.document_change_control_approver__v.security_options.xml)
+   ),
+   Doclifecyclerole document_change_control_reviewer__v(
+      label('Document Change Control Reviewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('document_change_control_reviewer__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.document_change_control_reviewer__v.security_options.xml)
+   ),
+   Doclifecyclerole document_control__c(
+      label('Document Control'),
+      active(true),
+      description('Document Control role'),
+      application_role('document_control__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.document_control__c.security_options.xml)
+   ),
+   Doclifecyclerole editor__c(
+      label('Editor'),
+      active(true),
+      description('System Provided Role'),
+      application_role('editor__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.editor__c.security_options.xml)
+   ),
+   Doclifecyclerole owner__c(
+      label('Owner'),
+      active(true),
+      description('System Provided Role'),
+      application_role('owner__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.owner__c.security_options.xml)
+   ),
+   Doclifecyclerole qa__c(
+      label('QA'),
+      active(true),
+      description('Quality Assurance role'),
+      application_role('qa__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.qa__c.security_options.xml)
+   ),
+   Doclifecyclerole reviewer__c(
+      label('Reviewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('reviewer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.reviewer__c.security_options.xml)
+   ),
+   Doclifecyclerole test_dac__c(
+      label('test DAC'),
+      active(true),
+      description(''),
+      application_role('batch_disposition_owner__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.test_dac__c.security_options.xml)
+   ),
+   Doclifecyclerole trainee__c(
+      label('Trainee'),
+      active(true),
+      description('System Provided Role'),
+      application_role('trainee__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.trainee__c.security_options.xml)
+   ),
+   Doclifecyclerole viewer__c(
+      label('Viewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('viewer__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.viewer__c.security_options.xml)
+   ),
+   Doclifecyclestate final__c(
+      label('Final'),
+      active(true),
+      description(''),
+      order(3),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(@Doclifecyclestate.final__c.entry_action.xml),
+      user_action(),
+      security_settings(@Doclifecyclestate.final__c.security_settings.xml)
+   ),
+   Doclifecyclestate in_qc__c(
+      label('In QC'),
+      active(true),
+      description(''),
+      order(2),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings(@Doclifecyclestate.in_qc__c.security_settings.xml)
+   ),
+   Doclifecyclestate initial__c(
+      label('Initial'),
+      active(true),
+      description('Initial state'),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(@Doclifecyclestate.initial__c.user_action.xml),
+      security_settings(@Doclifecyclestate.initial__c.security_settings.xml)
+   ),
+   Doclifecyclestate planned__v(
+      label('Planned'),
+      active(false),
+      description(''),
+      order(100),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings()
+   )
+);

@@ -1,0 +1,35 @@
+RECREATE Notificationtemplate qdocs_extcollab_welcome_back__v (
+   label('QDocs External Collab Welcome Back'),
+   active(true),
+   description('The email sent to a 3rd party collaborator when they exist in the system as a person but are being activated as a user in the Vault to collaborate on a document review or approval workflow.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Welcome back to Veeva Vault: Invitation to Collaborate'),
+   notification('Welcome Back to Veeva Vault!  You’ve been invited by ${workflowInitiatorName} to participate as a collaborating partner on a document.'),
+   email_body('${notificationMessage}
+
+You can learn more about this email and collaboration with MyCompany by clicking <a href=”example.com/”>here.</a>
+
+Your user name is shown below:</p>
+
+<p>
+User Name: <b>${userName}</b><br>
+Your password is unchanged from when you set it last, but if you’ve forgotten it, you can reset it on the Vault Login page.
+</p>
+
+<#setting url_escaping_charset=''utf-8''>
+<a href="${authServiceExtUrl}/login">Click here to log in to Veeva Vault</a>
+<p>If you experience problems with the above link, please contact your administrator for assistance.</p>
+
+<p>Note that passwords are case-sensitive.
+Make sure that you choose a password that you can remember, but complex enough not to be guessed by others.
+If you experience problems, contact your system administrator to reset the password.</p>
+
+<p>Once you have changed your password you can <a href="${uiBaseExtUrl}">access Vault here</a>.</p>
+
+Note that logging in to Vault constitutes agreement to our partnership engagement terms & agreements, and indicates your acceptance of the terms of use of our Vault.
+
+Once again, welcome back to Veeva Vault!'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

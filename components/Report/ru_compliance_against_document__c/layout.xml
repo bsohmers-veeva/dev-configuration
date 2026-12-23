@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:includeRowGroupingTotals>true</vrp:includeRowGroupingTotals>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="read_and_understand.ru_task_recipient__v" type="documentProperty" index="0" columnWidth="280" />
+        <vrp:column key="read_and_understand.ru_task_document_name__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="read_and_understand.ru_task_document_number__v" type="documentProperty" index="2" columnWidth="200" />
+        <vrp:column key="read_and_understand.ru_task_major_version__v" type="documentProperty" index="3" columnWidth="200" />
+        <vrp:column key="read_and_understand.ru_task_minor_version__v" type="documentProperty" index="4" columnWidth="200" />
+        <vrp:column key="read_and_understand.ru_task_status__v" type="documentProperty" index="5" columnWidth="200" />
+        <vrp:column key="read_and_understand.ru_task_assign_date__v" type="documentProperty" index="6" columnWidth="200" />
+        <vrp:column key="read_and_understand.ru_task_due_date__v" type="documentProperty" index="7" columnWidth="200" />
+        <vrp:column key="read_and_understand.ru_task_completion_date__v" type="documentProperty" index="8" columnWidth="200" />
+        <vrp:column key="read_and_understand.REPORT_ACTION_COLUMN" type="documentProperty" index="9" columnWidth="200" />
+    </vrp:columns>
+</vrp:reportFormat>

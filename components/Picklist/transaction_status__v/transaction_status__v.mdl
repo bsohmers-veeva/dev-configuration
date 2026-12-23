@@ -1,0 +1,26 @@
+RECREATE Picklist transaction_status__v (
+   label('Transaction Status'),
+   active(true),
+   Picklistentry pending__v(
+      value('Pending'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry complete__v(
+      value('Complete'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry complete_with_errors__v(
+      value('Complete with Errors'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry failure__v(
+      value('Failure'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

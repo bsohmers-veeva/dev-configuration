@@ -1,0 +1,21 @@
+RECREATE Picklist irb_ec__v (
+   label('IRB/EC'),
+   active(true),
+   Picklistentry central__v(
+      value('Central'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry local__v(
+      value('Local'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry central_local__v(
+      value('Central & Local'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

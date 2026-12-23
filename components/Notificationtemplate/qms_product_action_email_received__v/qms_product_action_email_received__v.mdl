@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qms_product_action_email_received__v (
+   label('Product Action: Reply Received'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.product_action__v'),
+   subject('Product Action: Reply received regarding ${Custom.productActionRecordName}'),
+   notification('A new reply <a href="${Custom.emailRecordLink}">${Custom.emailRecordName}</a> was received regarding <a href="${Custom.productActionRecordLink}">${Custom.productActionRecordName}</a>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

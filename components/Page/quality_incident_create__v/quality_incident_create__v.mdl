@@ -1,0 +1,14 @@
+RECREATE Page quality_incident_create__v (
+   label('Quality Incident Create'),
+   active(true),
+   client_distribution(),
+   default_client_code('qms_quality_incident_create_page__v'),
+   description(),
+   disable_chrome(true),
+   disable_configuration(true),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qms.qualityincident.palsupport.page.controller.QualityIncidentCreatePageController'),
+   url_path_name('quality-incident-create')
+);

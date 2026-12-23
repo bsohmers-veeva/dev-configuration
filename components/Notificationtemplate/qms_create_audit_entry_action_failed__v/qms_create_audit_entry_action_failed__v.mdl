@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qms_create_audit_entry_action_failed__v (
+   label('QMS Create Audit Entry Action Failed'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.proposed_audit__v'),
+   subject('Notification: The Create Audit entry action failed for ${Object.name__v}.'),
+   notification('The Create Audit entry action failed for ${Object.name__v} with the following error: ${Custom.createAuditEntryActionFailureReason}'),
+   email_body('<p>${recipientName},</p> <p> The Create Audit entry action failed for ${Object.name__v} with the following error: ${Custom.createAuditEntryActionFailureReason}</p> <p>Access your vault here: <a href="${uiBaseExtUrl}">${vaultName}</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

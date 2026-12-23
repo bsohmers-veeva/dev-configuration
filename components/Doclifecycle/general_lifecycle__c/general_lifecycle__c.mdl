@@ -1,0 +1,189 @@
+RECREATE Doclifecycle general_lifecycle__c (
+   label('General Lifecycle'),
+   active(true),
+   description('Required by Vault.  Not for use in QualityDocs implementations'),
+   state_labels('base:general:planned',
+      'base:general:starting',
+      'base:general:steady',
+      'base:general:obsolete',
+      'base:general:superseded'),
+   labeled_states('Doclifecyclestate.planned__v',
+      'Doclifecyclestate.draft__c',
+      'Doclifecyclestate.approved__c',
+      'Doclifecyclestate.obsolete__c',
+      'Doclifecyclestate.superseded__c'),
+   expiration(),
+   signature_pages(),
+   overlays(),
+   Doclifecyclerole approver__c(
+      label('Approver'),
+      active(true),
+      description('System Provided Role'),
+      application_role('approver__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.approver__c.security_options.xml)
+   ),
+   Doclifecyclerole consumer__c(
+      label('Consumer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('consumer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.consumer__c.security_options.xml)
+   ),
+   Doclifecyclerole coordinator__c(
+      label('Coordinator'),
+      active(true),
+      description('System Provided Role'),
+      application_role('coordinator__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.coordinator__c.security_options.xml)
+   ),
+   Doclifecyclerole document_change_control_approver__v(
+      label('Document Change Control Approver'),
+      active(true),
+      description('System Provided Role'),
+      application_role('document_change_control_approver__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.document_change_control_approver__v.security_options.xml)
+   ),
+   Doclifecyclerole document_change_control_reviewer__v(
+      label('Document Change Control Reviewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('document_change_control_reviewer__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.document_change_control_reviewer__v.security_options.xml)
+   ),
+   Doclifecyclerole editor__c(
+      label('Editor'),
+      active(true),
+      description('System Provided Role'),
+      application_role('editor__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.editor__c.security_options.xml)
+   ),
+   Doclifecyclerole owner__c(
+      label('Owner'),
+      active(true),
+      description('System Provided Role'),
+      application_role('owner__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.owner__c.security_options.xml)
+   ),
+   Doclifecyclerole reviewer__c(
+      label('Reviewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('reviewer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.reviewer__c.security_options.xml)
+   ),
+   Doclifecyclerole trainee__c(
+      label('Trainee'),
+      active(true),
+      description('System Provided Role'),
+      application_role('trainee__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.trainee__c.security_options.xml)
+   ),
+   Doclifecyclerole viewer__c(
+      label('Viewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('viewer__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.viewer__c.security_options.xml)
+   ),
+   Doclifecyclestate approved__c(
+      label('Approved'),
+      active(true),
+      description(''),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(@Doclifecyclestate.approved__c.entry_action.xml),
+      user_action(@Doclifecyclestate.approved__c.user_action.xml),
+      security_settings(@Doclifecyclestate.approved__c.security_settings.xml)
+   ),
+   Doclifecyclestate draft__c(
+      label('Draft'),
+      active(true),
+      description(''),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(@Doclifecyclestate.draft__c.user_action.xml),
+      security_settings(@Doclifecyclestate.draft__c.security_settings.xml)
+   ),
+   Doclifecyclestate in_approval__c(
+      label('In Approval'),
+      active(true),
+      description(''),
+      order(0),
+      cancel_state('Doclifecyclestate.draft__c'),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings(@Doclifecyclestate.in_approval__c.security_settings.xml)
+   ),
+   Doclifecyclestate in_review__c(
+      label('In Review'),
+      active(true),
+      description(''),
+      order(0),
+      cancel_state('Doclifecyclestate.draft__c'),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings(@Doclifecyclestate.in_review__c.security_settings.xml)
+   ),
+   Doclifecyclestate obsolete__c(
+      label('Obsolete'),
+      active(true),
+      description(''),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings(@Doclifecyclestate.obsolete__c.security_settings.xml)
+   ),
+   Doclifecyclestate planned__v(
+      label('Planned'),
+      active(false),
+      description(''),
+      order(100),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings()
+   ),
+   Doclifecyclestate superseded__c(
+      label('Superseded'),
+      active(true),
+      description(''),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings(@Doclifecyclestate.superseded__c.security_settings.xml)
+   )
+);

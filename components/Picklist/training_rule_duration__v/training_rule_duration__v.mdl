@@ -1,0 +1,21 @@
+RECREATE Picklist training_rule_duration__v (
+   label('Training Rule Duration'),
+   active(true),
+   Picklistentry 1_month__v(
+      value('1 Month'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry 3_months__v(
+      value('3 Months'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry is_in_the_range__v(
+      value('Is in the range'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

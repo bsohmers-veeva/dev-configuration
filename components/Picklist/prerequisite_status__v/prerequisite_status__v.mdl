@@ -1,0 +1,16 @@
+RECREATE Picklist prerequisite_status__v (
+   label('Prerequisite Status'),
+   active(true),
+   Picklistentry incomplete__v(
+      value('Incomplete'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry complete__v(
+      value('Complete'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

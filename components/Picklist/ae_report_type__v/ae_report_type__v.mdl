@@ -1,0 +1,16 @@
+RECREATE Picklist ae_report_type__v (
+   label('Report Type'),
+   active(true),
+   Picklistentry number_of_reports__v(
+      value('Number of Reports'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry withdrawal_report__v(
+      value('Withdrawal Report'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

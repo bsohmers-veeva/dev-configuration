@@ -1,0 +1,10 @@
+RECREATE Tab hierarchies__v (
+   active(false),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Hierarchies'),
+   order(2300),
+   page('Page.visual_navigation_landing_page__v'),
+   parent(),
+   url('https://${Vault.domain}/ui/#app/page/${Page.url_path_name}')
+);

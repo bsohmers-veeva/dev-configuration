@@ -1,0 +1,11 @@
+RECREATE Vsmentity audit_organization__v (
+   label('Audit-Organization'),
+   active(true),
+   description('Represents the relationship or association between an audit and an organization involved in that audit. This object links audit records to the specific organizations being audited or participating in the audit process. It is commonly used to track which organizations are subject to compliance reviews, quality audits, or regulatory inspections.'),
+   synonyms('audit org',
+      'organization audit',
+      'audit entity',
+      'audited organization'),
+   target('Object.audit_organization__v'),
+   target_label('Audit-Organization')
+);

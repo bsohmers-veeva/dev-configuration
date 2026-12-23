@@ -1,0 +1,508 @@
+RECREATE Messagegroup qms_record_check__v (
+   label('QMS Record Check'),
+   active(true),
+   Message additional_criteria__v(
+      label(),
+      active(true),
+      default_value('Additional Criteria'),
+      system_managed(true)
+   ),
+   Message all_terms_input_label__v(
+      label(),
+      active(true),
+      default_value('Match on All of these Terms'),
+      system_managed(true)
+   ),
+   Message all_terms_tooltip_description__v(
+      label(),
+      active(true),
+      default_value('Matching records must contain all of the terms specified here. This helps to narrow your search.'),
+      system_managed(true)
+   ),
+   Message and__v(
+      label(),
+      active(true),
+      default_value('and'),
+      system_managed(true)
+   ),
+   Message any_or_all_term_required__v(
+      label(),
+      active(true),
+      default_value('At least one Any or All Term is required to continue.'),
+      system_managed(true)
+   ),
+   Message any_terms_input_label__v(
+      label(),
+      active(true),
+      default_value('Match on Any of these Terms'),
+      system_managed(true)
+   ),
+   Message any_terms_tooltip_description__v(
+      label(),
+      active(true),
+      default_value('Matching records contain at least one of the terms specified here. This helps to broaden your search.'),
+      system_managed(true)
+   ),
+   Message attachments_not_allowed_on_object__v(
+      label(),
+      active(true),
+      default_value('Attachments could not be copied since attachments are not allowed on the ${target_object} object.'),
+      system_managed(true)
+   ),
+   Message attachments_over_limit_warning__v(
+      label(),
+      active(true),
+      default_value('${number_of_attachments} attachments could not be copied to record ${record_name} because it exceeded the allowed number of attachments: [${max_attachments_allowed}]'),
+      system_managed(true)
+   ),
+   Message cmplt_lifecycle_states_to_not_transition__v(
+      label(),
+      active(true),
+      default_value('Do not transition complaints in the following lifecycle states'),
+      system_managed(true)
+   ),
+   Message comparison_date_header__v(
+      label(),
+      active(true),
+      default_value('Date Comparison > ${date_field_label} Between'),
+      system_managed(true)
+   ),
+   Message copy_attachments__v(
+      label(),
+      active(true),
+      default_value('Copy Attachments'),
+      system_managed(true)
+   ),
+   Message copy_attachments_created__v(
+      label(),
+      active(true),
+      default_value('${number_of_attachments} new attachments were successfully copied to ${record_name}'),
+      system_managed(true)
+   ),
+   Message copy_attachments_duplicate__v(
+      label(),
+      active(true),
+      default_value('${number_of_attachments} duplicate attachments were skipped for ${record_name}'),
+      system_managed(true)
+   ),
+   Message copy_attachments_job_end__v(
+      label(),
+      active(true),
+      default_value('End Copying Attachments'),
+      system_managed(true)
+   ),
+   Message copy_attachments_job_start__v(
+      label(),
+      active(true),
+      default_value('Begin Copying Attachments'),
+      system_managed(true)
+   ),
+   Message copy_attachments_new_version__v(
+      label(),
+      active(true),
+      default_value('${number_of_attachments} new attachment versions were successfully copied to ${record_name}'),
+      system_managed(true)
+   ),
+   Message creating_related_event_end_job_log__v(
+      label(),
+      active(true),
+      default_value('Creating Related Events - Complete'),
+      system_managed(true)
+   ),
+   Message creating_related_event_start_job_log__v(
+      label(),
+      active(true),
+      default_value('Creating Related Events'),
+      system_managed(true)
+   ),
+   Message criteria__v(
+      label(),
+      active(true),
+      default_value('Criteria'),
+      system_managed(true)
+   ),
+   Message date_comparison_criteria_label__v(
+      label(),
+      active(true),
+      default_value('${date_field_label} Between'),
+      system_managed(true)
+   ),
+   Message date_comparison_within_day__v(
+      label(),
+      active(true),
+      default_value('${dateFieldLabel} within ${dateQuantity} Day(s)'),
+      system_managed(true)
+   ),
+   Message date_comparison_within_month__v(
+      label(),
+      active(true),
+      default_value('${dateFieldLabel} within ${dateQuantity} Month(s)'),
+      system_managed(true)
+   ),
+   Message date_comparison_within_week__v(
+      label(),
+      active(true),
+      default_value('${dateFieldLabel} within ${dateQuantity} Week(s)'),
+      system_managed(true)
+   ),
+   Message date_comparison_within_year__v(
+      label(),
+      active(true),
+      default_value('${dateFieldLabel} within ${dateQuantity} Year(s)'),
+      system_managed(true)
+   ),
+   Message date_order_err__v(
+      label(),
+      active(true),
+      default_value('Start Date must be on or before the End Date.'),
+      system_managed(true)
+   ),
+   Message dates_are_required__v(
+      label(),
+      active(true),
+      default_value('Dates are required'),
+      system_managed(true)
+   ),
+   Message editable_fields__v(
+      label(),
+      active(true),
+      default_value('Editable Fields'),
+      system_managed(true)
+   ),
+   Message error_related_records__v(
+      label(),
+      active(true),
+      default_value('There was an error while retrieving related records.'),
+      system_managed(true)
+   ),
+   Message exceeds_max_selections_err__v(
+      label(),
+      active(true),
+      default_value('Must not exceed ${max_selections} selections.'),
+      system_managed(true)
+   ),
+   Message exclude_numeric_suggested_terms__v(
+      label(),
+      active(true),
+      default_value('Exclude numeric suggested terms'),
+      system_managed(true)
+   ),
+   Message exclude_numeric_suggested_terms_help__v(
+      label(),
+      active(true),
+      default_value('This setting excludes all numeric and date values from suggested terms generated by the Run Record Check and Generate Suggestions actions.'),
+      system_managed(true)
+   ),
+   Message failed_to_create_link_entry_job_log__v(
+      label(),
+      active(true),
+      default_value('Failure to create Related Event for Record ${matchRecordName}: ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message failed_to_delete_link_entry_job_log__v(
+      label(),
+      active(true),
+      default_value('Failure to delete Related Event ${linkingRecordName}: ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message field_suggestions__v(
+      label(),
+      active(true),
+      default_value('Field Suggestions'),
+      system_managed(true)
+   ),
+   Message hide_similarity_scores__v(
+      label(),
+      active(true),
+      default_value('Hide similarity scores from users'),
+      system_managed(true)
+   ),
+   Message hide_similarity_scores_help__v(
+      label(),
+      active(true),
+      default_value('This setting hides the calculated similarity score percentages on potential recurrence matches from end users. In its place, the corresponding tier label is displayed.'),
+      system_managed(true)
+   ),
+   Message ignore_terms_input_help_text__v(
+      label(),
+      active(true),
+      default_value('Drag terms here to ignore'),
+      system_managed(true)
+   ),
+   Message ignore_terms_input_label__v(
+      label(),
+      active(true),
+      default_value('Ignore these Suggested Terms'),
+      system_managed(true)
+   ),
+   Message ignored_suggested_terms__v(
+      label(),
+      active(true),
+      default_value('Ignored Suggested Terms'),
+      system_managed(true)
+   ),
+   Message ignored_terms_tooltip_description__v(
+      label(),
+      active(true),
+      default_value('Move suggested terms to this field to disregard them from the check. Ignored terms may be restored.'),
+      system_managed(true)
+   ),
+   Message in__v(
+      label(),
+      active(true),
+      default_value('in'),
+      system_managed(true)
+   ),
+   Message last_updated__v(
+      label(),
+      active(true),
+      default_value('Last Updated: ${date}'),
+      system_managed(true)
+   ),
+   Message match__v(
+      label(),
+      active(true),
+      default_value('Match'),
+      system_managed(true)
+   ),
+   Message match_on_all__v(
+      label(),
+      active(true),
+      default_value('Match on All'),
+      system_managed(true)
+   ),
+   Message match_on_any__v(
+      label(),
+      active(true),
+      default_value('Match on Any'),
+      system_managed(true)
+   ),
+   Message match_on_any_value__v(
+      label(),
+      active(true),
+      default_value('Match with any value'),
+      system_managed(true)
+   ),
+   Message match_terms__v(
+      label(),
+      active(true),
+      default_value('Match Terms'),
+      system_managed(true)
+   ),
+   Message match_terms_input_description__v(
+      label(),
+      active(true),
+      default_value('Move tags between the following fields as needed. You can also add your own search terms.'),
+      system_managed(true)
+   ),
+   Message matching_fields__v(
+      label(),
+      active(true),
+      default_value('Matching Fields'),
+      system_managed(true)
+   ),
+   Message no_lifecycle_association__v(
+      label(),
+      active(true),
+      default_value('Invalid duplicate check due to missing lifecycle association record. Please import the appropriate lifecycle association configuration.'),
+      system_managed(true)
+   ),
+   Message no_record_read_permission__v(
+      label(),
+      active(true),
+      default_value('User lacks read permission for this record.'),
+      system_managed(true)
+   ),
+   Message no_related_records__v(
+      label(),
+      active(true),
+      default_value('No related records were found.'),
+      system_managed(true)
+   ),
+   Message no_text_similarity_settings_message__v(
+      label(),
+      active(true),
+      default_value('Similar Match Terms for use in text search are not configured for the selected Record Check.'),
+      system_managed(true)
+   ),
+   Message no_valid_record_checks__v(
+      label(),
+      active(true),
+      default_value('No record checks configured for the {0} object type'),
+      system_managed(true)
+   ),
+   Message overrides_applied__v(
+      label(),
+      active(true),
+      default_value('Overrides applied'),
+      system_managed(true)
+   ),
+   Message preserve__v(
+      label(),
+      active(true),
+      default_value('Preserve'),
+      system_managed(true)
+   ),
+   Message prior_record_check_completed_label__v(
+      label(),
+      active(true),
+      default_value('Prior Record Check Completed'),
+      system_managed(true)
+   ),
+   Message prior_record_check_completed_text__v(
+      label(),
+      active(true),
+      default_value('A prior record check has been Completed on this record. Do you want to preserve or supersede the prior results?'),
+      system_managed(true)
+   ),
+   Message qrc_migration_error__v(
+      label(),
+      active(true),
+      default_value('Unable to migrate Quality Record Checks: ${errorMessage}. Rolling back migration changes.'),
+      system_managed(true)
+   ),
+   Message rc_vql_err_dynamic_ref_constraint__v(
+      label(),
+      active(true),
+      default_value('Dynamic Reference Constraints are not supported in Criteria VQL.'),
+      system_managed(true)
+   ),
+   Message rc_vql_err_invalid_vql__v(
+      label(),
+      active(true),
+      default_value('Invalid Criteria VQL.'),
+      system_managed(true)
+   ),
+   Message rc_vql_err_related_obj_missing__v(
+      label(),
+      active(true),
+      default_value('A related object is required to configure Criteria VQL.'),
+      system_managed(true)
+   ),
+   Message rc_vql_err_vql_function__v(
+      label(),
+      active(true),
+      default_value('VQL Functions are not supported in Criteria VQL.'),
+      system_managed(true)
+   ),
+   Message rec_check_obj_and_type_perm__v(
+      label(),
+      active(true),
+      default_value('${targetObjectLabel} Object (${targetObjectTypeLabel} object type) - Read permission'),
+      system_managed(false)
+   ),
+   Message rec_check_obj_perm__v(
+      label(),
+      active(true),
+      default_value('${targetObjectLabel} Object - Read permission'),
+      system_managed(true)
+   ),
+   Message rec_check_rae_field_perm__v(
+      label(),
+      active(true),
+      default_value('${relatedFieldRCMR} - Read permission'),
+      system_managed(false)
+   ),
+   Message rec_check_verdict_field_perm__v(
+      label(),
+      active(true),
+      default_value('Verdict - Read and Edit permission'),
+      system_managed(true)
+   ),
+   Message record_check_type__v(
+      label(),
+      active(true),
+      default_value('Type'),
+      system_managed(true)
+   ),
+   Message recurrences__v(
+      label(),
+      active(true),
+      default_value('Recurrences'),
+      system_managed(true)
+   ),
+   Message refresh_results__v(
+      label(),
+      active(true),
+      default_value('Refresh Results'),
+      system_managed(true)
+   ),
+   Message related_object_criteria__v(
+      label(),
+      active(true),
+      default_value('Related Object Criteria'),
+      system_managed(true)
+   ),
+   Message reset_to_defaults__v(
+      label(),
+      active(true),
+      default_value('Reset to defaults'),
+      system_managed(true)
+   ),
+   Message rule_match_criteria_dialog_header__v(
+      label(),
+      active(true),
+      default_value('${ruleLabel} (Rule ${ruleNumber} of ${numberOfRules})'),
+      system_managed(true)
+   ),
+   Message suggested_terms__v(
+      label(),
+      active(true),
+      default_value('Suggested Terms'),
+      system_managed(true)
+   ),
+   Message summaries__v(
+      label(),
+      active(true),
+      default_value('Summaries'),
+      system_managed(true)
+   ),
+   Message supersede_all__v(
+      label(),
+      active(true),
+      default_value('Supersede All'),
+      system_managed(true)
+   ),
+   Message supersede_latest__v(
+      label(),
+      active(true),
+      default_value('Supersede Latest'),
+      system_managed(true)
+   ),
+   Message term_required__v(
+      label(),
+      active(true),
+      default_value('At least one Term is required to continue.'),
+      system_managed(true)
+   ),
+   Message text_comparison_field__v(
+      label(),
+      active(true),
+      default_value('Text Comparison Field'),
+      system_managed(true)
+   ),
+   Message text_comparison_fields__v(
+      label(),
+      active(true),
+      default_value('Text Comparison Fields'),
+      system_managed(true)
+   ),
+   Message user_terms__v(
+      label(),
+      active(true),
+      default_value('User Terms'),
+      system_managed(true)
+   ),
+   Message view_by__v(
+      label(),
+      active(true),
+      default_value('View By:'),
+      system_managed(true)
+   ),
+   Message view_match_criteria__v(
+      label(),
+      active(true),
+      default_value('View Match Criteria'),
+      system_managed(true)
+   )
+);

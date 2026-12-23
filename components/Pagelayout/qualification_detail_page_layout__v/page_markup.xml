@@ -1,0 +1,30 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.qms_org_qualification__v.base__v">
+    <vault:page label="Qualification Page Layout" name="qualification_detail_page_layout__c">
+        <vault:section title="Qualification Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="material__v" />
+                <vault:field reference="supplier__v" />
+                <vault:field reference="product__v" />
+                <vault:field reference="product_family__v" />
+                <vault:field reference="product_variant__v" />
+                <vault:field reference="part__v" />
+                <vault:field reference="service__v" />
+                <vault:field reference="asset__v" />
+                <vault:field reference="qualification_date__v" />
+                <vault:field reference="expiration_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information_page__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="object_type__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

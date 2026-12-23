@@ -1,0 +1,97 @@
+RECREATE Objecttype regulatory_change_item__v.material_change__v (
+   label('Material Change'),
+   label_plural('Material Changes'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield change_control__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_control_qe__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield material__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_assessment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield rim_change_item_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield rim_change_item_link__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield rim_change_item_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

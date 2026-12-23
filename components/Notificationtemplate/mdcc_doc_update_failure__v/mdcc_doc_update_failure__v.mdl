@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate mdcc_doc_update_failure__v (
+   label('MDCC Doc Update failure'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Change Control update failed: ${Object.name__v}'),
+   notification('<p>${Object.name__v} could not update all of its associated documents. The following items must be addressed before the change control can be executed:</p>
+${listOfErrors}'),
+   email_body('<p>${recipientName},</p>
+<p>${Object.name__v} could not update all of its associated documents. The following items must be addressed before the change control can be executed:</p>
+${listOfErrors}
+<p>Access your vault here: <a href="${uiBaseExtUrl}">${vaultName}</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist waitlist_source__v (
+   label('Waitlist Source'),
+   active(true),
+   Picklistentry learner_self_register__v(
+      value('Learner Self Register'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry instructor_added__v(
+      value('Instructor Added'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

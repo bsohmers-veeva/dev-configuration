@@ -1,0 +1,11 @@
+RECREATE Picklist completion_credit_if_completed_via__v (
+   label('Completion Credit Given if Completed Via'),
+   active(true),
+   Picklistentry self_enrolled__v(
+      value('Self-Enrolled'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

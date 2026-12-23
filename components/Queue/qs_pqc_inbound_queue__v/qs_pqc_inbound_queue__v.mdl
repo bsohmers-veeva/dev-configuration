@@ -1,0 +1,19 @@
+RECREATE Queue qs_pqc_inbound_queue__v (
+   label('Safety to Quality Inbound Queue'),
+   active(true),
+   description(),
+   message_delivery_event_handler(),
+   message_delivery_event_handler_user(),
+   message_processor('Messageprocessor.com.veeva.vault.app.quality.qms.connections.safety.messageprocessor.SafetyPQCIntegrationMessageProcessor'),
+   message_processor_user('User.vault_app_owner'),
+   rollback_on_error(true),
+   sequential(false),
+   type('inbound'),
+   Queueconnection quality_to_safety_connection__v(
+      label('Quality to Safety Connection'),
+      active(true),
+      connection_name('quality_safety_connection__v'),
+      connection_type('vault_to_vault__sys'),
+      deliver_to_queue()
+   )
+);

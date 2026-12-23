@@ -1,0 +1,11 @@
+RECREATE Picklist station_manager_activity_type__v (
+   label('Station Manager Activity Type'),
+   active(true),
+   Picklistentry document_viewed__v(
+      value('Document Viewed'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

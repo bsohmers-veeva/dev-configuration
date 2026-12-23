@@ -1,0 +1,8 @@
+RECREATE Objectaction val_requirement_svo__v.val_add_reference_table__v (
+   label('Add Reference Table'),
+   description('Create a reference table for a given requirement.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.requirement.AddReferenceTableAction'),
+   active(true),
+   available_all_states(false)
+);

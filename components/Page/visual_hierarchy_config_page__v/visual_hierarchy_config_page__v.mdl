@@ -1,0 +1,14 @@
+RECREATE Page visual_hierarchy_config_page__v (
+   label('Visual Hierarchy Configurations'),
+   active(true),
+   client_distribution(),
+   default_client_code('visual_hierarchy_config_page__v'),
+   description('Visual Hierarchy Configurations allow an administrator to control process navigator page layouts per object type.'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qualitydocs.visualhierarchyconfiguration.page.VisualHierarchyConfigurationsPageController'),
+   url_path_name('visual-hierarchy-configurations')
+);

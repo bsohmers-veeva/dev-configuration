@@ -1,0 +1,86 @@
+RECREATE Vsmentity report__sys (
+   label('Report'),
+   active(true),
+   description('Represents a single report record in Vault that users can run, edit, or share, based off of an available report type. Reports allow users to analyze data about documents, object records and workflows.'),
+   synonyms('analysis',
+      'reporting'),
+   target('Object.report__sys'),
+   target_label('Report'),
+   Vsmfield class__sys(
+      label('Class'),
+      active(true),
+      description('Differentiates reports from end-user facing reports (Standard) and Report Views (View) used in multi-pass report types.'),
+      example_values(),
+      synonyms(''),
+      target('class__sys'),
+      target_label('Class'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield description__sys(
+      label('Description'),
+      active(true),
+      description('User defined free text that describes the purpose and intended use of this report.'),
+      example_values(),
+      synonyms('purpose'),
+      target('description__sys'),
+      target_label('Description'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield flash_runs_as__sys(
+      label('Runs As'),
+      active(true),
+      description('When a report is scheduled to run as a flash report, this indicates the User who scheduled the report. The Runs As user owns the job associated to the flash report, and all results in the flash report are based on the permissions of the Runs As user.'),
+      example_values(),
+      synonyms('flash owner'),
+      target('flash_runs_as__sys'),
+      target_label('Runs As'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield is_shared__sys(
+      label('Is Shared?'),
+      active(true),
+      description('Boolean field to indicate whether a given report is shared with any users outside of the person who created the report and administrators.'),
+      example_values(),
+      synonyms('sharing'),
+      target('is_shared__sys'),
+      target_label('Is Shared?'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield report_type__sys(
+      label('Report Type'),
+      active(true),
+      description('Represents the Report Type configuration that this report is based on.'),
+      example_values(),
+      synonyms('type'),
+      target('report_type__sys'),
+      target_label('Report Type'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield tags__sys(
+      label('Tags'),
+      active(true),
+      description('Used to categorize and group reports together based on their purpose. Leverages the Report Type picklist, which can be customized per Vault.'),
+      example_values(),
+      synonyms('category'),
+      target('tags__sys'),
+      target_label('Tags'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmrelationship report_usages__sys(
+      label('Report Usages'),
+      active(true),
+      cardinality('ONE_TO_MANY'),
+      description('Links each report to individual Report Usage records that track details about each individual run of the report.'),
+      join_object(),
+      synonyms('usage'),
+      target('report_usages__sysr'),
+      target_label('Report Usages'),
+      target_object('report_usage__sys')
+   )
+);

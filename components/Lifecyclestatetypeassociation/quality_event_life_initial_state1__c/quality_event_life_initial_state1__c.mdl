@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation quality_event_life_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.quality_event_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.planning__c'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

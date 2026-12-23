@@ -1,0 +1,81 @@
+RECREATE Objecttype haccp_plan_process_step_group__v.base__v (
+   label('Base HACCP Plan Process Step Group'),
+   label_plural('Base HACCP Plan Process Step Groups'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comparison_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield display_label__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield group_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield haccp_plan__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield hazard_analysis_complete__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hazard_analysis_complete_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata identify_impacted_materials_job__v (
+   label('Identify Impacted Materials'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Identifies all Downstream Materials and Creates Regulatory Change Items'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.identifyimpactedmaterials.job.IdentifyImpactedMaterialsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,2902 @@
+RECREATE Messagegroup quality_validation__v (
+   label('Quality Validation'),
+   active(true),
+   Message action_error_prefix__v(
+      label(),
+      active(true),
+      default_value('An error occurred while performing the action:'),
+      system_managed(true)
+   ),
+   Message active_object_type_match_not_found__v(
+      label(),
+      active(true),
+      default_value('No active object type of ${targetObjectLabel} exists matching the "${objectTypeLabel}" (${objectTypeName}) type of ${sourceObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message actual_results__v(
+      label(),
+      active(true),
+      default_value('Actual Results'),
+      system_managed(true)
+   ),
+   Message add_a_comment__v(
+      label(),
+      active(true),
+      default_value('Add a comment'),
+      system_managed(true)
+   ),
+   Message add_comment_here__v(
+      label(),
+      active(true),
+      default_value('Add a comment here'),
+      system_managed(true)
+   ),
+   Message add_description__v(
+      label(),
+      active(true),
+      default_value('Add Description'),
+      system_managed(true)
+   ),
+   Message add_instruction__v(
+      label(),
+      active(true),
+      default_value('Add Instruction'),
+      system_managed(true)
+   ),
+   Message add_response__v(
+      label(),
+      active(true),
+      default_value('Add Response'),
+      system_managed(true)
+   ),
+   Message additional_prompt_number_scale_exceeded__v(
+      label(),
+      active(true),
+      default_value('Please enter no more than ${scale} digits after the decimal.'),
+      system_managed(true)
+   ),
+   Message all__v(
+      label(),
+      active(true),
+      default_value('All'),
+      system_managed(true)
+   ),
+   Message all_changes_saved__v(
+      label(),
+      active(true),
+      default_value('All changes saved'),
+      system_managed(true)
+   ),
+   Message all_requirements_challenged__v(
+      label(),
+      active(true),
+      default_value('All Requirements challenged'),
+      system_managed(true)
+   ),
+   Message apply_comment_filter__v(
+      label(),
+      active(true),
+      default_value('Apply comment filter for this step'),
+      system_managed(true)
+   ),
+   Message applying_changes__v(
+      label(),
+      active(true),
+      default_value('Applying changes'),
+      system_managed(true)
+   ),
+   Message approved_scripts_target_lc_state__v(
+      label(),
+      active(true),
+      default_value('State to Move Test Scripts without Re-Execution comments to'),
+      system_managed(true)
+   ),
+   Message assign_creator_to_team_role_param_lbl__v(
+      label(),
+      active(true),
+      default_value('Validation Team Role'),
+      system_managed(true)
+   ),
+   Message associate_requirements_step_deleted__v(
+      label(),
+      active(true),
+      default_value('Unable to add requirements to the test step as it was deleted.'),
+      system_managed(true)
+   ),
+   Message attachment_dropzone_text__v(
+      label(),
+      active(true),
+      default_value('Drop file(s) here to upload:'),
+      system_managed(true)
+   ),
+   Message attachment_tooltip__v(
+      label(),
+      active(true),
+      default_value('Attach objective evidence for the test step.'),
+      system_managed(true)
+   ),
+   Message attachments_error_text__v(
+      label(),
+      active(true),
+      default_value('Unable to create attachment. Use the drop zone or click the upload file(s) icon and try again.'),
+      system_managed(true)
+   ),
+   Message attachments_limit_error__v(
+      label(),
+      active(true),
+      default_value('The maximum number of attachments per test step limit of ${max_number_attachments} attachments has been exceeded. Reduce the number of attachments in the test step or contact your administrator.'),
+      system_managed(true)
+   ),
+   Message begin_execution_section__v(
+      label(),
+      active(true),
+      default_value('Begin Section: Execution'),
+      system_managed(true)
+   ),
+   Message blank_spaces_validation__v(
+      label(),
+      active(true),
+      default_value('Only blank spaces are not permitted'),
+      system_managed(true)
+   ),
+   Message bookmark_hidden__v(
+      label(),
+      active(true),
+      default_value('Bookmark hidden by filter'),
+      system_managed(true)
+   ),
+   Message bookmark_step__v(
+      label(),
+      active(true),
+      default_value('Bookmark this step'),
+      system_managed(true)
+   ),
+   Message button_overwrite__v(
+      label(),
+      active(true),
+      default_value('Overwrite'),
+      system_managed(true)
+   ),
+   Message calculate_ts_numbers_duplicate_error__v(
+      label(),
+      active(true),
+      default_value('Duplicate step numbers have been detected for the below records:'),
+      system_managed(true)
+   ),
+   Message cancelling_workflow__v(
+      label(),
+      active(true),
+      default_value('Cancelling workflow'),
+      system_managed(true)
+   ),
+   Message cannot_create_table__v(
+      label(),
+      active(true),
+      default_value('Unable to create because a ${object.label#val_requirement_reference_table__v} for this ${object.label#val_requirement_svo__v} already exists.'),
+      system_managed(true)
+   ),
+   Message cannot_delete_one_or_more_records__v(
+      label(),
+      active(true),
+      default_value('You cannot delete one or more records for the following reasons:'),
+      system_managed(true)
+   ),
+   Message cannot_render_attachment__v(
+      label(),
+      active(true),
+      default_value('Attachment could not be rendered. File type is not supported.'),
+      system_managed(true)
+   ),
+   Message cannot_unlink_one_or_more_records__v(
+      label(),
+      active(true),
+      default_value('You cannot unlink one or more records for the following reasons:'),
+      system_managed(true)
+   ),
+   Message cant_create_system_managed_record__v(
+      label(),
+      active(true),
+      default_value('You cannot create a record for ${objectLabel} because it is managed by the System.'),
+      system_managed(true)
+   ),
+   Message cant_delete_system_managed_record__v(
+      label(),
+      active(true),
+      default_value('You cannot delete this record because it is system-managed.'),
+      system_managed(true)
+   ),
+   Message cant_update_system_managed_record__v(
+      label(),
+      active(true),
+      default_value('You cannot edit this record because it is system-managed.'),
+      system_managed(true)
+   ),
+   Message category__v(
+      label(),
+      active(true),
+      default_value('Category'),
+      system_managed(true)
+   ),
+   Message challenge_status__v(
+      label(),
+      active(true),
+      default_value('Challenge Status'),
+      system_managed(true)
+   ),
+   Message challenged_inside_this_script__v(
+      label(),
+      active(true),
+      default_value('Challenged inside this script'),
+      system_managed(true)
+   ),
+   Message challenged_inside_this_script_label__v(
+      label(),
+      active(true),
+      default_value('Challenged inside this ${scriptObjectLabel}'),
+      system_managed(true)
+   ),
+   Message challenged_outside_this_script__v(
+      label(),
+      active(true),
+      default_value('Challenged outside this script'),
+      system_managed(true)
+   ),
+   Message challenged_outside_this_script_label__v(
+      label(),
+      active(true),
+      default_value('Challenged outside this ${scriptObjectLabel}'),
+      system_managed(true)
+   ),
+   Message changes__v(
+      label(),
+      active(true),
+      default_value('Changes'),
+      system_managed(true)
+   ),
+   Message changing_prompt_confirmation__v(
+      label(),
+      active(true),
+      default_value('Changing Prompt type will discard current content. Do you wish to continue?'),
+      system_managed(true)
+   ),
+   Message clear_selection__v(
+      label(),
+      active(true),
+      default_value('Clear selection'),
+      system_managed(true)
+   ),
+   Message clone_deleted_step_error__v(
+      label(),
+      active(true),
+      default_value('Unable to copy this step as it was deleted.'),
+      system_managed(true)
+   ),
+   Message clone_row__v(
+      label(),
+      active(true),
+      default_value('Clone Row'),
+      system_managed(true)
+   ),
+   Message closed__v(
+      label(),
+      active(true),
+      default_value('Closed'),
+      system_managed(true)
+   ),
+   Message collapse_all__v(
+      label(),
+      active(true),
+      default_value('Collapse All'),
+      system_managed(true)
+   ),
+   Message column_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Column limit reached'),
+      system_managed(true)
+   ),
+   Message coming_due_task__v(
+      label(),
+      active(true),
+      default_value('Coming Due Task'),
+      system_managed(true)
+   ),
+   Message comment__v(
+      label(),
+      active(true),
+      default_value('Comment'),
+      system_managed(true)
+   ),
+   Message comment_attachment_upload_error__v(
+      label(),
+      active(true),
+      default_value('The comment has been saved, but the attachment(s) failed to upload. Please edit the comment to retry uploading the attachment(s).'),
+      system_managed(true)
+   ),
+   Message comment_description_placeholder__v(
+      label(),
+      active(true),
+      default_value('Enter comments'),
+      system_managed(true)
+   ),
+   Message comment_edit_fail__v(
+      label(),
+      active(true),
+      default_value('We could not save ${object.label#val_test_script_comment__v} for the following reasons:'),
+      system_managed(true)
+   ),
+   Message comment_reply_description_placeholder__v(
+      label(),
+      active(true),
+      default_value('Enter reply'),
+      system_managed(true)
+   ),
+   Message comment_save_required_fields_warning__v(
+      label(),
+      active(true),
+      default_value('You must populate all mandatory fields to save.'),
+      system_managed(true)
+   ),
+   Message comment_state__v(
+      label(),
+      active(true),
+      default_value('Comment State'),
+      system_managed(true)
+   ),
+   Message comments__v(
+      label(),
+      active(true),
+      default_value('Comment(s)'),
+      system_managed(true)
+   ),
+   Message complete_required_fields__v(
+      label(),
+      active(true),
+      default_value('Complete all required fields to proceed.'),
+      system_managed(true)
+   ),
+   Message config_entry_action_not_allowed__v(
+      label(),
+      active(true),
+      default_value('The Assign Record Creator to Validation Team Role action can not be used as an Entry Action.'),
+      system_managed(true)
+   ),
+   Message copy__v(
+      label(),
+      active(true),
+      default_value('Copy'),
+      system_managed(true)
+   ),
+   Message copy_prompt__v(
+      label(),
+      active(true),
+      default_value('Copy Prompt'),
+      system_managed(true)
+   ),
+   Message copy_row__v(
+      label(),
+      active(true),
+      default_value('Copy Row'),
+      system_managed(true)
+   ),
+   Message create_a_table_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Create Reference Table'),
+      system_managed(true)
+   ),
+   Message create_comment__v(
+      label(),
+      active(true),
+      default_value('Create Comment'),
+      system_managed(true)
+   ),
+   Message create_discrepancy__v(
+      label(),
+      active(true),
+      default_value('Create Discrepancy'),
+      system_managed(true)
+   ),
+   Message create_dry_run_job_started__v(
+      label(),
+      active(true),
+      default_value('The Dry Run copy(s) have been started. You will be notified when the job is complete and the Dry Run records are ready and assigned.'),
+      system_managed(true)
+   ),
+   Message create_entity_version__v(
+      label(),
+      active(true),
+      default_value('Create Validation Entity Version'),
+      system_managed(true)
+   ),
+   Message created_by_horizontal__v(
+      label(),
+      active(true),
+      default_value('Created by: ${name} on ${date}'),
+      system_managed(true)
+   ),
+   Message creating_entity_version__v(
+      label(),
+      active(true),
+      default_value('Creating new Entity version, you will receive a notification when this operation is complete'),
+      system_managed(true)
+   ),
+   Message current_requirements__v(
+      label(),
+      active(true),
+      default_value('Current Requirements'),
+      system_managed(true)
+   ),
+   Message date_occurred__v(
+      label(),
+      active(true),
+      default_value('Date Occurred'),
+      system_managed(true)
+   ),
+   Message date_time_now__v(
+      label(),
+      active(true),
+      default_value('Now'),
+      system_managed(true)
+   ),
+   Message deep_copy_filter_requirements__v(
+      label(),
+      active(true),
+      default_value('Copy ${object.label_plural#val_requirement_svo__v} in specific lifecycle states'),
+      system_managed(true)
+   ),
+   Message deep_copy_filter_requirements_tooltip__v(
+      label(),
+      active(true),
+      default_value('Select this checkbox to copy traced ${object.label_plural#val_requirement_svo__v} according to the ${object.label#val_requirement_svo__v}''s lifecycle state. If unchecked and the new ${object.label#val_test_script_svo__v} uses the same ${object.label#val_inventory_item__v} as the original ${object.label#val_test_script_svo__v}, Vault clones all traced ${object.label_plural#val_requirement_svo__v}.'),
+      system_managed(true)
+   ),
+   Message deep_copy_inactive_req_states__v(
+      label(),
+      active(true),
+      default_value('One or more of the configured ${object.label#val_requirement_svo__v} lifecycle states to include is not active.'),
+      system_managed(true)
+   ),
+   Message deep_copy_protocol_banner__v(
+      label(),
+      active(true),
+      default_value('Copying this ${object.label#val_test_protocol_svo__v}, you will receive a notification when this operation completes.'),
+      system_managed(true)
+   ),
+   Message deep_copy_protocol_diff_entity_warn__v(
+      label(),
+      active(true),
+      default_value('${object.label_plural#val_requirement_svo__v} will not be linked in the copied ${object.label#val_test_protocol_svo__v} because the ${object.label#val_inventory_item__v} is different.'),
+      system_managed(true)
+   ),
+   Message deep_copy_protocol_filter_reqs_tt__v(
+      label(),
+      active(true),
+      default_value('Select this checkbox to copy traced ${object.label_plural#val_requirement_svo__v} according to the ${object.label#val_requirement_svo__v}''s lifecycle state. If unchecked and the new ${object.label#val_test_protocol_svo__v} uses the same ${object.label#val_inventory_item__v} as the original ${object.label#val_test_protocol_svo__v}, Vault clones all traced ${object.label_plural#val_requirement_svo__v}.'),
+      system_managed(true)
+   ),
+   Message deep_copy_protocol_help_text_value__v(
+      label(),
+      active(true),
+      default_value('Traced ${object.label_plural#val_requirement_svo__v} are only copied if the entity for the new ${object.label#val_test_protocol_svo__v} is the same as the source protocol.'),
+      system_managed(true)
+   ),
+   Message deep_copy_requirement_states_to_incl__v(
+      label(),
+      active(true),
+      default_value('${object.label#val_requirement_svo__v} States to Include'),
+      system_managed(true)
+   ),
+   Message deep_copy_rtm_help_text__v(
+      label(),
+      active(true),
+      default_value('Note'),
+      system_managed(true)
+   ),
+   Message deep_copy_rtm_help_text_value__v(
+      label(),
+      active(true),
+      default_value('Traced ${object.label_plural#val_requirement_svo__v} are only copied if the entity for the new ${object.label#val_test_script_svo__v} is the same as the source script.'),
+      system_managed(true)
+   ),
+   Message deep_copy_script_banner__v(
+      label(),
+      active(true),
+      default_value('Copying this ${object.label#val_test_script_svo__v}, you will receive a notification when this operation completes.'),
+      system_managed(true)
+   ),
+   Message deep_copy_script_diff_entity_warn__v(
+      label(),
+      active(true),
+      default_value('${object.label_plural#val_requirement_svo__v} will not be linked in the copied ${object.label#val_test_script_svo__v} because the ${object.label#val_inventory_item__v} is different.'),
+      system_managed(true)
+   ),
+   Message deep_copy_test_script_action_param_lbl__v(
+      label(),
+      active(true),
+      default_value('Target Lifecycle State'),
+      system_managed(true)
+   ),
+   Message deep_copy_test_script_job_banner__v(
+      label(),
+      active(true),
+      default_value('Copying a test script, you will receive a notification when this operation completes'),
+      system_managed(true)
+   ),
+   Message deep_copy_test_script_val_target_state__v(
+      label(),
+      active(true),
+      default_value('The configured target lifecycle state is not active.'),
+      system_managed(true)
+   ),
+   Message deep_copy_to_new_deliverable__v(
+      label(),
+      active(true),
+      default_value('Copy to a new ${object.label#val_deliverable_svo__v}'),
+      system_managed(true)
+   ),
+   Message deep_copy_to_new_deliverable_tooltip__v(
+      label(),
+      active(true),
+      default_value('Select this checkbox for users to specify a ${object.label#val_deliverable_svo__v} for a new ${object.label#val_test_script_svo__v}. If unchecked, the new ${object.label#val_test_script_svo__v} will use the same ${object.label#val_deliverable_svo__v} as the original ${object.label#val_test_script_svo__v}.'),
+      system_managed(true)
+   ),
+   Message default_challenge_status_filter_label__v(
+      label(),
+      active(true),
+      default_value('Default Challenge Status Filter'),
+      system_managed(true)
+   ),
+   Message default_challenge_status_help_text__v(
+      label(),
+      active(true),
+      default_value('Select the default filter to be used for the Challenge Status in the requirement burndown in the app page.'),
+      system_managed(true)
+   ),
+   Message default_comment_state_filter_label__v(
+      label(),
+      active(true),
+      default_value('Default Comment State Filter'),
+      system_managed(true)
+   ),
+   Message default_comment_state_filter_note__v(
+      label(),
+      active(true),
+      default_value('Select a default state filter to be used for Test Script Comments in the app page.'),
+      system_managed(true)
+   ),
+   Message delete_column__v(
+      label(),
+      active(true),
+      default_value('Delete Column'),
+      system_managed(true)
+   ),
+   Message delete_comment_confirm__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete the record "${commentName}"?'),
+      system_managed(true)
+   ),
+   Message delete_default_prompt_confirmation__v(
+      label(),
+      active(true),
+      default_value('Deleting this Prompt will discard current content upon saving this step. Do you wish to continue?'),
+      system_managed(true)
+   ),
+   Message delete_prompt__v(
+      label(),
+      active(true),
+      default_value('Delete Prompt'),
+      system_managed(true)
+   ),
+   Message delete_prompt_confirmation__v(
+      label(),
+      active(true),
+      default_value('Deleting this Prompt will immediately discard current content. Do you wish to continue?'),
+      system_managed(true)
+   ),
+   Message delete_record__v(
+      label(),
+      active(true),
+      default_value('Delete Record'),
+      system_managed(true)
+   ),
+   Message delete_record_confirmation__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete the record ?'),
+      system_managed(true)
+   ),
+   Message delete_requirement_step_error__v(
+      label(),
+      active(true),
+      default_value('One or more requirements are associated to the test step. Remove the linked requirements and try again.'),
+      system_managed(true)
+   ),
+   Message delete_requirement_step_reasons__v(
+      label(),
+      active(true),
+      default_value('We could not delete Test Step ${stepRecordName} for the following reasons:'),
+      system_managed(true)
+   ),
+   Message delete_row__v(
+      label(),
+      active(true),
+      default_value('Delete Row'),
+      system_managed(true)
+   ),
+   Message delete_row_col__v(
+      label(),
+      active(true),
+      default_value('Delete Row/Column'),
+      system_managed(true)
+   ),
+   Message delete_step_confirmation_message__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete the record'),
+      system_managed(true)
+   ),
+   Message delete_table_confirmation__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete this table and all its rows?'),
+      system_managed(true)
+   ),
+   Message delete_table_header__v(
+      label(),
+      active(true),
+      default_value('Delete Table'),
+      system_managed(true)
+   ),
+   Message deliverable_not_linked_error__v(
+      label(),
+      active(true),
+      default_value('Unable to add requirements to the test step. The test script is missing the deliverable. Select a deliverable on the test script record and try again.'),
+      system_managed(true)
+   ),
+   Message deliverable_svo_object_label__v(
+      label(),
+      active(true),
+      default_value('${object.label#val_deliverable_svo__v}'),
+      system_managed(true)
+   ),
+   Message depends_on_step__v(
+      label(),
+      active(true),
+      default_value('Depends on Step'),
+      system_managed(true)
+   ),
+   Message description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message description_max_length_validation__v(
+      label(),
+      active(true),
+      default_value('Please enter no more than ${maxCharacters} characters.'),
+      system_managed(true)
+   ),
+   Message disabled_entity_version_tooltip__v(
+      label(),
+      active(true),
+      default_value('Disabled due to changes to the related Entity Version field.  Please save to edit this field.'),
+      system_managed(true)
+   ),
+   Message discard_unsaved_changes_warning__v(
+      label(),
+      active(true),
+      default_value('Leaving this section will discard all unsaved changes.'),
+      system_managed(true)
+   ),
+   Message discarding_changes__v(
+      label(),
+      active(true),
+      default_value('Discarding changes'),
+      system_managed(true)
+   ),
+   Message discrepancies__v(
+      label(),
+      active(true),
+      default_value('Discrepancies'),
+      system_managed(true)
+   ),
+   Message discrepancy__v(
+      label(),
+      active(true),
+      default_value('Discrepancy'),
+      system_managed(true)
+   ),
+   Message doc_missing_permission_details__v(
+      label(),
+      active(true),
+      default_value('Not authorized for permission [View Document] on document in lifecycle [${docLifecycle}] of status [${docStatus}].'),
+      system_managed(true)
+   ),
+   Message doc_missing_permission_warn__v(
+      label(),
+      active(true),
+      default_value('Warning: One or more documents in this page are not accessible due to the missing permissions.'),
+      system_managed(true)
+   ),
+   Message doc_prompt_always_included__v(
+      label(),
+      active(true),
+      default_value('The ${docPromptTypeLabel} is always included.'),
+      system_managed(true)
+   ),
+   Message doc_prompt_settings_desc__v(
+      label(),
+      active(true),
+      default_value('Use this page to choose document types available for Reference Instruction Prompts in the Test Management related application pages such as Test Authoring UI, Test Execution UI, and Review UIs.'),
+      system_managed(true)
+   ),
+   Message doc_prompt_settings_header__v(
+      label(),
+      active(true),
+      default_value('Validation Reference Instruction Prompt Settings'),
+      system_managed(true)
+   ),
+   Message doc_prompt_settings_help__v(
+      label(),
+      active(true),
+      default_value('Select document types to be available in the Reference Instruction Prompts for test steps.'),
+      system_managed(true)
+   ),
+   Message doc_prompt_tree_header__v(
+      label(),
+      active(true),
+      default_value('Document Types'),
+      system_managed(true)
+   ),
+   Message doc_ref_prompt_rel_panel_title__v(
+      label(),
+      active(true),
+      default_value('Validation Reference Instruction Prompts'),
+      system_managed(true)
+   ),
+   Message dry_run_comments__v(
+      label(),
+      active(true),
+      default_value('Dry Run Comments'),
+      system_managed(true)
+   ),
+   Message dry_run_due_date__v(
+      label(),
+      active(true),
+      default_value('Dry Run Due Date'),
+      system_managed(true)
+   ),
+   Message dry_run_executors__v(
+      label(),
+      active(true),
+      default_value('Dry Run Executor(s)'),
+      system_managed(true)
+   ),
+   Message duplicate_under_template_req__v(
+      label(),
+      active(true),
+      default_value('This requirement already exists in this entity. Select a different template requirement to proceed.'),
+      system_managed(true)
+   ),
+   Message duplicated_rtm__v(
+      label(),
+      active(true),
+      default_value('Duplicate record found in the RTM. Please try again.'),
+      system_managed(true)
+   ),
+   Message edit_actual_results__v(
+      label(),
+      active(true),
+      default_value('Edit Actual Results'),
+      system_managed(true)
+   ),
+   Message edit_attachments__v(
+      label(),
+      active(true),
+      default_value('Edit Attachments'),
+      system_managed(true)
+   ),
+   Message edit_cell__v(
+      label(),
+      active(true),
+      default_value('Edit Cell'),
+      system_managed(true)
+   ),
+   Message edit_comment__v(
+      label(),
+      active(true),
+      default_value('Edit comment'),
+      system_managed(true)
+   ),
+   Message edit_comment_nav_warning__v(
+      label(),
+      active(true),
+      default_value('You will lose the changes you have made to the comment if you navigate away, do you want to proceed?'),
+      system_managed(true)
+   ),
+   Message edit_field_label__v(
+      label(),
+      active(true),
+      default_value('Edit ${fieldLabel}'),
+      system_managed(true)
+   ),
+   Message edit_prompt_response__v(
+      label(),
+      active(true),
+      default_value('Edit Response'),
+      system_managed(true)
+   ),
+   Message edit_reference_table__v(
+      label(),
+      active(true),
+      default_value('Edit Reference Table'),
+      system_managed(true)
+   ),
+   Message edit_table_title_header__v(
+      label(),
+      active(true),
+      default_value('Edit Table Title'),
+      system_managed(true)
+   ),
+   Message edit_verdict__v(
+      label(),
+      active(true),
+      default_value('Edit Verdict'),
+      system_managed(true)
+   ),
+   Message empty_entity_on_requirement__v(
+      label(),
+      active(true),
+      default_value('You must select the ${entityLabel} to instantiate this requirement from the selected template requirement.'),
+      system_managed(true)
+   ),
+   Message ent_ver_states_to_include_param__v(
+      label(),
+      active(true),
+      default_value('Entity Version Lifecycle States to Include'),
+      system_managed(true)
+   ),
+   Message ent_ver_states_to_include_param_missing__v(
+      label(),
+      active(true),
+      default_value('The action configuration parameter "Entity Version Lifecycle States to Include" is not set. Please configure the action and try again.'),
+      system_managed(true)
+   ),
+   Message enter_table_edit_mode_warning__v(
+      label(),
+      active(true),
+      default_value('The table will be reordered by ${rowNumberLabel}, and the search results will be reset.'),
+      system_managed(true)
+   ),
+   Message error_entity_req_template_set__v(
+      label(),
+      active(true),
+      default_value('Unable to add one or more selected Template ${object.label_plural#val_requirement_svo__v} to this ${object.label#val_template_requirement_set__v} because they do not belong to the same ${object.label#val_inventory_item__v} as this ${object.label#val_template_requirement_set__v}.'),
+      system_managed(true)
+   ),
+   Message error_occurred__v(
+      label(),
+      active(true),
+      default_value('An error occurred.'),
+      system_managed(true)
+   ),
+   Message ev_ofc_save_failure__v(
+      label(),
+      active(true),
+      default_value('We could not save the ${fieldControlLabel} Field for ${entityVersionName} due to the following fields:'),
+      system_managed(true)
+   ),
+   Message event_action_not_allowed__v(
+      label(),
+      active(true),
+      default_value('record action is not available as an event action.'),
+      system_managed(true)
+   ),
+   Message excluded_scripts_source_lc_state__v(
+      label(),
+      active(true),
+      default_value('States to be excluded'),
+      system_managed(true)
+   ),
+   Message executing_asynchronous_action__v(
+      label(),
+      active(true),
+      default_value('Executing Asynchronous Action'),
+      system_managed(true)
+   ),
+   Message execution_change_history__v(
+      label(),
+      active(true),
+      default_value('Execution Change History'),
+      system_managed(true)
+   ),
+   Message exit_dry_run__v(
+      label(),
+      active(true),
+      default_value('Exit Dry Run'),
+      system_managed(true)
+   ),
+   Message exit_exit_ref_table_mode__v(
+      label(),
+      active(true),
+      default_value('Your changes will be lost if you don’t save them. Do you wish to continue?'),
+      system_managed(true)
+   ),
+   Message expand_all__v(
+      label(),
+      active(true),
+      default_value('Expand All'),
+      system_managed(true)
+   ),
+   Message expected_results__v(
+      label(),
+      active(true),
+      default_value('Expected Results'),
+      system_managed(true)
+   ),
+   Message fail__v(
+      label(),
+      active(true),
+      default_value('Fail'),
+      system_managed(true)
+   ),
+   Message failed_steps__v(
+      label(),
+      active(true),
+      default_value('Failed Steps'),
+      system_managed(true)
+   ),
+   Message files__v(
+      label(),
+      active(true),
+      default_value('file(s)'),
+      system_managed(true)
+   ),
+   Message files_upload_after_esignature__v(
+      label(),
+      active(true),
+      default_value('file(s) will be uploaded after providing E-Signature.'),
+      system_managed(true)
+   ),
+   Message files_upload_discrepancy_saved__v(
+      label(),
+      active(true),
+      default_value('file(s) will be uploaded when saving the discrepancy.'),
+      system_managed(true)
+   ),
+   Message filter_comments__v(
+      label(),
+      active(true),
+      default_value('Filter Comments'),
+      system_managed(true)
+   ),
+   Message filter_requirements__v(
+      label(),
+      active(true),
+      default_value('Filter Requirements'),
+      system_managed(true)
+   ),
+   Message filter_requirements_list__v(
+      label(),
+      active(true),
+      default_value('Filter Requirements list'),
+      system_managed(true)
+   ),
+   Message finish_authoring__v(
+      label(),
+      active(true),
+      default_value('Finish Authoring'),
+      system_managed(true)
+   ),
+   Message finish_date__v(
+      label(),
+      active(true),
+      default_value('Finish Date'),
+      system_managed(true)
+   ),
+   Message fit_to_width__v(
+      label(),
+      active(true),
+      default_value('Fit to width'),
+      system_managed(true)
+   ),
+   Message full_pr_ent_access_alt__v(
+      label(),
+      active(true),
+      default_value('Visibility to all Entities'),
+      system_managed(true)
+   ),
+   Message full_pr_ent_access_tooltip__v(
+      label(),
+      active(true),
+      default_value('Team Member has visibility to all entities for the periodic review'),
+      system_managed(true)
+   ),
+   Message go_to_bookmark__v(
+      label(),
+      active(true),
+      default_value('Go to bookmark'),
+      system_managed(true)
+   ),
+   Message hidden_fields_error_message__v(
+      label(),
+      active(true),
+      default_value('Unable to save the record due to required fields that are not visible in the UI. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message hide_sidepanel__v(
+      label(),
+      active(true),
+      default_value('Hide the Sidepanel'),
+      system_managed(true)
+   ),
+   Message high__v(
+      label(),
+      active(true),
+      default_value('High'),
+      system_managed(true)
+   ),
+   Message import_template_req_sets_dialog_message__v(
+      label(),
+      active(true),
+      default_value('Use search bar to find an item, and then use the table below to make selection.'),
+      system_managed(true)
+   ),
+   Message import_template_req_sets_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Search: Template Requirement/Specification Sets'),
+      system_managed(true)
+   ),
+   Message incomplete_steps_review_and_sign__v(
+      label(),
+      active(true),
+      default_value('You must complete all required steps to review and sign.'),
+      system_managed(true)
+   ),
+   Message incorrect_template_state__v(
+      label(),
+      active(true),
+      default_value('This requirement is not available for use. Select a template requirement in the ${state} state.'),
+      system_managed(true)
+   ),
+   Message insert_column_left__v(
+      label(),
+      active(true),
+      default_value('Insert Column Left'),
+      system_managed(true)
+   ),
+   Message insert_column_right__v(
+      label(),
+      active(true),
+      default_value('Insert Column Right'),
+      system_managed(true)
+   ),
+   Message insert_row__v(
+      label(),
+      active(true),
+      default_value('Insert Row'),
+      system_managed(true)
+   ),
+   Message insert_row_above__v(
+      label(),
+      active(true),
+      default_value('Insert Row Above'),
+      system_managed(true)
+   ),
+   Message insert_row_below__v(
+      label(),
+      active(true),
+      default_value('Insert Row Below'),
+      system_managed(true)
+   ),
+   Message insert_symbol__v(
+      label(),
+      active(true),
+      default_value('Insert Symbol'),
+      system_managed(true)
+   ),
+   Message insert_unit__v(
+      label(),
+      active(true),
+      default_value('Insert Unit'),
+      system_managed(true)
+   ),
+   Message insert_unit_or_symbol_message__v(
+      label(),
+      active(true),
+      default_value('Insert Unit or Symbol'),
+      system_managed(true)
+   ),
+   Message instruction_prompt_placeholder__v(
+      label(),
+      active(true),
+      default_value('Instruction Title'),
+      system_managed(true)
+   ),
+   Message insufficient_contributor_permission__v(
+      label(),
+      active(true),
+      default_value('Unable to identify available team members for the ${objectLabel}. The user does not have sufficient permissions to the ${fieldLabel} field on the ${parentObjectLabel} object. Please contact the system administrator.'),
+      system_managed(true)
+   ),
+   Message insufficient_permissions__v(
+      label(),
+      active(true),
+      default_value('Unable to proceed due to insufficient permissions assigned to the user. Please contact the admin for support.'),
+      system_managed(true)
+   ),
+   Message insufficient_permissions_error__v(
+      label(),
+      active(true),
+      default_value('Unable to proceed due to insufficient permissions assigned to the user. Please contact the admin for support.'),
+      system_managed(true)
+   ),
+   Message invalid_vta_error__v(
+      label(),
+      active(true),
+      default_value('The selected user cannot be assigned to this ${fieldName} because they do not meet the required role constraints.'),
+      system_managed(true)
+   ),
+   Message inventory_item_assignment_limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('The maximum number of inventory items ${VmcLimit} assigned to ${User} has been exceeded. Remove the user from one or more Validation Inventory Item teams and try again or contact your administrator.'),
+      system_managed(true)
+   ),
+   Message job_history_table_header__v(
+      label(),
+      active(true),
+      default_value('Migration Job History'),
+      system_managed(true)
+   ),
+   Message job_id__v(
+      label(),
+      active(true),
+      default_value('Job ID'),
+      system_managed(true)
+   ),
+   Message job_title__v(
+      label(),
+      active(true),
+      default_value('Job Title'),
+      system_managed(true)
+   ),
+   Message justif_for_action_test__v(
+      label(),
+      active(true),
+      default_value('Justification to ${action} Test'),
+      system_managed(true)
+   ),
+   Message keep__v(
+      label(),
+      active(true),
+      default_value('Keep'),
+      system_managed(true)
+   ),
+   Message learn_more__v(
+      label(),
+      active(true),
+      default_value('Learn more.'),
+      system_managed(true)
+   ),
+   Message lifecycle_state__v(
+      label(),
+      active(true),
+      default_value('Lifecycle State'),
+      system_managed(true)
+   ),
+   Message link_error_entity_fam_inv_item_match__v(
+      label(),
+      active(true),
+      default_value('Unable to link the ${requirement}. The ${requirementInventoryItem} for the ${requirement} does not match the ${entityInventoryItem} for the ${entity}. ${requirements} can only be used with the same ${requirementInventoryItem} or the same ${requirementEntityFamily}.'),
+      system_managed(true)
+   ),
+   Message link_error_entity_fam_match__v(
+      label(),
+      active(true),
+      default_value('Unable to link the ${requirement}. The ${requirementEntityFamily} for the ${requirement} does not match the ${entityEntityFamily} for the ${entity}. Please update and try again.'),
+      system_managed(true)
+   ),
+   Message link_reqs_tooltip__v(
+      label(),
+      active(true),
+      default_value('Link requirements from ${entityTypeLabel} or from the ${object.label#val_entity_family__v}'),
+      system_managed(true)
+   ),
+   Message link_requirements__v(
+      label(),
+      active(true),
+      default_value('Link Requirements'),
+      system_managed(true)
+   ),
+   Message link_tp_error_tmlp_non_tmpl_match__v(
+      label(),
+      active(true),
+      default_value('Unable to link the ${object.label#val_test_protocol_svo__v} to this ${object.label#val_inventory_item__v}. Template ${object.label#val_test_protocol_svo__v} can only be linked to template ${object.label#val_inventory_item__v}, non-template ${object.label#val_test_protocol_svo__v} can only be linked to non-template ${object.label#val_inventory_item__v}.'),
+      system_managed(true)
+   ),
+   Message link_ts_error_tmlp_non_tmpl_match__v(
+      label(),
+      active(true),
+      default_value('Unable to link the ${object.label#val_test_script_svo__v} to this ${object.label#val_inventory_item__v}. Template ${object.label#val_test_script_svo__v} can only be linked to template ${object.label#val_inventory_item__v}, non-template ${object.label#val_test_script_svo__v} can only be linked to non-template ${object.label#val_inventory_item__v}.'),
+      system_managed(true)
+   ),
+   Message link_unlink_activ_reqs_error__v(
+      label(),
+      active(true),
+      default_value('Unable to unlink/link one or more ${object.label_plural#val_requirement_svo__v} from this ${object.label_plural#val_activity__v}.'),
+      system_managed(true)
+   ),
+   Message link_unlink_reqs_progress__v(
+      label(),
+      active(true),
+      default_value(' Saving ${object.label_plural#val_requirement_svo__v}.'),
+      system_managed(true)
+   ),
+   Message link_unlink_reqs_success__v(
+      label(),
+      active(true),
+      default_value(' Successfully unlinked/linked ${object.label_plural#val_requirement_svo__v}.'),
+      system_managed(true)
+   ),
+   Message linked_requirements_not_in_states__v(
+      label(),
+      active(true),
+      default_value('Unable to proceed to the ${nextState} state because one or more linked requirements are not in the ${configuredRequirementStates} states.'),
+      system_managed(true)
+   ),
+   Message long_numeric_name_error__v(
+      label(),
+      active(true),
+      default_value('Unable to create a record because the sequence number in the ${nameFieldLabel} field is higher than 2,147,483,647.'),
+      system_managed(true)
+   ),
+   Message low__v(
+      label(),
+      active(true),
+      default_value('Low'),
+      system_managed(true)
+   ),
+   Message mark_as_resolved__v(
+      label(),
+      active(true),
+      default_value('Mark as Resolved'),
+      system_managed(true)
+   ),
+   Message max_additional_prompts_exceeded__v(
+      label(),
+      active(true),
+      default_value('Exceeded the limit of ${limit} additional prompts per test step.'),
+      system_managed(true)
+   ),
+   Message max_file_name_error__v(
+      label(),
+      active(true),
+      default_value('File name cannot have more than ${maxFIleName} characters.'),
+      system_managed(true)
+   ),
+   Message max_scripts_exceeded__v(
+      label(),
+      active(true),
+      default_value('The maximum number of test scripts per test protocol limit of ${VMCLimit} scripts has been exceeded. Reduce the number of test scripts in the test protocol or contact your administrator.'),
+      system_managed(true)
+   ),
+   Message max_steps_exceeded__v(
+      label(),
+      active(true),
+      default_value('The maximum number of test steps per test script limit of ${VMCLimit} steps has been exceeded.  Reduce the number of test steps in the test script or contact your administrator.'),
+      system_managed(true)
+   ),
+   Message medium__v(
+      label(),
+      active(true),
+      default_value('Medium'),
+      system_managed(true)
+   ),
+   Message missing_label__v(
+      label(),
+      active(true),
+      default_value('The field is required.'),
+      system_managed(true)
+   ),
+   Message missing_pr_ent_access_alt__v(
+      label(),
+      active(true),
+      default_value('Entity Visibility Warning'),
+      system_managed(true)
+   ),
+   Message missing_pr_ent_access_tooltip__v(
+      label(),
+      active(true),
+      default_value('Team Member does not have visibility to all entities for the periodic review'),
+      system_managed(true)
+   ),
+   Message more__v(
+      label(),
+      active(true),
+      default_value('More'),
+      system_managed(true)
+   ),
+   Message move_column_beginning_shortcut__v(
+      label(),
+      active(true),
+      default_value('Move Column to Beginning'),
+      system_managed(true)
+   ),
+   Message move_column_end_shortcut__v(
+      label(),
+      active(true),
+      default_value('Move Column to End'),
+      system_managed(true)
+   ),
+   Message move_column_left_shortcut__v(
+      label(),
+      active(true),
+      default_value('Move Column Left'),
+      system_managed(true)
+   ),
+   Message move_column_right_shortcut__v(
+      label(),
+      active(true),
+      default_value('Move Column Right'),
+      system_managed(true)
+   ),
+   Message move_down__v(
+      label(),
+      active(true),
+      default_value('Move Down'),
+      system_managed(true)
+   ),
+   Message move_down_shortcut__v(
+      label(),
+      active(true),
+      default_value('Move Row Down'),
+      system_managed(true)
+   ),
+   Message move_left__v(
+      label(),
+      active(true),
+      default_value('Move Left'),
+      system_managed(true)
+   ),
+   Message move_right__v(
+      label(),
+      active(true),
+      default_value('Move Right'),
+      system_managed(true)
+   ),
+   Message move_to_beginning__v(
+      label(),
+      active(true),
+      default_value('Move to Beginning'),
+      system_managed(true)
+   ),
+   Message move_to_bottom__v(
+      label(),
+      active(true),
+      default_value('Move to Bottom'),
+      system_managed(true)
+   ),
+   Message move_to_bottom_shortcut__v(
+      label(),
+      active(true),
+      default_value('Move Row to Bottom'),
+      system_managed(true)
+   ),
+   Message move_to_end__v(
+      label(),
+      active(true),
+      default_value('Move to End'),
+      system_managed(true)
+   ),
+   Message move_to_top__v(
+      label(),
+      active(true),
+      default_value('Move to Top'),
+      system_managed(true)
+   ),
+   Message move_to_top_shortcut__v(
+      label(),
+      active(true),
+      default_value('Move Row to Top'),
+      system_managed(true)
+   ),
+   Message move_up__v(
+      label(),
+      active(true),
+      default_value('Move Up'),
+      system_managed(true)
+   ),
+   Message move_up_shortcut__v(
+      label(),
+      active(true),
+      default_value('Move Row Up'),
+      system_managed(true)
+   ),
+   Message name_migration_job_conflict__v(
+      label(),
+      active(true),
+      default_value('Unable to run this migration job because there is another job for ${objectName} in progress.'),
+      system_managed(true)
+   ),
+   Message name_migration_job_start_success__v(
+      label(),
+      active(true),
+      default_value('Successfully started the migration job for ${objectName}.'),
+      system_managed(true)
+   ),
+   Message naming_schemes_page_header__v(
+      label(),
+      active(true),
+      default_value('Validation Naming Scheme Migration'),
+      system_managed(true)
+   ),
+   Message naming_schemes_page_help__v(
+      label(),
+      active(true),
+      default_value('Use this page to migrate ID values for Validation Requirements, Test Protocols, and Test Scripts and generate new names.'),
+      system_managed(true)
+   ),
+   Message navigated_step_deleted_by_another_user__v(
+      label(),
+      active(true),
+      default_value('Unable to navigate to the step as another user deleted it.'),
+      system_managed(true)
+   ),
+   Message navigation__v(
+      label(),
+      active(true),
+      default_value('Navigation'),
+      system_managed(true)
+   ),
+   Message never_challenged_in_entity_version_label__v(
+      label(),
+      active(true),
+      default_value('Never Challenged in ${entityOrEntityVersionLabel}'),
+      system_managed(true)
+   ),
+   Message new_executor__v(
+      label(),
+      active(true),
+      default_value('New Executor'),
+      system_managed(true)
+   ),
+   Message next_prev_validation_error__v(
+      label(),
+      active(true),
+      default_value('All scheduling fields need to be populated to create the next periodic review.'),
+      system_managed(true)
+   ),
+   Message no_script_available_error__v(
+      label(),
+      active(true),
+      default_value('Unable to proceed because ${object.label#val_test_script_svo__v} is not available. Please contact your System Admin.'),
+      system_managed(true)
+   ),
+   Message not_challenged__v(
+      label(),
+      active(true),
+      default_value('Not Challenged'),
+      system_managed(true)
+   ),
+   Message not_challenged_inside_the_activity__v(
+      label(),
+      active(true),
+      default_value('Not Challenged inside the ${activityObjectLabel}'),
+      system_managed(true)
+   ),
+   Message not_challenged_outside_the_activity__v(
+      label(),
+      active(true),
+      default_value('Not Challenged outside the ${activityObjectLabel}'),
+      system_managed(true)
+   ),
+   Message note__v(
+      label(),
+      active(true),
+      default_value('Note'),
+      system_managed(true)
+   ),
+   Message number_of_columns__v(
+      label(),
+      active(true),
+      default_value('Number of Columns'),
+      system_managed(true)
+   ),
+   Message number_of_rows__v(
+      label(),
+      active(true),
+      default_value('Number of Rows'),
+      system_managed(true)
+   ),
+   Message object_record_not_found__v(
+      label(),
+      active(true),
+      default_value('${objectLabel} Record Id [${recordId}] not found.'),
+      system_managed(true)
+   ),
+   Message object_to_migrate__v(
+      label(),
+      active(true),
+      default_value('Object to Migrate'),
+      system_managed(true)
+   ),
+   Message object_type_mismatch_with_template__v(
+      label(),
+      active(true),
+      default_value('The template requirement does not match the object type of this validation requirement. Select a template requirement that uses the same object type.'),
+      system_managed(true)
+   ),
+   Message on_time_task__v(
+      label(),
+      active(true),
+      default_value('On Time Task'),
+      system_managed(true)
+   ),
+   Message only_one_reply__v(
+      label(),
+      active(true),
+      default_value('Only one reply can be added at a time.'),
+      system_managed(true)
+   ),
+   Message open__v(
+      label(),
+      active(true),
+      default_value('Open'),
+      system_managed(true)
+   ),
+   Message original_executor__v(
+      label(),
+      active(true),
+      default_value('Original Executor'),
+      system_managed(true)
+   ),
+   Message overdue_task__v(
+      label(),
+      active(true),
+      default_value('Overdue Task'),
+      system_managed(true)
+   ),
+   Message parent_inventory_item_match_error__v(
+      label(),
+      active(true),
+      default_value('You must select the Validation Inventory Item matched with the parent ${objectLabel}’s Validation Inventory Item.'),
+      system_managed(true)
+   ),
+   Message participants_to_refresh_tlp__v(
+      label(),
+      active(true),
+      default_value('Select the participant group for the workflow which should be refreshed by this action.'),
+      system_managed(true)
+   ),
+   Message pass__v(
+      label(),
+      active(true),
+      default_value('Pass'),
+      system_managed(true)
+   ),
+   Message paste_from_clipboard__v(
+      label(),
+      active(true),
+      default_value('Paste from clipboard'),
+      system_managed(true)
+   ),
+   Message paste_row__v(
+      label(),
+      active(true),
+      default_value('Paste Row'),
+      system_managed(true)
+   ),
+   Message pause__v(
+      label(),
+      active(true),
+      default_value('Pause'),
+      system_managed(true)
+   ),
+   Message pause_banner_message__v(
+      label(),
+      active(true),
+      default_value('This test was Paused by ${createdBy} on ${date}'),
+      system_managed(true)
+   ),
+   Message pause_default_banner_message__v(
+      label(),
+      active(true),
+      default_value('This test was Paused'),
+      system_managed(true)
+   ),
+   Message pause_description__v(
+      label(),
+      active(true),
+      default_value('Provide the justification for pausing this test execution. While paused, executors cannot continue test execution.'),
+      system_managed(true)
+   ),
+   Message pause_execution_not_in_right_state__v(
+      label(),
+      active(true),
+      default_value('Cannot Pause Test Execution for [${scriptName}] since it needs to be in ${executionStateType} state type and ${changeObjectLabel} [${changeName}] needs to be in ${completeStateType} state type.'),
+      system_managed(true)
+   ),
+   Message pe_rev_current_user_warning__v(
+      label(),
+      active(true),
+      default_value('You are not able to see ${numberOfEntities} of the ${object.label_plural#val_inventory_item__v} associated to this ${object.label#val_periodic_review__v}. Please contact an administrator to review your access.'),
+      system_managed(true)
+   ),
+   Message previous__v(
+      label(),
+      active(true),
+      default_value('Previous'),
+      system_managed(true)
+   ),
+   Message previous_section__v(
+      label(),
+      active(true),
+      default_value('Previous Section'),
+      system_managed(true)
+   ),
+   Message printable_view_action_error__v(
+      label(),
+      active(true),
+      default_value('Unable to execute the printable view action because of a problem with the configuration. Please contact your admin.'),
+      system_managed(true)
+   ),
+   Message printable_view_additional_prompts_error__v(
+      label(),
+      active(true),
+      default_value('Unable to generate printable view. Additional prompts are not supported and have been found on 1 or more test steps.'),
+      system_managed(true)
+   ),
+   Message printable_view_xml_field_error__v(
+      label(),
+      active(true),
+      default_value('Unable to save the Printable View. The XML file could not be processed. The field ${fieldName} does not exist on the ${objectName} object. Please update the XML and try again.'),
+      system_managed(true)
+   ),
+   Message printable_view_xml_mimetype_error__v(
+      label(),
+      active(true),
+      default_value('Unable to save the Printable View. The selected file type is not supported for the XML template. Please upload a *.XML file using the Printable View schema and try again.'),
+      system_managed(true)
+   ),
+   Message printable_view_xml_parsing_error__v(
+      label(),
+      active(true),
+      default_value('Unable to save the Printable View. The XML file could not be processed. The selected file does not match the printable view XML schema. Please review the Printable View XML schema available on Vault Help and try again.'),
+      system_managed(true)
+   ),
+   Message printable_view_xml_reading_error__v(
+      label(),
+      active(true),
+      default_value('Unable to save the Printable View. Unable to read the XML file for the printable view. Please contact the admin for support.'),
+      system_managed(true)
+   ),
+   Message printableview_footer_text_too_long__v(
+      label(),
+      active(true),
+      default_value('footerText can not have more than 280 characters. Please update and try again.'),
+      system_managed(true)
+   ),
+   Message printableview_header_logo_wrong_mimetype__v(
+      label(),
+      active(true),
+      default_value('Unable to upload logo file. File type is not supported.'),
+      system_managed(true)
+   ),
+   Message printableview_header_text_too_long__v(
+      label(),
+      active(true),
+      default_value('headerText can not have more than 280 characters. Please update and try again.'),
+      system_managed(true)
+   ),
+   Message printableview_watermark_text_too_long__v(
+      label(),
+      active(true),
+      default_value('watermarkText can not have more than 128 characters. Please update and try again.'),
+      system_managed(true)
+   ),
+   Message printableviewtestscript_header_logo__v(
+      label(),
+      active(true),
+      default_value('Header Logo'),
+      system_managed(true)
+   ),
+   Message printableviewtestscript_help_content__v(
+      label(),
+      active(true),
+      default_value('Define the configuration details below for the printable view.'),
+      system_managed(true)
+   ),
+   Message printableviewtestscript_label__v(
+      label(),
+      active(true),
+      default_value('Printable View'),
+      system_managed(true)
+   ),
+   Message printableviewtestscript_plural_label__v(
+      label(),
+      active(true),
+      default_value('Printable Views'),
+      system_managed(true)
+   ),
+   Message printableviewtestscript_template__v(
+      label(),
+      active(true),
+      default_value('XML Template'),
+      system_managed(true)
+   ),
+   Message procedure__v(
+      label(),
+      active(true),
+      default_value('Procedure'),
+      system_managed(true)
+   ),
+   Message prompt__v(
+      label(),
+      active(true),
+      default_value('Prompt'),
+      system_managed(true)
+   ),
+   Message prompt_delete_error__v(
+      label(),
+      active(true),
+      default_value('Unable to delete ${count} additional prompt(s) due to below error(s):'),
+      system_managed(true)
+   ),
+   Message prompt_delete_update_message__v(
+      label(),
+      active(true),
+      default_value('Please update the step and try again.'),
+      system_managed(true)
+   ),
+   Message prompt_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Prompt limit reached'),
+      system_managed(true)
+   ),
+   Message prompt_max_limit_message__v(
+      label(),
+      active(true),
+      default_value('You can have up to ${count} additional prompts per test step.'),
+      system_managed(true)
+   ),
+   Message prompts__v(
+      label(),
+      active(true),
+      default_value('Prompts'),
+      system_managed(true)
+   ),
+   Message protocol_content_not_linked__v(
+      label(),
+      active(true),
+      default_value('Protocol content is not linked'),
+      system_managed(true)
+   ),
+   Message protocol_svo_object_label__v(
+      label(),
+      active(true),
+      default_value('${object.label#val_test_protocol_svo__v}'),
+      system_managed(true)
+   ),
+   Message provide_justification__v(
+      label(),
+      active(true),
+      default_value('Provide Justification'),
+      system_managed(true)
+   ),
+   Message prt_entity_access_error__v(
+      label(),
+      active(true),
+      default_value('Unable to update the lifecycle state.  Members of the ${object.label#val_periodic_review_team__v} are unable to view the following ${object.label_plural#val_inventory_item__v}:'),
+      system_managed(true)
+   ),
+   Message prt_odg_access_to_entities__v(
+      label(),
+      active(true),
+      default_value('Access to Entities'),
+      system_managed(true)
+   ),
+   Message prt_user_access_warning__v(
+      label(),
+      active(true),
+      default_value('${numberOfUsers} team members for the ${object.label#val_periodic_review__v} do not have visibility to at least one of the ${object.label_plural#val_inventory_item__v} associated to the ${object.label#val_periodic_review__v}. Please review the ${object.label#val_periodic_review_team__v} and make corrections as required.'),
+      system_managed(true)
+   ),
+   Message qualityvalteamwarningcontrol_api_name__v(
+      label(),
+      active(true),
+      default_value('API Name'),
+      system_managed(true)
+   ),
+   Message qualityvalteamwarningcontrol_field__v(
+      label(),
+      active(true),
+      default_value('Field'),
+      system_managed(true)
+   ),
+   Message qualityvalteamwarningcontrol_help__v(
+      label(),
+      active(true),
+      default_value('Identify the states and fields when Validation Team Assignments should be bypassed.'),
+      system_managed(true)
+   ),
+   Message qualityvalteamwarningcontrol_object__v(
+      label(),
+      active(true),
+      default_value('Object'),
+      system_managed(true)
+   ),
+   Message qualityvalteamwarningcontrol_title__v(
+      label(),
+      active(true),
+      default_value('Validation Team Warning Controls'),
+      system_managed(true)
+   ),
+   Message reassign_executor__v(
+      label(),
+      active(true),
+      default_value('Reassign Executor'),
+      system_managed(true)
+   ),
+   Message reassign_step__v(
+      label(),
+      active(true),
+      default_value('Reassign Step'),
+      system_managed(true)
+   ),
+   Message recent__v(
+      label(),
+      active(true),
+      default_value('Recent'),
+      system_managed(true)
+   ),
+   Message redo__v(
+      label(),
+      active(true),
+      default_value('Redo'),
+      system_managed(true)
+   ),
+   Message refresh_reexecutors_pg_config_err__v(
+      label(),
+      active(true),
+      default_value('The participant group (${participantGroupName}) being refreshed is no longer valid. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message refresh_reexecutors_wf_config_err__v(
+      label(),
+      active(true),
+      default_value('The workflow (${workflowName}) selected in the workflow configuration, used to refresh the participant group is incorrect. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message rejected_scripts_target_lc_state__v(
+      label(),
+      active(true),
+      default_value('State to Move Test Scripts with Open Re-Execution Comments to'),
+      system_managed(true)
+   ),
+   Message reload_page__v(
+      label(),
+      active(true),
+      default_value('Reload page'),
+      system_managed(true)
+   ),
+   Message reload_page_warning_dialog__v(
+      label(),
+      active(true),
+      default_value('Reloading this page will discard all unsaved changes.'),
+      system_managed(true)
+   ),
+   Message remove__v(
+      label(),
+      active(true),
+      default_value('Remove'),
+      system_managed(true)
+   ),
+   Message remove_bookmark__v(
+      label(),
+      active(true),
+      default_value('Remove bookmark'),
+      system_managed(true)
+   ),
+   Message remove_comment_filter__v(
+      label(),
+      active(true),
+      default_value('Remove comment filter for this step'),
+      system_managed(true)
+   ),
+   Message remove_requirements_success__v(
+      label(),
+      active(true),
+      default_value('Successfully removed ${object.label_plural#val_requirement_svo__v}'),
+      system_managed(true)
+   ),
+   Message remove_requirements_tooltip__v(
+      label(),
+      active(true),
+      default_value('Remove one or more ${object.label_plural#val_requirement_svo__v} from the ${entityVersionTypeLabel}'),
+      system_managed(true)
+   ),
+   Message reopen__v(
+      label(),
+      active(true),
+      default_value('Reopen'),
+      system_managed(true)
+   ),
+   Message reorder_step_deleted_conflict__v(
+      label(),
+      active(true),
+      default_value('Another user deleted one or more test steps that you are trying to re-order. Cancel the re-ordering to reload the test script and try again.'),
+      system_managed(true)
+   ),
+   Message reorder_step_number_conflict__v(
+      label(),
+      active(true),
+      default_value('Another user re-ordered one or more test steps that you are trying to re-order. Cancel the re-ordering to reload the test script and try again.'),
+      system_managed(true)
+   ),
+   Message reorder_steps__v(
+      label(),
+      active(true),
+      default_value('Reorder Steps'),
+      system_managed(true)
+   ),
+   Message reorder_steps_action_unavailable__v(
+      label(),
+      active(true),
+      default_value('Action not available while re-ordering steps'),
+      system_managed(true)
+   ),
+   Message replies__v(
+      label(),
+      active(true),
+      default_value('Replies'),
+      system_managed(true)
+   ),
+   Message reply__v(
+      label(),
+      active(true),
+      default_value('Reply'),
+      system_managed(true)
+   ),
+   Message req_states_to_include_param__v(
+      label(),
+      active(true),
+      default_value('Validation Requirement Lifecycle States to Include'),
+      system_managed(true)
+   ),
+   Message req_states_to_include_param_missing__v(
+      label(),
+      active(true),
+      default_value('The action configuration parameter "Validation Requirement Lifecycle States to Include" is not set. Please configure the action and try again.'),
+      system_managed(true)
+   ),
+   Message required__v(
+      label(),
+      active(true),
+      default_value('Required'),
+      system_managed(true)
+   ),
+   Message required_question__v(
+      label(),
+      active(true),
+      default_value('Required?'),
+      system_managed(true)
+   ),
+   Message required_to_proceed__v(
+      label(),
+      active(true),
+      default_value('*Required to proceed'),
+      system_managed(true)
+   ),
+   Message requirement_already_linked_error__v(
+      label(),
+      active(true),
+      default_value('Unable to add requirement to the test step because the requirement is already linked.'),
+      system_managed(true)
+   ),
+   Message requirement_category__v(
+      label(),
+      active(true),
+      default_value('Requirement Category'),
+      system_managed(true)
+   ),
+   Message requirement_source__v(
+      label(),
+      active(true),
+      default_value('Requirement Source'),
+      system_managed(true)
+   ),
+   Message requirements__v(
+      label(),
+      active(true),
+      default_value('Requirements'),
+      system_managed(true)
+   ),
+   Message response_prompt_placeholder__v(
+      label(),
+      active(true),
+      default_value('Response Title'),
+      system_managed(true)
+   ),
+   Message restore__v(
+      label(),
+      active(true),
+      default_value('Restore'),
+      system_managed(true)
+   ),
+   Message restore_additional_prompt_dialog_message__v(
+      label(),
+      active(true),
+      default_value('Select Additional Prompts to restore:'),
+      system_managed(true)
+   ),
+   Message restore_default_prompt_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Restore Default Prompts'),
+      system_managed(true)
+   ),
+   Message restore_default_prompt_dialog_message__v(
+      label(),
+      active(true),
+      default_value('Select Default Prompts to restore:'),
+      system_managed(true)
+   ),
+   Message restore_defaults__v(
+      label(),
+      active(true),
+      default_value('Restore Defaults'),
+      system_managed(true)
+   ),
+   Message restore_deleted_additional_prompt_err__v(
+      label(),
+      active(true),
+      default_value('Unable to restore this prompt as another user deleted it.'),
+      system_managed(true)
+   ),
+   Message restore_prompts_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Restore Prompts'),
+      system_managed(true)
+   ),
+   Message result_label_placeholder__v(
+      label(),
+      active(true),
+      default_value('Result Label'),
+      system_managed(true)
+   ),
+   Message resume__v(
+      label(),
+      active(true),
+      default_value('Resume'),
+      system_managed(true)
+   ),
+   Message resume_description__v(
+      label(),
+      active(true),
+      default_value('Provide the justification to resume this test execution.'),
+      system_managed(true)
+   ),
+   Message resume_exec_not_in_right_state__v(
+      label(),
+      active(true),
+      default_value('Cannot Resume Test Execution for [${scriptName}] since it needs to be in ${executionStateType} state type and ${changeObjectLabel} [${changeName}] needs to be in ${completeStateType} state type.'),
+      system_managed(true)
+   ),
+   Message review_btn_disabled_tooltip__v(
+      label(),
+      active(true),
+      default_value('Complete all steps to proceed'),
+      system_managed(true)
+   ),
+   Message review_btn_enabled_tooltip__v(
+      label(),
+      active(true),
+      default_value('Review and sign'),
+      system_managed(true)
+   ),
+   Message review_test_script__v(
+      label(),
+      active(true),
+      default_value('Review Test Script'),
+      system_managed(true)
+   ),
+   Message revisions__v(
+      label(),
+      active(true),
+      default_value('Revisions'),
+      system_managed(true)
+   ),
+   Message risk_level__v(
+      label(),
+      active(true),
+      default_value('Risk Level'),
+      system_managed(true)
+   ),
+   Message row_copied_success__v(
+      label(),
+      active(true),
+      default_value('Row copied!'),
+      system_managed(true)
+   ),
+   Message row_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Row limit reached'),
+      system_managed(true)
+   ),
+   Message row_number__v(
+      label(),
+      active(true),
+      default_value('Row #'),
+      system_managed(true)
+   ),
+   Message run_migration__v(
+      label(),
+      active(true),
+      default_value('Run Migration'),
+      system_managed(true)
+   ),
+   Message run_number_does_not_have_num_value__v(
+      label(),
+      active(true),
+      default_value('The ${fieldLabel} does not have numeric value.'),
+      system_managed(true)
+   ),
+   Message running_jobs_table_header__v(
+      label(),
+      active(true),
+      default_value('Running Migration Jobs'),
+      system_managed(true)
+   ),
+   Message save_error_entity_family_id_match__v(
+      label(),
+      active(true),
+      default_value('Unable to save the ${requirement}. The ${requirementEntityFamily} does not match the ${entityEntityFamily} value on the ${entity} record. Select another value and try again.'),
+      system_managed(true)
+   ),
+   Message save_error_req_entity_family_match__v(
+      label(),
+      active(true),
+      default_value('Unable to save the ${requirement}. The ${requirementEntityFamily} does not match the ${inventoryItemEntityFamily} for the ${requirementInventoryItem}.'),
+      system_managed(true)
+   ),
+   Message save_error_req_entity_is_templ_match__v(
+      label(),
+      active(true),
+      default_value('Unable to update the ${object.field.label#val_requirement_svo__v.validation_inventory_item__v} from Template to non-Template or vice-versa.'),
+      system_managed(true)
+   ),
+   Message save_error_req_entity_ver_is_templ_match__v(
+      label(),
+      active(true),
+      default_value('Unable to link the ${object.label#val_requirement_svo__v} to this ${object.label#val_entity__v}. Template ${object.label#val_requirement_svo__v} can only be linked to template ${object.label#val_entity__v}, non-template ${object.label#val_requirement_svo__v} can only be linked to non-template ${object.label#val_entity__v}'),
+      system_managed(true)
+   ),
+   Message save_error_templ_req_has_templ_req_set__v(
+      label(),
+      active(true),
+      default_value('Unable to update the ${object.field.label#val_requirement_svo__v.validation_inventory_item__v} because this ${object.label#val_requirement_svo__v} is used by one or more ${object.label_plural#val_template_requirement_set__v}.'),
+      system_managed(true)
+   ),
+   Message save_error_templ_req_set_has_templ_req__v(
+      label(),
+      active(true),
+      default_value('Unable to update the ${object.field.label#val_template_requirement_set__v.validation_inventory_item__v} because this ${object.label_plural#val_template_requirement_set__v} contains one or more ${object.label#val_requirement_svo__v} for different ${object.label_plural#val_inventory_item__v}.'),
+      system_managed(true)
+   ),
+   Message saved__v(
+      label(),
+      active(true),
+      default_value('Saved'),
+      system_managed(true)
+   ),
+   Message saving__v(
+      label(),
+      active(true),
+      default_value('Saving'),
+      system_managed(true)
+   ),
+   Message saving_changes__v(
+      label(),
+      active(true),
+      default_value('Saving changes'),
+      system_managed(true)
+   ),
+   Message script__v(
+      label(),
+      active(true),
+      default_value('Script'),
+      system_managed(true)
+   ),
+   Message search__v(
+      label(),
+      active(true),
+      default_value('Search'),
+      system_managed(true)
+   ),
+   Message section__v(
+      label(),
+      active(true),
+      default_value('Section'),
+      system_managed(true)
+   ),
+   Message section_load_failure__v(
+      label(),
+      active(true),
+      default_value('Section failed to load'),
+      system_managed(true)
+   ),
+   Message select__v(
+      label(),
+      active(true),
+      default_value('Select'),
+      system_managed(true)
+   ),
+   Message select_a_deliverable__v(
+      label(),
+      active(true),
+      default_value('Select a ${object.label#val_deliverable_svo__v}'),
+      system_managed(true)
+   ),
+   Message select_a_protocol__v(
+      label(),
+      active(true),
+      default_value('Select a ${object.label#val_test_protocol_svo__v}'),
+      system_managed(true)
+   ),
+   Message select_column__v(
+      label(),
+      active(true),
+      default_value('Select Column'),
+      system_managed(true)
+   ),
+   Message select_deliverable__v(
+      label(),
+      active(true),
+      default_value('Select ${object.label#val_deliverable_svo__v}'),
+      system_managed(true)
+   ),
+   Message select_document_placeholder__v(
+      label(),
+      active(true),
+      default_value('Select Document'),
+      system_managed(true)
+   ),
+   Message select_field_label_placeholder__v(
+      label(),
+      active(true),
+      default_value('Select ${fieldLabel}'),
+      system_managed(true)
+   ),
+   Message select_filter_requirements__v(
+      label(),
+      active(true),
+      default_value('Select the filter to apply to requirements to consider for the test step.'),
+      system_managed(true)
+   ),
+   Message select_row__v(
+      label(),
+      active(true),
+      default_value('Select Row'),
+      system_managed(true)
+   ),
+   Message select_test_scripts__v(
+      label(),
+      active(true),
+      default_value('Select ${object.label_plural#val_test_script_svo__v}'),
+      system_managed(true)
+   ),
+   Message select_version_placeholder__v(
+      label(),
+      active(true),
+      default_value('Select Version'),
+      system_managed(true)
+   ),
+   Message show_my_steps_only__v(
+      label(),
+      active(true),
+      default_value('Show my steps only'),
+      system_managed(true)
+   ),
+   Message show_sidepanel__v(
+      label(),
+      active(true),
+      default_value('Show the Sidepanel'),
+      system_managed(true)
+   ),
+   Message skip_na_verdict_test_step_warning__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to skip the test step? Selecting the N/A verdict bypasses all required fields.'),
+      system_managed(true)
+   ),
+   Message start__v(
+      label(),
+      active(true),
+      default_value('Start'),
+      system_managed(true)
+   ),
+   Message start_date__v(
+      label(),
+      active(true),
+      default_value('Start Date'),
+      system_managed(true)
+   ),
+   Message start_dry_run_instruction__v(
+      label(),
+      active(true),
+      default_value('Select the user who will be completing the Dry Run'),
+      system_managed(true)
+   ),
+   Message start_workflow__v(
+      label(),
+      active(true),
+      default_value('Start Workflow'),
+      system_managed(true)
+   ),
+   Message starting_workflow__v(
+      label(),
+      active(true),
+      default_value('Starting workflow'),
+      system_managed(true)
+   ),
+   Message starting_workflow_task__v(
+      label(),
+      active(true),
+      default_value('Starting workflow task'),
+      system_managed(true)
+   ),
+   Message state_type_no_configured_deliverable__v(
+      label(),
+      active(true),
+      default_value('State Types are not properly configured on Validation Deliverable lifecycle. Please contact administrators.'),
+      system_managed(true)
+   ),
+   Message state_type_not_configured_object__v(
+      label(),
+      active(true),
+      default_value('Configuration error. Cannot change state of ${objectLabel} since ${stateType} is not configured. Please contact administrators.'),
+      system_managed(true)
+   ),
+   Message states_to_exclude__v(
+      label(),
+      active(true),
+      default_value('Lifecycle states to exclude'),
+      system_managed(true)
+   ),
+   Message step__v(
+      label(),
+      active(true),
+      default_value('Step'),
+      system_managed(true)
+   ),
+   Message step_edit_test_paused__v(
+      label(),
+      active(true),
+      default_value('You cannot update this step because the Test Script was paused by ${user} on ${date}'),
+      system_managed(true)
+   ),
+   Message step_edit_test_paused_generic__v(
+      label(),
+      active(true),
+      default_value('You cannot update this step because the Test Script was paused'),
+      system_managed(true)
+   ),
+   Message step_edit_test_terminated__v(
+      label(),
+      active(true),
+      default_value('You cannot update this step because the Test Script was terminated by ${user} on ${date}'),
+      system_managed(true)
+   ),
+   Message step_edit_test_terminated_generic__v(
+      label(),
+      active(true),
+      default_value('You cannot update this step because the Test Script was terminated'),
+      system_managed(true)
+   ),
+   Message step_not_saved_requirement_burndown__v(
+      label(),
+      active(true),
+      default_value('Unable to add requirements to the test step. The test step was created but not yet saved. Save the test step first and try again.'),
+      system_managed(true)
+   ),
+   Message step_number_reservation_expired__v(
+      label(),
+      active(true),
+      default_value('You cannot save this step as its test step number is no longer available. Reload this test script and try again.'),
+      system_managed(true)
+   ),
+   Message step_number_reservation_failed__v(
+      label(),
+      active(true),
+      default_value('Unable to add this test step at this position due to the duplicate step numbers. Re-calculate the step numbers and try again.'),
+      system_managed(true)
+   ),
+   Message step_settings_section__v(
+      label(),
+      active(true),
+      default_value('Settings'),
+      system_managed(true)
+   ),
+   Message steps_open_confirmation__v(
+      label(),
+      active(true),
+      default_value('There are 1 or more open steps. Are you sure you want to go to the next section?'),
+      system_managed(true)
+   ),
+   Message submit__v(
+      label(),
+      active(true),
+      default_value('Submit'),
+      system_managed(true)
+   ),
+   Message submit_all__v(
+      label(),
+      active(true),
+      default_value('Submit All'),
+      system_managed(true)
+   ),
+   Message success__v(
+      label(),
+      active(true),
+      default_value('Success'),
+      system_managed(true)
+   ),
+   Message symbols__v(
+      label(),
+      active(true),
+      default_value('Symbols'),
+      system_managed(true)
+   ),
+   Message sync_entity_family__v(
+      label(),
+      active(true),
+      default_value('Sync Entity Family'),
+      system_managed(true)
+   ),
+   Message sync_entity_family_req_action_banner__v(
+      label(),
+      active(true),
+      default_value('Requirement is being synchronized with the entity family. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message table_delete_success__v(
+      label(),
+      active(true),
+      default_value('Reference table deleted successfully'),
+      system_managed(true)
+   ),
+   Message table_does_not_exist__v(
+      label(),
+      active(true),
+      default_value('No Items Found. Create a table from the All Actions Menu or Action Bar.'),
+      system_managed(true)
+   ),
+   Message table_shortcuts__v(
+      label(),
+      active(true),
+      default_value('Reference Table Section'),
+      system_managed(true)
+   ),
+   Message team_assignment_non_editable_field_error__v(
+      label(),
+      active(true),
+      default_value('You can only update the Validation Team Role for this assignment.'),
+      system_managed(true)
+   ),
+   Message template_lc_state_no_config__v(
+      label(),
+      active(true),
+      default_value('Please contact your admin. The Available for Use state type is not configured for Template Requirement.'),
+      system_managed(true)
+   ),
+   Message template_req_not_synced__v(
+      label(),
+      active(true),
+      default_value('Requirement values are different from the linked template requirement.'),
+      system_managed(true)
+   ),
+   Message template_req_sync_warning__v(
+      label(),
+      active(true),
+      default_value('Do you want to keep the template requirement''s values or unlink as an independent requirement? Selecting Keep will copy values from the template requirement to this requirement.'),
+      system_managed(true)
+   ),
+   Message terminate__v(
+      label(),
+      active(true),
+      default_value('Terminate'),
+      system_managed(true)
+   ),
+   Message terminate_banner_message__v(
+      label(),
+      active(true),
+      default_value('This test was Terminated by ${createdBy} on ${date}'),
+      system_managed(true)
+   ),
+   Message terminate_default_banner_message__v(
+      label(),
+      active(true),
+      default_value('This test was Terminated'),
+      system_managed(true)
+   ),
+   Message terminate_description__v(
+      label(),
+      active(true),
+      default_value('Provide the justification to terminate this test execution. The test cannot be resumed once terminated.'),
+      system_managed(true)
+   ),
+   Message terminate_exec_not_in_right_state__v(
+      label(),
+      active(true),
+      default_value('Cannot Terminate Test Execution for [${scriptName}] since it needs to be in ${executionStateType} state type and ${changeObjectLabel} [${changeName}] needs to be in ${completeStateType} state type.'),
+      system_managed(true)
+   ),
+   Message terminate_test_step_incomplete__v(
+      label(),
+      active(true),
+      default_value('(System Generated) Test was terminated by ${user}.'),
+      system_managed(true)
+   ),
+   Message test_authoring_out_of_sync__v(
+      label(),
+      active(true),
+      default_value('Test Script data is out of sync.'),
+      system_managed(true)
+   ),
+   Message test_authoring_reload_steps__v(
+      label(),
+      active(true),
+      default_value('Reload to see the latest data.'),
+      system_managed(true)
+   ),
+   Message test_script__v(
+      label(),
+      active(true),
+      default_value('Test Script'),
+      system_managed(true)
+   ),
+   Message test_script_invalid_coauthors__v(
+      label(),
+      active(true),
+      default_value('Unable to save this record as below users are no longer Validation Contributors for the ${entity_name}:'),
+      system_managed(true)
+   ),
+   Message test_script_parent_deliverable_not_match__v(
+      label(),
+      active(true),
+      default_value('Deliverable for this Test Script must match with Test Protocol’s Deliverable.'),
+      system_managed(true)
+   ),
+   Message test_step_changes__v(
+      label(),
+      active(true),
+      default_value('Test Step Changes'),
+      system_managed(true)
+   ),
+   Message text__v(
+      label(),
+      active(true),
+      default_value('Text'),
+      system_managed(true)
+   ),
+   Message title__v(
+      label(),
+      active(true),
+      default_value('Title'),
+      system_managed(true)
+   ),
+   Message too_many_rows_to_print__v(
+      label(),
+      active(true),
+      default_value('Showing first ${show_rows} of ${total_rows} rows'),
+      system_managed(true)
+   ),
+   Message type__v(
+      label(),
+      active(true),
+      default_value('Type'),
+      system_managed(true)
+   ),
+   Message unable_complete_workflow__v(
+      label(),
+      active(true),
+      default_value('We were not able to start the workflow.'),
+      system_managed(true)
+   ),
+   Message unable_to_associate_reqs_err__v(
+      label(),
+      active(true),
+      default_value('Unable to associate the ${requirementTypeLabel} with the ${entityVersionTypeLabel} due to insufficient permissions. Please contact your admin and try again.'),
+      system_managed(true)
+   ),
+   Message unable_to_complete_task__v(
+      label(),
+      active(true),
+      default_value('Unable to complete task due to incomplete test steps. Please complete all assigned test steps and try again.'),
+      system_managed(true)
+   ),
+   Message unable_to_create_rtm__v(
+      label(),
+      active(true),
+      default_value('Unable to create and save the manually created RTM record for the combination of requirement and entity without a corresponding requirement-entity version join record.'),
+      system_managed(true)
+   ),
+   Message unable_to_execute_test__v(
+      label(),
+      active(true),
+      default_value('Test Protocol ${testProtocolRecordName} does not have any test scripts associated with it. Please add one or more test scripts and try again.'),
+      system_managed(true)
+   ),
+   Message unable_to_identify_executor__v(
+      label(),
+      active(true),
+      default_value('Unable to identify executors in one or more test steps. Please assign an executor to every test step and try again.'),
+      system_managed(true)
+   ),
+   Message unable_to_remove_family_required_req__v(
+      label(),
+      active(true),
+      default_value('Unable to remove mandatory requirements for entities with the same entity family.'),
+      system_managed(true)
+   ),
+   Message unable_to_remove_requirement_entity__v(
+      label(),
+      active(true),
+      default_value('Unable to remove the requirement being challenged because it is associated with one or more deliverables, test scripts, or test steps. Remove the requirement from all deliverables, test scripts, and test steps and try again.'),
+      system_managed(true)
+   ),
+   Message unable_to_remove_requirement_entity_new__v(
+      label(),
+      active(true),
+      default_value('Unable to remove the requirement being challenged or in scope of an activity because it is associated with one or more activities, deliverables, test scripts, or test steps. Remove the requirement from all activities, deliverables, test scripts, and test steps and try again.'),
+      system_managed(true)
+   ),
+   Message undo__v(
+      label(),
+      active(true),
+      default_value('Undo'),
+      system_managed(true)
+   ),
+   Message undo_fit_to_width__v(
+      label(),
+      active(true),
+      default_value('Undo fit to width'),
+      system_managed(true)
+   ),
+   Message unexpected_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error has occurred.'),
+      system_managed(true)
+   ),
+   Message units__v(
+      label(),
+      active(true),
+      default_value('Units'),
+      system_managed(true)
+   ),
+   Message unlink__v(
+      label(),
+      active(true),
+      default_value('Unlink'),
+      system_managed(true)
+   ),
+   Message unlink_reqs_success__v(
+      label(),
+      active(true),
+      default_value('Successfully unlinked ${object.label_plural#val_requirement_svo__v}'),
+      system_managed(true)
+   ),
+   Message unlink_reqs_tooltip__v(
+      label(),
+      active(true),
+      default_value('Unlink one or more ${object.label_plural#val_requirement_svo__v} from the ${objectTypeLabel}'),
+      system_managed(true)
+   ),
+   Message unlink_requirements__v(
+      label(),
+      active(true),
+      default_value('Unlink Requirements'),
+      system_managed(true)
+   ),
+   Message unsaved_changes_action_unavailable__v(
+      label(),
+      active(true),
+      default_value('Action not available while there are unsaved changes'),
+      system_managed(true)
+   ),
+   Message unsaved_changes_generic_warning__v(
+      label(),
+      active(true),
+      default_value('You will lose unsaved changes if you navigate away. Do you want to proceed?'),
+      system_managed(true)
+   ),
+   Message unsaved_comment_warning__v(
+      label(),
+      active(true),
+      default_value('You will lose the comment you have started if you navigate away do you want to proceed?'),
+      system_managed(true)
+   ),
+   Message update_scrip_states_by_reexec_cmts__v(
+      label(),
+      active(true),
+      default_value('Update Script States by Re-exec Comments'),
+      system_managed(true)
+   ),
+   Message update_step_conflict__v(
+      label(),
+      active(true),
+      default_value('Unable to save changes as another user updated or deleted below fields and additional prompts. Make a note of your changes and try again or overwrite them.'),
+      system_managed(true)
+   ),
+   Message update_step_deleted_conflict__v(
+      label(),
+      active(true),
+      default_value('Unable to save changes as another user deleted this test step.'),
+      system_managed(true)
+   ),
+   Message update_ts_states_invalid_states_conf__v(
+      label(),
+      active(true),
+      default_value('One or more of the ${object.label#val_test_script_svo__v} lifecycle states selected is invalid. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message upload_attachments__v(
+      label(),
+      active(true),
+      default_value('Upload'),
+      system_managed(true)
+   ),
+   Message upload_files__v(
+      label(),
+      active(true),
+      default_value('Upload files'),
+      system_managed(true)
+   ),
+   Message use_test_step_change_process_param__v(
+      label(),
+      active(true),
+      default_value('Use Test Step Change process'),
+      system_managed(true)
+   ),
+   Message user_action_comment_states_note__v(
+      label(),
+      active(true),
+      default_value('Select the default states to be used to filter Test Script Comments in the app page.  If no states are selected, all states will be selected and shown.'),
+      system_managed(true)
+   ),
+   Message user_must_be_val_contributor__v(
+      label(),
+      active(true),
+      default_value('You cannot select this user for this record because this user is not a Validation Contributor for the ${validationInventoryItemName}.'),
+      system_managed(true)
+   ),
+   Message user_must_be_val_contributor_new__v(
+      label(),
+      active(true),
+      default_value('You cannot select this user for ${userFieldLabel} for this record because this user is not an active Validation Contributor for the ${entityName}.'),
+      system_managed(true)
+   ),
+   Message verify_proposed_entity_family_failure__v(
+      label(),
+      active(true),
+      default_value('The task could not be completed. The ${proposedEntityFamilyLabel} cannot be the same as the current ${entityFamilyLabel}. Select a different ${proposedEntityFamilyLabel} and try again.'),
+      system_managed(true)
+   ),
+   Message version_horizontal__v(
+      label(),
+      active(true),
+      default_value('Version: ${value}'),
+      system_managed(true)
+   ),
+   Message view_add_requirements__v(
+      label(),
+      active(true),
+      default_value('View and add Requirements'),
+      system_managed(true)
+   ),
+   Message view_and_add_comments__v(
+      label(),
+      active(true),
+      default_value('View and add Comments'),
+      system_managed(true)
+   ),
+   Message view_current_requirements__v(
+      label(),
+      active(true),
+      default_value('View current requirements'),
+      system_managed(true)
+   ),
+   Message view_details__v(
+      label(),
+      active(true),
+      default_value('View Details'),
+      system_managed(true)
+   ),
+   Message view_execution_change_history__v(
+      label(),
+      active(true),
+      default_value('View Execution Change History'),
+      system_managed(true)
+   ),
+   Message view_full_details__v(
+      label(),
+      active(true),
+      default_value('View Full Details'),
+      system_managed(true)
+   ),
+   Message view_in_mini_browser__v(
+      label(),
+      active(true),
+      default_value('View Document in Mini-Browser'),
+      system_managed(true)
+   ),
+   Message view_justification__v(
+      label(),
+      active(true),
+      default_value('View Justification'),
+      system_managed(true)
+   ),
+   Message view_less__v(
+      label(),
+      active(true),
+      default_value('View less'),
+      system_managed(true)
+   ),
+   Message view_more__v(
+      label(),
+      active(true),
+      default_value('View more'),
+      system_managed(true)
+   ),
+   Message view_protocol_link__v(
+      label(),
+      active(true),
+      default_value('View Protocol'),
+      system_managed(true)
+   ),
+   Message view_requirements__v(
+      label(),
+      active(true),
+      default_value('View requirements'),
+      system_managed(true)
+   ),
+   Message view_sections__v(
+      label(),
+      active(true),
+      default_value('View Sections'),
+      system_managed(true)
+   ),
+   Message vta_user_control_over10k_user_tooltip__v(
+      label(),
+      active(true),
+      default_value('This may include users not valid for this ${object.field.label#val_team_assignment__v.validation_team_role__v} as there are more than 10k users in the constraining role.'),
+      system_managed(true)
+   ),
+   Message workflow_task_retrieved_error__v(
+      label(),
+      active(true),
+      default_value('The workflow task could not be retrieved.'),
+      system_managed(true)
+   ),
+   Message workflow_to_refresh_tlp__v(
+      label(),
+      active(true),
+      default_value('Select the current workflow to determine the participant group this action should refresh.'),
+      system_managed(true)
+   ),
+   Message workflow_type_error__v(
+      label(),
+      active(true),
+      default_value('No actions of type workflow were found.'),
+      system_managed(true)
+   )
+);

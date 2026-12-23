@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_test_script_create_dry_run_job__v (
+   label('VAL: Test Script Create Dry Run'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Create Test Script Dry Run records to start a Dry Run Execution.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.dryrun.DeepCopyCreateDryRunJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

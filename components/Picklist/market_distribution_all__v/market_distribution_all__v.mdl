@@ -1,0 +1,11 @@
+RECREATE Picklist market_distribution_all__v (
+   label('Market Distribution - All'),
+   active(true),
+   Picklistentry all_eea_switzerland_and_turkey__v(
+      value('All EEA, Switzerland and Turkey'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

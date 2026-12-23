@@ -1,0 +1,21 @@
+RECREATE Picklist study_level__v (
+   label('Study Level'),
+   active(true),
+   Picklistentry study__v(
+      value('Study'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry study_country__v(
+      value('Study Country'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry study_site__v(
+      value('Study Site'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

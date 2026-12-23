@@ -1,0 +1,12 @@
+RECREATE Jobmetadata populate_check_behavior_job__v (
+   label('Populate Check Behavior'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Populates check_behavior__v on existing check requirements based on their check type.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.batchrelease.core.job.PopulateCheckBehaviorJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

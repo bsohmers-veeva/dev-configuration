@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate nudge_failure_notification__v (
+   label('VT: Notify: Nudge Failure Notification'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Bulk Nudge Failure'),
+   notification('
+        <p> Notice: A failure occurred in performing an organizational nudge to ${Custom.numOfReports} in ${Custom.teamSentTo}''s Team. </p>
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

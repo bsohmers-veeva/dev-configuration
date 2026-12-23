@@ -1,0 +1,8 @@
+RECREATE Objectvalidation val_inventory_item__v.block_template_entity_family__v (
+   label('Block Template Entity Family'),
+   active(true),
+   expression('Or(And(is_template__v,IsBlank(entity_family__v)),is_template__v!=true)'),
+   description(),
+   error_message('You cannot add a template entity to a family.'),
+   error_location('entity_family__v')
+);

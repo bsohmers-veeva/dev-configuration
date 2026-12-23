@@ -1,0 +1,11 @@
+RECREATE Picklist additional_training_assignment_type__v (
+   label('Additional Training Assignment Type'),
+   active(true),
+   Picklistentry steady_state_training_assignment__v(
+      value('Steady State Training Assignment'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

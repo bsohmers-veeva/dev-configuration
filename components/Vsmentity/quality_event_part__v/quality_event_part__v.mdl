@@ -1,0 +1,38 @@
+RECREATE Vsmentity quality_event_part__v (
+   label('Quality Event-Part'),
+   active(false),
+   description('A junction object that associates a specific part or component with a quality event, enabling traceability between quality issues and the affected part. This object is used in quality management workflows to capture which parts are implicated in a deviation, nonconformance, complaint, or other quality event. Common queries involve identifying all parts affected by a given quality event or finding all quality events associated with a particular part.'),
+   synonyms('affected part',
+      'related part',
+      'impacted part'),
+   target('Object.quality_event_part__v'),
+   target_label('Quality Event-Part'),
+   Vsmfield part__v(
+      label('Part'),
+      active(false),
+      description('Reference to the specific part or component associated with this quality event. Use this field to identify which physical or manufactured part is linked to the quality event being tracked.'),
+      example_values(),
+      synonyms('component',
+         'item',
+         'product part',
+         'affected part'),
+      target('part__v'),
+      target_label('Part'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield quality_event__v(
+      label('Quality Event'),
+      active(false),
+      description('Reference to the parent quality event record that this part is associated with. Use this field to navigate from a part-event relationship back to the originating quality event record.'),
+      example_values(),
+      synonyms('QE',
+         'quality issue',
+         'event',
+         'linked event'),
+      target('quality_event__v'),
+      target_label('Quality Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

@@ -1,0 +1,9 @@
+RECREATE Objectvalidation training_requirement__v.additional_ta_type_is_required__v (
+   label('Additional TA Type is required'),
+   active(true),
+   expression('Not(And(assign_additional_training_assignment__v=true,isBlank(additional_training_assignment_type__v)))'),
+   description('This validation rule ensures that if Assign Additional Training Assignment? is true, a value is also selected for Additional Training Assignment Type.'),
+   error_message('Missing value for Additional Training Assignment Type. Enter a value to continue.'),
+   error_location('assign_additional_training_assignment__v',
+      'additional_training_assignment_type__v')
+);

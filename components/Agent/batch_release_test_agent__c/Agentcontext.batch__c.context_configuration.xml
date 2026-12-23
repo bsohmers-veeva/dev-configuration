@@ -1,0 +1,41 @@
+<vault:configuration xmlns:vault="VeevaVault">
+    <vault:input name="objectFields" type="JsonObject">{
+    "Details": {
+        "${name__v;label}": "${name__v}",
+        "${material__v;label}": "${material__v}",
+        "${quantity__v;label}": "${quantity__v}",
+        "${manufacture_date__v;label}": "${manufacture_date__v}",
+        "${expiration_date__v;label}": "${expiration_date__v}",
+        "${country__v;label}": "${country__v}",
+        "${organization__v;label}": "${organization__v}"
+    },
+    "Input Batches": {
+        "data_source": {
+            "source": "${Rowset(related_batches__vr  ORDER BY name__v asc MAXROWS 250)}"
+        },
+        "data": [
+            {
+                "${id;label}": "${id}",
+                "${name__v;label}": "${name__v}",
+                "${batch_relationship__v;label}": "${batch_relationship__v}",
+                "${primary_batch__v;label}": "${primary_batch__v}",
+                "${related_batch__v;label}": "${related_batch__v}"
+            }
+        ]
+    },
+    "Output Batches": {
+        "data_source": {
+            "source": "${Rowset(related_batches1__vr  ORDER BY name__v asc MAXROWS 250)}"
+        },
+        "data": [
+            {
+                "${id;label}": "${id}",
+                "${name__v;label}": "${name__v}",
+                "${batch_relationship__v;label}": "${batch_relationship__v}",
+                "${primary_batch__v;label}": "${primary_batch__v}",
+                "${related_batch__v;label}": "${related_batch__v}"
+            }
+        ]
+    }
+}</vault:input>
+</vault:configuration>

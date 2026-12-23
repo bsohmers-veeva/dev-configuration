@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation htg_complete_state__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.haccp_translation_generation_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.import_complete__v'),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

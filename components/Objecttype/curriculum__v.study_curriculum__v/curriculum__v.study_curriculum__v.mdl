@@ -1,0 +1,169 @@
+RECREATE Objecttype curriculum__v.study_curriculum__v (
+   label('Study Curriculum'),
+   label_plural('Study Curricula'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield action_on_due_date_calculation_change__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield creation_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield days_before_to_start_periodic_review__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date_calculation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield duration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield duration_initial__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield duration_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield duration_unit_initial__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield last_periodic_review_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_periodic_review_decision__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learner_homepage_card_image__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learner_homepage_card_image_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield matching_rule__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield next_periodic_review_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield periodic_review_frequency__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield periodic_review_frequency_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_for_revision__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield retirement_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield retirement_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield start_periodic_review_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield study__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield study_country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_site__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_team_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_matrix_section__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout change_control_service_detail_page_lay__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('change_control_service_detail_page_lay__c'),
+   page_markup(@page_markup.xml)
+);

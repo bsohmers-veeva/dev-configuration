@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate create_aer_fail__v (
+   label('Failed to Create AER'),
+   active(true),
+   description('The notification sent to a user after a validation error occurs trying to generate a Adverse Event Report from a Medtech Complaint'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.quality_event__qdm'),
+   subject('Quality Event ${Custom.qualityEventName} Failed to Create a Adverse Event Report'),
+   notification('<p>Please note that Quality Event ${Custom.qualityEventRecordLink} failed to create a Adverse Event Report. Reason ${Custom.errorReason}</p>'),
+   email_body('<p>Please note that Quality Event ${Custom.qualityEventRecordLink} failed to create a Adverse Event Report. Reason ${Custom.errorReason}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

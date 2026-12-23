@@ -1,0 +1,6 @@
+RECREATE Picklist val_discrepancy_severity__v (
+   label('Validation Discrepancy Severity'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

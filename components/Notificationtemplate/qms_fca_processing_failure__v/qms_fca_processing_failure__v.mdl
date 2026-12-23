@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate qms_fca_processing_failure__v (
+   label('QMS FCA Processing Failure'),
+   active(true),
+   description('Notification sent to the executing user of the Create Product Tracking Records if there is a failure.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.field_corrective_action__v'),
+   subject('Field Corrective Action Processing Failed'),
+   notification('
+        <p>Creation of ${Custom.containmentLabel}/${Custom.productActionLabel} records for ${Custom.fcaLink} was unsuccessful.</p>
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

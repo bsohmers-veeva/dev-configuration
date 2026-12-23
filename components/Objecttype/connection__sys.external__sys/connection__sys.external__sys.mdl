@@ -1,0 +1,98 @@
+RECREATE Objecttype connection__sys.external__sys (
+   label('External'),
+   label_plural('Externals'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield api_name__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield authorized_connection_user__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield certificate_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield connection_authorization__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield system_managed__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield url__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction make_connection_pending__sys(
+      action('connection__sys.make_connection_pending__sys')
+   ),
+   Typeaction manage_certificates__sys(
+      action('connection__sys.manage_certificates__sys')
+   ),
+   Typeaction sync_translation_languages__sys(
+      action('connection__sys.sync_translation_languages__sys')
+   )
+);

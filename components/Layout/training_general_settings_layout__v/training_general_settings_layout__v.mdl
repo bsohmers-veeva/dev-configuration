@@ -1,0 +1,10 @@
+RECREATE Layout training_general_settings_layout__v (
+   label('General Settings'),
+   active(true),
+   description(),
+   layout_markup(@layout_markup.xml),
+   page('Page.training_my_learning_page__v'),
+   properties(@properties.xml),
+   url_path_name('general-settings-layouts'),
+   validator_code()
+);

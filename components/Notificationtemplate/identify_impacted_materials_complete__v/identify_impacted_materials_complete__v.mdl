@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate identify_impacted_materials_complete__v (
+   label('Identify Impacted Materials Complete'),
+   active(true),
+   description('This notification is sent to a user when their request to identify impacted materials has completed.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Identify Impacted Materials Complete'),
+   notification('<p>Identify Impacted Materials Completed for: ${Custom.changeControl}</p><p>The following records have been created:</p><ul><li>Regulatory Change Items: ${Custom.rcisCreated}</li><li>Downstream Change Control Materials: ${Custom.downstreamChangeControlMaterialsCreated}</li></ul><p>Review ${Custom.changeControl} to confirm created records.</p><p>Review <a href=${Custom.resultsFileLink}>Results File</a> to download the results.</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

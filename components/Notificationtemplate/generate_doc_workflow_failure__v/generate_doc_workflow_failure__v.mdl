@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate generate_doc_workflow_failure__v (
+   label('Generate Doc from Workflow Failed'),
+   active(true),
+   description('The notification sent to a user after the Generate Document from Workflow job step fails to generate a document'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Generate Document from Workflow failed for ${Custom.recordName}'),
+   notification('The Generate Document from Workflow for <a href=${Custom.recordUrl}>${Custom.recordName}</a> failed with the following error: ${Custom.errorMessage}'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction val_requirement_svo__v.val_sync_entity_family_requirement__v (
+   label('Sync Entity Family Requirement'),
+   description('Synchronization of required family requirements'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.SyncEntityFamilyRequirementAction'),
+   active(true),
+   available_all_states(false)
+);

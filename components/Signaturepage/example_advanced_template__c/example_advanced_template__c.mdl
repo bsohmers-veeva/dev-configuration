@@ -1,0 +1,21 @@
+RECREATE Signaturepage example_advanced_template__c (
+   label('Example Advanced Template'),
+   active(true),
+   advanced_mode(true),
+   file('9c1d5526d7a40fc8f34a58f011a78ec3'),
+   footer_01(),
+   footer_02(),
+   footer_richtext(),
+   header_01(),
+   header_02(),
+   header_richtext(),
+   location('end__v'),
+   schema_version(),
+   signature_block_01('${workflow_step_name__v}
+Verdict:  ${signature_verdict__v}'),
+   signature_block_02('${signee_name__v}, ${signee_title__v}
+(${signee_username__v})
+${signature_capacity__v}
+${signature_date__v}'),
+   signature_block_richtext()
+);

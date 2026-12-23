@@ -1,0 +1,8 @@
+RECREATE Pagelayout training_registry_transfer_failure_detai__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Training Registry Transfer Failure Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

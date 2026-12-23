@@ -1,0 +1,58 @@
+RECREATE Messagegroup aitool__sys (
+   label('AI Tool Messages'),
+   active(true),
+   Message aitool__sys(
+      label(),
+      active(true),
+      default_value('AI Tool'),
+      system_managed(true)
+   ),
+   Message aitool_help_content__sys(
+      label(),
+      active(true),
+      default_value('Use this page to manage Ai Tool configurations.'),
+      system_managed(true)
+   ),
+   Message aitool_plural__sys(
+      label(),
+      active(true),
+      default_value('AI Tools'),
+      system_managed(true)
+   ),
+   Message configuration__sys(
+      label(),
+      active(true),
+      default_value('Configuration'),
+      system_managed(true)
+   ),
+   Message description__sys(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message input__sys(
+      label(),
+      active(true),
+      default_value('Input'),
+      system_managed(true)
+   ),
+   Message json__sys(
+      label(),
+      active(true),
+      default_value('JSON Response'),
+      system_managed(true)
+   ),
+   Message query__sys(
+      label(),
+      active(true),
+      default_value('Query'),
+      system_managed(true)
+   ),
+   Message tool_type__sys(
+      label(),
+      active(true),
+      default_value('Tool Type'),
+      system_managed(true)
+   )
+);

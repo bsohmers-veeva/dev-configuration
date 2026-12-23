@@ -1,0 +1,12 @@
+RECREATE Jobmetadata vps_trans_msg_reconciliation_job__v (
+   label('VPS: Transmission Message Reconciliation'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Reconcile orphaned transmission messages.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.surveillance.submission.transmission.job.TransmissionMessagesReconciliationJob'),
+   queue(),
+   single_instance_states('running'),
+   timeout_duration()
+);

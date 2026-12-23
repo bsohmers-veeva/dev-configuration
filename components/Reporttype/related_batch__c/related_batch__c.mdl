@@ -1,0 +1,9 @@
+RECREATE Reporttype related_batch__c (
+   label('Batch Genealogy Tree'),
+   active(true),
+   description('Related Batch'),
+   primary_object('related_batch__c.quality_related_batch__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

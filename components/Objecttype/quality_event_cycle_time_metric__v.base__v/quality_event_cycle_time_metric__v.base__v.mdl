@@ -1,0 +1,125 @@
+RECREATE Objecttype quality_event_cycle_time_metric__v.base__v (
+   label('Base Quality Event Cycle Time Metric'),
+   label_plural('Base Quality Event Cycle Time Metrics'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield change_control__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complaint__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield continuous_improvement__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield current_due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cycle_time__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cycle_time_delta_current_due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cycle_time_delta_original_due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cycle_time_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cycle_time_stop_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield extensions_granted__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield finding__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lab_investigation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medtech_capa__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield nonconformance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield original_due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quality_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

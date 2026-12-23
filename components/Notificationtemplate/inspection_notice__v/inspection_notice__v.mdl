@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate inspection_notice__v (
+   label('Inspection Notice – Attention Required'),
+   active(true),
+   description('Notification utilized in the Audit Room.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.audit__qdm'),
+   subject('Inspection Notice – Attention Required'),
+   notification('<p> This is a courtesy notification to inform you of an ongoing inspection activity that may require your awareness or involvement. Please monitor communications and be prepared to support related tasks if needed. </p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectvalidation training_assignment__v.lockout_period_is_required__v (
+   label('Lockout Period Is Required'),
+   active(true),
+   expression('Or(Not(And(auto_unlock__v, isBlank(lockout_period_days__v))),isBlank(auto_unlock__v))'),
+   description('This validation rule ensures that if ‘Auto Unlock‘ is set to ‘Yes’, a value is also entered for ‘Lockout Period’.'),
+   error_message('Missing value for Lockout Period. Enter a value for the Lockout Period field to continue.'),
+   error_location('lockout_period_days__v')
+);

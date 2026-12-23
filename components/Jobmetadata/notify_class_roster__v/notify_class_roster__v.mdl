@@ -1,0 +1,12 @@
+RECREATE Jobmetadata notify_class_roster__v (
+   label('VT: Notify Class Rosters'),
+   active(true),
+   chunk_size(100),
+   continue_on_error(true),
+   description('Job that will notify rostered learners asynchronously when a class is published.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.increasemaxlearners.job.NotifyClassRosterAsyncJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

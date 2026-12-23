@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation complaint_intake_sent_notif_complete__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.complaint_intake_sent_notif_lc__v'),
+   object_lifecycle_state('Objectlifecyclestate.delivered_state__v'),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

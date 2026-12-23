@@ -1,0 +1,76 @@
+RECREATE Picklist vault_pkg_comp_status__v (
+   label('Inbound Package Component Status'),
+   active(true),
+   Picklistentry imported__v(
+      value('Imported'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry verified__v(
+      value('Verified'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry not_verified__v(
+      value('Not Verified'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry in_deploy__v(
+      value('In Deployment'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry deployed__v(
+      value('Deployed'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry deployed_with_warning__v(
+      value('Deployed with warnings'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry not_supported__v(
+      value('Not Supported'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry skipped__v(
+      value('Skipped'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry error__v(
+      value('Error'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry failed_with_partial_commit__v(
+      value('Failed with Partial Commit'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry deployed_with_failures__v(
+      value('Deployed with failures'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry deployed_with_error__v(
+      value('Deployed with error'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry blocked__v(
+      value('Blocked'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry queued__v(
+      value('Queued'),
+      order(13),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

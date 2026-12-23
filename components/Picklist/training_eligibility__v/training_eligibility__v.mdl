@@ -1,0 +1,16 @@
+RECREATE Picklist training_eligibility__v (
+   label('Training Eligibility'),
+   active(true),
+   Picklistentry eligible__v(
+      value('Eligible'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry ineligible__v(
+      value('Ineligible'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

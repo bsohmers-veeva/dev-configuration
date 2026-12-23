@@ -1,0 +1,16 @@
+RECREATE Picklist target_pha_status__v (
+   label('Target PHA Status'),
+   active(true),
+   Picklistentry pending__v(
+      value('Pending'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry completed__v(
+      value('Completed'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

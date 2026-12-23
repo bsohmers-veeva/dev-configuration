@@ -1,0 +1,51 @@
+RECREATE Picklist reason_no_evaluation__v (
+   label('Reason for No Evaluation'),
+   active(true),
+   Picklistentry device_received_in_bad_condition__v(
+      value('Device received in bad condition'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry evaluation_not_started_yet__v(
+      value('Evaluation not started yet'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry device_not_made_by_company__v(
+      value('Device not made by company'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry problem_known_no_evaluation_necessary__v(
+      value('Problem known - No evaluation necessary'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry scheduled_for_recall__v(
+      value('Scheduled for Recall (Japan)'),
+      order(5),
+      active(false)
+   ),
+   Picklistentry disposal__v(
+      value('Disposal (Japan)'),
+      order(6),
+      active(false)
+   ),
+   Picklistentry remaining_in_body__v(
+      value('Remaining in the body (Japan)'),
+      order(7),
+      active(false)
+   ),
+   Picklistentry continued_use__v(
+      value('Continued use (Japan)'),
+      order(8),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,207 @@
+RECREATE Objectlifecycle ta_checklist_lc__sys (
+   label('TA Checklist Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.not_started_state__sys'),
+   description(),
+   Objectlifecyclestate cancelled_state__v(
+      label('Cancelled'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate completed_state__sys(
+      label('Completed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate failed_state__v(
+      label('Failed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_progress_state__sys(
+      label('In Progress'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__sys(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate not_started_state__sys(
+      label('Not Started'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate passed_state__v(
+      label('Passed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateentryaction completed_state__sys.complete_checklist_entryaction__sys(
+      rule(@Objectlifecyclestateentryaction.completed_state__sys.complete_checklist_entryaction__sys.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction passed_state__v.copy_learner_percentage_entryaction__v(
+      rule(@Objectlifecyclestateentryaction.passed_state__v.copy_learner_percentage_entryaction__v.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction passed_state__v.update_qit_quiz_passed_entryaction__v(
+      rule(@Objectlifecyclestateentryaction.passed_state__v.update_qit_quiz_passed_entryaction__v.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction passed_state__v.update_quiz_passed_entryaction__v(
+      rule(@Objectlifecyclestateentryaction.passed_state__v.update_quiz_passed_entryaction__v.rule.xml),
+      order()
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclerole checklist_respondent__sys(
+      active(true),
+      application_role('Applicationrole.checklist_respondent__sys'),
+      permissions()
+   ),
+   Objectlifecyclerole direct_manager__v(
+      active(true),
+      application_role('Applicationrole.direct_manager__v'),
+      permissions()
+   ),
+   Objectlifecyclerole evaluator__v(
+      active(true),
+      application_role('Applicationrole.evaluator__v'),
+      permissions()
+   ),
+   Objectlifecyclerole learner__v(
+      active(true),
+      application_role('Applicationrole.learner__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.completed_state__sys',
+         'Objectlifecyclestate.failed_state__v',
+         'Objectlifecyclestate.in_progress_state__sys',
+         'Objectlifecyclestate.inactive_state__sys',
+         'Objectlifecyclestate.not_started_state__sys',
+         'Objectlifecyclestate.passed_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.completed_state__sys',
+         'Objectlifecyclestate.in_progress_state__sys',
+         'Objectlifecyclestate.inactive_state__sys',
+         'Objectlifecyclestate.not_started_state__sys'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.completed_state__sys',
+         'Objectlifecyclestate.in_progress_state__sys',
+         'Objectlifecyclestate.inactive_state__sys',
+         'Objectlifecyclestate.not_started_state__sys'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.completed_state__sys',
+         'Objectlifecyclestate.failed_state__v',
+         'Objectlifecyclestate.in_progress_state__sys',
+         'Objectlifecyclestate.inactive_state__sys',
+         'Objectlifecyclestate.not_started_state__sys',
+         'Objectlifecyclestate.passed_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.completed_state__sys',
+         'Objectlifecyclestate.in_progress_state__sys',
+         'Objectlifecyclestate.inactive_state__sys',
+         'Objectlifecyclestate.not_started_state__sys'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.completed_state__sys',
+         'Objectlifecyclestate.in_progress_state__sys',
+         'Objectlifecyclestate.inactive_state__sys',
+         'Objectlifecyclestate.not_started_state__sys'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.completed_state__sys',
+         'Objectlifecyclestate.failed_state__v',
+         'Objectlifecyclestate.in_progress_state__sys',
+         'Objectlifecyclestate.inactive_state__sys',
+         'Objectlifecyclestate.not_started_state__sys',
+         'Objectlifecyclestate.passed_state__v'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission checklist_respondent_read__sys(
+      states('Objectlifecyclestate.completed_state__sys',
+         'Objectlifecyclestate.in_progress_state__sys',
+         'Objectlifecyclestate.inactive_state__sys',
+         'Objectlifecyclestate.not_started_state__sys'),
+      role('Objectlifecyclerole.checklist_respondent__sys'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission checklist_respondent_edit__sys(
+      states('Objectlifecyclestate.in_progress_state__sys'),
+      role('Objectlifecyclerole.checklist_respondent__sys'),
+      permission('Edit')
+   )
+);

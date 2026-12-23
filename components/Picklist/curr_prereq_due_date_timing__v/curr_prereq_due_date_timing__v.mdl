@@ -1,0 +1,11 @@
+RECREATE Picklist curr_prereq_due_date_timing__v (
+   label('Curr Prereq Due Date Timing'),
+   active(true),
+   Picklistentry offset__v(
+      value('Offset'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

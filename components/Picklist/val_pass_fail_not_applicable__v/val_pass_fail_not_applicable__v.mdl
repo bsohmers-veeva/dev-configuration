@@ -1,0 +1,21 @@
+RECREATE Picklist val_pass_fail_not_applicable__v (
+   label('Pass / Fail / N/A'),
+   active(true),
+   Picklistentry pass__v(
+      value('Pass'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry fail__v(
+      value('Fail'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry not_applicable__v(
+      value('N/A'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

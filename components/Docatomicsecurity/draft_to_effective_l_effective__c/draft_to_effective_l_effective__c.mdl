@@ -1,0 +1,87 @@
+RECREATE Docatomicsecurity draft_to_effective_l_effective__c (
+   label('Draft to Effective-Effective'),
+   active(true),
+   document_lifecycle('Doclifecycle.draft_to_effective_lifecycle__c'),
+   state('Doclifecyclestate.effective__c'),
+   Docactionsecurity approver_hide__c(
+      label('Approver-Hide'),
+      active(true),
+      role('Doclifecyclerole.approver__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.effective__c.start_periodic_review__vs',
+         'Doclifecyclestateuseraction.effective__c.start_read_understood__vs',
+         'Doclifecyclestateuseraction.effective__c.start_withdraw__vs')
+   ),
+   Docactionsecurity consumer_hide__c(
+      label('Consumer-Hide'),
+      active(true),
+      role('Doclifecyclerole.consumer__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.effective__c.start_periodic_review__vs',
+         'Doclifecyclestateuseraction.effective__c.start_read_understood__vs',
+         'Doclifecyclestateuseraction.effective__c.start_withdraw__vs')
+   ),
+   Docactionsecurity document_change_control_approv_hide__c(
+      label('Document Change Co-Hide'),
+      active(true),
+      role('Doclifecyclerole.document_change_control_approver__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.effective__c.start_periodic_review__vs',
+         'Doclifecyclestateuseraction.effective__c.start_read_understood__vs',
+         'Doclifecyclestateuseraction.effective__c.start_withdraw__vs')
+   ),
+   Docactionsecurity document_change_control_review_hide__c(
+      label('Document Change Co-Hide'),
+      active(true),
+      role('Doclifecyclerole.document_change_control_reviewer__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.effective__c.start_periodic_review__vs',
+         'Doclifecyclestateuseraction.effective__c.start_read_understood__vs',
+         'Doclifecyclestateuseraction.effective__c.start_withdraw__vs')
+   ),
+   Docactionsecurity editor_hide__c(
+      label('Editor-Hide'),
+      active(true),
+      role('Doclifecyclerole.editor__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.effective__c.start_periodic_review__vs',
+         'Doclifecyclestateuseraction.effective__c.start_read_understood__vs',
+         'Doclifecyclestateuseraction.effective__c.start_withdraw__vs')
+   ),
+   Docactionsecurity periodic_reviewer_hide__c(
+      label('Periodic Reviewer-Hide'),
+      active(true),
+      role('Doclifecyclerole.periodic_reviewer__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.effective__c.start_periodic_review__vs',
+         'Doclifecyclestateuseraction.effective__c.start_read_understood__vs',
+         'Doclifecyclestateuseraction.effective__c.start_withdraw__vs')
+   ),
+   Docactionsecurity reviewer_hide__c(
+      label('Reviewer-Hide'),
+      active(true),
+      role('Doclifecyclerole.reviewer__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.effective__c.start_periodic_review__vs',
+         'Doclifecyclestateuseraction.effective__c.start_read_understood__vs',
+         'Doclifecyclestateuseraction.effective__c.start_withdraw__vs')
+   ),
+   Docactionsecurity trainee_hide__c(
+      label('Trainee-Hide'),
+      active(true),
+      role('Doclifecyclerole.trainee__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.effective__c.start_periodic_review__vs',
+         'Doclifecyclestateuseraction.effective__c.start_read_understood__vs',
+         'Doclifecyclestateuseraction.effective__c.start_withdraw__vs')
+   ),
+   Docactionsecurity viewer_hide__c(
+      label('Viewer-Hide'),
+      active(true),
+      role('Doclifecyclerole.viewer__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.effective__c.start_periodic_review__vs',
+         'Doclifecyclestateuseraction.effective__c.start_read_understood__vs',
+         'Doclifecyclestateuseraction.effective__c.start_withdraw__vs')
+   )
+);

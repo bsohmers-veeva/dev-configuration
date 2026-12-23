@@ -1,0 +1,14 @@
+RECREATE Page training_self_registration_page__v (
+   label('Veeva Training Classroom Training: Self Registration Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('training_self_registration_page__v'),
+   description(),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.learnerselfregistration.page.controller.SelfRegistrationPageController'),
+   url_path_name('self-registration-page')
+);

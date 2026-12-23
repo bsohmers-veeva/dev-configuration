@@ -1,0 +1,12 @@
+RECREATE Jobmetadata auto_manage_persons__v (
+   label('Auto Manage Persons'),
+   active(true),
+   chunk_size(50),
+   continue_on_error(true),
+   description('This job will automatically create Eligible Persons for Active or Pending Users and automatically update Person to Ineligible when User is Inactive'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.autocreateperson.job.AutoManagePersonsAsyncJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

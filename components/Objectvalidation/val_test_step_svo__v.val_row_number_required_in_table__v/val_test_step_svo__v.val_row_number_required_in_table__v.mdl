@@ -1,0 +1,8 @@
+RECREATE Objectvalidation val_test_step_svo__v.val_row_number_required_in_table__v (
+   label('Row Number Required in Table'),
+   active(true),
+   expression('Or(IsBlank(test_step_table__v), Not(IsBlank(row_number__v)))'),
+   description('Ensures row number is present if the step is a child of a table.'),
+   error_message('Row Number is required when the step is part of a table.'),
+   error_location('row_number__v')
+);

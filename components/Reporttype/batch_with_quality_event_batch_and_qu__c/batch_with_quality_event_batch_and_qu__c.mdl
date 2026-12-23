@@ -1,0 +1,9 @@
+RECREATE Reporttype batch_with_quality_event_batch_and_qu__c (
+   label('Batch with Quality Event - Batch and Quality Event'),
+   active(true),
+   description('Batch with Quality Event - Batches (Child) and Quality Event'),
+   primary_object('quality_batch__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction complaint_intake__v.promote_to_complaint__v (
+   label('Promote to Complaint'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.qms.connections.medical.action.PromoteToComplaintRecordAction'),
+   active(true),
+   available_all_states(false)
+);

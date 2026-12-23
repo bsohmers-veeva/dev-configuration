@@ -1,0 +1,105 @@
+RECREATE Objecttype adverse_event_report_validation__v.base__v (
+   label('Base Adverse Event Report Validation'),
+   label_plural('Base Adverse Event Report Validations'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield adverse_event_report__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield field_label__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield field_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ha_field_key__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ha_field_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ha_section__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield mapped_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_label__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield validation_type__v(
+      source('standard'),
+      required(false)
+   )
+);

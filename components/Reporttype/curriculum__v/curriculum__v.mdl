@@ -1,0 +1,9 @@
+RECREATE Reporttype curriculum__v (
+   label('Curriculum'),
+   active(true),
+   description('Curriculum'),
+   primary_object('curriculum__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

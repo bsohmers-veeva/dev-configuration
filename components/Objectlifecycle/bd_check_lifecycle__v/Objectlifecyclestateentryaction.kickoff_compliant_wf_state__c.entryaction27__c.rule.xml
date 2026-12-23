@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.runWorkflow" objectWorkflow="Objectworkflow.batch_dispo_check_lifecycle_compliant__c" />
+    </actions>
+</rule>

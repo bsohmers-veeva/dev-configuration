@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation change_control_lif_cycle_time_stop__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.change_control_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.closed_state__v'),
+   state_type('Lifecyclestatetype.cycle_time_stop__v')
+);

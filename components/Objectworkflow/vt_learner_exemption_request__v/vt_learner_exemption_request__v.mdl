@@ -1,0 +1,70 @@
+RECREATE Objectworkflow vt_learner_exemption_request__v (
+   label('VT: Learner Exemption Request'),
+   active(true),
+   object_lifecycles('Objectlifecycle.learner_request_lifecycle__v'),
+   document_content_lifecycle(),
+   record_content_lifecycle(),
+   description(),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('One'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep request_accepted__c(
+      label('Change Status: Accepted'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.request_accepted__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep request_rejected__c(
+      label('Change Status: Rejected'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.request_rejected__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep reviewer_decision__c(
+      label('Reviewer Decision'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.reviewer_decision__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.task_review_learner_request__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep task_review_learner_request__c(
+      label('Task: Review Learner Request'),
+      type('usertask'),
+      next_steps('Objectworkflowstep.reviewer_decision__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.task_review_learner_request__c.step_detail.xml),
+      description()
+   )
+);

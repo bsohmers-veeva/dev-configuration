@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate document_archival_job_success__v (
+   label('Document Archival Job Success'),
+   active(true),
+   description('Notification sent to configured recipients when the Document Archival Job completes successfully.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Document Archival Job Completed'),
+   notification('<p>The Document Archival Job has completed successfully.</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,171 @@
+RECREATE Picklist market_distribution__v (
+   label('Market Distribution'),
+   active(true),
+   Picklistentry at__v(
+      value('AT'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry be__v(
+      value('BE'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry bg__v(
+      value('BG'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry ch__v(
+      value('CH'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry cy__v(
+      value('CY'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry cz__v(
+      value('CZ'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry de__v(
+      value('DE'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry dk__v(
+      value('DK'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry ee__v(
+      value('EE'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry es__v(
+      value('ES'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry fi__v(
+      value('FI'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry fr__v(
+      value('FR'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry gb__v(
+      value('GB'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry gr__v(
+      value('GR'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry hr__v(
+      value('HR'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry hu__v(
+      value('HU'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry ie__v(
+      value('IE'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry is__v(
+      value('IS'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry it__v(
+      value('IT'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry li__v(
+      value('LI'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry lt__v(
+      value('LT'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry lu__v(
+      value('LU'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry lv__v(
+      value('LV'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry mt__v(
+      value('MT'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry nl__v(
+      value('NL'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry no__v(
+      value('NO'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry pl__v(
+      value('PL'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry pt__v(
+      value('PT'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry ro__v(
+      value('RO'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry se__v(
+      value('SE'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry si__v(
+      value('SI'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry sk__v(
+      value('SK'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry tr__v(
+      value('TR'),
+      order(32),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

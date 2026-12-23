@@ -1,0 +1,177 @@
+RECREATE Objecttype proposed_audit__v.base__v (
+   label('Base Proposed Audit'),
+   label_plural('Base Proposed Audits'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield auditee__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield business_function__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cancellation_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield category__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield create_audit_error_icon__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield create_audit_error_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield department__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hospital__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hospital_location__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield organization_location__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owning_organization__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield planned_audit_creation_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield planned_end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield planned_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield planning_days_needed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield proposed_audit_lead_auditor__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield purpose__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_audit_program__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield scope__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield study__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_site__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield third_party__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(false)
+   )
+);

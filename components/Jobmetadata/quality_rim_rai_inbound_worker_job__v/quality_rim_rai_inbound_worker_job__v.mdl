@@ -1,0 +1,12 @@
+RECREATE Jobmetadata quality_rim_rai_inbound_worker_job__v (
+   label('QMS/RIM Regulatory Activity Item Inbound Worker Job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.connections.rim.job.RegulatoryActivityItemInboundWorkerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="task">
+        <vwf:label>Review Training Matrix Update</vwf:label>
+        <vwf:hideHomePageLink>false</vwf:hideHomePageLink>
+        <vwf:controls>
+            <vwf:control name="review_the_proposed_training_matrix_chan__c" label="Review the proposed Training Matrix Changes" type="instructions">
+                <vwf:instructions>Review the proposed Training Matrix Changes</vwf:instructions>
+            </vwf:control>
+            <vwf:control name="task_comment__v" type="comment">
+                <vwf:comment label="Comments" required="false" />
+            </vwf:control>
+            <vwf:control name="verdict_public_key__c" type="verdict">
+                <vwf:verdict label="Approve" name="verdict_approve__c">
+                    <vwf:shortCircuit>
+                        <vwf:affectedScope id="Approved" type="tag" />
+                    </vwf:shortCircuit>
+                </vwf:verdict>
+                <vwf:verdict label="Reject" name="verdict_reject__c">
+                    <vwf:shortCircuit>
+                        <vwf:affectedScope id="Rejected" type="tag" />
+                    </vwf:shortCircuit>
+                </vwf:verdict>
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+    <vwf:assignment participant="part_participants__c" excludeowner="false" />
+    <vwf:assignmentType type="every" />
+    <vwf:notifications />
+    <vwf:reminders />
+    <vwf:completeWithoutViewing value="false" />
+    <vwf:taskRequirement requirement="required" />
+</vwf:stepdetails>

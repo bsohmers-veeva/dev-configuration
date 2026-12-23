@@ -1,0 +1,9 @@
+RECREATE Objectvalidation training_requirement__v.quiz_design_is_required__v (
+   label('Quiz Design Is Required'),
+   active(true),
+   expression('Not(And(require_quiz__v, isBlank(quiz_design__vr.name__v), object_type__vr.api_name__v != "classroom_training_requirement__v"))'),
+   description('This validation rule ensures that if Require Quiz is set to ‘Yes’, a value is also entered for ‘Quiz Design’. This rule does not apply to Classroom Training requirements.'),
+   error_message('Missing value for Quiz Design. Enter a value for the Quiz Design field to continue.'),
+   error_location('quiz_design__v',
+      'require_quiz__v')
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate lab_test_creation_error__v (
+   label('Lab Test Creation Error'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_sample_old__v'),
+   subject('Test(s) not created'),
+   notification('The tests for ${Custom.sampleRecordLink} could not be created'),
+   email_body('The tests for ${Custom.sampleRecordLink} could not be created'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

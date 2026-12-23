@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_test_protocol_deep_copy_failure__v (
+   label('Val: Test Protocol Deep Copy Failure'),
+   active(true),
+   description('The notification is sent to a user after an unsuccessful deep copy of a given test protocol.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_test_protocol_svo__v'),
+   subject('Notification: Unable to copy test protocol ${Custom.ValTriggeringTestProtocolName}'),
+   notification('<p>Please note that an error occurred while attempting to copy ${Custom.ValTriggeringTestProtocolNameLink}. For the complete list of the errors, please refer to the notification sent to your email.</p>'),
+   email_body('<p>Please note that an error occurred while attempting to copy ${Custom.ValTriggeringTestProtocolNameLink}</p> <p>${Custom.DeepCopyTestProtocolErrorMsgSummary}</p><p>More details can be found from the job log: ${Custom.ValJobId}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

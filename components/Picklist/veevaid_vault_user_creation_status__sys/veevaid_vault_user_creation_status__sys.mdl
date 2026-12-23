@@ -1,0 +1,21 @@
+RECREATE Picklist veevaid_vault_user_creation_status__sys (
+   label('Veeva ID Vault User Creation Status'),
+   active(true),
+   Picklistentry failed__v(
+      value('Failed'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry complete__v(
+      value('Complete'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry pending__v(
+      value('Pending'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

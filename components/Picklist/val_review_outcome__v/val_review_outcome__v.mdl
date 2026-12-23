@@ -1,0 +1,26 @@
+RECREATE Picklist val_review_outcome__v (
+   label('Review Outcome'),
+   active(true),
+   Picklistentry no_action_required__v(
+      value('No Action Required'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry re_validation_required__v(
+      value('Re-Validation Required'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry action_required__v(
+      value('Action Required'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry retire__v(
+      value('Retire'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

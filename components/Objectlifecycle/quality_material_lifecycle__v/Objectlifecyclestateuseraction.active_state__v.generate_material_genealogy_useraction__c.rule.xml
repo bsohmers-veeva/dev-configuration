@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.quality_material__v.generate_material_genealogy__c">
+            <lcActionLabelXmlIdentifier>Generate Material Genealogy</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

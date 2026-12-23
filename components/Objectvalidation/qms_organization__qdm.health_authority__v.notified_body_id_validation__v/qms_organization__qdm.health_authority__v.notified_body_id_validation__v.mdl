@@ -1,0 +1,8 @@
+RECREATE Objectvalidation qms_organization__qdm.health_authority__v.notified_body_id_validation__v (
+   label('Notified Body Id # - Numeric'),
+   active(true),
+   expression('Or(IsBlank(notified_body_id__v), IsNumber(notified_body_id__v))'),
+   description(),
+   error_message('Notified Body Id # must be a number.'),
+   error_location('notified_body_id__v')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction disposition_plan__v.revise_plan__c (
+   label('Revise Plan'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.batchrelease.core.action.RevisePlanAction'),
+   active(true),
+   available_all_states(false)
+);

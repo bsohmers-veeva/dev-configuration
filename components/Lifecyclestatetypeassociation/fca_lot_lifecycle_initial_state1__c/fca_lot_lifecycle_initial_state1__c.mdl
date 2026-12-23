@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation fca_lot_lifecycle_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.fca_lot_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.unlocked_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

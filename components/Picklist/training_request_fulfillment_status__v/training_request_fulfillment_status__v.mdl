@@ -1,0 +1,31 @@
+RECREATE Picklist training_request_fulfillment_status__v (
+   label('Training Request Fulfillment Status'),
+   active(true),
+   Picklistentry created__v(
+      value('Created'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry issued__v(
+      value('Issued'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry failed__v(
+      value('Failed'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry pending__v(
+      value('Pending'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry rejected__v(
+      value('Rejected'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

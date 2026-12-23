@@ -1,0 +1,15 @@
+RECREATE Tab quals__c (
+   active(true),
+   all_view_label('All Quals'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Quals'),
+   modal_create_record(false),
+   my_view_label('My Quals'),
+   object('qms_org_qualification__v'),
+   order(1000),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Quals')
+);

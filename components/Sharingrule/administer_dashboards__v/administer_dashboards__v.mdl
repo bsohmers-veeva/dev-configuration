@@ -1,0 +1,13 @@
+RECREATE Sharingrule administer_dashboards__v (
+   label('Administer Dashboards'),
+   active(true),
+   description(),
+   object('dashboard__sys'),
+   criteria(),
+   Sharingrole editor__v(
+      members('Group.dashboard_administrators__v')
+   ),
+   Sharingrole owner__v(
+      members('Group.dashboard_owners__v')
+   )
+);

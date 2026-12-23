@@ -1,0 +1,10 @@
+RECREATE Objectvalidation training_assignment__v.due_date_is_provided__v (
+   label('Due Date Is Provided'),
+   active(true),
+   expression('if(picklistEquals(creation_source__v, Picklist.creation_source__v.import__v) || picklistEquals(creation_source__v, Picklist.creation_source__v.direct_assignment__v), true, if(isBlank(due_date_timing__v), if(isNull(due_date__v), false, true), true))'),
+   description(),
+   error_message('You must specify a Due Date if Creation Source is not Import or Direct Assignment and Due Date Timing is Null.'),
+   error_location('due_date_timing__v',
+      'due_date__v',
+      'creation_source__v')
+);

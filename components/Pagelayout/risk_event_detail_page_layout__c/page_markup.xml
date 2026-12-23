@@ -1,0 +1,38 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.risk_event__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+            <vault:field reference="category__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="rank__v" />
+            <vault:field reference="title__v" />
+            <vault:field reference="risk_matrix__v" />
+            <vault:field reference="risk_owner__v" />
+            <vault:field reference="risk_register__v" />
+            <vault:field reference="risk_response__v" />
+            <vault:field reference="trigger__v" />
+            <vault:field reference="likelihood_after__v" />
+            <vault:field reference="likelihood_before__v" />
+            <vault:field reference="risk_level_qual_after__v" />
+            <vault:field reference="risk_level_qual_before__v" />
+            <vault:field reference="severity_after__v" />
+            <vault:field reference="severity_before__v" />
+            <vault:field reference="risk_level_display_after__v" />
+            <vault:field reference="risk_level_display_before__v" />
+            <vault:field reference="risk_level_value_after__v" />
+            <vault:field reference="risk_level_value_before__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

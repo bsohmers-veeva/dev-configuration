@@ -1,0 +1,16 @@
+RECREATE Picklist environment__v (
+   label('Environment'),
+   active(true),
+   Picklistentry production__v(
+      value('Production'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry staging__v(
+      value('Staging'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

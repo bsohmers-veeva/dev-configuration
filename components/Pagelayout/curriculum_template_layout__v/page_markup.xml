@@ -1,0 +1,93 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.curriculum__v.curriculum__v">
+    <vault:page label="Curriculum Overview" name="curriculum_overview__c">
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="name__v" />
+                <vault:field reference="employee_type__v" />
+                <vault:field reference="job_level__v" />
+                <vault:field reference="job_title__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Curriculum Ownership" name="curriculum_ownership__c">
+        <vault:section title="Ownership Details" name="ownership_details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="owning_organization__v" />
+                <vault:field reference="owning_site__v" />
+                <vault:field reference="owning_department__v" />
+                <vault:field reference="owning_sub_department__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Curriculum Structure" name="curriculum_structure__c">
+        <vault:section title="Learner Roles" name="learner_roles__c">
+            <vault:relatedObject relationship="curriculum_learner_roles__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="learner_role__vr.name__v" width="200px" />
+                <vault:field reference="learner_role__vr.description__v" width="200px" />
+                <vault:field reference="learner_role__vr.state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Training Requirements" name="training_requirements__c">
+            <vault:relatedObject relationship="training_requirement_curriculums__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="training_requirement__vr.name__v" width="200px" />
+                <vault:field reference="training_requirement__vr.object_type__v" width="200px" />
+                <vault:field reference="training_requirement__vr.state__v" width="200px" />
+                <vault:field reference="training_requirement__vr.description__v" width="200px" />
+                <vault:field reference="training_requirement__vr.duration__v" width="200px" />
+                <vault:field reference="training_requirement__vr.duration_unit__v" width="200px" />
+                <vault:field reference="training_requirement__vr.is_recurring__v" width="200px" />
+                <vault:field reference="training_requirement__vr.allow_self_enrollment__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Curriculum Assignment Rules" name="curriculum_assignment_rules__c">
+        <vault:section title="Curriculum Matching" name="curriculum_matching__c">
+            <vault:detailform type="One-Column">
+                <vault:control reference="help_content_control__sys" name="help_content_control__c" label="Help Control">
+                    <vault:bind property="content" value="&lt;p&gt;Using Curriculum Matching, you can choose which Curricula for a given Learner Role are assigned intelligently: Instead of all Curricula in the Learner Role being assigned for training, you can set up Curriculum Matching to assign only a subset of Curricula within the Learner Role. &amp;nbsp;&lt;a href=&quot;https://quality.veevavault.help/en/gr/56334514/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Learn More.&lt;/a&gt;&lt;/p&gt;" />
+                    <vault:bind property="contentOnly" value="false" />
+                </vault:control>
+                <vault:control reference="training_impact_alert_smartmatch_curr__v" name="training_impact_alert_smartmatch_curr__c" label="Impact Alert: Curriculum Matching Config" />
+                <vault:field reference="always_assign__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Training Assignment Management" name="training_assignment_management__c">
+        <vault:section title="Direct Assignment Requests" name="direct_assignment_requests__c">
+            <vault:relatedObject relationship="direct_assignment_requests__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="learner__v" width="200px" />
+                <vault:field reference="due_date__v" width="200px" />
+                <vault:field reference="reason__v" width="200px" />
+                <vault:field reference="requested_by__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+                <vault:field reference="created_date__v" width="200px" />
+                <vault:field reference="modified_date__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Facilitated Training Requests" name="facilitated_training_requests__c">
+            <vault:relatedObject relationship="facilitated_training_requests__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="reason__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+                <vault:field reference="created_date__v" width="200px" />
+                <vault:field reference="modified_date__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="id" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:spacer />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

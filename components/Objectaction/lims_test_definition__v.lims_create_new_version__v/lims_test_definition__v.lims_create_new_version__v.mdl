@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_test_definition__v.lims_create_new_version__v (
+   label('Create New Version'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.versioning.designdataversioning.actions.createnewversion.TestDefinitionCreateNewVersionAction'),
+   active(true),
+   available_all_states(false)
+);

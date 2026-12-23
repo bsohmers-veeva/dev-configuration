@@ -1,0 +1,16 @@
+RECREATE Picklist preparation_type__v (
+   label('Preparation Type'),
+   active(true),
+   Picklistentry purchased__v(
+      value('Purchased'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry created__v(
+      value('Created'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

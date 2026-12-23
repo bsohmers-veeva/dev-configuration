@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate test_generation_success__v (
+   label('Lab Test Generation Job Success'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_sample__v'),
+   subject('Test(s) generated'),
+   notification('All tests were generated for ${Custom.sampleRecordLink} as defined in the Test Sample Action.'),
+   email_body('All tests were generated for ${Custom.sampleRecordLink} as defined in the Test Sample Action.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

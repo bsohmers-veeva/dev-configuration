@@ -1,0 +1,9 @@
+RECREATE Matchingrule assign_qa__c (
+   label('Assign QA'),
+   active(true),
+   description('Assigned QA role based on Organization'),
+   object('Object.batch_disposition__v'),
+   role('Applicationrole.qa__c'),
+   user_role_fields('Field.organization__c'),
+   data_fields('Field.organization__v')
+);

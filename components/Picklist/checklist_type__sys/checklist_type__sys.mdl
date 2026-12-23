@@ -1,0 +1,16 @@
+RECREATE Picklist checklist_type__sys (
+   label('Checklist Type'),
+   active(true),
+   Picklistentry use_checklist_type_matching_fields__sys(
+      value('Not Applicable'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry audit_checklist_with_findings__v(
+      value('Audit Checklist with Findings'),
+      order(1),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

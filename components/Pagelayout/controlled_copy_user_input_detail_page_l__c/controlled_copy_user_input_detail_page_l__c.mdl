@@ -1,0 +1,8 @@
+RECREATE Pagelayout controlled_copy_user_input_detail_page_l__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Controlled Copy User Input Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

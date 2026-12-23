@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.val_test_script_comment__v.test_script__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.val_test_script_comment_lifecycle__v.submitted_state__v</targetLifecycle>
+            <direction>INBOUND</direction>
+            <relatedRecordCriteriaSection>
+                <relatedRecordCriteriaOperator>include</relatedRecordCriteriaOperator>
+                <relatedRecordLifecycleStates>
+                    <value>val_test_script_comment_lifecycle__v.draft_state__v</value>
+                </relatedRecordLifecycleStates>
+            </relatedRecordCriteriaSection>
+        </action>
+    </actions>
+</rule>

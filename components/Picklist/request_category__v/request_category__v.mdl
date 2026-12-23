@@ -1,0 +1,31 @@
+RECREATE Picklist request_category__v (
+   label('Category'),
+   active(true),
+   Picklistentry capa__v(
+      value('CAPA'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry complaints__v(
+      value('Complaints'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry deviations__v(
+      value('Deviations'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry training__v(
+      value('Training'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry change_control__v(
+      value('Change Control'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

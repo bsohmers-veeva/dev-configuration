@@ -1,0 +1,36 @@
+RECREATE Picklist pre_quiz_status__v (
+   label('Pre-Quiz Status'),
+   active(true),
+   Picklistentry not_started__v(
+      value('Not Started'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry unavailable__v(
+      value('Unavailable'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry passed__v(
+      value('Passed'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry failed__v(
+      value('Failed'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry skipped__v(
+      value('Skipped'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry started__v(
+      value('Started'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

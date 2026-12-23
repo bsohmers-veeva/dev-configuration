@@ -1,0 +1,19 @@
+RECREATE Queue lims_documents_inbound_queue__v (
+   label('LIMS Documents Inbound Queue'),
+   active(true),
+   description('Processes Messages from Quality Documents Inbound Queue'),
+   message_delivery_event_handler(),
+   message_delivery_event_handler_user(),
+   message_processor('Messageprocessor.com.veeva.vault.app.quality.qualitydocs.connections.limsintegration.processors.QualityLimsDocumentMessageProcessor'),
+   message_processor_user('User.vault_app_owner'),
+   rollback_on_error(true),
+   sequential(false),
+   type('inbound'),
+   Queueconnection qual_lims_document_connection__v(
+      label('Quality to LIMS Document Connection'),
+      active(true),
+      connection_name('quality_to_lims__v'),
+      connection_type('vault_to_vault__sys'),
+      deliver_to_queue()
+   )
+);

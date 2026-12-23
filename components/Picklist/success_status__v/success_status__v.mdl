@@ -1,0 +1,21 @@
+RECREATE Picklist success_status__v (
+   label('SCORM Success Status'),
+   active(true),
+   Picklistentry passed__v(
+      value('Passed'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry failed__v(
+      value('Failed'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry unknown__v(
+      value('Unknown'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

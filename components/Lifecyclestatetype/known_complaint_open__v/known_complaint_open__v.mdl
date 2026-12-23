@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype known_complaint_open__v (
+   label('Known Complaint Open'),
+   active(true),
+   description('This state type is used for Known Complaint Processing functionality. If mapped, Complaints will be moved to the lifecycle state specified upon successful processing if the Associated Known Complaint has not entered its terminal state.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

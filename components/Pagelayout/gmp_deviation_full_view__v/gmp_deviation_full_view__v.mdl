@@ -1,0 +1,8 @@
+RECREATE Pagelayout gmp_deviation_full_view__v (
+   active(false),
+   default_layout(false),
+   description('This is a sample standard layout illustrating a full view of a GMP deviation.  This layout can be used as a model and copied and modified to create custom layouts.'),
+   display_lifecycle_stages(false),
+   label('GMP Deviation Detail Page (Full View)'),
+   page_markup(@page_markup.xml)
+);

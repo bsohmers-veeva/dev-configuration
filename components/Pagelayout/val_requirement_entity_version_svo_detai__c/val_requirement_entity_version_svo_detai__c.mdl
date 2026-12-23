@@ -1,0 +1,8 @@
+RECREATE Pagelayout val_requirement_entity_version_svo_detai__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Validation Requirement Entity Version Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

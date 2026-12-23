@@ -1,0 +1,23 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.formula_object__c.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="datetime__c" />
+            <vault:field reference="number__c" />
+            <vault:field reference="formula_boolean__c" />
+            <vault:field reference="formula_date__c" />
+            <vault:field reference="formula_datetime__c" />
+            <vault:field reference="formula_icon__c" />
+            <vault:field reference="formula_link__c" />
+            <vault:field reference="formula_number__c" />
+            <vault:field reference="formula_text__c" />
+            <vault:field reference="formula_currency__c" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

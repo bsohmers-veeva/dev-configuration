@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_inv_create_act_from_src_success__v (
+   label('Val: Create Activity From Source Success'),
+   active(true),
+   description('The notification is sent to a user after a successful creation of a validation activity from the selected source activity.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_inventory_item__v'),
+   subject('Notification: ${Custom.ValSourceActivityNameLink} including child deliverables, test protocols, test scripts, and test steps has been successfully copied'),
+   notification('A new validation activity ${Custom.ValNewActivityNameLink} has been successfully copied from ${Custom.ValSourceActivityNameLink} including child deliverables, test protocols, test scripts, and test steps.'),
+   email_body('<p>A new validation activity ${Custom.ValNewActivityNameLink} has been copied from ${Custom.ValSourceActivityNameLink} including child deliverables, test protocols, test scripts, and test steps.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

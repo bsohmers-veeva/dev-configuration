@@ -1,0 +1,21 @@
+RECREATE Picklist sample_type__v (
+   label('Sample Type'),
+   active(true),
+   Picklistentry in_process__v(
+      value('In-Process'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry release__v(
+      value('Release'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry retains__v(
+      value('Retains'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

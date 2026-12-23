@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="and">
+        <expression operator="ne" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.batch_disposition_check__v.decision__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>compliant__v</value>
+            </expression>
+        </expression>
+        <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="boolean">
+                <value>Object.batch_disposition_check__v.automatic__v</value>
+            </expression>
+            <expression operator="value" type="boolean">
+                <value>false</value>
+            </expression>
+        </expression>
+    </expression>
+    <actions>
+        <action type="LIFECYCLE_ENTRY_CRITERIA_FIELD">
+            <expression operator="isNotBlank">
+                <expression operator="field" type="string">
+                    <value>Object.batch_disposition_check__v.justification__v</value>
+                </expression>
+            </expression>
+        </action>
+    </actions>
+</rule>

@@ -1,0 +1,16 @@
+RECREATE Picklist allow_self_registration__v (
+   label('Allow Self-Registration?'),
+   active(true),
+   Picklistentry learners_can_self_register__v(
+      value('Learners can self-register'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry learners_cannot_self_register__v(
+      value('Learners cannot self-register'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

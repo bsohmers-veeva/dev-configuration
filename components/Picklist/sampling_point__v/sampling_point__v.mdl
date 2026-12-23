@@ -1,0 +1,21 @@
+RECREATE Picklist sampling_point__v (
+   label('Sampling Point'),
+   active(true),
+   Picklistentry top__v(
+      value('Top'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry middle__v(
+      value('Middle'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry bottom__v(
+      value('Bottom'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

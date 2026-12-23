@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate facilitated_training_action_failure__v (
+   label('Facilitated Training Failure Notif.'),
+   active(true),
+   description('This notification is sent when a Facilitated Training Request to complete Training Assignments has failed.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Facilitated Training job has encountered errors'),
+   notification('<p>A job initiated by the System on your behalf has returned an error.</p> <p>Details: <ul> <li>Errors were encountered during the "Facilitated Training" job.</li> <li>${Custom.numErrors} Training Assignment records could not be moved to the Completed state.</li> <li>For more information, see the log available <a href=${Custom.jobHistoryLink}>here</a></li> </ul> </p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

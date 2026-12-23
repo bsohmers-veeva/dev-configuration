@@ -1,0 +1,8 @@
+RECREATE Objectaction qms_rim_transaction__v.update_qms_rim_transaction_status__v (
+   label('Update QMS-RIM Transaction Status'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.qms.rimintegration.actions.UpdateQMSRIMTransactionStatusAction'),
+   active(true),
+   available_all_states(true)
+);

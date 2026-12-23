@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qualranduworkflowcomplete__c (
+   label('QUAL-RandU-WorkflowComplete'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: An R&U Workflow on "${docNameNoLink}" has completed'),
+   notification('An R&U workflow has completed for <b>${docName}</b>p; all specified trainees have completed their tasks.<br>${taskDecisionComments}<br>'),
+   email_body('<p>${notificationMessage}</p> '),
+   entity_type('document'),
+   notification_category('none__sys')
+);

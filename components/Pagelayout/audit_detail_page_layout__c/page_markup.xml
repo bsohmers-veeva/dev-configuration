@@ -1,0 +1,26 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.audit__qdm.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="actual_end_date__qdm" />
+            <vault:field reference="actual_start_date__qdm" />
+            <vault:field reference="auditee__qdm" />
+            <vault:field reference="date_to_issue_audit_report__qdm" />
+            <vault:field reference="frequency__qdm" />
+            <vault:field reference="last_audit_date__qdm" />
+            <vault:field reference="response_due_by__qdm" />
+            <vault:field reference="response_received__qdm" />
+            <vault:field reference="scheduled_end_date__qdm" />
+            <vault:field reference="scheduled_start_date__qdm" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+</vault:page>

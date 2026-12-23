@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:rules>
+        <vwf:rule key="resolve-no-changes-required">
+            <expression operator="function" qualifier="platform.all.documentVerdictCondition">
+                <expression operator="method" qualifier="platform.all.documentVerdictCondition" type="string">
+                    <value>all_labels</value>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP1</value>
+                    <expression operator="argument" type="string">
+                        <value>Objectworkflowstep.resolve_verdicts__c</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP2</value>
+                    <expression operator="argument" type="string">
+                        <value>No Changes Required</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP3</value>
+                    <expression operator="argument" type="string">
+                        <value>en</value>
+                    </expression>
+                </expression>
+            </expression>
+            <actions>
+                <action type="platform.all.updateRecordAction">
+                    <targetField>Object.curriculum_periodic_review__v.periodic_review_verdict__v</targetField>
+                    <expression>"no_changes_required__v"</expression>
+                    <updateType>formula_builder</updateType>
+                </action>
+            </actions>
+        </vwf:rule>
+        <vwf:rule key="resolve-needs-revision">
+            <expression operator="function" qualifier="platform.all.documentVerdictCondition">
+                <expression operator="method" qualifier="platform.all.documentVerdictCondition" type="string">
+                    <value>all_labels</value>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP1</value>
+                    <expression operator="argument" type="string">
+                        <value>Objectworkflowstep.resolve_verdicts__c</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP2</value>
+                    <expression operator="argument" type="string">
+                        <value>Needs Revision</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP3</value>
+                    <expression operator="argument" type="string">
+                        <value>en</value>
+                    </expression>
+                </expression>
+            </expression>
+            <actions>
+                <action type="platform.all.updateRecordAction">
+                    <targetField>Object.curriculum_periodic_review__v.periodic_review_verdict__v</targetField>
+                    <expression>"needs_revision__v"</expression>
+                    <updateType>formula_builder</updateType>
+                </action>
+            </actions>
+        </vwf:rule>
+        <vwf:rule key="resolve-retire-curriculum">
+            <expression operator="function" qualifier="platform.all.documentVerdictCondition">
+                <expression operator="method" qualifier="platform.all.documentVerdictCondition" type="string">
+                    <value>all_labels</value>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP1</value>
+                    <expression operator="argument" type="string">
+                        <value>Objectworkflowstep.resolve_verdicts__c</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP2</value>
+                    <expression operator="argument" type="string">
+                        <value>Retire Curriculum</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP3</value>
+                    <expression operator="argument" type="string">
+                        <value>en</value>
+                    </expression>
+                </expression>
+            </expression>
+            <actions>
+                <action type="platform.all.updateRecordAction">
+                    <targetField>Object.curriculum_periodic_review__v.periodic_review_verdict__v</targetField>
+                    <expression>"retire_curriculum__v"</expression>
+                    <updateType>formula_builder</updateType>
+                </action>
+            </actions>
+        </vwf:rule>
+    </vwf:rules>
+</vwf:stepdetails>

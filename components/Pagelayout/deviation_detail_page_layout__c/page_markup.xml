@@ -1,0 +1,63 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.deviation__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="amendment_date__v" />
+            <vault:field reference="awareness_date__v" />
+            <vault:field reference="cancellation_reason_justification__v" />
+            <vault:field reference="capa_plan_summary__v" />
+            <vault:field reference="capa_required__v" />
+            <vault:field reference="collaborate_externally__v" />
+            <vault:field reference="comments__v" />
+            <vault:field reference="completed_deviation__v" />
+            <vault:field reference="date_closed__v" />
+            <vault:field reference="date_occurred__v" />
+            <vault:field reference="department__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="deviation_type__v" />
+            <vault:field reference="due_date__v" />
+            <vault:field reference="effectiveness_check_plan__v" />
+            <vault:field reference="external_collaborator__v" />
+            <vault:field reference="immediate_action_taken__v" />
+            <vault:field reference="impact__v" />
+            <vault:field reference="impact_analysis__v" />
+            <vault:field reference="internalexternal__v" />
+            <vault:field reference="investigation_required__v" />
+            <vault:field reference="investigation_summary_and_conclusion__v" />
+            <vault:field reference="original_due_date__v" />
+            <vault:field reference="owner__v" />
+            <vault:field reference="owning_facility__v" />
+            <vault:field reference="priority__v" />
+            <vault:field reference="record_check_result__v" />
+            <vault:field reference="related_issue_escalation__v" />
+            <vault:field reference="require_effectiveness_check__v" />
+            <vault:field reference="scn_impact_assessment__v" />
+            <vault:field reference="study__v" />
+            <vault:field reference="study_country__v" />
+            <vault:field reference="study_site__v" />
+            <vault:field reference="supplier__v" />
+            <vault:field reference="supplier_change_notification__v" />
+            <vault:field reference="title__v" />
+            <vault:field reference="record_check_result_state__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="Quality Team" name="quality_team__c">
+        <vault:uiwidget name="quality_team_widget__v" />
+    </vault:section>
+</vault:page>

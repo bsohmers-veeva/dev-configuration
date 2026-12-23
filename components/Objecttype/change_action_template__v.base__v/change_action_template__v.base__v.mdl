@@ -1,0 +1,124 @@
+RECREATE Objecttype change_action_template__v.base__v (
+   label('Base Change Action Template'),
+   label_plural('Base Change Action Templates'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield action_path_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield action_step_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield allow_user_to_modify__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield business_function__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comments__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield department__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield organization_location__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owning_facility__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_for_withdrawal__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield taken_actions__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(true)
+   ),
+   Typeaction secure_audit_trail__sys(
+      action('change_action_template__v.secure_audit_trail__sys')
+   )
+);

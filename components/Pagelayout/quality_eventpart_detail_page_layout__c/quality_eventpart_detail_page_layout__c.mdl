@@ -1,0 +1,8 @@
+RECREATE Pagelayout quality_eventpart_detail_page_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Quality Event-Part Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

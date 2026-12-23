@@ -1,0 +1,20 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.lims_protocol_result_target__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="protocol__v" />
+            <vault:field reference="target_lab_result_definition__v" />
+            <vault:field reference="target_sample_definition__v" />
+            <vault:field reference="target_sample_definition_method__v" />
+            <vault:field reference="variable__v" />
+            <vault:field reference="variable_result_definition__v" />
+            <vault:field reference="variable_sample_definition__v" />
+            <vault:field reference="variable_sample_definition_method__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

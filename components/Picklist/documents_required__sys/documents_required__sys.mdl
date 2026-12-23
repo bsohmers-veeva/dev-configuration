@@ -1,0 +1,21 @@
+RECREATE Picklist documents_required__sys (
+   label('Documents Required'),
+   active(true),
+   Picklistentry not_required__sys(
+      value('Not Required'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry single_document__sys(
+      value('Single Document'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry multiple_documents__sys(
+      value('Multiple Documents'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

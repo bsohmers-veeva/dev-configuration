@@ -1,0 +1,31 @@
+RECREATE Picklist operation__v (
+   label('Operation'),
+   active(true),
+   Picklistentry created__v(
+      value('Created'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry updated__v(
+      value('Updated'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry cancelled__v(
+      value('Cancelled'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry pending__v(
+      value('Pending'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry no_action__v(
+      value('No Action'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

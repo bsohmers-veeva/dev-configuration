@@ -1,0 +1,6 @@
+RECREATE Picklist defect_type__v (
+   label('Defect Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

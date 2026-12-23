@@ -1,0 +1,184 @@
+RECREATE Messagegroup quality_training_lhp__v (
+   label('Quality Training Learner Homepage'),
+   active(true),
+   Message close_announcements__v(
+      label(),
+      active(true),
+      default_value('This action closes the announcements until you log in again'),
+      system_managed(true)
+   ),
+   Message condition_missing_operator__v(
+      label(),
+      active(true),
+      default_value('Condition ${number} is missing an operator.'),
+      system_managed(true)
+   ),
+   Message condition_missing_value__v(
+      label(),
+      active(true),
+      default_value('Condition ${number} is missing a value to compare against the field.'),
+      system_managed(true)
+   ),
+   Message conditions_removed__v(
+      label(),
+      active(true),
+      default_value('The following conditions were removed because the field doesn’t exist and change will be applied on save:'),
+      system_managed(true)
+   ),
+   Message csv_export_file_error__v(
+      label(),
+      active(true),
+      default_value('A CSV file could not be generated at this time. Please try again later.'),
+      system_managed(true)
+   ),
+   Message csv_export_loading_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Converting Data to CSV Format'),
+      system_managed(true)
+   ),
+   Message export_to_csv_title__v(
+      label(),
+      active(true),
+      default_value('Export to CSV'),
+      system_managed(true)
+   ),
+   Message export_to_pdf_title__v(
+      label(),
+      active(true),
+      default_value('Export to PDF'),
+      system_managed(true)
+   ),
+   Message field_on_object__v(
+      label(),
+      active(true),
+      default_value('The field ${field} on ${object}'),
+      system_managed(true)
+   ),
+   Message learngxp_quiz_locked_message__v(
+      label(),
+      active(true),
+      default_value('This course has been locked due to quiz failures. Contact an admin to unlock. Launch content to review your training.'),
+      system_managed(true)
+   ),
+   Message lhp_all_export_file_title__v(
+      label(),
+      active(true),
+      default_value('All Assignments'),
+      system_managed(true)
+   ),
+   Message lhp_history_export_button_tooltip__v(
+      label(),
+      active(true),
+      default_value('Export'),
+      system_managed(true)
+   ),
+   Message lhp_history_export_error_dialog_body__v(
+      label(),
+      active(true),
+      default_value('Export cannot be generated.'),
+      system_managed(true)
+   ),
+   Message lhp_history_export_error_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Export Error'),
+      system_managed(true)
+   ),
+   Message lhp_history_export_exported_by_subtitle__v(
+      label(),
+      active(true),
+      default_value('Exported By: ${learnerName}'),
+      system_managed(true)
+   ),
+   Message lhp_history_export_exported_on_subtitle__v(
+      label(),
+      active(true),
+      default_value('Exported On: ${dateTimeOfExport}'),
+      system_managed(true)
+   ),
+   Message lhp_history_export_file_error__v(
+      label(),
+      active(true),
+      default_value('A PDF file could not be generated at this time. Please try again later.'),
+      system_managed(true)
+   ),
+   Message lhp_history_export_file_footer__v(
+      label(),
+      active(true),
+      default_value('Page ${currentPageNumber} of ${totalPagesNumber}'),
+      system_managed(true)
+   ),
+   Message lhp_history_export_file_header_title__v(
+      label(),
+      active(true),
+      default_value('Completed Training Assignments'),
+      system_managed(true)
+   ),
+   Message lhp_history_export_file_title__v(
+      label(),
+      active(true),
+      default_value('Completed Assignments'),
+      system_managed(true)
+   ),
+   Message lhp_history_export_loading_dialog_body__v(
+      label(),
+      active(true),
+      default_value('Please wait while we generate your file.'),
+      system_managed(true)
+   ),
+   Message lhp_history_export_loading_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Converting Data to PDF Format'),
+      system_managed(true)
+   ),
+   Message lhp_no_due_date__v(
+      label(),
+      active(true),
+      default_value('No Due Date'),
+      system_managed(true)
+   ),
+   Message lhp_open_export_file_title__v(
+      label(),
+      active(true),
+      default_value('Open Assignments'),
+      system_managed(true)
+   ),
+   Message no_training_assigned__v(
+      label(),
+      active(true),
+      default_value('You do not have any Training assigned right now. It may be in the process of being assigned. Please check again later.'),
+      system_managed(true)
+   ),
+   Message share_training_requirement__v(
+      label(),
+      active(true),
+      default_value('Share Training Requirement'),
+      system_managed(true)
+   ),
+   Message training_requirement_id__v(
+      label(),
+      active(true),
+      default_value('Training Requirement ID'),
+      system_managed(true)
+   ),
+   Message update_or_delete_following__v(
+      label(),
+      active(true),
+      default_value('Please update or delete the following:'),
+      system_managed(true)
+   ),
+   Message view_as_desktop__v(
+      label(),
+      active(true),
+      default_value('View as Desktop'),
+      system_managed(true)
+   ),
+   Message view_training_assignment__v(
+      label(),
+      active(true),
+      default_value('View Training Assignment'),
+      system_managed(true)
+   )
+);

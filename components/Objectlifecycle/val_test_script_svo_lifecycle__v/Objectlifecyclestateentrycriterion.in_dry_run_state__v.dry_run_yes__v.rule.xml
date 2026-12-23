@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="LIFECYCLE_ENTRY_CRITERIA_FIELD">
+            <expression operator="eq">
+                <expression operator="field" type="boolean">
+                    <value>Object.val_test_script_svo__v.test_script_dry_run__v</value>
+                </expression>
+                <expression operator="value" type="boolean">
+                    <value>true</value>
+                </expression>
+            </expression>
+        </action>
+    </actions>
+</rule>

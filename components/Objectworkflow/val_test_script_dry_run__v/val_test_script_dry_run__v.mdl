@@ -1,0 +1,54 @@
+RECREATE Objectworkflow val_test_script_dry_run__v (
+   label('VAL: Test Script Dry Run'),
+   active(true),
+   object_lifecycles('Objectlifecycle.val_test_script_svo_lifecycle__v'),
+   document_content_lifecycle(),
+   record_content_lifecycle(),
+   description('Workflow to be used for test script dry runs.'),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('One'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep cs_dry_run_complete__c(
+      label('CS: Dry Run Complete'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.cs_dry_run_complete__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__v(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.wt_dry_run__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__v.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep wt_dry_run__c(
+      label('WT: Dry Run'),
+      type('usertask'),
+      next_steps('Objectworkflowstep.cs_dry_run_complete__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.wt_dry_run__c.step_detail.xml),
+      description()
+   )
+);

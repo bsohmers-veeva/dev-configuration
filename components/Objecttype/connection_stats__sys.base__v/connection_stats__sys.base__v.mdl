@@ -1,0 +1,105 @@
+RECREATE Objecttype connection_stats__sys.base__v (
+   label('Base Connection Stats'),
+   label_plural('Base Connection Stats'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield connection__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield crosslink_versions_created__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield materials_from_rim__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield messages_failed__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield messages_received__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield messages_sent__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield product_components_from_rim__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_families_from_rim__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_family_products_from_rim__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_variants_from_rim__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield products_from_rim__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield unique_crosslinks_created__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield user_exception_items__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield user_exceptions__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,36 @@
+RECREATE Picklist implementation_status__v (
+   label('Implementation Status'),
+   active(true),
+   Picklistentry change_item_implemented__v(
+      value('Change Item Implemented'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry change_item_implementation_skipped__v(
+      value('Change Item Implementation Skipped'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry implementation_error__v(
+      value('Implementation Error'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry ready_to_implement__v(
+      value('Ready to Implement'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry incomplete__v(
+      value('Incomplete'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry rejected__v(
+      value('Rejected'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

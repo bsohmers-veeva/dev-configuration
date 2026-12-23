@@ -1,0 +1,12 @@
+RECREATE Jobmetadata process_training_change_requests__v (
+   label('VT: Process Training Change Requests'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Job to implement training changes based on completed Training Change Requests'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.trainingchangerequest.job.ProcessTrainingChangeRequestsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

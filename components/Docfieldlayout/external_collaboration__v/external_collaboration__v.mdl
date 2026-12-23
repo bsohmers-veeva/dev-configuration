@@ -1,0 +1,11 @@
+RECREATE Docfieldlayout external_collaboration__v (
+   label('External Collaboration'),
+   active(true),
+   icon('UNDEFINED'),
+   order(36),
+   fields('Docfield.collaborate_externally__v',
+      'Docfield.external_collaborators__v'),
+   show_in_edit_mode(true),
+   allow_field_assignment(true),
+   panel('Documentpanel.doc_info_information__sys')
+);

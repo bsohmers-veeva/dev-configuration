@@ -1,0 +1,11 @@
+RECREATE Picklist location_of_subsequent_step__v (
+   label('Location of Subsequent Step'),
+   active(true),
+   Picklistentry this_haccp_plan__v(
+      value('This HACCP Plan'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

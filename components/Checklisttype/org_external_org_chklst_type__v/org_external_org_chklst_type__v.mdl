@@ -1,0 +1,7 @@
+RECREATE Checklisttype org_external_org_chklst_type__v (
+   label('External Organization Checklist Type'),
+   active(true),
+   target_object('Object.qms_organization__qdm'),
+   target_object_type('Objecttype.qms_organization__qdm.external_organization__v'),
+   version_controlled(false)
+);

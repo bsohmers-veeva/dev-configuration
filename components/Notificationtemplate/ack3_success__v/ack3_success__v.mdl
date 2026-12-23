@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate ack3_success__v (
+   label('ACK3 Successfully received'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component('Object.transmission__v'),
+   subject('${Custom.objectType} ${Custom.transmissionName}: ACK 3 Successfully received'),
+   notification('<b>ACK 3 Success</b> - Please note your submission ${Custom.transmissionNameLink} for ${Custom.objectType} of ${Custom.AdverseEventReport} was successfully processed'),
+   email_body('<b>ACK 3 Success</b> - Please note your submission ${Custom.transmissionNameLink} for ${Custom.objectType} of ${Custom.AdverseEventReport} was successfully processed'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

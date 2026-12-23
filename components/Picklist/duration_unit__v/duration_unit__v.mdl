@@ -1,0 +1,16 @@
+RECREATE Picklist duration_unit__v (
+   label('Unit (Duration)'),
+   active(true),
+   Picklistentry days__v(
+      value('Days'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry weeks__v(
+      value('Weeks'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

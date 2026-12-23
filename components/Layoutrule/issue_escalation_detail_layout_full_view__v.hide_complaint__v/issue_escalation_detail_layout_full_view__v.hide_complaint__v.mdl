@@ -1,0 +1,15 @@
+RECREATE Layoutrule issue_escalation_detail_layout_full_view__v.hide_complaint__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('issue_source__v != ''complaint__c'' && (IsBlank(triggering_complaint__vr.name__v))'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('triggering_complaint__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Triggering Complaint Field'),
+   order(400)
+);

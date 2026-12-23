@@ -1,0 +1,43 @@
+RECREATE Integrationrule st_co_user_ir__v (
+   label('Study Training ClinOps: User'),
+   active(true),
+   connection('study_training_to_clinops_connection__v'),
+   integration_point('st_co_user_inbound_ip__v'),
+   primary_query_object('user__sys'),
+   Fieldrule clinical_security_profile__v(
+      label('Clinical Security Profile'),
+      active(true),
+      query_object('user__sys'),
+      query_field('security_profile__sysr.profile_name__sys'),
+      target_object('Object.user__sys'),
+      target_object_field('Field.security_profile__sys'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type(),
+      target_field_lookup()
+   ),
+   Fieldrule user_status__v(
+      label('User Status'),
+      active(true),
+      query_object('user__sys'),
+      query_field('status__v'),
+      target_object('Object.user__sys'),
+      target_object_field('Field.status__v'),
+      target_docfield(),
+      reference_lookup_type('picklist'),
+      reference_lookup('source_record_status__v'),
+      field_default(),
+      query_field_select(),
+      query_field_type(),
+      target_field_lookup()
+   ),
+   Queryobjectrule user__v(
+      label('User'),
+      active(true),
+      filter_clause([system_owned_user__sys != true]),
+      query_object('user__sys')
+   )
+);

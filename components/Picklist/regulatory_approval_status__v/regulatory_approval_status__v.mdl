@@ -1,0 +1,66 @@
+RECREATE Picklist regulatory_approval_status__v (
+   label('Regulatory Approval Status'),
+   active(true),
+   Picklistentry approved_ready_for_implemenation__v(
+      value('Approved, Ready for Implementation'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry completed__v(
+      value('Completed'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry impact_identified__v(
+      value('Impact Identified'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry in_assessment__v(
+      value('In Assessment'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry in_progress__v(
+      value('In Progress'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry inactive__v(
+      value('Inactive'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry not_applicable__v(
+      value('Not Applicable'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry not_approved__v(
+      value('Not Approved'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry partially_approved__v(
+      value('Partially Approved'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry planned__v(
+      value('Planned'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry reference_country_submittedapproved__v(
+      value('Reference Country Submitted/Approved'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry waiting_for_reference_country__v(
+      value('Waiting for Reference Country'),
+      order(11),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

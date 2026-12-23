@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype reopened_state_type__v (
+   label('Reopened'),
+   active(true),
+   description('Used by LIMS to determine what lifecycle state records should go to after being reopened from a testing complete state.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

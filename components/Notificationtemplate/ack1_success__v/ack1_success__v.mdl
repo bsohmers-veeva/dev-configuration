@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate ack1_success__v (
+   label('MDN successfully processed'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.transmission__v'),
+   subject('${Custom.objectType} ${Custom.transmissionName}: MDN successfully processed'),
+   notification('<b>ACK 1 Success</b> - Please note ${Custom.transmissionNameLink} for ${Custom.objectType} of ${Custom.AdverseEventReport} was successfully processed'),
+   email_body('<b>ACK 1 Success</b> - Please note ${Custom.transmissionNameLink} for ${Custom.objectType} of ${Custom.AdverseEventReport} was successfully processed'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

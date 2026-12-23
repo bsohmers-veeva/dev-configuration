@@ -1,0 +1,6 @@
+RECREATE Picklist storage_site__v (
+   label('Storage Site'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype pdf_generated_successfully__v (
+   label('PDF Generated Successfully'),
+   active(true),
+   description('This state type will be assigned to Adverse Event Report Record when PDF is successfully generated'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.adverse_event_report_lifecycle__v'),
+   state_required(true)
+);

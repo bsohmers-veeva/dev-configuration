@@ -1,0 +1,12 @@
+RECREATE Jobmetadata start_classroom_signature_workflow__v (
+   label('VT: Start Classroom Learner Signature Workflow'),
+   active(true),
+   chunk_size(20),
+   continue_on_error(true),
+   description('Job that will begin Classroom Learner Esignature Workflows for relevant Training Assignments.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.instructorled.enhancements.esig.job.StartClassroomLearnerSignatureWorkflowJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

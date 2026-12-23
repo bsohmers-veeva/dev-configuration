@@ -1,0 +1,48 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.val_discrepancy__v">
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="title__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="investigation_summary__v" />
+            <vault:field reference="corrective_actions__v" />
+            <vault:field reference="retest_required__v" />
+            <vault:field reference="root_causes__v" />
+            <vault:field reference="conclusion__v" />
+            <vault:field reference="validation_inventory_item__v" />
+            <vault:field reference="name__v" />
+            <vault:control reference="val_app_discrepancy_user_control__v" name="discrepancy_owner__c" label="Discrepancy Owner" helpContent="Populate list of users from Validation Team members for: discrepancy_owner__v">
+                <vault:bind property="fieldNameToControl" value="discrepancy_owner__v" />
+            </vault:control>
+            <vault:field reference="date_occurred__v" />
+            <vault:field reference="date_closed__v" />
+            <vault:spacer />
+            <vault:spacer />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Test Steps" name="test_steps__c" helpContent="Test steps affected by the discrepancy.">
+        <vault:relatedObject relationship="related_discrepancies_svo__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="test_step__vr.name__v" width="200px" />
+            <vault:field reference="test_step__vr.object_type__v" width="200px" />
+            <vault:field reference="test_step__vr.step__v" width="200px" />
+            <vault:field reference="test_step__vr.step_title__v" width="200px" />
+            <vault:field reference="test_step__vr.complete__v" width="200px" />
+            <vault:field reference="test_step__vr.pass_fail_not_applicable__v" width="200px" />
+            <vault:field reference="test_step__vr.executor__v" width="200px" />
+            <vault:field reference="test_step__vr.state__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="System Details" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata apqr_program_generate_from_template_job__v (
+   label('Generate APQR Program from Template Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Generates an APQR Program from an AQPR Program Template'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.apqr.job.ApqrProgramGenerateFromTemplateJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout retraining_request_user_input_detail_pag__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Retraining Request User Input Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

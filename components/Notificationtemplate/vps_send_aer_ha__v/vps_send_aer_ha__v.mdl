@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate vps_send_aer_ha__v (
+   label('VPS: Send AER to Health Authority'),
+   active(true),
+   description('External notification used to submit or notify the Health Authority regarding a new or updated Adverse Event (AE) Report'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.adverse_event_report__v'),
+   subject('Adverse Event Report Submission: ${Custom.aer_object_type_name}'),
+   notification('New Adverse Event Report ${Custom.aer_object_type_name} - ${Custom.AERRecordName}'),
+   email_body('<p>Dear Health Authority Representative,</p> <p>An Adverse Event Report has been submitted to you for review and processing in accordance with regulatory requirements.</p> <p>Please review the details of the adverse event. You can access the full report and associated documentation in the attachment.</p> <p>If you have any questions or require additional information, please contact our Vigilance / Regulatory Affairs team immediately.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

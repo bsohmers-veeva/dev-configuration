@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="ContentHasBeenUploaded" />
+            </action>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="PropertyMeetsRuleCondition">
+                    <expression operator="isNotBlank">
+                        <expression operator="field" type="boolean">
+                            <value>Document.training_impact__c</value>
+                        </expression>
+                    </expression>
+                </EntryCriterion>
+            </action>
+        </actions>
+    </rule>
+</rules>

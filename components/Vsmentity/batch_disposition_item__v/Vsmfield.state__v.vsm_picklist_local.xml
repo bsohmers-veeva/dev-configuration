@@ -1,0 +1,23 @@
+<state__vs>
+    <value_overrides>
+        <value_override>
+            <name>canceled_state__v</name>
+            <label>Canceled</label>
+            <description>This item no longer applies and needs to be reviewed to complete this check.</description>
+        </value_override>
+        <value_override>
+            <name>closed_state__v</name>
+            <label>Closed</label>
+            <description>This item has been reviewed and no longer blocks check completion</description>
+        </value_override>
+        <value_override>
+            <name>inactive_state__v</name>
+            <label>Inactive</label>
+        </value_override>
+        <value_override>
+            <name>open_state__v</name>
+            <label>Open</label>
+            <description>This item still has pending actions and is blocking the completion of its check.</description>
+        </value_override>
+    </value_overrides>
+</state__vs>

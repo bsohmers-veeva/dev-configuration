@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation qual_ret_sched_qdocs_rejected_state__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.quality_retention_schedule_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.rejected__v'),
+   state_type('Lifecyclestatetype.qdocs_rejected_state__v')
+);

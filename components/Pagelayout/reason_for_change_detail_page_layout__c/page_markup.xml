@@ -1,0 +1,56 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.reason_for_change__v">
+    <vault:page label="Reason for Change Details" name="reason_for_change_details_page__c">
+        <vault:section title="Reason for Change Details" name="reason_for_change_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="status__v" />
+                <vault:field reference="modified_field_names__v" />
+                <vault:field reference="modified_field_labels__v" />
+                <vault:field reference="reason_for_change__v" />
+                <vault:field reference="comments__v" />
+                <vault:field reference="user__v" />
+                <vault:field reference="adverse_event_report__v" />
+                <vault:field reference="quality_batch__v" />
+                <vault:field reference="capaquality_event__v" />
+                <vault:field reference="change_control__v" />
+                <vault:field reference="complaint__v" />
+                <vault:field reference="deviation__v" />
+                <vault:field reference="deviation_batch__v" />
+                <vault:field reference="finding__v" />
+                <vault:field reference="investigation__v" />
+                <vault:field reference="lab_investigation__v" />
+                <vault:field reference="material__v" />
+                <vault:field reference="medtech_capa__v" />
+                <vault:field reference="mitigation_action__v" />
+                <vault:field reference="product__v" />
+                <vault:field reference="quality_event__v" />
+                <vault:field reference="quality_incident__v" />
+                <vault:field reference="qms_scar__v" />
+                <vault:field reference="scn_impact_assessment__v" />
+                <vault:field reference="supplier_change_notification__v" />
+                <vault:field reference="mt_complaint_details__v" />
+                <vault:field reference="capa_action__v" />
+                <vault:field reference="change_action__v" />
+                <vault:field reference="change_plan__v" />
+                <vault:field reference="complaint_batch__v" />
+                <vault:field reference="continuous_improvement__v" />
+                <vault:field reference="change_control_impact_assessment__v" />
+                <vault:field reference="issue_escalation__v" />
+                <vault:field reference="lab_investigation_batch__v" />
+                <vault:field reference="nonconformance__v" />
+                <vault:field reference="quality_event_batches__v" />
+                <vault:field reference="root_cause__v" />
+                <vault:control reference="rfc_pseudo_field_control__v" name="rfc_pseudo_field_control__c" label="Reason for Change Source Record" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Audit Trail" name="audit_trail__c" reference="rfc_audit_trail_section__v" />
+    </vault:page>
+    <vault:page label="System Information" name="system_information_page__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

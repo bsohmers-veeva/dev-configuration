@@ -1,0 +1,21 @@
+RECREATE Picklist periodic_review_decision__v (
+   label('Periodic Review Decision'),
+   active(false),
+   Picklistentry needs_revision__v(
+      value('Needs Revision'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry make_obsolete__v(
+      value('Make Obsolete'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry keep_effective__v(
+      value('Keep Effective'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,21 @@
+RECREATE Picklist probability__v (
+   label('Probability'),
+   active(true),
+   Picklistentry low__v(
+      value('Low'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry medium__v(
+      value('Medium'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry high__v(
+      value('High'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

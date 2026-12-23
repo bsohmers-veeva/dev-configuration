@@ -1,0 +1,14 @@
+RECREATE Page record_check_comparison_page__v (
+   label('Record Check Comparison'),
+   active(true),
+   client_distribution(),
+   default_client_code('record_check_comparison_page__v'),
+   description('This page is utilized to display the results of a Quality record check and allows an end user to compare records with one another'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qms.recordcheck.page.controller.RecordCheckComparisonPageController'),
+   url_path_name('record-check-comparison')
+);

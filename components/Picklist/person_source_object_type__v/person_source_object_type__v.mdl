@@ -1,0 +1,36 @@
+RECREATE Picklist person_source_object_type__v (
+   label('Person Source Object Type'),
+   active(true),
+   Picklistentry investigator__v(
+      value('Investigator'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry site_staff__v(
+      value('Site Staff'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry irb_iec_personnel__v(
+      value('IRB/IEC'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry internal_personnel__v(
+      value('Internal'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry vendor_personnel__v(
+      value('Vendor'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry base__v(
+      value('Base'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

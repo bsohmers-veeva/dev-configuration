@@ -1,0 +1,7 @@
+RECREATE Checklisttype qual_service_chklst_type__v (
+   label('Service Checklist Type'),
+   active(true),
+   target_object('Object.qms_org_qualification__v'),
+   target_object_type('Objecttype.qms_org_qualification__v.service__v'),
+   version_controlled(false)
+);

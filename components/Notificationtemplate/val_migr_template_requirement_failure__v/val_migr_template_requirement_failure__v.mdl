@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_migr_template_requirement_failure__v (
+   label('Val: Migr. Template Requirement Failure'),
+   active(true),
+   description('The notification is sent to Vault Owners when the migration of template requirements fails.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_template_requirement__v'),
+   subject('Notification: Migration of Template Requirements failed'),
+   notification('Please note that an error occurred while attempting to  migrate records. For the complete list of the errors, please refer to the notification sent to your email.'),
+   email_body('<p>Please note that an error occurred while attempting to migrate records.</p> <p>${Custom.MigrateTemplateReqErrorMsgSummary}</p><p>More details can be found from the job log: ${Custom.ValJobId}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

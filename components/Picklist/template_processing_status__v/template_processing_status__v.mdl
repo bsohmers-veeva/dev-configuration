@@ -1,0 +1,21 @@
+RECREATE Picklist template_processing_status__v (
+   label('Template Processing Status'),
+   active(true),
+   Picklistentry error__v(
+      value('Error'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry partial_application__v(
+      value('Partial Application'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry full_application__v(
+      value('Full Application'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

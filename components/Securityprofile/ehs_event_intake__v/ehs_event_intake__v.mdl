@@ -1,0 +1,6 @@
+RECREATE Securityprofile ehs_event_intake__v (
+   label('EHS Event Intake'),
+   active(true),
+   description('This security profile is used in the Veeva EHS application by EHS Event Intake PAL to create an EHS event record on behalf of a non-Vault user.'),
+   permission_sets('ehs_event_intake__v')
+);

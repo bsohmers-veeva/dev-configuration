@@ -1,0 +1,97 @@
+RECREATE Objecttype vault_package_data__v.base__v (
+   label('Base Inbound Package Data'),
+   label_plural('Base Inbound Package Data'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield checksum__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield data_action__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield data_type__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield deployment_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield include_object_record_attachments__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield key_field__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield record_count__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_migration_mode__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield stop_on_error__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield vault_package_step__v(
+      source('standard'),
+      required(true)
+   )
+);

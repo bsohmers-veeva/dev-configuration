@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_sync_entity_family_job__v (
+   label('VAL: Sync Entity Family'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Synchronizes requirements across entity family for application entity versions and requirements.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.entity.SyncEntityFamilyJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

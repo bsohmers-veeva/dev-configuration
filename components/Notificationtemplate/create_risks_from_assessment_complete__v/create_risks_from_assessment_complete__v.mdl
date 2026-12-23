@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate create_risks_from_assessment_complete__v (
+   label('Create Risks from Assessment Complete'),
+   active(true),
+   description('This notification is sent to a user when their request to create Risks from an existing Risk Assessment has completed.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Create Risks from Existing Assessment Complete'),
+   notification('Create Risks from Existing Assessment Completed: ${Custom.targetRiskAssessmentName} ( ${Custom.successCountCsv}, ${Custom.skipCountCsv}, ${Custom.failureCountCsv} )'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

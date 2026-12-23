@@ -1,0 +1,12 @@
+RECREATE Jobmetadata bulk_check_completion_job__v (
+   label('Bulk Check Completion job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This sdk job bulk completes the selected batch disposition check tasks, moving them to the complete state and setting their decision to compliant.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.batchrelease.core.job.BulkCheckCompletionJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

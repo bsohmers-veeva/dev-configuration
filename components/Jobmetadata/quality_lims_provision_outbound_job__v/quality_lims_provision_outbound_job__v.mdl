@@ -1,0 +1,12 @@
+RECREATE Jobmetadata quality_lims_provision_outbound_job__v (
+   label('Quality - LIMS Provision Outbound Reference Object Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Provisions the Outbound Side of the Object Connector Model for Quality - LIMS Reference Object Transfer'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.connections.limsintegration.provisioning.jobs.ProvisionOutboundReferenceObjectJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

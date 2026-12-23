@@ -1,0 +1,117 @@
+RECREATE Objecttype learner_role_person__v.base__v (
+   label('Base Learner Role-Person'),
+   label_plural('Base Learner Role-Persons'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield clinical_access_training_completion_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield creation_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dynamic_enrollment_configuration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield latest_automation_update_lrp__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learner_role__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield matching_rule__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield person__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield source_lifecycle_state__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_record_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield study__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_site__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_job_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield veevaid_registration_status__v(
+      source('standard'),
+      required(false)
+   )
+);

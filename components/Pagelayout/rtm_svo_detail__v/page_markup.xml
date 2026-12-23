@@ -1,0 +1,29 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.val_rtm_svo__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="validation_entity__v" />
+            <vault:field reference="requirement__v" />
+            <vault:field reference="deliverable__v" />
+            <vault:field reference="test_script__v" />
+            <vault:field reference="test_step__v" />
+            <vault:field reference="validation_inventory_item__v" />
+            <vault:field reference="name__v" />
+            <vault:field reference="pass_fail_not_applicable__v" />
+            <vault:field reference="test_complete__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="System Details" name="system_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

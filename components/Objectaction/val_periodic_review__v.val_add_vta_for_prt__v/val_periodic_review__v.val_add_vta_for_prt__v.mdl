@@ -1,0 +1,8 @@
+RECREATE Objectaction val_periodic_review__v.val_add_vta_for_prt__v (
+   label('Add Missing VTAs for Periodic Review'),
+   description('Add Missing VTAs for Periodic Review Team'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.periodicreview.AddVTAForPRTAction'),
+   active(true),
+   available_all_states(false)
+);

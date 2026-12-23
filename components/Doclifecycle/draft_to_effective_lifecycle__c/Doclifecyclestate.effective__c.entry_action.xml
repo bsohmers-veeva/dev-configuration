@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetPreviouslyApprovedToSuperseded" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetPropertyToCurrentDateIfNull" property="Document.effective_date__v" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="isBlank">
+            <expression operator="field" type="date">
+                <value>Document.next_periodic_review_date__c</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetFieldFromFormula" property="Document.next_periodic_review_date__c" expression="dateAdd(today(), days(365))" treatBlankAsZero="false" errorHandlingType="smartErrorHandling" />
+            </action>
+        </actions>
+    </rule>
+</rules>

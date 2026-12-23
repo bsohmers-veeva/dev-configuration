@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qms_change_related_object_state_failure__v (
+   label('QMS Change Related Object State Failed'),
+   active(true),
+   description('Notification sent to the executing user of the QMS Change Related Object Lifecycle State action containing the results of the action with failure information.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('QMS Change Related Object Lifecycle State Completed for ${Object.name__v} with Failures'),
+   notification('<p>The job you requested to QMS Change Related Object Lifecycle State for ${Object.name__v} has completed with failures.</p> <ul> <li>${Custom.relatedRecordSuccessCount} successes</li> <li><a href=${Custom.failureCsvUrl} target="_blank" rel="noopener noreferrer">${Custom.relatedRecordErrorCount} failures</a></li> </ul> <p> The job log can be found <a href=${Custom.jobExecutionLink}><b>here.</b></a></p></br><p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

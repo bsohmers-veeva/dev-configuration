@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layoutProperties xmlns="https://www.veevavault.com/schema/vault-sdk/view-model" version="3">
+    <sectionDefinition name="batchInformation" label="Batch Information" required="false">
+        <propertyDefinition name="batchFields" label="Batch Fields" description="Select Batch Object fields that will be displayed on the Batch Release page. The fields will be displayed in the Batch Information pane.">
+            <dataType type="String" required="false" multiValue="List"/>
+            <editor>
+                <control reference="object_field_list_control__sys">
+                    <property name="objectName" value="Object.quality_batch__v"/>
+                </control>
+            </editor>
+        </propertyDefinition>
+    </sectionDefinition>
+    <sectionDefinition name="batchDisposition" label="GMP Disposition" required="false">
+        <propertyDefinition name="dispositionFields" label="Batch Disposition Fields" description="Select Batch Disposition Object fields that will be displayed on the Batch Release page. The fields will be displayed in the Batch Disposition section.">
+            <dataType type="Component" required="false" multiValue="List">
+                <componentType value="Object.Field"/>
+            </dataType>
+            <default>
+                <list>
+                    <item value="batch_disposition__v.name__v"/>
+                    <item value="batch_disposition__v.due_date__v"/>
+                    <item value="batch_disposition__v.procedure__v"/>
+                    <item value="batch_disposition__v.decision__v"/>
+                    <item value="batch_disposition__v.justification__v"/>
+                    <item value="batch_disposition__v.completion_date__v"/>
+                </list>
+            </default>
+            <editor>
+                <control reference="object_field_list_control__sys">
+                    <property name="objectType" value="batch_disposition__v.gmp_disposition__v"/>
+                </control>
+            </editor>
+        </propertyDefinition>
+    </sectionDefinition>
+    <sectionDefinition name="marketShipDisposition" label="Market Ship Disposition" required="false">
+        <propertyDefinition name="dispositionFields" label="Market Ship Disposition Fields" description="Select Batch Disposition Object fields that will be displayed on the Batch Release page for Market Ship Decisions. The fields will be displayed in the Batch Disposition section.">
+            <dataType type="Component" required="false" multiValue="List">
+                <componentType value="Object.Field"/>
+            </dataType>
+            <default>
+                <list>
+                    <item value="batch_disposition__v.name__v"/>
+                    <item value="batch_disposition__v.due_date__v"/>
+                    <item value="batch_disposition__v.procedure__v"/>
+                    <item value="batch_disposition__v.decision__v"/>
+                    <item value="batch_disposition__v.justification__v"/>
+                    <item value="batch_disposition__v.completion_date__v"/>
+                    <item value="batch_disposition__v.market__v"/>
+                </list>
+            </default>
+            <editor>
+                <control reference="object_field_list_control__sys">
+                    <property name="objectType" value="batch_disposition__v.market_ship_decision__v"/>
+                </control>
+            </editor>
+        </propertyDefinition>
+    </sectionDefinition>
+    <sectionDefinition name="studyShipDisposition" label="Study Ship Disposition" required="false">
+        <propertyDefinition name="dispositionFields" label="Study Ship Disposition Fields" description="Select Batch Disposition Object fields that will be displayed on the Batch Release page for Study Ship Decisions. The fields will be displayed in the Batch Disposition section.">
+            <dataType type="Component" required="false" multiValue="List">
+                <componentType value="Object.Field"/>
+            </dataType>
+            <default>
+                <list>
+                    <item value="batch_disposition__v.name__v"/>
+                    <item value="batch_disposition__v.due_date__v"/>
+                    <item value="batch_disposition__v.procedure__v"/>
+                    <item value="batch_disposition__v.decision__v"/>
+                    <item value="batch_disposition__v.justification__v"/>
+                    <item value="batch_disposition__v.completion_date__v"/>
+                </list>
+            </default>
+            <editor>
+                <control reference="object_field_list_control__sys">
+                    <property name="objectType" value="batch_disposition__v.study_ship_decision__v"/>
+                </control>
+            </editor>
+        </propertyDefinition>
+    </sectionDefinition>
+    <sectionDefinition name="checksGrid" label="Checks Grid" required="false">
+        <propertyDefinition name="columns" label="Columns" description="Select columns that will be displayed on the Batch Release page for the Checks Grid.">
+            <dataType type="Component" required="false" multiValue="List">
+                <componentType value="Object.Field"/>
+            </dataType>
+            <default>
+                <list>
+                    <item value="batch_disposition_check_task__v.due_datetime__v"/>
+                    <item value="batch_disposition_check_task__v.due_date__v"/>
+                    <item value="batch_disposition_check_task__v.assigned_to__v"/>
+                    <item value="batch_disposition_check_task__v.state__v"/>
+                    <item value="batch_disposition_check_task__v.decision__v"/>
+                    <item value="batch_disposition_check_task__v.justification__v"/>
+                    <item value="batch_disposition_check_task__v.completion_date__v"/>
+                    <item value="batch_disposition_item__v.material__v"/>
+                    <item value="batch_disposition_item__v.input_batch__v"/>
+                    <item value="batch_disposition_check_task__v.procedure__v"/>
+                </list>
+            </default>
+            <editor>
+                <control reference="batchrelease_checks_grid_column_layout__v"/>
+            </editor>
+        </propertyDefinition>
+    </sectionDefinition>
+</layoutProperties>

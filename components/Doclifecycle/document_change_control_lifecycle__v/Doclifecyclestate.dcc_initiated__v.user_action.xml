@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <expression operator="eq">
+            <expression operator="field" type="string">
+                <value>Document.document_change_action__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>change__c</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="change_document_approval__vs" label="Route for Change Approval" publicKey="route_for_change_approval__vs" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="eq">
+            <expression operator="field" type="string">
+                <value>Document.document_change_action__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>obsolete__c</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="withdraw_document_approval__vs" label="Route for Obsolete Approval" publicKey="route_for_withdrawal_approval__vs" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="closed__c" label="Close this DCR" publicKey="close_this_dcr__vs" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="emergency_change_control_approval__vs" label="Emergency Change Approval" publicKey="emergency_change_approval__vs" />
+            </action>
+        </actions>
+    </rule>
+</rules>

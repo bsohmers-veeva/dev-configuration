@@ -1,0 +1,48 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.val_activity__v">
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="purpose__v" />
+            <vault:field reference="scope__v" />
+            <vault:field reference="activity_type__v" />
+            <vault:control reference="val_app_activity_user_control__v" name="activity_owner__c" label="Activity Owner" helpContent="Populate list of users from Validation Team members for: activity_owner__v">
+                <vault:bind property="fieldNameToControl" value="activity_owner__v" />
+            </vault:control>
+            <vault:spacer />
+            <vault:field reference="validation_inventory_item__v" />
+            <vault:field reference="validation_entity__v" />
+            <vault:field reference="activity_start_date__v" />
+            <vault:field reference="activity_end_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Risk Profile" name="activity_risk_profile__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="activity_risk__v" />
+            <vault:field reference="activity_risk_justification__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Deliverables" name="validation_deliverables__c" helpContent="Deliverables that are within the scope of the validation activity.">
+        <vault:relatedObject relationship="validation_deliverables_svo__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="short_description_title__v" width="200px" />
+            <vault:field reference="object_type__v" width="200px" />
+            <vault:field reference="start_date__v" width="200px" />
+            <vault:field reference="due_date__v" width="200px" />
+            <vault:field reference="completion_date__v" width="200px" />
+            <vault:field reference="state__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="System Details" name="val_activity_system_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

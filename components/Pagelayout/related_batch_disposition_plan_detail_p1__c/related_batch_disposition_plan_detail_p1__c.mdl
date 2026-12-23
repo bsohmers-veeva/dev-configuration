@@ -1,0 +1,8 @@
+RECREATE Pagelayout related_batch_disposition_plan_detail_p1__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Related Batch Disposition Plan Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

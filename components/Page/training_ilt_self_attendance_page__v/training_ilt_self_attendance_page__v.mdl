@@ -1,0 +1,14 @@
+RECREATE Page training_ilt_self_attendance_page__v (
+   label('Veeva Training: ILT Learner Self Attendance Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('training_ilt_self_attendance_page__v'),
+   description('Page that performs self-attendance logic for Instructor Led Training'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.instructorled.enhancements.learnerattendance.page.IltSelfAttendancePageController'),
+   url_path_name('training-ilt-attendance')
+);

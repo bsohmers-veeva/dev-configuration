@@ -1,0 +1,19 @@
+RECREATE Queue qms_rim_outbound_queue__v (
+   label('QMS to RIM Outbound Queue'),
+   active(true),
+   description(),
+   message_delivery_event_handler(),
+   message_delivery_event_handler_user(''),
+   message_processor(),
+   message_processor_user(),
+   rollback_on_error(true),
+   sequential(false),
+   type('outbound'),
+   Queueconnection qms_to_rim_connection__v(
+      label('QMS to RIM Connection'),
+      active(true),
+      connection_name('qms_to_rim__v'),
+      connection_type('vault_to_vault__sys'),
+      deliver_to_queue('qms_rim_inbound_queue__v')
+   )
+);

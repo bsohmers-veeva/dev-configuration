@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation training_impact_as_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.training_impact_assessment_detail_lc__v'),
+   object_lifecycle_state('Objectlifecyclestate.initiated_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

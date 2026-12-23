@@ -1,0 +1,139 @@
+RECREATE Objectlifecycle record_lock_ui__c (
+   label('Record Lock UI'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.active_state__c'),
+   description(),
+   Objectlifecyclestate active_state__c(
+      label('Active'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__c(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate testme_state__c(
+      label('testme'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateuseraction active_state__c.change_state_to_testme_useraction__c(
+      label('Change State to testme'),
+      rule(@Objectlifecyclestateuseraction.active_state__c.change_state_to_testme_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction inactive_state__c.change_state_to_active_useraction__c(
+      label('Change State to Active'),
+      rule(@Objectlifecyclestateuseraction.inactive_state__c.change_state_to_active_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction testme_state__c.change_state_to_inactive_useraction__c(
+      label('Change State to Inactive'),
+      rule(@Objectlifecyclestateuseraction.testme_state__c.change_state_to_inactive_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecycleevent create_record__c(
+      event('create_record'),
+      rule(@Objectlifecycleevent.create_record__c.rule.xml),
+      order(0)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclerole approver1__c(
+      active(true),
+      application_role('Applicationrole.approver__c'),
+      permissions()
+   ),
+   Objectlifecyclerole learner__c(
+      active(true),
+      application_role('Applicationrole.learner__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.testme_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.testme_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.testme_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.testme_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.testme_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.testme_state__c'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission approver1_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.testme_state__c'),
+      role('Objectlifecyclerole.approver1__c'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission learner_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.testme_state__c'),
+      role('Objectlifecyclerole.learner__c'),
+      permission('Read')
+   )
+);

@@ -1,0 +1,23 @@
+RECREATE Appsecurityrule ehs_secured_by_fac_and_biz_func__v (
+   label(),
+   active(true),
+   allow_custom_objects(false),
+   description(),
+   help_content(),
+   Appsecurityfield ehs_business_function_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.business_function__v'),
+      picklist(),
+      type('OBJECT')
+   ),
+   Appsecurityfield ehs_facility_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.qms_organization__qdm'),
+      picklist(),
+      type('OBJECT')
+   )
+);

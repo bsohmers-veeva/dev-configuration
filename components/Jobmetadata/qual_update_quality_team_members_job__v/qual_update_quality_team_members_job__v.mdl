@@ -1,0 +1,12 @@
+RECREATE Jobmetadata qual_update_quality_team_members_job__v (
+   label('Update Quality Team Members Job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('This job updates the appropriate Quality Team Members according to the provided request.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.easyroleassignment.jobs.updateteammembers.UpdateQualityTeamMembersJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

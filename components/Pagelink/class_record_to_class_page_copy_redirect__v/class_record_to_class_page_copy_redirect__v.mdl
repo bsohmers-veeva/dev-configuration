@@ -1,0 +1,11 @@
+RECREATE Pagelink class_record_to_class_page_copy_redirect__v (
+   label('Instructor Led Training Copy Redirect'),
+   description('Redirects Class records to ILT Class Page'),
+   url('https://{{Vault.domain}}/ui/#app/page/{{Page.url_path_name}}?id={{Related.SourceId}}&mode=copy'),
+   mode('Copy'),
+   page_type('Object'),
+   object('Object.class_schedule__v'),
+   active(true),
+   disable_type_select(false),
+   page('Page.training_instructor_led_class_page__v')
+);

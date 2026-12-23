@@ -1,0 +1,389 @@
+RECREATE Objectlifecycle training_assignment_lifecycle__v (
+   label('Training Assignment Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.created_state__v'),
+   description(),
+   Objectlifecyclestate assigned_state__v(
+      label('Assigned'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('At this state, workflow task, due date, etc. is set by system'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate cancelled_state__v(
+      label('Cancelled'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('If a record is cancelled (user leaves company, opened in error), Admin can cancel record'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate class_in_progress_state__v(
+      label('Class In Progress'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate class_scheduled_state__v(
+      label('Class Scheduled'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate completed_not_qualified_state__v(
+      label('Completed - Not Qualified'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('In this state, the Evaluator has determined that the Learner is not qualified.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate completed_state__v(
+      label('Completed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('After a user completes workflow task, record is in this state'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate created_state__v(
+      label('Created'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('The initial state when a record is created. Workflow tasks are not assigned here'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate did_not_complete_class_state__v(
+      label('Did Not Complete Class'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_evaluation_preparation_state__v(
+      label('In Evaluation Preparation'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('In this state, the Evaluator is preparing to conduct an evaluation for a Learner.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_evaluation_state__v(
+      label('In Evaluation'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('In this state, the Evaluator is evaluating the Learner.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_learner_review_state__v(
+      label('In Learner Review'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_verification_state__v(
+      label('In Verification'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__v(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate pending_substitute_completion_state__v(
+      label('Pending Substitute Completion'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate resolved__v(
+      label('Resolved'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('In this state, records are considered closed. They are ignored by system for all future evaluation'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate select_evaluator__v(
+      label('Select Evaluator'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('In this state the Learner must select the Evaluator.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate training_on_hold_state__v(
+      label('Training On Hold'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('In this state, the training is on hold.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate waiting_for_class_scheduled_state__v(
+      label('Waiting for Class To Be Scheduled'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateentryaction assigned_state__v.complete_evaluation_training_assignment__v(
+      rule(@Objectlifecyclestateentryaction.assigned_state__v.complete_evaluation_training_assignment__v.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction assigned_state__v.start_complete_external_training__v(
+      rule(@Objectlifecyclestateentryaction.assigned_state__v.start_complete_external_training__v.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction assigned_state__v.start_complete_training__v(
+      rule(@Objectlifecyclestateentryaction.assigned_state__v.start_complete_training__v.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction assigned_state__v.start_gcp_certification_complete__v(
+      rule(@Objectlifecyclestateentryaction.assigned_state__v.start_gcp_certification_complete__v.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction assigned_state__v.start_view_classroom_training_assignment__v(
+      rule(@Objectlifecyclestateentryaction.assigned_state__v.start_view_classroom_training_assignment__v.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction in_learner_review_state__v.start_gcp_certification_resubmit__v(
+      rule(@Objectlifecyclestateentryaction.in_learner_review_state__v.start_gcp_certification_resubmit__v.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction in_learner_review_state__v.start_resubmit_external_training__v(
+      rule(@Objectlifecyclestateentryaction.in_learner_review_state__v.start_resubmit_external_training__v.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction in_verification_state__v.start_verify_external_training__v(
+      rule(@Objectlifecyclestateentryaction.in_verification_state__v.start_verify_external_training__v.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateuseraction assigned_state__v.da_change_state_to_cancelled_useraction__v(
+      label('Change State to Cancelled'),
+      rule(@Objectlifecyclestateuseraction.assigned_state__v.da_change_state_to_cancelled_useraction__v.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction created_state__v.change_state_to_completed_useraction__v(
+      label('Change State to Completed'),
+      rule(@Objectlifecyclestateuseraction.created_state__v.change_state_to_completed_useraction__v.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction created_state__v.change_state_to_cancelled_useraction__v(
+      label('Change State to Cancelled'),
+      rule(@Objectlifecyclestateuseraction.created_state__v.change_state_to_cancelled_useraction__v.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclerole designated_evaluator__v(
+      active(true),
+      application_role('Applicationrole.designated_evaluator__v'),
+      permissions()
+   ),
+   Objectlifecyclerole direct_manager__v(
+      active(true),
+      application_role('Applicationrole.direct_manager__v'),
+      permissions()
+   ),
+   Objectlifecyclerole evaluator__v(
+      active(true),
+      application_role('Applicationrole.evaluator__v'),
+      permissions()
+   ),
+   Objectlifecyclerole learner__v(
+      active(true),
+      application_role('Applicationrole.learner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole prospective_evaluator__v(
+      active(true),
+      application_role('Applicationrole.prospective_evaluator__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.assigned_state__v',
+         'Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.class_in_progress_state__v',
+         'Objectlifecyclestate.class_scheduled_state__v',
+         'Objectlifecyclestate.completed_not_qualified_state__v',
+         'Objectlifecyclestate.completed_state__v',
+         'Objectlifecyclestate.created_state__v',
+         'Objectlifecyclestate.did_not_complete_class_state__v',
+         'Objectlifecyclestate.in_evaluation_preparation_state__v',
+         'Objectlifecyclestate.in_evaluation_state__v',
+         'Objectlifecyclestate.in_learner_review_state__v',
+         'Objectlifecyclestate.in_verification_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.pending_substitute_completion_state__v',
+         'Objectlifecyclestate.resolved__v',
+         'Objectlifecyclestate.select_evaluator__v',
+         'Objectlifecyclestate.training_on_hold_state__v',
+         'Objectlifecyclestate.waiting_for_class_scheduled_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.assigned_state__v',
+         'Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.completed_state__v',
+         'Objectlifecyclestate.created_state__v',
+         'Objectlifecyclestate.inactive_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.assigned_state__v',
+         'Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.completed_state__v',
+         'Objectlifecyclestate.created_state__v',
+         'Objectlifecyclestate.inactive_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.assigned_state__v',
+         'Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.class_in_progress_state__v',
+         'Objectlifecyclestate.class_scheduled_state__v',
+         'Objectlifecyclestate.completed_not_qualified_state__v',
+         'Objectlifecyclestate.completed_state__v',
+         'Objectlifecyclestate.created_state__v',
+         'Objectlifecyclestate.did_not_complete_class_state__v',
+         'Objectlifecyclestate.in_evaluation_preparation_state__v',
+         'Objectlifecyclestate.in_evaluation_state__v',
+         'Objectlifecyclestate.in_learner_review_state__v',
+         'Objectlifecyclestate.in_verification_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.pending_substitute_completion_state__v',
+         'Objectlifecyclestate.resolved__v',
+         'Objectlifecyclestate.select_evaluator__v',
+         'Objectlifecyclestate.training_on_hold_state__v',
+         'Objectlifecyclestate.waiting_for_class_scheduled_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.assigned_state__v',
+         'Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.completed_state__v',
+         'Objectlifecyclestate.created_state__v',
+         'Objectlifecyclestate.inactive_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.assigned_state__v',
+         'Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.completed_state__v',
+         'Objectlifecyclestate.created_state__v',
+         'Objectlifecyclestate.inactive_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.assigned_state__v',
+         'Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.class_in_progress_state__v',
+         'Objectlifecyclestate.class_scheduled_state__v',
+         'Objectlifecyclestate.completed_not_qualified_state__v',
+         'Objectlifecyclestate.completed_state__v',
+         'Objectlifecyclestate.created_state__v',
+         'Objectlifecyclestate.did_not_complete_class_state__v',
+         'Objectlifecyclestate.in_evaluation_preparation_state__v',
+         'Objectlifecyclestate.in_evaluation_state__v',
+         'Objectlifecyclestate.in_learner_review_state__v',
+         'Objectlifecyclestate.in_verification_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.pending_substitute_completion_state__v',
+         'Objectlifecyclestate.resolved__v',
+         'Objectlifecyclestate.select_evaluator__v',
+         'Objectlifecyclestate.training_on_hold_state__v',
+         'Objectlifecyclestate.waiting_for_class_scheduled_state__v'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission learner_read__c(
+      states('Objectlifecyclestate.assigned_state__v',
+         'Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.class_in_progress_state__v',
+         'Objectlifecyclestate.class_scheduled_state__v',
+         'Objectlifecyclestate.completed_state__v',
+         'Objectlifecyclestate.created_state__v',
+         'Objectlifecyclestate.did_not_complete_class_state__v',
+         'Objectlifecyclestate.waiting_for_class_scheduled_state__v'),
+      role('Objectlifecyclerole.learner__v'),
+      permission('Read')
+   )
+);

@@ -1,0 +1,36 @@
+RECREATE Picklist learngxp_update_definition__v (
+   label('LearnGxP Update Definition'),
+   active(true),
+   Picklistentry course_redesign__v(
+      value('Course Redesign'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry regulation_change__v(
+      value('Regulation Change'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry technical_bug_fix__v(
+      value('Technical/Bug Fix'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry grammar_fix__v(
+      value('Grammar Fix'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry exam_update__v(
+      value('Exam Update'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

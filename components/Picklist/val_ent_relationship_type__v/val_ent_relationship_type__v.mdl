@@ -1,0 +1,31 @@
+RECREATE Picklist val_ent_relationship_type__v (
+   label('Validation Entity Relationship Types'),
+   active(true),
+   Picklistentry supports__v(
+      value('Supports'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry is_supported_by__v(
+      value('Is Supported By'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry from_system_to_interface__v(
+      value('From System to Interface'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry from_interface_to_system__v(
+      value('From Interface to System'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry bidirectional__v(
+      value('Bidirectional'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

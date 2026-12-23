@@ -1,0 +1,39 @@
+RECREATE Vsmentity quality_event_organization__v (
+   label('Quality Event-Organization'),
+   active(false),
+   description('A junction object that represents the relationship between a Quality Event and an Organization, capturing which organizations are involved in or associated with a given quality event. This object is used in quality management workflows to track organizational accountability, involvement, or impact across quality incidents, deviations, complaints, or other quality events. It enables reporting and querying on which organizations are linked to specific quality events, supporting cross-functional quality oversight and regulatory compliance.'),
+   synonyms('related organization',
+      'impacted organization',
+      'related org',
+      'impacted org'),
+   target('Object.quality_event_organization__v'),
+   target_label('Quality Event-Organization'),
+   Vsmfield organization__v(
+      label('Organization'),
+      active(false),
+      description('Reference to the organization associated with this quality event. Use this field to identify which site, or facility is linked to the quality event, or to filter quality events by a specific organization.'),
+      example_values(),
+      synonyms('org',
+         'company',
+         'site',
+         'facility'),
+      target('organization__v'),
+      target_label('Organization'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield quality_event__v(
+      label('Quality Event'),
+      active(false),
+      description('Reference to the parent quality event linked to this organization relationship. Use this field to identify which quality event is associated with the organization, or to retrieve all organizations involved in a specific quality event.'),
+      example_values(),
+      synonyms('QE',
+         'event',
+         'quality issue',
+         'incident'),
+      target('quality_event__v'),
+      target_label('Quality Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

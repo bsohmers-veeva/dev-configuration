@@ -1,0 +1,21 @@
+RECREATE Picklist metric_type__sys (
+   label('Metric Type'),
+   active(true),
+   Picklistentry cycle_time__sys(
+      value('Cycle Time'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry volume__sys(
+      value('Volume'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry quality__sys(
+      value('Quality'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

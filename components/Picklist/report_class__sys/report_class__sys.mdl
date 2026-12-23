@@ -1,0 +1,16 @@
+RECREATE Picklist report_class__sys (
+   label('Report Class'),
+   active(true),
+   Picklistentry standard__sys(
+      value('Standard'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry view__sys(
+      value('View'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

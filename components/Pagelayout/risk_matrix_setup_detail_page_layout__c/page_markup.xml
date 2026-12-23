@@ -1,0 +1,21 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.risk_matrix_setup__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="risk_level_value_color__v" />
+            <vault:field reference="risk_matrix__v" />
+            <vault:field reference="occurrence__v" />
+            <vault:field reference="risk_level__v" />
+            <vault:field reference="severity__v" />
+            <vault:field reference="risk_level_qual_color__v" />
+            <vault:field reference="risk_level_color_icon__v" />
+            <vault:field reference="risk_level_value__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

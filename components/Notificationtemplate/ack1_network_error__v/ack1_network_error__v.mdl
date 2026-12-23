@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate ack1_network_error__v (
+   label('MDN network error(s) encountered'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component('Object.transmission__v'),
+   subject('${Custom.objectType} ${Custom.transmissionName}: MDN error(s) encountered'),
+   notification('<b>ACK 1 Failed</b> - Please note that an error has occurred in submitting ${Custom.transmissionNameLink} for ${Custom.objectType} of ${Custom.AdverseEventReport}. <p>See below for reason: Network Error - We were unable to connect to the FDA Gateway. Please try again</p>'),
+   email_body('<b>ACK 1 Failed</b> - Please note that an error has occurred in submitting ${Custom.transmissionNameLink} for ${Custom.objectType} of ${Custom.AdverseEventReport}. <p>See below for reason: Network Error - We were unable to connect to the FDA Gateway. Please try again</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

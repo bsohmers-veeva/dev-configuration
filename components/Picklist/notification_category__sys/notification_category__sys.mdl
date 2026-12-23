@@ -1,0 +1,41 @@
+RECREATE Picklist notification_category__sys (
+   label('Notification Categories'),
+   active(true),
+   Picklistentry annotation_replies__sys(
+      value('Annotation Replies'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry send_as_link__sys(
+      value('Send As Link'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry shared_views__sys(
+      value('Shared Views'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry tasks__sys(
+      value('Tasks'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry user_mentions__sys(
+      value('User Mentions'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry favorite_documents__sys(
+      value('Favorite Documents'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry none__sys(
+      value('None'),
+      order(6),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

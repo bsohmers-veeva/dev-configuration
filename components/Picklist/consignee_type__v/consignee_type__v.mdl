@@ -1,0 +1,16 @@
+RECREATE Picklist consignee_type__v (
+   label('Consignee Type'),
+   active(true),
+   Picklistentry internal__v(
+      value('Internal'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry external__v(
+      value('External'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

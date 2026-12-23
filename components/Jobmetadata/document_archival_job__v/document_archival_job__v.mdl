@@ -1,0 +1,14 @@
+RECREATE Jobmetadata document_archival_job__v (
+   label('Document Archival Job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('This job archives the target document when the Ready for Archival field on a Quality Document Retention Schedule record is set to Yes.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qualitydocs.documentretentionmanagement.job.DocumentArchivalJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

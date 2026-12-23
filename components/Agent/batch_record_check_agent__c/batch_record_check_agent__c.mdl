@@ -1,0 +1,33 @@
+RECREATE Agent batch_record_check_agent__c (
+   label('Batch Record Check Agent'),
+   active(true),
+   agent_user('[agent]batch_record_check_agent__c'),
+   class('Agentclass.com.veeva.vault.system.agent.BaseDocumentAgent'),
+   description('This Agent will complete Quick Checks to ensure a batch record is ready to be approved.'),
+   document_type('Doctype.manufacturing__c'),
+   model_level('ADVANCED'),
+   object(),
+   object_type(),
+   objective('${bound_source_major_version__v}'),
+   supplemental_objective(),
+   Agentaction batch_record_check__c(
+      label('Batch Record Check'),
+      active(true),
+      api_access(true),
+      description('This will review documents and complete document readiness checks'),
+      hide_in_chat(),
+      instructions('Complete document readiness checks by understanding the check and reviewing the document content to decide if that check''s criteria is satisfied.'),
+      supplemental_instructions(),
+      support_chat(true),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   ),
+   Agentcontext batch_record_check__c(
+      label('Batch Record Check'),
+      active(true),
+      always_include(true),
+      context_configuration(@Agentcontext.batch_record_check__c.context_configuration.xml),
+      context_type('Aicontexttype.document_data_content__sys'),
+      description()
+   )
+);

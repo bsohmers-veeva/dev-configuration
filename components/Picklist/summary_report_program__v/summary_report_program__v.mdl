@@ -1,0 +1,11 @@
+RECREATE Picklist summary_report_program__v (
+   label('Summary Report Program'),
+   active(true),
+   Picklistentry fda_vmsr__v(
+      value('FDA VMSR'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

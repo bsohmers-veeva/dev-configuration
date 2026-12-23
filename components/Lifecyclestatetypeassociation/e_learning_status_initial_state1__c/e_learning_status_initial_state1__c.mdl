@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation e_learning_status_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.e_learning_status_detail_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.initiated_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

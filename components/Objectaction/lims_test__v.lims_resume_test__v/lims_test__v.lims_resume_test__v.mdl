@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_test__v.lims_resume_test__v (
+   label('Resume Test'),
+   description('Resume execution of a test for a sample or set of samples.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.testexecution.testexecutionpage.actions.ResumeTest'),
+   active(true),
+   available_all_states(false)
+);

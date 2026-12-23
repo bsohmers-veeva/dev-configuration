@@ -1,0 +1,16 @@
+RECREATE Picklist val_production_use_status__v (
+   label('Production Use Status'),
+   active(true),
+   Picklistentry not_in_use__v(
+      value('Not in use'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry in_use__v(
+      value('In use'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

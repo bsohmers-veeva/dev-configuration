@@ -1,0 +1,88 @@
+RECREATE Objecttype lims_lab_sample_movement__v.base__v (
+   label('Base Lab Sample Movement'),
+   label_plural('Base Lab Sample Movements'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield end_time__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lab_location__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lab_sample__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield moved_from__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield moved_to__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield movement_type__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield start_time__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield user_placing__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield user_removing__v(
+      source('standard'),
+      required(true)
+   ),
+   Typeaction delete_record_and_related_signatures__sys(
+      action('lims_lab_sample_movement__v.delete_record_and_related_signatures__sys')
+   )
+);

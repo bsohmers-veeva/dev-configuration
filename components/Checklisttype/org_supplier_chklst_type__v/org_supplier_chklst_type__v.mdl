@@ -1,0 +1,7 @@
+RECREATE Checklisttype org_supplier_chklst_type__v (
+   label('Supplier Checklist Type'),
+   active(true),
+   target_object('Object.qms_organization__qdm'),
+   target_object_type('Objecttype.qms_organization__qdm.supplier__qdm'),
+   version_controlled(false)
+);

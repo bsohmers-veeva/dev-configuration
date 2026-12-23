@@ -1,0 +1,8 @@
+RECREATE Objectaction batch_disposition__v.download_documents1__c (
+   label('Amend'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.batchrelease.core.action.sharedisposition.DownloadDocumentsAction'),
+   active(true),
+   available_all_states(false)
+);

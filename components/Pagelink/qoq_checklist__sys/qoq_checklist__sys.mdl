@@ -1,0 +1,10 @@
+RECREATE Pagelink qoq_checklist__sys (
+   label('Checklist Respondent'),
+   url('https://{{Vault.domain}}/ui/#sys/page/{{Page.url_path_name}}/~/{{Metadata.name}}/{{Object.id}}'),
+   mode('View'),
+   page_type('Object'),
+   object('Object.qoq_checklist__sys'),
+   active(true),
+   disable_type_select(false),
+   page('Page.checklist_system_page__sys')
+);

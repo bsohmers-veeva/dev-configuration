@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype no_impact_identified__v (
+   label('No Impact Identified'),
+   active(true),
+   description('Vault uses this state type in the Spark Integration between Quality and Regulatory vaults. This state type specifies the target state for an Impact Assessment record if there are no impacts from Regulatory.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

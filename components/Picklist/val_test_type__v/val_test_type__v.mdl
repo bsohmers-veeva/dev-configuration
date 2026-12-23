@@ -1,0 +1,31 @@
+RECREATE Picklist val_test_type__v (
+   label('Test Type'),
+   active(true),
+   Picklistentry iq__v(
+      value('IQ'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry dq__v(
+      value('DQ'),
+      order(1),
+      active(false)
+   ),
+   Picklistentry oq__v(
+      value('OQ'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry ppq__v(
+      value('PPQ'),
+      order(3),
+      active(false)
+   ),
+   Picklistentry pq__v(
+      value('PQ'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

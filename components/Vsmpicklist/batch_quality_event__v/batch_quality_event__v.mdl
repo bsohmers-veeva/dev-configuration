@@ -1,0 +1,11 @@
+RECREATE Vsmpicklist batch_quality_event__v (
+   label('Quality Event'),
+   active(true),
+   description('Categorizes the type of quality event associated with this check, such as deviations, change control, complaint, or lab investigation, to support quality management and regulatory compliance tracking.'),
+   synonyms('quality event type',
+      'QE category',
+      'quality incident classification',
+      'batch quality issue'),
+   target('Picklist.batch_quality_event__v'),
+   target_label('Quality Event')
+);

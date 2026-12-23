@@ -1,0 +1,20 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.disposition_plan_autonumber__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="title__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Batch Disposition Plans" name="batch_disposition_plans__c">
+        <vault:relatedObject relationship="batch_disposition_plans__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="effective_end_date__v" width="200px" />
+            <vault:field reference="effective_start_date__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+</vault:page>

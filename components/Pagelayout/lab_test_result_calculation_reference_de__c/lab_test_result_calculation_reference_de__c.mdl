@@ -1,0 +1,8 @@
+RECREATE Pagelayout lab_test_result_calculation_reference_de__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Lab Test Result Calculation Reference Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

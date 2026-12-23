@@ -1,0 +1,93 @@
+RECREATE Objecttype formula_object__c.base__v (
+   label('Base formula object'),
+   label_plural('Base formula object'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield datetime__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield formula_boolean__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield formula_currency__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield formula_date__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield formula_datetime__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield formula_icon__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield formula_link__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield formula_number__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield formula_text__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield number__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

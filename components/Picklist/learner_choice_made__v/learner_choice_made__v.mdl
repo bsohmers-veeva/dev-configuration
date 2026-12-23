@@ -1,0 +1,21 @@
+RECREATE Picklist learner_choice_made__v (
+   label('Learner Choice Made?'),
+   active(true),
+   Picklistentry learner_choice_not_made__v(
+      value('Learner Choice Not Made'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry learner_choice_made__v(
+      value('Learner Choice Made'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry learner_choice_not_available__v(
+      value('Learner Choice Not Available'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata async_facilitated_training_job__v (
+   label('Facilitated Training'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Completes Training Assignments when the Facilitated Training Request is completed'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.facilitatedtraining.job.AsyncFacilitatedTrainingRequestJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,73 @@
+RECREATE Objecttype source_crosslink_document__sys.base__v (
+   label('Base Source - CrossLink Document'),
+   label_plural('Base Source - CrossLink Documents'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield crosslink_document_id__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield crosslink_document_major_version__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield crosslink_document_minor_version__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield crosslink_document_vault_id__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield crosslink_source_type__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield source_document_id__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

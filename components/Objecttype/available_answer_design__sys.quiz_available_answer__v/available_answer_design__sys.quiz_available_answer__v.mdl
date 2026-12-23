@@ -1,0 +1,93 @@
+RECREATE Objecttype available_answer_design__sys.quiz_available_answer__v (
+   label('Quiz: Available Answer'),
+   label_plural('Quiz: Available Answers'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield answer_text__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield available_answer__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield correct_answer__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield order__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield question_design__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield reference_media__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield reference_media_unbound__sys(
+      source('custom'),
+      required(false)
+   ),
+   Typefield score__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

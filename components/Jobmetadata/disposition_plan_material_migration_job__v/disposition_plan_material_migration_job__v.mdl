@@ -1,0 +1,12 @@
+RECREATE Jobmetadata disposition_plan_material_migration_job__v (
+   label('Migrate Disposition Plan Materials'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('A job to migrate records from the obsolete batch disposition plan material object to the new object.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.batchrelease.core.job.DispositionPlanMaterialMigrationJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

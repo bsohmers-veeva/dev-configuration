@@ -1,0 +1,93 @@
+RECREATE Objecttype rc_insights_summary_data__v.base__v (
+   label('Base RC: Insights Summary Data'),
+   label_plural('Base RC: Insights Summary Data'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield field_1_name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield field_1_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield field_2_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield field_2_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield record_check_result__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield related_object__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield related_object_inbound_field__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield related_object_outbound_field__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield relationship_type__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield summary_object__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield total__v(
+      source('standard'),
+      required(true)
+   )
+);

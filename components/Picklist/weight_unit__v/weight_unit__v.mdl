@@ -1,0 +1,16 @@
+RECREATE Picklist weight_unit__v (
+   label('Weight Unit'),
+   active(true),
+   Picklistentry lb__v(
+      value('lb'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry kg__v(
+      value('kg'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

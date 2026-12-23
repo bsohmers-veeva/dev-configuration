@@ -1,0 +1,6 @@
+RECREATE Picklist reportability_assessment_sig_type__sys (
+   label('VPS: Reportability Assess Signature Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

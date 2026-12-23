@@ -1,0 +1,12 @@
+RECREATE Jobmetadata create_risks_from_existing_assessment__v (
+   label('Create Risks From Existing Assessment'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Creates risks on a target assessment from a source assessment'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.riskmanagement.job.createrisksfromexistingassessment.CreateRisksFromExistingAssessmentJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

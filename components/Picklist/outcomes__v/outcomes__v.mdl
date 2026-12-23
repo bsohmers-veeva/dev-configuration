@@ -1,0 +1,56 @@
+RECREATE Picklist outcomes__v (
+   label('Outcomes Attributed to Adverse Event'),
+   active(true),
+   Picklistentry death__v(
+      value('Death'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry lifethreatening__v(
+      value('Life-threatening'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry hospitalization__v(
+      value('Hospitalization'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry other_serious_or_important_medical_event__v(
+      value('Other Serious or Important Medical Events'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry required_intervention__v(
+      value('Required Intervention'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry disability_or_permanent_damage__v(
+      value('Disability or Permanent Damage'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry congenital_anomaly_birth_defect__v(
+      value('Congenital Anomaly / Birth Defect'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry recovered__v(
+      value('Recovered'),
+      order(7),
+      active(false)
+   ),
+   Picklistentry relieved__v(
+      value('Relieved'),
+      order(8),
+      active(false)
+   ),
+   Picklistentry not_recovered__v(
+      value('Not recovered'),
+      order(9),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

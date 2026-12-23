@@ -1,0 +1,16 @@
+RECREATE Picklist item_behavior__v (
+   label('Item Behavior'),
+   active(true),
+   Picklistentry automatic__v(
+      value('Automatic Only'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry manual__v(
+      value('Automatic & Manual'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

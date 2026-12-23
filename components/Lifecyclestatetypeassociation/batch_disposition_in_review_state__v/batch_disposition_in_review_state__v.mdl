@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation batch_disposition_in_review_state__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.batch_disposition_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.in_review_state__v'),
+   state_type('Lifecyclestatetype.in_review_state_type__v')
+);

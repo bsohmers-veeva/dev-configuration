@@ -1,0 +1,136 @@
+RECREATE Messagegroup qms_email_ingestion__v (
+   label('QMS Email Ingestion'),
+   active(true),
+   Message auto_create_email_contacts__v(
+      label(),
+      active(true),
+      default_value('Create additional Complaint Contacts from To/CC emails'),
+      system_managed(true)
+   ),
+   Message auto_create_reporter_contact__v(
+      label(),
+      active(true),
+      default_value('Create Initial Reporter Contact from sender email'),
+      system_managed(true)
+   ),
+   Message body_text_unavailable__v(
+      label(),
+      active(true),
+      default_value('Body Text is unavailable'),
+      system_managed(true)
+   ),
+   Message complaint_email_proc_privileges_error__v(
+      label(),
+      active(true),
+      default_value('Insufficient privileges. The Email Processor User requires read permission on the Email object and create permission on the ${createObject} object.'),
+      system_managed(true)
+   ),
+   Message content_too_long__v(
+      label(),
+      active(true),
+      default_value('Content too long to display.'),
+      system_managed(true)
+   ),
+   Message copy_latest_response_details__v(
+      label(),
+      active(true),
+      default_value('Copy Latest Response Details'),
+      system_managed(true)
+   ),
+   Message create_complaint_intake_object_type__v(
+      label(),
+      active(true),
+      default_value('If match not found, create Complaint Intake with this Object Type'),
+      system_managed(true)
+   ),
+   Message create_inbound_email_address_config__v(
+      label(),
+      active(true),
+      default_value('Create Inbound Email Address Configuration'),
+      system_managed(true)
+   ),
+   Message disable_email_attachments_parsing__v(
+      label(),
+      active(true),
+      default_value('Disable Email and Attachments Parsing'),
+      system_managed(true)
+   ),
+   Message disable_email_body_parsing__v(
+      label(),
+      active(true),
+      default_value('Disable Email Body and Text Parsing'),
+      system_managed(true)
+   ),
+   Message email_processor__v(
+      label(),
+      active(true),
+      default_value('Email Processor'),
+      system_managed(true)
+   ),
+   Message email_thread_detection__v(
+      label(),
+      active(true),
+      default_value('Email Thread Detection'),
+      system_managed(true)
+   ),
+   Message inbound_email_address__v(
+      label(),
+      active(true),
+      default_value('Inbound Email Address'),
+      system_managed(true)
+   ),
+   Message inbound_email_address_configs__v(
+      label(),
+      active(true),
+      default_value('Inbound Email Address Configurations'),
+      system_managed(true)
+   ),
+   Message match_not_found_description__v(
+      label(),
+      active(true),
+      default_value('Matching Intake not found for follow-up response received'),
+      system_managed(true)
+   ),
+   Message match_on_message_id__v(
+      label(),
+      active(true),
+      default_value('Match on Message ID'),
+      system_managed(true)
+   ),
+   Message match_on_root_message_id__v(
+      label(),
+      active(true),
+      default_value('Match on Root Message ID'),
+      system_managed(true)
+   ),
+   Message object_type_not_enabled__v(
+      label(),
+      active(true),
+      default_value('The ${objectTypeNotEnabled} object type is not enabled.'),
+      system_managed(true)
+   ),
+   Message original_email_content__v(
+      label(),
+      active(true),
+      default_value('Original Email Content'),
+      system_managed(true)
+   ),
+   Message scn_email_process_ins_privileges_error__v(
+      label(),
+      active(true),
+      default_value('Insufficient privileges. The Email Processor User requires read permissions on the Email, Person, and Organization objects and create permission on the ${createSCNObject} object.'),
+      system_managed(true)
+   ),
+   Message state_change_failed_warning__v(
+      label(),
+      active(true),
+      default_value('The email response was saved, but the lifecycle state of ${recordLink} could not be updated automatically. ${errorDetail}'),
+      system_managed(true)
+   ),
+   Message unsupported_type__v(
+      label(),
+      active(true),
+      default_value('This section is not available for this object type.'),
+      system_managed(true)
+   )
+);

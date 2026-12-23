@@ -1,0 +1,76 @@
+RECREATE Vsmentity qrm_template_process_step__v (
+   label('Template Process Step'),
+   active(true),
+   description('A template (master data) step that a HACCP plan step can be created from. Object types include Process Step, Material Step, Logistic Step and Connector; which ones are active can differ by Vault. Use it to list the template steps, or to trace a plan step back to its template through qrm_template_process_step__vr on the plan step. IMPORTANT: HACCP Plan Process Step (haccp_plan_process_step__v) is the step on a specific plan; this is the template it can reference.'),
+   synonyms('template step',
+      'process template step'),
+   target('Object.qrm_template_process_step__v'),
+   target_label('Template Process Step'),
+   Vsmfield name__v(
+      label('Name'),
+      active(true),
+      description('The name of the template step, built by Vault from the step order and short name (for example ''10 - Mixing''). Names are not unique, so two template steps can share one. This is the name a plan step shows when it has a template (see display_label__v on the plan step). Use step_order__v and step_short_name__v for the parts.'),
+      example_values(),
+      synonyms('template step name'),
+      target('name__v'),
+      target_label('Name'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield object_type__v(
+      label('Template Process Step Type'),
+      active(true),
+      description('The kind of template step. To filter, use object_type__vr.api_name__v with process_step__v (Process Step), material_step__v (Material Step), logistics_step__v (Logistic Step) or diagram_connector__v (Connector). All four types are inactive as delivered, so template steps are usually the default type; not every type is active in every Vault.'),
+      example_values(),
+      synonyms('step kind'),
+      target('object_type__v'),
+      target_label('Template Process Step Type'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield status__v(
+      label('Status'),
+      active(true),
+      description('Whether the template step record is Active or Inactive. Use this field, not state__v.'),
+      example_values(),
+      synonyms(),
+      target('status__v'),
+      target_label('Status'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield step_description__v(
+      label('Description'),
+      active(true),
+      description('Free-text description of the template step. It can be empty. When a plan step is created from this template, the plan step''s own description is a copy taken from here; later edits here are not guaranteed to reach existing plan steps. IMPORTANT: the name is name__v and the short name is step_short_name__v.'),
+      example_values(),
+      synonyms('step description'),
+      target('step_description__v'),
+      target_label('Description'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield step_order__v(
+      label('Step Order'),
+      active(true),
+      description('The order of this step in the overall process, as a whole number. It can be empty. Use it to sort template steps. It is the first part of the name (name__v).'),
+      example_values(),
+      synonyms('sequence',
+         'order'),
+      target('step_order__v'),
+      target_label('Step Order'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield step_short_name__v(
+      label('Step Short Name'),
+      active(true),
+      description('A short label for the template step, for example the step''s common name. It can be empty and is not unique. It is the second part of the name (name__v), so use it to find a template step by what it is called. IMPORTANT: step_name__v on a plan step is a different field, typed directly on a Process Step that has no template.'),
+      example_values(),
+      synonyms('short name'),
+      target('step_short_name__v'),
+      target_label('Step Short Name'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

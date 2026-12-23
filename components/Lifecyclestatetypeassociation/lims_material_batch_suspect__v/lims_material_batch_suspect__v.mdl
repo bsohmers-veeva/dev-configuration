@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation lims_material_batch_suspect__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.quality_batch_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.suspect_state__c'),
+   state_type('Lifecyclestatetype.suspect_state_type__v')
+);

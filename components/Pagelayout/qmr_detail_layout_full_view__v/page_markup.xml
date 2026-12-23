@@ -1,0 +1,81 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.qmr__v">
+    <vault:page label="Responsible People and Tasks" name="responsible_people_tasks_page__c">
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+        <vault:section title="Team" name="quality_team__c">
+            <vault:uiwidget name="quality_team_widget__v" />
+        </vault:section>
+    </vault:page>
+    <vault:page label="QMR Details" name="qmr_details_page__c">
+        <vault:section title="QMR Details" name="qmr_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="qmr_scope__v" />
+                <vault:field reference="owning_facility__v" />
+                <vault:field reference="data_start_date__v" />
+                <vault:field reference="data_end_date__v" />
+                <vault:field reference="qmr_due_date__v" />
+                <vault:field reference="qmr_presentation__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="QMR Items" name="qmr_items__c">
+            <vault:relatedObject relationship="qmr_item__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="document__v" width="200px" />
+                <vault:field reference="completion_status__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Meeting Agenda" name="meeting_agenda__c">
+            <vault:textform field_reference="meeting_agenda__v" />
+        </vault:section>
+        <vault:section title="Pre-Meeting Action Items" name="pre_meeting_action_items__c">
+            <vault:relatedObject relationship="qmr_task__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v CONTAINS ('pre_meeting_action_item__v')" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="description__v" width="200px" />
+                <vault:field reference="assigned_to__v" width="200px" />
+                <vault:field reference="due_date__v" width="200px" />
+                <vault:field reference="completion_status__v" width="200px" />
+                <vault:field reference="completion_date__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Meeting Minutes" name="meeting_minutes__c">
+            <vault:textform field_reference="meeting_minutes__v" />
+        </vault:section>
+        <vault:section title="Post-Meeting Action Items" name="post_meeting_action_items__c">
+            <vault:relatedObject relationship="qmr_task__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v CONTAINS ('post_meeting_action_item__v')" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="description__v" width="200px" />
+                <vault:field reference="assigned_to__v" width="200px" />
+                <vault:field reference="due_date__v" width="200px" />
+                <vault:field reference="completion_status__v" width="200px" />
+                <vault:field reference="completion_date__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Related Continuous Improvement(s)" name="continuous_improvements__c">
+            <vault:relatedObject relationship="continuous_improvements__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="title__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+                <vault:field reference="priority__v" width="200px" />
+                <vault:field reference="implementation_summary__v" width="200px" />
+                <vault:field reference="plan_summary__v" width="200px" />
+                <vault:field reference="date_closed__v" width="200px" />
+                <vault:field reference="owning_facility__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information_page__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="management_review_template__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

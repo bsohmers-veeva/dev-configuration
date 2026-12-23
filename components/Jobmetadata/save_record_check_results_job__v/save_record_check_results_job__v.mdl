@@ -1,0 +1,12 @@
+RECREATE Jobmetadata save_record_check_results_job__v (
+   label('Save Record Check Results'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Saves the Record Check Results once the user has completed their work.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.recordcheck.job.SaveRecordCheckResultsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

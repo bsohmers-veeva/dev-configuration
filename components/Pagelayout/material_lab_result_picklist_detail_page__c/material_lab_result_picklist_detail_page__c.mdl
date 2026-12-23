@@ -1,0 +1,8 @@
+RECREATE Pagelayout material_lab_result_picklist_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Material Lab Result Picklist Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

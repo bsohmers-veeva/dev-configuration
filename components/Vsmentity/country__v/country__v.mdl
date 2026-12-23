@@ -1,0 +1,51 @@
+RECREATE Vsmentity country__v (
+   label('Country'),
+   active(true),
+   description('Represents a country or sovereign nation used for geographic classification and regulatory context. Country records are typically used to categorize submissions, registrations, study sites, or other regulated activities by jurisdiction. This object supports compliance and reporting workflows where geographic scope or market authorization territory must be tracked.'),
+   synonyms('countries',
+      'nation',
+      'nations',
+      'geography',
+      'region'),
+   target('Object.country__v'),
+   target_label('Country'),
+   Vsmfield code__v(
+      label('Code'),
+      active(true),
+      description('Short alphanumeric code identifying the country, typically following ISO 3166-1 standards (e.g., \''US\'', \''DE\'', \''FR\''). Use this field when filtering or referencing countries by their standardized code rather than full name.'),
+      example_values(),
+      synonyms('country code',
+         'ISO code',
+         'abbreviation'),
+      target('code__sys'),
+      target_label('Code'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield country_cda__v(
+      label('Country'),
+      active(true),
+      description('Picklist field representing the country value used in CDA (Clinical Data Aggregation) or regulatory contexts. Use this field to filter or group records by country in reporting and compliance workflows.'),
+      example_values(),
+      synonyms('country selection',
+         'country picklist',
+         'CDA country'),
+      target('country_cda__v'),
+      target_label('Country'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield name__v(
+      label('Name'),
+      active(true),
+      description('The full display name of the country (e.g., \''United States\'', \''Germany\''). Use this field when searching for or displaying countries by their complete human-readable name.'),
+      example_values(),
+      synonyms('country name',
+         'full name',
+         'label'),
+      target('name__v'),
+      target_label('Country Name'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

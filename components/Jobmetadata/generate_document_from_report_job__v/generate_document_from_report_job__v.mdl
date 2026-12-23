@@ -1,0 +1,12 @@
+RECREATE Jobmetadata generate_document_from_report_job__v (
+   label('Generate Document From Report'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job generates a document for the Generate Document From Report user action'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.generatedocfromrecord.job.GenerateDocFromReportJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

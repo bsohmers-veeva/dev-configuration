@@ -1,0 +1,16 @@
+RECREATE Picklist apqr_creation__v (
+   label('APQR Creation'),
+   active(true),
+   Picklistentry apqr_pass__v(
+      value('Pass'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry apqr_fail__v(
+      value('Fail'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

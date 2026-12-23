@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qms_rim_connection_notification__v (
+   label('QMS RIM Connection Notification'),
+   active(true),
+   description('Results for QMS RIM Spark Connection'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: QMS RIM Connection Results'),
+   notification('<p>Unexpected results have been encountered during the QMS RIM data transfer process. Please see errors in the User Exception Records in the attached file, resolve any configuration that is causing the error and re-submit the request.</p> <p>Details: <ul> <li> <a href="${userExceptionRecordsFile}">User Exception Results</a></li></ul></p>'),
+   email_body('<p>Unexpected results have been encountered during the QMS RIM data transfer process. Please see errors in the User Exception Records in the attached file, resolve any configuration that is causing the error and re-submit the request.</p> <p>Details: <ul> <li> <a href="${userExceptionRecordsFile}">User Exception Results</a></li></ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

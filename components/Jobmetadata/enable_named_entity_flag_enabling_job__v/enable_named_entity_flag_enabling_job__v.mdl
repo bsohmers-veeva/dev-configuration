@@ -1,0 +1,12 @@
+RECREATE Jobmetadata enable_named_entity_flag_enabling_job__v (
+   label('Enabling Enable Named Entity Flag'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Enables the named entity flag on all the quality vaults for Extract Entities from Attachments'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.system.job.EnablingEnableNamedEntityFlagForExtractEntitiesJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,14 @@
+RECREATE Page val_navigation_redirect_page__v (
+   label('VAL: Navigation Redirect'),
+   active(true),
+   client_distribution(),
+   default_client_code('val_navigation_redirect_page__v'),
+   description('The page used to redirect users to a Validation Management user interface or to the Vault object record detail page.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.val.ui.controller.RecordRouterController'),
+   url_path_name('validation-navigation-redirect')
+);

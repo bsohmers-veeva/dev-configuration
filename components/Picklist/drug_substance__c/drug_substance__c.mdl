@@ -1,0 +1,16 @@
+RECREATE Picklist drug_substance__c (
+   label('Drug Substance'),
+   active(false),
+   Picklistentry substance_a__c(
+      value('Substance A'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry substance_b__c(
+      value('Substance B'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

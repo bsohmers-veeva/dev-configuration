@@ -1,0 +1,31 @@
+RECREATE Picklist check_behavior__v (
+   label('Check Behavior'),
+   active(true),
+   Picklistentry normal__v(
+      value('Normal'),
+      order(0),
+      active(false)
+   ),
+   Picklistentry regular__v(
+      value('Regular'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry market__v(
+      value('Market Specific'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry finished_material__v(
+      value('Finished Material Specific'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry study_specific__v(
+      value('Study Specific'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

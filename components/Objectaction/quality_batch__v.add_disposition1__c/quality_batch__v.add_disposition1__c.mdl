@@ -1,0 +1,8 @@
+RECREATE Objectaction quality_batch__v.add_disposition1__c (
+   label('Add Disposition'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.batchrelease.core.action.AddDispositionAction'),
+   active(true),
+   available_all_states(false)
+);

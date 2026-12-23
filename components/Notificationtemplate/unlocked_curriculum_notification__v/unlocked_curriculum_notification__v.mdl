@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate unlocked_curriculum_notification__v (
+   label('Unlocked Curriculum Notification'),
+   active(true),
+   description('Notifies Learners of a time based rule becoming effective and assigning training'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Vault Training Curriculum Unlocked: ${Custom.curriculumName}'),
+   notification('Since you are a part of the Learner Role ${Custom.learnerRole}, the following Curriculum has now been unlocked: ${Custom.curriculumName}. You may navigate to your Learner Home Page, filter by Curriculum View and start your training : ${Custom.learnerHomePage}'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

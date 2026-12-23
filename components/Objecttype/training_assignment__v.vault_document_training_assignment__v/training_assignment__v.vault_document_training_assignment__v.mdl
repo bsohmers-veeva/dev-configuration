@@ -1,0 +1,363 @@
+RECREATE Objecttype training_assignment__v.vault_document_training_assignment__v (
+   label('Vault Document Training Assignment'),
+   label_plural('Vault Document Training Assignments'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield additional_training_assignment_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield allow_learner_exemption__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield assign_to_direct_manager__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield assigned_date__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield attempts_remaining__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield auto_unlock__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield auto_update_due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completed_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completion_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completion_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completion_training_rule__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield creation_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield creation_source__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield curriculum_prerequisite_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield department__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield direct_assignment_request__v(
+      source('application'),
+      required(false)
+   ),
+   Typefield due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date_timing__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield error_message__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield errors_encountered__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield estimated_time_minutes__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield evidence_completion_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield exclude_pre_quiz_for_document_revision__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield exclude_quiz_for_doc_revision_training__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield extended_due_date_duration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield facilitated_training_request__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield facilitated_training_request_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield force_sequential_viewing__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield is_additional_training_assignment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield latest_automation_update__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield latest_steady_state_content_set__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield latest_training_assignment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learner__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield learner_choice_made__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learner_homepage_card_image__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learner_homepage_card_image_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learner_percentage__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learners_manager__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lockout_period_days__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield max_attempts__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield max_attempts_required__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield next_training_date_recurrence__v(
+      source('application'),
+      required(false)
+   ),
+   Typefield non_study_specific_training__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield person_is_not_a_vault_user__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pre_quiz__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pre_quiz_completes_training__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pre_quiz_completion_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pre_quiz_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield prerequisite_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quiz_completion_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quiz_design__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quiz_locked__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quiz_locked_on__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quiz_passed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quiz_unlock_datetime__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield require_pre_quiz__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield resolution_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield retraining_request__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield study__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_site__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield task_page_focus_seconds__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield total_attempts__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_content_set__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_document__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_document_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_job__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_job_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_requirement__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield training_rule_set_expression_display__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_rule_set_expression_tr_ids__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_rule_substitution_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction delete_record_and_related_signatures__sys(
+      action('training_assignment__v.delete_record_and_related_signatures__sys')
+   ),
+   Typeaction manage_sharing_settings__sys(
+      action('training_assignment__v.manage_sharing_settings__sys')
+   )
+);

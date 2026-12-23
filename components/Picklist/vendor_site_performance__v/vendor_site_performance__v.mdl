@@ -1,0 +1,6 @@
+RECREATE Picklist vendor_site_performance__v (
+   label('Vendor Site Performance'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

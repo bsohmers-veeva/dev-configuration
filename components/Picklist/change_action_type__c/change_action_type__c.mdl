@@ -1,0 +1,6 @@
+RECREATE Picklist change_action_type__c (
+   label('Change Action Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

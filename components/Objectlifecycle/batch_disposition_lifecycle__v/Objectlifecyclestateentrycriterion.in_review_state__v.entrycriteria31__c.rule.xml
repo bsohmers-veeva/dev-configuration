@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="ne" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.batch_disposition__v.decision__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>accepted__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="LIFECYCLE_ENTRY_CRITERIA_FIELD" actionPublicKey="lifecycle_entry_criteria_f_1xnchyvpjty84__c">
+            <expression operator="isNotBlank">
+                <expression operator="field" type="string">
+                    <value>Object.batch_disposition__v.justification__v</value>
+                </expression>
+            </expression>
+        </action>
+    </actions>
+</rule>

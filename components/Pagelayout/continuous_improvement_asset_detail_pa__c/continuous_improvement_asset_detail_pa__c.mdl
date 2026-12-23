@@ -1,0 +1,8 @@
+RECREATE Pagelayout continuous_improvement_asset_detail_pa__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('continuous_improvement_asset_detail_pa__c'),
+   page_markup(@page_markup.xml)
+);

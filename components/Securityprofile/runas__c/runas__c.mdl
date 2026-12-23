@@ -1,0 +1,6 @@
+RECREATE Securityprofile runas__c (
+   label('RunAs'),
+   active(true),
+   description(),
+   permission_sets('runas__c')
+);

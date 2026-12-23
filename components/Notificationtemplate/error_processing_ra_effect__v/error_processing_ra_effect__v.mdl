@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate error_processing_ra_effect__v (
+   label('Error Processing RA Effects'),
+   active(true),
+   description('The notification sent to a user after Process Reportability fails for a specific Reportability Assessment Effect'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.reportability_assessment_effects__v'),
+   subject('Error Occurred Processing Reportability Assessment Effects ${Custom.EffectName}'),
+   notification('<p>There was an error processing the Reportability Assessment Effects ${Custom.EffectNameUrl}. You can run the "VPS: Process Reportability" action for Reportability Assessment ${Custom.AssessmentName} or perform a reassessment for Quality Event ${Custom.QualityEventName}.</p><br/><p>Additional details:<br/>${Custom.AdditionalDetails}</p>'),
+   email_body('<p>There was an error processing the Reportability Assessment Effects ${Custom.EffectNameUrl}. You can run the "VPS: Process Reportability" action for Reportability Assessment ${Custom.AssessmentName} or perform a reassessment for Quality Event ${Custom.QualityEventName}.</p><br/><p>Additional details:<br/>${Custom.AdditionalDetails}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

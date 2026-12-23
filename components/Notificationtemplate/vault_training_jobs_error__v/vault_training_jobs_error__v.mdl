@@ -1,0 +1,22 @@
+RECREATE Notificationtemplate vault_training_jobs_error__v (
+   label('Veeva Training: Training Job Error'),
+   active(true),
+   description('This notification is sent when a Training Job has completed with errors.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.training_assignment__v'),
+   subject('${Custom.jobLabel} has encountered errors'),
+   notification('
+        <p>A job initiated by the System on your behalf has returned an error.</p> 
+        <p>Details: 
+            <ul> 
+                <li>Errors were encountered during the "${Custom.jobLabel}" job (Job ID: ${Custom.childJobId}, Update Training Assignment Job ID: ${Custom.utaJobId}). </li> 
+                <li>${Custom.numErrors} Training Assignment records could not be correctly processed.</li> 
+                <li>For more information about issues encountered, download the log available <a href=${Custom.jobLogLink}>here</a></li>
+                <li>Job status can be viewed <a href=${Custom.jobPageLink}>here</a></li> 
+            </ul> 
+        </p>
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

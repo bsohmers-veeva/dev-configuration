@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qms_task_approve_base__c (
+   label('QMS Task Approve'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Veeva Task'),
+   notification('Please approve a Task in Veeva'),
+   email_body('Please approve a Task in Veeva'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

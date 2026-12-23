@@ -1,0 +1,8 @@
+RECREATE Pagelayout inspection_request_lab_investigation_d__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Inspection Request - Lab Investigation Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

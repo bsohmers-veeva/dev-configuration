@@ -1,0 +1,174 @@
+RECREATE Objectlifecycle change_control_lifecycle__v (
+   label('Change Control Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.define_team_state__v'),
+   description(),
+   Objectlifecyclestate cancelled_state__v(
+      label('Cancelled'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate change_plan_approved_state__v(
+      label('Change Plan Approved'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate closed_state__v(
+      label('Closed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate define_team_state__v(
+      label('Define Team'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_impact_assessment_state__v(
+      label('In Impact Assessment'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__v(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate initiated_state__v(
+      label('Initiated'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateentryaction change_plan_approved_state__v.entryaction1__c(
+      rule(@Objectlifecyclestateentryaction.change_plan_approved_state__v.entryaction1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.change_plan_approved_state__v',
+         'Objectlifecyclestate.closed_state__v',
+         'Objectlifecyclestate.define_team_state__v',
+         'Objectlifecyclestate.in_impact_assessment_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.initiated_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.change_plan_approved_state__v',
+         'Objectlifecyclestate.closed_state__v',
+         'Objectlifecyclestate.define_team_state__v',
+         'Objectlifecyclestate.in_impact_assessment_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.initiated_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.change_plan_approved_state__v',
+         'Objectlifecyclestate.closed_state__v',
+         'Objectlifecyclestate.define_team_state__v',
+         'Objectlifecyclestate.in_impact_assessment_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.initiated_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.change_plan_approved_state__v',
+         'Objectlifecyclestate.closed_state__v',
+         'Objectlifecyclestate.define_team_state__v',
+         'Objectlifecyclestate.in_impact_assessment_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.initiated_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.change_plan_approved_state__v',
+         'Objectlifecyclestate.closed_state__v',
+         'Objectlifecyclestate.define_team_state__v',
+         'Objectlifecyclestate.in_impact_assessment_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.initiated_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.change_plan_approved_state__v',
+         'Objectlifecyclestate.closed_state__v',
+         'Objectlifecyclestate.define_team_state__v',
+         'Objectlifecyclestate.in_impact_assessment_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.initiated_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.cancelled_state__v',
+         'Objectlifecyclestate.change_plan_approved_state__v',
+         'Objectlifecyclestate.closed_state__v',
+         'Objectlifecyclestate.define_team_state__v',
+         'Objectlifecyclestate.in_impact_assessment_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.initiated_state__v'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

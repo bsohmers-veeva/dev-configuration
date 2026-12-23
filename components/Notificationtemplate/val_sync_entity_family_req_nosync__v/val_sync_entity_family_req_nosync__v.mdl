@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_sync_entity_family_req_nosync__v (
+   label('Val Sync Entity Family Req No Sync'),
+   active(true),
+   description('The notification sent to a user when a Requirement is not associated with an Entity Family so no synchronization is required.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_requirement_svo__v'),
+   subject('Requirement is not associated with an Entity Family so no synchronization is required.'),
+   notification('<p>Requirement is not associated with an Entity Family so no synchronization is required.</p>'),
+   email_body('<p>Requirement is not associated with an Entity Family so no synchronization is required.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

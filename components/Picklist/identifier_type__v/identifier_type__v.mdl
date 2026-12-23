@@ -1,0 +1,31 @@
+RECREATE Picklist identifier_type__v (
+   label('Type of Identifier'),
+   active(true),
+   Picklistentry device_licence_no__v(
+      value('Device Licence No'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry device_identification_number__v(
+      value('Device Identification Number'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry pma_510k__v(
+      value('PMA/510K'),
+      order(2),
+      active(false)
+   ),
+   Picklistentry device_model__v(
+      value('Model #'),
+      order(3),
+      active(false)
+   ),
+   Picklistentry device_catalog__v(
+      value('Catalog #'),
+      order(4),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

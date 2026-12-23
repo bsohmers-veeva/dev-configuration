@@ -1,0 +1,8 @@
+RECREATE Documentcheck batch_id__c (
+   label('Batch ID'),
+   active(true),
+   document_check_section('Documentchecksection.batch_record_check__c'),
+   help_text('Checks that all pages include the correct Batch ID'),
+   order(1),
+   pending_delete()
+);

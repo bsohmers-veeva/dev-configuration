@@ -1,0 +1,16 @@
+RECREATE Picklist type_of_complaint__v (
+   label('Type of Complaint'),
+   active(true),
+   Picklistentry pharma_complaint__v(
+      value('Pharma Complaint'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry medtech_complaint__v(
+      value('MedTech Complaint'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

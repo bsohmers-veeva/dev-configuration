@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate nudge_curr_completion_notification__v (
+   label('VT: Notify: Nudge Curriculum Completion'),
+   active(true),
+   description('Template used to send a nudge to a user for curriculum completion.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.nudge_detail__v'),
+   subject('${Custom.subject}'),
+   notification('<p>${Custom.message}</p><p><br><br></p><p>Access curriculum: ${Custom.curr_record_link}</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_test__v.lims_retest_test__v (
+   label('Retest Test'),
+   description('Invalidates the current Lab Test and creates a new instance of the Lab Test of the same version for retesting.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.retesting.actions.RetestTest'),
+   active(true),
+   available_all_states(false)
+);

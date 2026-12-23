@@ -1,0 +1,197 @@
+RECREATE Objecttype qms_scar__v.base__v (
+   label('Base SCAR'),
+   label_plural('Base SCARs'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield action_plan_summary__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cancellation_reasonjustification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield collaborate_externally__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complaint__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completed_scar__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completed_scar_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield continuous_improvement__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_closed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation_awareness_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation_date_occurred__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation_internalexternal__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation_owning_department__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation_owning_facility__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation_required__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation_title__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_collaborator__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield finding__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield immediate_actions_taken__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medtech_capa__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield nonconformance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield planned_implementation_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quality_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_for_change_capture__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield supplier__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield supplier_contact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(false)
+   )
+);

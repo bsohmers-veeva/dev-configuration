@@ -1,0 +1,11 @@
+RECREATE Vsmentity assessment_history__v (
+   label('Assessment History'),
+   active(true),
+   description('Historical records of assessments conducted on products, processes, or entities within Vault. Assessment History captures a chronological audit trail of evaluation activities, outcomes, and status changes over time, supporting compliance and quality review workflows. This object is commonly queried to track how assessments have evolved, review past decisions, and demonstrate regulatory compliance or audit readiness.'),
+   synonyms('assessment history',
+      'audit history',
+      'evaluation history',
+      'assessment log'),
+   target('Object.assessment_history__v'),
+   target_label('Assessment History')
+);

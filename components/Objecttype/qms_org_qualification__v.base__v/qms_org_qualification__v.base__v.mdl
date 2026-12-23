@@ -1,0 +1,192 @@
+RECREATE Objecttype qms_org_qualification__v.base__v (
+   label('Base Qualification'),
+   label_plural('Base Qualifications'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield asset__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield business_function__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield collaborate_externally__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield expiration_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_collaborator__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hospital__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hospital_location__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield material__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield organization_location__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield part__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_family__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_variant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield qualification_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield qualification_history__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield qualification_history_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quality_material__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quality_part__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reduced_testing__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield service__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield study__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_site__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield supplier__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield supplier_material_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield third_party__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction create_batch_disposition_items__c(
+      action('qms_org_qualification__v.create_batch_disposition_items__c')
+   )
+);

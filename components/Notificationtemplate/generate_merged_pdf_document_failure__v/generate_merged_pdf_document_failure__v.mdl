@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate generate_merged_pdf_document_failure__v (
+   label('Generate Merged PDF Document Failure'),
+   active(true),
+   description('Notification template notifying users that the merged PDF document failed to be created.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('The Generate Merged PDF Document action failed to complete'),
+   notification('The Generate Merged PDF action for ${docName} failed with the following error: <p>${Custom.errorMessage}</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

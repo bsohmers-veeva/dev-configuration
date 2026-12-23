@@ -1,0 +1,12 @@
+RECREATE Jobmetadata capture_assessment_history__v (
+   label('Capture Assessment History'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Creates Assessment History, Assessment Risk History, and Mitigation Action History records based on the current Assessment state.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.riskmanagement.job.captureassessmenthistory.CaptureAssessmentHistoryJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,61 @@
+RECREATE Picklist classification_of_incident__v (
+   label('Classification of Incident'),
+   active(true),
+   Picklistentry death__v(
+      value('Death'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry da_japan__v(
+      value('DA (Japan)'),
+      order(1),
+      active(false)
+   ),
+   Picklistentry serious_injury__v(
+      value('Serious Injury (FDA)'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry db_japan__v(
+      value('DB (Japan)'),
+      order(3),
+      active(false)
+   ),
+   Picklistentry malfunction__v(
+      value('Malfunction (FDA)'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry dc_japan__v(
+      value('DC (Japan)'),
+      order(5),
+      active(false)
+   ),
+   Picklistentry summary_report__v(
+      value('Summary Report (FDA)'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry dd_japan__v(
+      value('DD (Japan)'),
+      order(7),
+      active(false)
+   ),
+   Picklistentry serious_public_health_threat__v(
+      value('Serious Public Health Threat (EU)'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry unanticipated_serious_deterioration_in_s__v(
+      value('Unanticipated serious deterioration in state of health (EU)'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry all_other_reportable_incidents__v(
+      value('All other reportable incidents (EU)'),
+      order(10),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,18 @@
+RECREATE Listlayout listlayout_pr_team__v (
+   label('Listlayout for Validation Periodic Review Team'),
+   active(true),
+   description('Listlayout to manage app controls for Periodic Review Teams'),
+   object('val_periodic_review_team__v'),
+   Listlayoutitem listlayout_pr_team_vta_gap__v(
+      label(),
+      active(true),
+      control_label('Access to Entities'),
+      field_key(),
+      is_available(true),
+      is_editable(false),
+      layout_item_type('Control'),
+      object_control('Objectcontrol.val_app_pr_team_vta_gap_control__v'),
+      object_control_properties(),
+      omit_header_label()
+   )
+);

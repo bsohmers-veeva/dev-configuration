@@ -1,0 +1,182 @@
+RECREATE Objecttype val_entity__v.equipment__v (
+   label('Equipment'),
+   label_plural('Equipment'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield asset_number__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield commissioning_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield design_requirements_specificat_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield design_requirements_specification__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield entity_description__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield entity_risk_assessment__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield entity_risk_justification__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield functional_requirements_specif_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield functional_requirements_specification__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield hw_gamp_cat__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield intended_use__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield last_periodic_review_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield next_periodic_review_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield obsolete_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield periodic_review_outcome__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield previous_entity_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield production_use_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield qualification_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield system_release_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield turnover_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield turnover_package__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield turnover_package_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield user_requirements_specificatio_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield user_requirements_specification__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield validation_inventory_item__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield validation_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction val_create_activity_from_source__v(
+      action('val_entity__v.val_create_activity_from_source__v')
+   ),
+   Typeaction val_create_entity_version__v(
+      action('val_entity__v.val_create_entity_version__v')
+   ),
+   Typeaction val_import_template_req_sets__v(
+      action('val_entity__v.val_import_template_req_sets__v')
+   )
+);

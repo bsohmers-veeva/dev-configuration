@@ -1,0 +1,8 @@
+RECREATE Pagelayout curriculum_template_layout__v (
+   active(false),
+   default_layout(false),
+   description('Template Layout for Curriculum. Copy it to use as a starting point for your Layouts.'),
+   display_lifecycle_stages(false),
+   label('Curriculum Template Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,83 @@
+RECREATE Vsmentity product_family_product__v (
+   label('Product Family Product'),
+   active(true),
+   description('Represents the association between a product family and its individual products, serving as a junction object that links products to their broader family groupings. This object is used to organize and categorize products within a hierarchical structure, enabling users to query which products belong to a given family.'),
+   synonyms('product family product',
+      'family product'),
+   target('Object.product_family_product__v'),
+   target_label('Product Family Product'),
+   Vsmfield deleted_in_rim__v(
+      label('Deleted in RIM?'),
+      active(true),
+      description('Boolean flag indicating whether this product family product association has been deleted in the connected Regulatory Information Management (RIM) system. Use this field to identify records that have been removed on the RIM side but may still exist in Vault for audit or reconciliation purposes.'),
+      example_values(),
+      synonyms('removed from RIM',
+         'RIM deleted'),
+      target('deleted_in_rim__v'),
+      target_label('Deleted in RIM?'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield link__v(
+      label('Link'),
+      active(true),
+      description('System generated ID containing the Global ID of the source Product Family Product record in Veeva RIM used to create this respective record.'),
+      example_values(),
+      synonyms('system link'),
+      target('link__sys'),
+      target_label('Link'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield product__v(
+      label('Product'),
+      active(true),
+      description('Reference to the specific product (e.g., drug formulation) that is part of this product family association. Use this field to filter or look up which individual products belong to a given product family.'),
+      example_values(),
+      synonyms('product reference',
+         'associated product',
+         'drug',
+         'medicine'),
+      target('product__v'),
+      target_label('Product'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield product_family__v(
+      label('Product Family'),
+      active(true),
+      description('Reference to the product family that this product is grouped under. Product families typically represent a broader therapeutic or brand grouping. Use this field to find all products belonging to a specific family or to navigate up to the parent family record.'),
+      example_values(),
+      synonyms('family',
+         'product group',
+         'therapeutic family',
+         'drug family'),
+      target('product_family__v'),
+      target_label('Product Family'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield rim_status__v(
+      label('RIM Status'),
+      active(true),
+      description('Current status of the product family product within the Regulatory Information Management (RIM) Vault. Use this field to filter active or inactive product family product within connected Veeva RIM Vault.'),
+      example_values(),
+      synonyms('RIM state',
+         'status in RIM'),
+      target('rim_status__v'),
+      target_label('RIM Status'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmrelationship product_family__v(
+      label('Product Family'),
+      active(true),
+      cardinality('MANY_TO_ONE'),
+      description('The product family this product belongs to, representing the grouping or category under which the product is organized. Use this to filter products by family or retrieve all products within a specific family.'),
+      join_object(),
+      synonyms('parent family'),
+      target('product_family__vr'),
+      target_label('Product Family'),
+      target_object('product_family__v')
+   )
+);

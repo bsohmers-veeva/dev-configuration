@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate process_nav_nb_ingestion_sync_failure__v (
+   label('Process Nav AI Notebook Sync Failure'),
+   active(true),
+   description('Notification sent to the job owner (falling back to the Vault Owners group) when the Process Navigator AI Notebook sync job encounters an unexpected error during membership operations (adding or removing notebook_document__sys records).'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Process Navigator AI Notebook Sync Failed'),
+   notification('<p>The Process Navigator AI Notebook sync encountered an unexpected error during document membership operations. Some notebook membership changes may not have been applied.</p><p>Please review the job logs for details.</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

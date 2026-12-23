@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layout xmlns="https://www.veevavault.com/schema/vault-sdk/view-model" version="3">
+    <section name="sectionDesign">
+        <property name="optionalFields"/>
+    </section>
+    <section name="questionDesign">
+        <property name="optionalFields">
+            <list>
+                <item value="reference_media__sys"/>
+            </list>
+        </property>
+    </section>
+    <section name="availableAnswerDesign">
+        <property name="optionalFields">
+            <list>
+                <item value="reference_media__sys"/>
+            </list>
+        </property>
+    </section>
+</layout>

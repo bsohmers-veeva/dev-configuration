@@ -1,0 +1,7 @@
+RECREATE Checklisttype ta_eta_checklisttype__v (
+   label('Evaluation Training Assignment Checklist Type'),
+   active(true),
+   target_object('Object.training_assignment__v'),
+   target_object_type('Objecttype.training_assignment__v.evaluation_training_assignment__v'),
+   version_controlled(false)
+);

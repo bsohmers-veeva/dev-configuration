@@ -1,0 +1,9 @@
+RECREATE Reporttype report_object__c (
+   label('Report Object'),
+   active(true),
+   description('Report Object'),
+   primary_object('report_object__c'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

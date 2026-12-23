@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_entity_req_file_gen_success__v (
+   label('Val: Entity Req File Gen Success'),
+   active(true),
+   description('A notification is sent to a user when the file containing entity requirements is ready for download.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_inventory_item__v'),
+   subject('Notification: Requirements for ${Object.name__v} are ready for download'),
+   notification('Requirements for ${Object.name__v} are ready for download. <a href="${Custom.linkUrl}">Click here</a> to download.'),
+   email_body('<p>Dear ${recipientName},</p><p> Requirements for ${Object.name__v} are ready for download. <a href="${Custom.linkUrl}">Click here</a> to download.</p> <p>For detailed information, please contact your Veeva Administrator.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,50 @@
+RECREATE Vsmentity quality_related_batch__v (
+   label('Related Batch'),
+   active(true),
+   description('Represents a batch that is associated with or implicated in a quality event, such as a deviation, CAPA, complaint, or out-of-specification result. This object serves as a junction or reference record linking quality processes to the specific manufacturing batches involved, enabling traceability between quality investigations and affected production lots. Quality assurance and manufacturing teams use this object to track which batches require review, quarantine, or disposition decisions as part of quality workflows.'),
+   synonyms('related batch',
+      'quality batch',
+      'associated batch',
+      'linked batch'),
+   target('Object.quality_related_batch__v'),
+   target_label('Related Batch'),
+   Vsmfield batch_relationship__v(
+      label('Relationship Type'),
+      active(true),
+      description('Picklist indicating the nature of the relationship between the primary batch and the related batch (e.g., derived from, blended with, reprocessed). Use this field to filter or categorize how two batches are connected in quality investigations or genealogy tracking.'),
+      example_values(),
+      synonyms('relationship type',
+         'batch link type',
+         'association type'),
+      target('batch_relationship__v'),
+      target_label('Relationship Type'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield primary_batch__v(
+      label('Primary Batch'),
+      active(true),
+      description('Reference to the main or originating batch in this batch relationship record. IMPORTANT: This is the \''from\'' side of the relationship — use related_batch__v to identify the secondary or linked batch. Useful for tracing batch genealogy and impact assessments. For Batch genealogy, this is the output batch made from one or more related batches.'),
+      example_values(),
+      synonyms('parent batch',
+         'source batch',
+         'main batch'),
+      target('primary_batch__v'),
+      target_label('Primary Batch'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield related_batch__v(
+      label('Related Batch'),
+      active(true),
+      description('Reference to the secondary or associated batch linked to the primary batch in this relationship record. IMPORTANT: This is the \''to\'' side of the relationship — use primary_batch__v to identify the originating batch. Use this field to find all batches connected to a given batch for traceability or quality investigations. For batch genealogy, this is an input batch used to make the Primary Batch.'),
+      example_values(),
+      synonyms('linked batch',
+         'secondary batch',
+         'associated batch'),
+      target('related_batch__v'),
+      target_label('Related Batch'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

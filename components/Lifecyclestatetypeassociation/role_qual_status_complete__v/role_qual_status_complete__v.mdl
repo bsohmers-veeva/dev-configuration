@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation role_qual_status_complete__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.role_qualification_status_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.qualified_state__v'),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

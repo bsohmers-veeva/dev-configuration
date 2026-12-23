@@ -1,0 +1,32 @@
+<vault:configuration xmlns:vault="VeevaVault">
+    <vault:input name="objectFields" type="JsonObject">{
+    "Input Batches": {
+        "data_source": {
+            "source": "${Rowset(related_batches__vr  ORDER BY name__v ASC MAXROWS 25)}"
+        },
+        "data": [
+            {
+                "${id;label}": "${id}",
+                "${name__v;label}": "${name__v}",
+                "${batch_relationship__v;label}": "${batch_relationship__v}",
+                "${primary_batch__v;label}": "${primary_batch__v}",
+                "${related_batch__v;label}": "${related_batch__v}"
+            }
+        ]
+    },
+    "Output Batches": {
+        "data_source": {
+            "source": "${Rowset(related_batches1__vr  ORDER BY name__v ASC MAXROWS 25)}"
+        },
+        "data": [
+            {
+                "${id;label}": "${id}",
+                "${name__v;label}": "${name__v}",
+                "${batch_relationship__v;label}": "${batch_relationship__v}",
+                "${primary_batch__v;label}": "${primary_batch__v}",
+                "${related_batch__v;label}": "${related_batch__v}"
+            }
+        ]
+    }
+}</vault:input>
+</vault:configuration>

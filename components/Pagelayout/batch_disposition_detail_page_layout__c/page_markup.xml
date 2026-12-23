@@ -1,0 +1,63 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.batch_disposition__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="batch__v" />
+            <vault:field reference="check_state_check__v" />
+            <vault:field reference="check_status__v" />
+            <vault:field reference="check_decision_check__v" />
+            <vault:field reference="completion_date__v" />
+            <vault:field reference="decision__v" />
+            <vault:field reference="due_date__v" />
+            <vault:field reference="justification__v" />
+            <vault:field reference="owner__v" />
+            <vault:field reference="procedure__v" />
+            <vault:field reference="disposition_plan__v" />
+            <vault:field reference="title__v" />
+            <vault:field reference="cancellation_reason__c" />
+            <vault:field reference="genealogy_report__v" />
+            <vault:field reference="organization__v" />
+            <vault:field reference="disposition_plan_id_autonumber__v" />
+            <vault:field reference="item_creation_status__v" />
+            <vault:field reference="material__v" />
+            <vault:field reference="start_date__v" />
+            <vault:field reference="due_date_only__v" />
+            <vault:field reference="document_check_rollup__c" />
+            <vault:field reference="cc_check_rollup__c" />
+            <vault:field reference="deviation_check_rollup__c" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Checks" name="batch_disposition_checks__c">
+        <vault:relatedObject relationship="batch_disposition_check_task__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="assigned_to__v" width="200px" />
+            <vault:field reference="due_date__v" width="200px" />
+            <vault:field reference="completion_date__v" width="200px" />
+            <vault:field reference="complete__v" width="200px" />
+            <vault:field reference="assigned__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="decision__v" width="200px" />
+            <vault:field reference="document_type__v" width="200px" />
+            <vault:field reference="due_datetime__v" width="200px" />
+            <vault:field reference="disposition__v" width="200px" />
+            <vault:field reference="title__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Markets" name="batch_dispositions_countries__c">
+        <vault:relatedObject relationship="batch_disposition_country__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Items" name="batch_disposition_items__c">
+        <vault:relatedObject relationship="batch_disposition_item__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="check__v" width="200px" />
+            <vault:field reference="document__v" width="200px" />
+            <vault:field reference="check_task__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

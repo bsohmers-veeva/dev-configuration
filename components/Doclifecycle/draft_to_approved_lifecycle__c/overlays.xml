@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <expression operator="in">
+            <expression operator="field" type="string">
+                <value>Document.status__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>superseded__c</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHOOSE_OVERLAY_TEMPLATE">
+                <key>superseded__c</key>
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="in">
+            <expression operator="field" type="string">
+                <value>Document.status__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>approved__c</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHOOSE_OVERLAY_TEMPLATE">
+                <key>draft_to_approved_approved__c</key>
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="in">
+            <expression operator="field" type="string">
+                <value>Document.status__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>reviewed__c</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>in_review__c</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>in_edit__c</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>in_approval__c</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>draft__c</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHOOSE_OVERLAY_TEMPLATE">
+                <key>statuses_before_steady_state__c</key>
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHOOSE_OVERLAY_TEMPLATE">
+                <key>
+                </key>
+            </action>
+        </actions>
+    </rule>
+</rules>

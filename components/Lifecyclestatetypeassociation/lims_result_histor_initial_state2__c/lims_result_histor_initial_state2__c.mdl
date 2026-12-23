@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation lims_result_histor_initial_state2__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.lims_result_history_lifecycle_svo__v'),
+   object_lifecycle_state('Objectlifecyclestate.pending_state__c'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

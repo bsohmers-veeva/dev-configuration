@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_sync_entity_family_req_success__v (
+   label('Val Sync Entity Family Req Success'),
+   active(true),
+   description('The notification sent to a user after a Requirement that is required for some Entity Family is synced with Entities in that same Entity Family.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_requirement_svo__v'),
+   subject('The job to synchronize requirement ${Custom.ValTriggeringRequirementLink} across entity family ${Custom.ValEntityFamilyLink} has completed.'),
+   notification('<p>The job to synchronize requirement ${Custom.ValTriggeringRequirementLink} across entity family ${Custom.ValEntityFamilyLink} has completed.</p><p>${Custom.ValNewReqEntVerCount} requirement entity version records were created.</p>'),
+   email_body('<p>The job to synchronize requirement ${Custom.ValTriggeringRequirementLink} across entity family ${Custom.ValEntityFamilyLink} has completed.</p><p>${Custom.ValNewReqEntVerCount} requirement entity version records were created.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

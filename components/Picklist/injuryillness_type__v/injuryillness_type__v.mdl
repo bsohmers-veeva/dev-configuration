@@ -1,0 +1,101 @@
+RECREATE Picklist injuryillness_type__v (
+   label('Injury/Illness Type'),
+   active(true),
+   Picklistentry abrasion__v(
+      value('Abrasion'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry allergy_sensitivity_reaction__v(
+      value('Allergy, Sensitivity Reaction'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry amputation__v(
+      value('Amputation'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry broken_or_lost_tooth__v(
+      value('Broken or Lost Tooth'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry bruise_contusion__v(
+      value('Bruise, Contusion'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry burn_thermal_chemical_electrical__v(
+      value('Burn (Thermal, Chemical, Electrical)'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry concussion__v(
+      value('Concussion'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry drowning_suffocation__v(
+      value('Drowning, Suffocation'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry electric_shock__v(
+      value('Electric Shock'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry fainting_loss_consciousness__v(
+      value('Fainting, Loss of Consciousness'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry fracture_dislocation__v(
+      value('Fracture, Dislocation'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry hearing_loss__v(
+      value('Hearing Loss'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry laceration__v(
+      value('Laceration'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry poisoning__v(
+      value('Poisoning'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry puncture__v(
+      value('Puncture'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry respiratory_condition__v(
+      value('Respiratory Condition'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry skin_disorder__v(
+      value('Skin Disorder'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry sprain_strain_twist__v(
+      value('Sprain, Strain, Twist'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(18),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

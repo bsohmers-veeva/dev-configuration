@@ -1,0 +1,280 @@
+RECREATE Messagegroup qms_action_paths__v (
+   label('QMS Action Paths'),
+   active(true),
+   Message action_finish_states__v(
+      label(),
+      active(true),
+      default_value('Action Finish States'),
+      system_managed(true)
+   ),
+   Message action_object__v(
+      label(),
+      active(true),
+      default_value('Action Object'),
+      system_managed(true)
+   ),
+   Message action_path_control__v(
+      label(),
+      active(true),
+      default_value('Action Path'),
+      system_managed(true)
+   ),
+   Message action_path_step_manual_change_err__v(
+      label(),
+      active(true),
+      default_value('Manual modification not allowed'),
+      system_managed(true)
+   ),
+   Message action_path_step_mismatch_err__v(
+      label(),
+      active(true),
+      default_value('Action Step needs to be associated with selected Action Path with ID ${actionPathId}'),
+      system_managed(true)
+   ),
+   Message action_path_step_only_one_filled_err__v(
+      label(),
+      active(true),
+      default_value('Action Path and Step must both be set or not set'),
+      system_managed(true)
+   ),
+   Message action_start_state__v(
+      label(),
+      active(true),
+      default_value('Action Start State'),
+      system_managed(true)
+   ),
+   Message action_step_complete_assoc_err__v(
+      label(),
+      active(true),
+      default_value('Action Step field can not be associated with an Action Step that is Complete.'),
+      system_managed(true)
+   ),
+   Message action_step_complete_modify_err__v(
+      label(),
+      active(true),
+      default_value('Action Step field can not be modified if the Action Step is Complete.'),
+      system_managed(true)
+   ),
+   Message action_step_control__v(
+      label(),
+      active(true),
+      default_value('Action Step'),
+      system_managed(true)
+   ),
+   Message action_step_field_read_error__v(
+      label(),
+      active(true),
+      default_value('Viewing this section requires read permission to the ${StepIdLabel}, ${StepStatusLabel}, and ${StepNameLabel} fields. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message action_step_progress_compl_assoc_err__v(
+      label(),
+      active(true),
+      default_value('Action Step field can not be associated with an Action Step that is In Progress or Complete.'),
+      system_managed(true)
+   ),
+   Message action_step_progress_compl_modify_err__v(
+      label(),
+      active(true),
+      default_value('Action Step field can not be modified if the Action Step is In Progress or Complete.'),
+      system_managed(true)
+   ),
+   Message action_step_required_err__v(
+      label(),
+      active(true),
+      default_value('Change action must be associated to an action step'),
+      system_managed(true)
+   ),
+   Message action_step_vof_read_error__v(
+      label(),
+      active(true),
+      default_value('You do not have read permission to the Action Step object'),
+      system_managed(true)
+   ),
+   Message add_action_step_config__v(
+      label(),
+      active(true),
+      default_value('Add Action Step Configuration'),
+      system_managed(true)
+   ),
+   Message adp_path_config_label__v(
+      label(),
+      active(true),
+      default_value('Action Path'),
+      system_managed(true)
+   ),
+   Message allow_in_progress_changes__v(
+      label(),
+      active(true),
+      default_value('Allow change actions to be added to In Progress action steps'),
+      system_managed(true)
+   ),
+   Message available_fields_to_display__v(
+      label(),
+      active(true),
+      default_value('Available Fields to Display'),
+      system_managed(true)
+   ),
+   Message config_entry_action_not_allowed__v(
+      label(),
+      active(true),
+      default_value('The Add Action Path Action cannot be used as an Entry Action.'),
+      system_managed(true)
+   ),
+   Message default_fields_to_display__v(
+      label(),
+      active(true),
+      default_value('Default Fields to Display'),
+      system_managed(true)
+   ),
+   Message description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message existing_action_path_error__v(
+      label(),
+      active(true),
+      default_value('Add Action Path failed to execute. An existing action path already exists for this record. Please contact your Vault Administrator'),
+      system_managed(true)
+   ),
+   Message hide_other_actions__v(
+      label(),
+      active(true),
+      default_value('Hide Other Actions'),
+      system_managed(true)
+   ),
+   Message inactive_default_field_display_error__v(
+      label(),
+      active(true),
+      default_value('Field [${fieldName}] is inactive.'),
+      system_managed(true)
+   ),
+   Message inactive_fields_removed_warning__v(
+      label(),
+      active(true),
+      default_value('The field(s) [${inactiveFieldLabels}] were removed from the Selected Fields to Display due to being inactive.'),
+      system_managed(true)
+   ),
+   Message included_action_states__v(
+      label(),
+      active(true),
+      default_value('Included Action States'),
+      system_managed(true)
+   ),
+   Message label__v(
+      label(),
+      active(true),
+      default_value('Label'),
+      system_managed(true)
+   ),
+   Message order__v(
+      label(),
+      active(true),
+      default_value('Display Order'),
+      system_managed(true)
+   ),
+   Message other_actions__v(
+      label(),
+      active(true),
+      default_value('Other Actions'),
+      system_managed(true)
+   ),
+   Message parent_finish_state__v(
+      label(),
+      active(true),
+      default_value('Parent Finish State'),
+      system_managed(true)
+   ),
+   Message parent_locked_states__v(
+      label(),
+      active(true),
+      default_value('Parent Locked States'),
+      system_managed(true)
+   ),
+   Message parent_object__v(
+      label(),
+      active(true),
+      default_value('Parent Object'),
+      system_managed(true)
+   ),
+   Message parent_object_type__v(
+      label(),
+      active(true),
+      default_value('Parent Object Type'),
+      system_managed(true)
+   ),
+   Message parent_start_state__v(
+      label(),
+      active(true),
+      default_value('Parent Start State'),
+      system_managed(true)
+   ),
+   Message qms_action_path_config_label__v(
+      label(),
+      active(true),
+      default_value('Action Path Configuration'),
+      system_managed(true)
+   ),
+   Message qms_action_path_config_plabel__v(
+      label(),
+      active(true),
+      default_value('Action Path Configurations'),
+      system_managed(true)
+   ),
+   Message qms_action_step_config_label__v(
+      label(),
+      active(true),
+      default_value('Action Step Configuration'),
+      system_managed(true)
+   ),
+   Message qms_action_step_config_plabel__v(
+      label(),
+      active(true),
+      default_value('Action Step Configurations'),
+      system_managed(true)
+   ),
+   Message req_fields_to_display_missing_error__v(
+      label(),
+      active(true),
+      default_value('The required field(s) [${requiredFieldLabels}] must be selected as Default Fields to Display.'),
+      system_managed(true)
+   ),
+   Message retry_step_button__v(
+      label(),
+      active(true),
+      default_value('Retry Step'),
+      system_managed(true)
+   ),
+   Message retry_step_tooltip__v(
+      label(),
+      active(true),
+      default_value('This action will attempt to start any action in this step in the action start state.'),
+      system_managed(true)
+   ),
+   Message search_fields__v(
+      label(),
+      active(true),
+      default_value('Search Fields'),
+      system_managed(true)
+   ),
+   Message selected_fields_to_display__v(
+      label(),
+      active(true),
+      default_value('Selected Fields to Display'),
+      system_managed(true)
+   ),
+   Message transition_state_error_log__v(
+      label(),
+      active(true),
+      default_value('Error: [${actionObjectName}] record [${recordId}] cannot be transitioned to [${state}] state. It is likely that either the Entry Criteria for the state are unmet, or you do not have permission to do this. Error message: ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message valid_action_step_option__v(
+      label(),
+      active(true),
+      default_value('Valid Action Step'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_consumable_svo__v.lims_print_consumable_labels__v (
+   label('Print Labels'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.integrations.labeling.actions.PrintConsumableLabels'),
+   active(true),
+   available_all_states(true)
+);

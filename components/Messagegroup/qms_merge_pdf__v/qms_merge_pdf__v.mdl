@@ -1,0 +1,64 @@
+RECREATE Messagegroup qms_merge_pdf__v (
+   label('QMS Merge PDF'),
+   active(true),
+   Message error_missing_item_doc_permission__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action ${actionLabel}: User does not have permission to view documents [${nonViewableList}]'),
+      system_managed(true)
+   ),
+   Message error_no_documents_to_merge__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action ${actionLabel}: There are no documents to merge'),
+      system_managed(true)
+   ),
+   Message error_non_viewable_documents_2__v(
+      label(),
+      active(true),
+      default_value('The ${actionLabel} user action requires that all documents have a viewable rendition in PDF format. Documents [${nonViewableList}] are missing viewable PDF renditions.'),
+      system_managed(true)
+   ),
+   Message error_non_viewable_documents__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action ${actionLabel}: There are documents without a PDF viewable rendition [${nonViewableList}]'),
+      system_managed(true)
+   ),
+   Message error_too_many_documents__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action ${actionLabel}: There are more than ${documentLimit} documents to merge'),
+      system_managed(true)
+   ),
+   Message merge_pdf_execution_banner__v(
+      label(),
+      active(true),
+      default_value('Merged PDF is being generated. You will receive a notification once it is finished.'),
+      system_managed(true)
+   ),
+   Message non_steady_state_dialog_all_documents__v(
+      label(),
+      active(true),
+      default_value('All documents'),
+      system_managed(true)
+   ),
+   Message non_steady_state_dialog_cancel__v(
+      label(),
+      active(true),
+      default_value('Cancel'),
+      system_managed(true)
+   ),
+   Message non_steady_state_dialog_steady_only__v(
+      label(),
+      active(true),
+      default_value('Steady state documents only'),
+      system_managed(true)
+   ),
+   Message non_steady_state_dialog_text__v(
+      label(),
+      active(true),
+      default_value('The ${actionLabel} action detected documents [${nonSteadyStateDocumentList}] are not in steady state. Please choose which documents to include in the merged document.'),
+      system_managed(true)
+   )
+);

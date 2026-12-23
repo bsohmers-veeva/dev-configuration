@@ -1,0 +1,137 @@
+RECREATE Objecttype audit__qdm.inspection__v (
+   label('Inspection'),
+   label_plural('Inspections'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield actual_end_date__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield actual_start_date__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield auditee__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield category__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completed_audit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completed_audit_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_closed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_to_issue_audit_report__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inspection_organization__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inspection_results__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield main_contact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield original_due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield purpose__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield report_issued_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield report_issued_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield response_due_by__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield scope__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield scribe_notes__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield scribe_notes_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(false)
+   )
+);

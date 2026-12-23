@@ -1,0 +1,133 @@
+RECREATE Objecttype record_suggestion__v.base__v (
+   label('Base Record Suggestion'),
+   label_plural('Base Record Suggestions'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield allow_match_term_override__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield applied_filters__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complaint__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield discarded_by_user__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield discarded_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield fields_searched__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield filters__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initiated_by_user__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_query_date__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield matching_search_terms__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield nonconformance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quality_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_suggestion_config_id__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield record_suggestion_config_name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield suggested_terms__v(
+      source('standard'),
+      required(false)
+   )
+);

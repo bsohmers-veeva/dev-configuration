@@ -1,0 +1,8 @@
+RECREATE Objectaction batch_disposition__v.edit_markets__c (
+   label('Edit Markets'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.batchrelease.core.action.EditMarketsAction'),
+   active(true),
+   available_all_states(false)
+);

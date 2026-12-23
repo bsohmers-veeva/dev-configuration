@@ -1,0 +1,21 @@
+RECREATE Picklist completion_method__v (
+   label('Completion Method'),
+   active(true),
+   Picklistentry site_initiation_visit__v(
+      value('Site Initiation Visit'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry investigator_meeting__v(
+      value('Investigator Meeting'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry exemption__v(
+      value('Exemption'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_script_svo__v.val_apply_table_structure_to_rows__v (
+   label('Apply Table Structure to Rows'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.ApplyTableStructureToRowsAction'),
+   active(true),
+   available_all_states(false)
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_protocol_svo__v.val_review_protocol__v (
+   label('Review Executed Protocol'),
+   description('Review the executed test protocol.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.ReviewExecutedProtocolSvoAction'),
+   active(true),
+   available_all_states(false)
+);

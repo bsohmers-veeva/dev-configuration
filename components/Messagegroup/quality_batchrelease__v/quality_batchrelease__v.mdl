@@ -1,0 +1,970 @@
+RECREATE Messagegroup quality_batchrelease__v (
+   label('Batch Release'),
+   active(true),
+   Message add_doc_to_check_instruction__v(
+      label(),
+      active(true),
+      default_value('Select a document and a version'),
+      system_managed(true)
+   ),
+   Message add_recipients__v(
+      label(),
+      active(true),
+      default_value('Add Recipients'),
+      system_managed(true)
+   ),
+   Message add_recipients_tooltip__v(
+      label(),
+      active(true),
+      default_value('Add Users to Share this Disposition with.'),
+      system_managed(true)
+   ),
+   Message add_release_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Create a New Disposition'),
+      system_managed(true)
+   ),
+   Message add_release_prompt__v(
+      label(),
+      active(true),
+      default_value('Select from a Disposition Plans:'),
+      system_managed(true)
+   ),
+   Message additional_links__v(
+      label(),
+      active(true),
+      default_value('Additional Links'),
+      system_managed(true)
+   ),
+   Message all_states_monitored_except_cancelled__v(
+      label(),
+      active(true),
+      default_value('All states are monitored except the cancelled state.'),
+      system_managed(true)
+   ),
+   Message apply_decision__v(
+      label(),
+      active(true),
+      default_value('Apply Decision:'),
+      system_managed(true)
+   ),
+   Message assign_decisions_to_selected_markets__v(
+      label(),
+      active(true),
+      default_value('Assign decision(s) to selected markets'),
+      system_managed(true)
+   ),
+   Message assigned_role__v(
+      label(),
+      active(true),
+      default_value('Assigned Application Role'),
+      system_managed(true)
+   ),
+   Message batch_disposition__v(
+      label(),
+      active(true),
+      default_value('Batch Disposition'),
+      system_managed(true)
+   ),
+   Message batch_information__v(
+      label(),
+      active(true),
+      default_value('Batch Information'),
+      system_managed(true)
+   ),
+   Message batch_role_assignment_label__v(
+      label(),
+      active(true),
+      default_value('Batch Disposition Role Assignment'),
+      system_managed(true)
+   ),
+   Message batch_role_assignment_plural_label__v(
+      label(),
+      active(true),
+      default_value('Batch Disposition Role Assignments'),
+      system_managed(true)
+   ),
+   Message bulk_complete__v(
+      label(),
+      active(true),
+      default_value('Bulk Complete'),
+      system_managed(true)
+   ),
+   Message bulk_complete_banner__v(
+      label(),
+      active(true),
+      default_value('Undergoing state change for {0} check(s). You will be notified when the job completes.'),
+      system_managed(true)
+   ),
+   Message bulk_complete_dialog_body__v(
+      label(),
+      active(true),
+      default_value('The state of {0} check(s) will be updated to Complete, and their Decision set to Compliant.'),
+      system_managed(true)
+   ),
+   Message bulk_complete_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Update states to complete?'),
+      system_managed(true)
+   ),
+   Message bulk_complete_error__v(
+      label(),
+      active(true),
+      default_value('The bulk check completion job could not be started. Please try again later.'),
+      system_managed(true)
+   ),
+   Message bulk_complete_no_permission_tooltip__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to complete and set the decision for this check.'),
+      system_managed(true)
+   ),
+   Message bulk_completion_in_progress__v(
+      label(),
+      active(true),
+      default_value('Bulk Completion In Progress'),
+      system_managed(true)
+   ),
+   Message can_only_join_with_market_ship_plan__v(
+      label(),
+      active(true),
+      default_value('Markets can only be associated with Market Ship Decisions Disposition Plans.'),
+      system_managed(true)
+   ),
+   Message cannot_edit_markets_job_failed__v(
+      label(),
+      active(true),
+      default_value('Cannot edit markets since one or more jobs have failed before this. Please contact admin.'),
+      system_managed(true)
+   ),
+   Message cannot_edit_markets_job_in_progress__v(
+      label(),
+      active(true),
+      default_value('Some items are currently being created. Try after some time.'),
+      system_managed(true)
+   ),
+   Message cc_check_null_monitored_states__v(
+      label(),
+      active(true),
+      default_value('Change Control Check Requirements: ${checkRequirementNames} cannot have null monitored states.'),
+      system_managed(true)
+   ),
+   Message cc_check_req_null_monitored_states__v(
+      label(),
+      active(true),
+      default_value('Cannot have change control check requirement with null monitored states'),
+      system_managed(true)
+   ),
+   Message change_control_item__v(
+      label(),
+      active(true),
+      default_value('Change Control Item'),
+      system_managed(true)
+   ),
+   Message check_icon_cancelled__v(
+      label(),
+      active(true),
+      default_value('Cancelled'),
+      system_managed(true)
+   ),
+   Message check_icon_compliant__v(
+      label(),
+      active(true),
+      default_value('Compliant'),
+      system_managed(true)
+   ),
+   Message check_icon_not_compliant__v(
+      label(),
+      active(true),
+      default_value('Not Compliant'),
+      system_managed(true)
+   ),
+   Message check_icon_open_items__v(
+      label(),
+      active(true),
+      default_value('Open Items'),
+      system_managed(true)
+   ),
+   Message check_icon_ready_for_decision__v(
+      label(),
+      active(true),
+      default_value('Ready for a Decision'),
+      system_managed(true)
+   ),
+   Message check_req_finished_material_val_err__v(
+      label(),
+      active(true),
+      default_value('You cannot select ${finishedMaterialValueLabel} check behavior for ${checkRequirementTypeName} Requirement.'),
+      system_managed(true)
+   ),
+   Message checks_are_compliant__v(
+      label(),
+      active(true),
+      default_value('Checks are compliant'),
+      system_managed(true)
+   ),
+   Message checks_grid_columns_warning__v(
+      label(),
+      active(true),
+      default_value('Users preferences will be reset as a result of this change.'),
+      system_managed(true)
+   ),
+   Message checks_header__v(
+      label(),
+      active(true),
+      default_value('Checks'),
+      system_managed(true)
+   ),
+   Message clear_selections__v(
+      label(),
+      active(true),
+      default_value('Clear selection(s)'),
+      system_managed(true)
+   ),
+   Message close_panel__v(
+      label(),
+      active(true),
+      default_value('Close panel'),
+      system_managed(true)
+   ),
+   Message collapse_all__v(
+      label(),
+      active(true),
+      default_value('Collapse All'),
+      system_managed(true)
+   ),
+   Message complaint_item__v(
+      label(),
+      active(true),
+      default_value('Complaint Item'),
+      system_managed(true)
+   ),
+   Message countries_selected__v(
+      label(),
+      active(true),
+      default_value('{0} Countries selected: {1}'),
+      system_managed(true)
+   ),
+   Message country_code_cannot_be_null__v(
+      label(),
+      active(true),
+      default_value('Market records need a country code (code__sys) to be used on a Plan.'),
+      system_managed(true)
+   ),
+   Message country_record_already_exists__v(
+      label(),
+      active(true),
+      default_value('A country record for ${countryName} already exists.'),
+      system_managed(true)
+   ),
+   Message create_disposition__v(
+      label(),
+      active(true),
+      default_value('Create Disposition'),
+      system_managed(true)
+   ),
+   Message create_document_item__v(
+      label(),
+      active(true),
+      default_value('Create Document Item'),
+      system_managed(true)
+   ),
+   Message dependent_disposition_missing_check_req__v(
+      label(),
+      active(true),
+      default_value('This plan contains a dependent disposition but does not have a disposition check which is required.'),
+      system_managed(true)
+   ),
+   Message deviation_item__v(
+      label(),
+      active(true),
+      default_value('Deviation Item'),
+      system_managed(true)
+   ),
+   Message disabled_market_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to view Markets.'),
+      system_managed(true)
+   ),
+   Message disabled_no_available_studies__v(
+      label(),
+      active(true),
+      default_value('No Studies are available for this Disposition Plan.'),
+      system_managed(true)
+   ),
+   Message disabled_open_disposition__v(
+      label(),
+      active(true),
+      default_value('Batch "{0}" has an open Disposition "{1}" for this Disposition Plan.'),
+      system_managed(true)
+   ),
+   Message disabled_plan_type_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to create Dispositions from this Disposition Plan.'),
+      system_managed(true)
+   ),
+   Message disabled_study_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to view Studies or Study Materials.'),
+      system_managed(true)
+   ),
+   Message disposition_check_job_failure__v(
+      label(),
+      active(true),
+      default_value('Unable to start Batch Disposition Check Creation job'),
+      system_managed(true)
+   ),
+   Message disposition_traversal__v(
+      label(),
+      active(true),
+      default_value('${index} of ${length} dispositions in list'),
+      system_managed(true)
+   ),
+   Message doc_exists_on_check__v(
+      label(),
+      active(true),
+      default_value('Selected Document has already been added to the check.'),
+      system_managed(true)
+   ),
+   Message doc_type_count_exceeding_limit_error__v(
+      label(),
+      active(true),
+      default_value('"More than 10 Doc Types selected."'),
+      system_managed(true)
+   ),
+   Message doc_type_with_item_req_validation_err__v(
+      label(),
+      active(true),
+      default_value('You cannot configure a document type when there is an Item requirement for a Market specific Check Requirement.'),
+      system_managed(true)
+   ),
+   Message document_item__v(
+      label(),
+      active(true),
+      default_value('Document Item'),
+      system_managed(true)
+   ),
+   Message document_placeholder_name__v(
+      label(),
+      active(true),
+      default_value('Updating, refresh page to load'),
+      system_managed(true)
+   ),
+   Message download__v(
+      label(),
+      active(true),
+      default_value('DOWNLOAD'),
+      system_managed(true)
+   ),
+   Message download_all__v(
+      label(),
+      active(true),
+      default_value('Download All'),
+      system_managed(true)
+   ),
+   Message download_all_as_pdf__v(
+      label(),
+      active(true),
+      default_value('Download All as PDF'),
+      system_managed(true)
+   ),
+   Message download_options__v(
+      label(),
+      active(true),
+      default_value('Download Options'),
+      system_managed(true)
+   ),
+   Message download_pdf__v(
+      label(),
+      active(true),
+      default_value('Download PDF'),
+      system_managed(true)
+   ),
+   Message edit_batch_info__v(
+      label(),
+      active(true),
+      default_value('Edit Batch Information'),
+      system_managed(true)
+   ),
+   Message eligible_role__v(
+      label(),
+      active(true),
+      default_value('Eligible Application Role'),
+      system_managed(true)
+   ),
+   Message expand_all__v(
+      label(),
+      active(true),
+      default_value('Expand All'),
+      system_managed(true)
+   ),
+   Message filter_by_owner__v(
+      label(),
+      active(true),
+      default_value('Filter by Owner'),
+      system_managed(true)
+   ),
+   Message filter_by_state__v(
+      label(),
+      active(true),
+      default_value('Filter by State'),
+      system_managed(true)
+   ),
+   Message filter_markets__v(
+      label(),
+      active(true),
+      default_value('Filter markets'),
+      system_managed(true)
+   ),
+   Message gmp_disp_joined_to_market_check_req__v(
+      label(),
+      active(true),
+      default_value('${checkBehaviorFieldLabel} can not be populated with Market for the following Check Requirement(s): ${checkRequirementNames}'),
+      system_managed(true)
+   ),
+   Message include_genealogy_validation_error__v(
+      label(),
+      active(true),
+      default_value('This option is not available for this check type.'),
+      system_managed(true)
+   ),
+   Message input_batch_item__v(
+      label(),
+      active(true),
+      default_value('Input Batch Disposition Item'),
+      system_managed(true)
+   ),
+   Message insufficient_permission_for_disposition__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to view this disposition. You need permissions to Batch, Batch Disposition, Batch Disposition Check, Batch Disposition Item, and Country objects.'),
+      system_managed(true)
+   ),
+   Message insufficient_permissions__v(
+      label(),
+      active(true),
+      default_value('You do not have enough permission to perform this action'),
+      system_managed(true)
+   ),
+   Message item_creation_status_done_message__v(
+      label(),
+      active(true),
+      default_value('Job completed successfully.'),
+      system_managed(true)
+   ),
+   Message item_creation_status_done_title__v(
+      label(),
+      active(true),
+      default_value('Item Creation Complete'),
+      system_managed(true)
+   ),
+   Message item_creation_status_failed_message__v(
+      label(),
+      active(true),
+      default_value('Certain items and checks may be missing from the page. Please contact your Disposition Owner.'),
+      system_managed(true)
+   ),
+   Message item_creation_status_failed_title__v(
+      label(),
+      active(true),
+      default_value('Item Creation Failure'),
+      system_managed(true)
+   ),
+   Message item_creation_status_in_progress_message__v(
+      label(),
+      active(true),
+      default_value('Certain items and checks may be missing from the page until the job completes.'),
+      system_managed(true)
+   ),
+   Message item_creation_status_in_progress_title__v(
+      label(),
+      active(true),
+      default_value('Item Creation in Progress'),
+      system_managed(true)
+   ),
+   Message item_creation_status_refresh_link__v(
+      label(),
+      active(true),
+      default_value('Refresh page to update details'),
+      system_managed(true)
+   ),
+   Message item_req_with_doc_type_validation_err__v(
+      label(),
+      active(true),
+      default_value('You cannot add an Item Requirement when Document Type is being used for a Market specific Check Requirement.'),
+      system_managed(true)
+   ),
+   Message lab_investigation_item__v(
+      label(),
+      active(true),
+      default_value('Lab Investigation Item'),
+      system_managed(true)
+   ),
+   Message market_decisions__v(
+      label(),
+      active(true),
+      default_value('Market Decisions'),
+      system_managed(true)
+   ),
+   Message market_decisions_help__v(
+      label(),
+      active(true),
+      default_value('Assign decisions to markets below. Markets without decisions assigned will be auto-populated with the Disposition''s decision upon closure.'),
+      system_managed(true)
+   ),
+   Message market_filter_check_status__v(
+      label(),
+      active(true),
+      default_value('Check Status'),
+      system_managed(true)
+   ),
+   Message market_filter_market_decision__v(
+      label(),
+      active(true),
+      default_value('Market Decision'),
+      system_managed(true)
+   ),
+   Message market_filter_no_results__v(
+      label(),
+      active(true),
+      default_value('No markets match the filter.'),
+      system_managed(true)
+   ),
+   Message market_filter_not_ready__v(
+      label(),
+      active(true),
+      default_value('Not Ready'),
+      system_managed(true)
+   ),
+   Message market_filter_ready__v(
+      label(),
+      active(true),
+      default_value('Ready'),
+      system_managed(true)
+   ),
+   Message market_filter_undefined__v(
+      label(),
+      active(true),
+      default_value('(undefined)'),
+      system_managed(true)
+   ),
+   Message markets__v(
+      label(),
+      active(true),
+      default_value('Markets'),
+      system_managed(true)
+   ),
+   Message markets_selected__v(
+      label(),
+      active(true),
+      default_value('{0} Markets selected: {1}'),
+      system_managed(true)
+   ),
+   Message material_country_code_cannot_be_null__v(
+      label(),
+      active(true),
+      default_value('Market records need a country code (code__sys) to be used on a Material.'),
+      system_managed(true)
+   ),
+   Message material_field_required__v(
+      label(),
+      active(true),
+      default_value('When using Batch Release the Material field is required on a Quality Batch.'),
+      system_managed(true)
+   ),
+   Message material_field_uneditable__v(
+      label(),
+      active(true),
+      default_value('The Material field on a Quality Batch cannot be changed after it has been set.'),
+      system_managed(true)
+   ),
+   Message material_markets_override_plan_markets__v(
+      label(),
+      active(true),
+      default_value('Available markets for this disposition plan will be set by the Material Markets, not the Disposition Plan Markets.'),
+      system_managed(true)
+   ),
+   Message message_to_recipient__v(
+      label(),
+      active(true),
+      default_value('Message to Recipient'),
+      system_managed(true)
+   ),
+   Message message_to_recipient_tooltip__v(
+      label(),
+      active(true),
+      default_value('Text here will be added to the notification.'),
+      system_managed(true)
+   ),
+   Message no_available_markets_validation_error__v(
+      label(),
+      active(true),
+      default_value('No markets are available for this disposition.'),
+      system_managed(true)
+   ),
+   Message no_disposition_plans_body__v(
+      label(),
+      active(true),
+      default_value('No disposition plans found. Please check whether the batch has an associated material and if the material is linked to a disposition plan and you have permissions to view the disposition plans.'),
+      system_managed(true)
+   ),
+   Message no_document_found__v(
+      label(),
+      active(true),
+      default_value('No Document Found'),
+      system_managed(true)
+   ),
+   Message no_documents_shared__v(
+      label(),
+      active(true),
+      default_value('No Documents Shared'),
+      system_managed(true)
+   ),
+   Message no_market_added__v(
+      label(),
+      active(true),
+      default_value('No market added'),
+      system_managed(true)
+   ),
+   Message no_markets_selected__v(
+      label(),
+      active(true),
+      default_value('No market(s) selected'),
+      system_managed(true)
+   ),
+   Message no_record_found__v(
+      label(),
+      active(true),
+      default_value('No Record Found'),
+      system_managed(true)
+   ),
+   Message not_all_checks_complete__v(
+      label(),
+      active(true),
+      default_value('Not all checks are complete'),
+      system_managed(true)
+   ),
+   Message not_all_checks_compliant__v(
+      label(),
+      active(true),
+      default_value('Not all checks are compliant'),
+      system_managed(true)
+   ),
+   Message object__v(
+      label(),
+      active(true),
+      default_value('Object'),
+      system_managed(true)
+   ),
+   Message open_disposition__v(
+      label(),
+      active(true),
+      default_value('Open Dispositions exist for ${batchName} using ${planTitles}.'),
+      system_managed(true)
+   ),
+   Message open_with_autocomplete__v(
+      label(),
+      active(true),
+      default_value('Open with Auto-Complete'),
+      system_managed(true)
+   ),
+   Message organization_field_update_error__v(
+      label(),
+      active(true),
+      default_value('Batch ${batchId} can not have its organization updated due to existing open dispositions'),
+      system_managed(true)
+   ),
+   Message parent_plan_cannot_be_child_plan_error__v(
+      label(),
+      active(true),
+      default_value('Invalid Parent Plan. Parent Plan can not be a child plan with a Parent.'),
+      system_managed(true)
+   ),
+   Message parent_plan_cannot_be_self_error__v(
+      label(),
+      active(true),
+      default_value('Invalid Parent Plan. Parent Plan can NOT reference this Plan''s auto-number.'),
+      system_managed(true)
+   ),
+   Message parent_plan_cannot_have_parent_error__v(
+      label(),
+      active(true),
+      default_value('This Plan is used as a Parent Plan and can NOT have a Parent.'),
+      system_managed(true)
+   ),
+   Message parent_plan_different_type_error__v(
+      label(),
+      active(true),
+      default_value('Invalid Parent Plan. Parent Plan must be the same Plan Type.'),
+      system_managed(true)
+   ),
+   Message pdf__v(
+      label(),
+      active(true),
+      default_value('PDF'),
+      system_managed(true)
+   ),
+   Message peron_no_user_error__v(
+      label(),
+      active(true),
+      default_value('Person record must be associated with an user account to be added.'),
+      system_managed(true)
+   ),
+   Message prevent_obs_dp_error__v(
+      label(),
+      active(true),
+      default_value('This object is obsolete. Please use ${objectLabel} instead.'),
+      system_managed(true)
+   ),
+   Message ready_to_be_complete__v(
+      label(),
+      active(true),
+      default_value('Ready to be Complete'),
+      system_managed(true)
+   ),
+   Message reg_check_null_monitored_states__v(
+      label(),
+      active(true),
+      default_value('Regulatory Check Requirements: ${checkRequirementNames} cannot have null monitored states'),
+      system_managed(true)
+   ),
+   Message reg_check_req_null_monitored_states__v(
+      label(),
+      active(true),
+      default_value('Cannot have regulatory check requirement with null monitored states'),
+      system_managed(true)
+   ),
+   Message regular_and_market_validation_error__v(
+      label(),
+      active(true),
+      default_value('You cannot select ${regularValueLabel} and ${marketValueLabel} check behaviors together.'),
+      system_managed(true)
+   ),
+   Message regular_finished_mat_validation_error__v(
+      label(),
+      active(true),
+      default_value('You cannot select ${regularValueLabel} and ${finishedMaterialValueLabel} check behaviors together.'),
+      system_managed(true)
+   ),
+   Message regulatory_check_req_joined_to_gmp_plan__v(
+      label(),
+      active(true),
+      default_value('Regulatory Check Requirements: ${checkRequirementNames} cannot be joined to a GMP disposition plan.'),
+      system_managed(true)
+   ),
+   Message release_completion_date__v(
+      label(),
+      active(true),
+      default_value('Release Completion Date'),
+      system_managed(true)
+   ),
+   Message release_due_date__v(
+      label(),
+      active(true),
+      default_value('Release Due Date'),
+      system_managed(true)
+   ),
+   Message release_owner__v(
+      label(),
+      active(true),
+      default_value('Release Owner'),
+      system_managed(true)
+   ),
+   Message revise_plan_in_revision_error__v(
+      label(),
+      active(true),
+      default_value('"Plan(s) ${planIds} are already being revised."'),
+      system_managed(true)
+   ),
+   Message same_country_record_being_added_twice__v(
+      label(),
+      active(true),
+      default_value('Country record for ${countryName} being added more than once.'),
+      system_managed(true)
+   ),
+   Message search_decisions__v(
+      label(),
+      active(true),
+      default_value('Search decisions'),
+      system_managed(true)
+   ),
+   Message select_all_disabled_tooltip__v(
+      label(),
+      active(true),
+      default_value('There are no checks available to complete.'),
+      system_managed(true)
+   ),
+   Message select_all_markets__v(
+      label(),
+      active(true),
+      default_value('Select all markets'),
+      system_managed(true)
+   ),
+   Message select_classification_label__v(
+      label(),
+      active(true),
+      default_value('Classification'),
+      system_managed(true)
+   ),
+   Message select_doctype_label__v(
+      label(),
+      active(true),
+      default_value('Type'),
+      system_managed(true)
+   ),
+   Message select_markets__v(
+      label(),
+      active(true),
+      default_value('Select markets'),
+      system_managed(true)
+   ),
+   Message select_markets_prompt__v(
+      label(),
+      active(true),
+      default_value('Select Markets'),
+      system_managed(true)
+   ),
+   Message select_markets_to_assign_decisions__v(
+      label(),
+      active(true),
+      default_value('Select market(s) from list below to assign decision(s)'),
+      system_managed(true)
+   ),
+   Message select_release_decision__v(
+      label(),
+      active(true),
+      default_value('Select Release Decision'),
+      system_managed(true)
+   ),
+   Message select_study_prompt__v(
+      label(),
+      active(true),
+      default_value('Select Study'),
+      system_managed(true)
+   ),
+   Message select_subtype_label__v(
+      label(),
+      active(true),
+      default_value('Subtype'),
+      system_managed(true)
+   ),
+   Message share_button__v(
+      label(),
+      active(true),
+      default_value('Share'),
+      system_managed(true)
+   ),
+   Message share_disposition__v(
+      label(),
+      active(true),
+      default_value('Share Disposition'),
+      system_managed(true)
+   ),
+   Message share_disposition_dialog_header_tooltip__v(
+      label(),
+      active(true),
+      default_value('You can Share this Disposition with external QPs and other stakeholders. An email will be sent with URL to this Disposition.'),
+      system_managed(true)
+   ),
+   Message show_more_markets__v(
+      label(),
+      active(true),
+      default_value('Show more markets'),
+      system_managed(true)
+   ),
+   Message show_my_open_checks__v(
+      label(),
+      active(true),
+      default_value('Show My Open Checks'),
+      system_managed(true)
+   ),
+   Message single_user_role__v(
+      label(),
+      active(true),
+      default_value('Single User Role'),
+      system_managed(true)
+   ),
+   Message source_file__v(
+      label(),
+      active(true),
+      default_value('Source File'),
+      system_managed(true)
+   ),
+   Message study_plan_auto_generate_error__v(
+      label(),
+      active(true),
+      default_value('Study Ship Decision Plans are not supported with Auto Generate Disposition.'),
+      system_managed(true)
+   ),
+   Message study_specific_quality_event_val_err__v(
+      label(),
+      active(true),
+      default_value('You cannot select ${studySpecificValueLabel} check behavior unless the Quality Event is Deviation.'),
+      system_managed(true)
+   ),
+   Message unable_to_bulk_download_error__v(
+      label(),
+      active(true),
+      default_value('Unable to bulk downloads. Please try again later.'),
+      system_managed(true)
+   ),
+   Message unable_to_create_all_records__v(
+      label(),
+      active(true),
+      default_value('Unable to create all the necessary Checks, Items, and Disposition - Country records.'),
+      system_managed(true)
+   ),
+   Message unable_to_download_source_file_error__v(
+      label(),
+      active(true),
+      default_value('Unable to download the source file for ${filename}. Please try again later.'),
+      system_managed(true)
+   ),
+   Message update_decision__v(
+      label(),
+      active(true),
+      default_value('Update Decision'),
+      system_managed(true)
+   ),
+   Message update_market_decision__v(
+      label(),
+      active(true),
+      default_value('Update Market Decision'),
+      system_managed(true)
+   ),
+   Message user_field__v(
+      label(),
+      active(true),
+      default_value('User Field'),
+      system_managed(true)
+   ),
+   Message user_field_update_error__v(
+      label(),
+      active(true),
+      default_value('"User ${userId} on Batch Disposition ${dispositionId} is not eligible for field ${fieldName}."'),
+      system_managed(true)
+   ),
+   Message view_batch_record_label__v(
+      label(),
+      active(true),
+      default_value('View Batch Record'),
+      system_managed(true)
+   ),
+   Message view_disposition_record_label__v(
+      label(),
+      active(true),
+      default_value('View Standard Disposition Record'),
+      system_managed(true)
+   ),
+   Message view_procedure__v(
+      label(),
+      active(true),
+      default_value('View Procedure'),
+      system_managed(true)
+   )
+);

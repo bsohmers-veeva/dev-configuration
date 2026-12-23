@@ -1,0 +1,181 @@
+RECREATE Objecttype qms_organization__qdm.base__v (
+   label('Base Organization'),
+   label_plural('Base Organizations'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield address2__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield address__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield base_tracking_url__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield business_function__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ca_company_identification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ca_license_no__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield city__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield collaborate_externally__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_retired__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_collaborator__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield fax__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_audit_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield legal_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield nca_eudamed_no__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield next_scheduled_audit_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield notified_body_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield organization_email__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield organization_history__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield organization_history_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield parent_organization__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield phone__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield postal_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_classification__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state_address__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield vps_contact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield zip__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield zip_extension__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation lims_lab_test_step_cancelled__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.lims_lab_test_step_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.cancelled_state__c'),
+   state_type('Lifecyclestatetype.cancelled__v')
+);

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.batch_disposition_item_requirement__v.check_requirement__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.bd_item_req_lifecycle__v.locked_state__v</targetLifecycle>
+            <direction>INBOUND</direction>
+        </action>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.batch_disposition_check_requirement__v.effective_start_date__v</targetField>
+            <expression>Now()</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+    </actions>
+</rule>

@@ -1,0 +1,21 @@
+RECREATE Picklist training_rule_substitution_type__v (
+   label('Training Rule Substitution Type'),
+   active(true),
+   Picklistentry full__v(
+      value('Full'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry delta__v(
+      value('Delta'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry refresher__v(
+      value('Refresher'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

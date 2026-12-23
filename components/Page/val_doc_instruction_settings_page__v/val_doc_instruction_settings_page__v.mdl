@@ -1,0 +1,14 @@
+RECREATE Page val_doc_instruction_settings_page__v (
+   label('Validation Reference Instruction Prompt Settings'),
+   active(true),
+   client_distribution(),
+   default_client_code('val_doc_instruction_settings_page__v'),
+   description('Use this page to choose document types available for Reference Instruction Prompts in the Test Management related application pages such as Test Authoring UI, Test Execution UI, and Review UIs.'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.val.ui.controller.documentprompts.DoctypeSelectionAdminPageController'),
+   url_path_name('val-reference-prompt-settings')
+);

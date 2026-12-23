@@ -1,0 +1,11 @@
+RECREATE Vsmentity assessment_risk_mitigation__v (
+   label('Assessment Risk Mitigation'),
+   active(false),
+   description('Represents a mitigation action or control measure associated with a risk identified during an assessment. This object links specific risks to the strategies, actions, or controls put in place to reduce or eliminate those risks within the context of a formal assessment process. It is commonly used by risk managers, compliance teams, and auditors to track how identified risks are being addressed and to demonstrate due diligence in risk management workflows.'),
+   synonyms('risk mitigation',
+      'mitigation action',
+      'risk control',
+      'assessment mitigation'),
+   target('Object.assessment_risk_mitigation__v'),
+   target_label('Assessment Risk Mitigation')
+);

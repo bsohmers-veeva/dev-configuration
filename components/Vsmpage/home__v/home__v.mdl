@@ -1,0 +1,14 @@
+RECREATE Vsmpage home__v (
+   label('Tasks'),
+   active(true),
+   description('The Tasks tab, the Vault home page: lists the tasks assigned to or available to the current user and the workflows they take part in. Send users here for \''what do I need to do\'', to find, accept, or complete a task, or to check on workflows they started or are in.'),
+   page(),
+   synonyms('home',
+      'home page',
+      'my tasks',
+      'my to-dos',
+      'inbox',
+      'pending tasks',
+      'my workflows'),
+   tab('Tab.home__v')
+);

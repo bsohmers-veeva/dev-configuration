@@ -1,0 +1,26 @@
+RECREATE Picklist val_next_due_date_behavior__v (
+   label('Next Due Date Review Behavior'),
+   active(true),
+   Picklistentry date_completed__v(
+      value('Last Review Date Completed + Frequency'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry date_review_completed__v(
+      value('Last Review Date Review Completed + Frequency'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry original_due_date__v(
+      value('Last Review Original Due Date + Frequency'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry due_date__v(
+      value('Last Review Due Date + Frequency'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

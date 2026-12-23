@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate kcp_update_associated_records_success__v (
+   label('Update Associated Records Successful'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Update Associated Records Successful for ${Custom.recordName}'),
+   notification('Update Associated Records from Profile Successful for ${Custom.recordLink}'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

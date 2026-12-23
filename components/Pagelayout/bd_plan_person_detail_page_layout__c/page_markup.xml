@@ -1,0 +1,12 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.bd_plan_persons__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="disposition_plan__v" />
+            <vault:field reference="person__v" />
+            <vault:field reference="type__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

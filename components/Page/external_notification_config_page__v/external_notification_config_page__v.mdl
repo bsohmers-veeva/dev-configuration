@@ -1,0 +1,14 @@
+RECREATE Page external_notification_config_page__v (
+   label('External Notification Configurations'),
+   active(true),
+   client_distribution(),
+   default_client_code(),
+   description('This page allows users to manage their External Notification configurations.'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qms.sendexternalnotification.page.controller.QualityExternalNotificationConfigurationPageController'),
+   url_path_name('external-notification')
+);

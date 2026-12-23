@@ -1,0 +1,8 @@
+RECREATE Adverseeventreportconfiguration pmda__v (
+   label('PMDA'),
+   active(true),
+   aer_type('Objecttype.adverse_event_report__v.pmda__v'),
+   block_transitive_field_edits(false),
+   description(),
+   use_rpa()
+);

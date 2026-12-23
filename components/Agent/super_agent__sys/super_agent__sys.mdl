@@ -1,0 +1,61 @@
+RECREATE Agent super_agent__sys (
+   label('Super Agent'),
+   active(true),
+   agent_user('[agent]super_agent__sys'),
+   class('Agentclass.com.veeva.vault.system.agent.SuperAgent'),
+   description('The super agent orchestrates, routes, and executes actions to perform a task.'),
+   document_type(),
+   model_level('BASIC'),
+   object(),
+   object_type(),
+   objective(),
+   supplemental_objective(),
+   Agentaction chat_action__sys(
+      label('Chat Action'),
+      active(true),
+      api_access(false),
+      description('This action is responsible for identifying, orchestrating, and executing the necessary tools and agents to respond to chat messages.'),
+      hide_in_chat(),
+      instructions(),
+      supplemental_instructions(),
+      support_chat(false),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   ),
+   Agentaction create_fast_prompts__sys(
+      label('Create Fast Prompts'),
+      active(true),
+      api_access(false),
+      description('Create reusable question and solution summaries that capture how to handle a user''s request, so a similar request in the future can be answered faster and more consistently. The user''s message (as interpreted in meaning and intent) along with the approach taken to fulfill it is saved.'),
+      hide_in_chat(),
+      instructions(),
+      supplemental_instructions(),
+      support_chat(false),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   ),
+   Agentaction route_action__sys(
+      label('Route Action'),
+      active(true),
+      api_access(false),
+      description('This action routes user requests to an appropriate agent action to execute.'),
+      hide_in_chat(),
+      instructions(),
+      supplemental_instructions(),
+      support_chat(false),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   ),
+   Agentaction workflow_task_execution__sys(
+      label('Workflow Task Execution'),
+      active(true),
+      api_access(false),
+      description('Workflow task routing and execution'),
+      hide_in_chat(),
+      instructions(),
+      supplemental_instructions(),
+      support_chat(false),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   )
+);

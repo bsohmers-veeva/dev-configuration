@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate aer_sub_doc_success__v (
+   label('AER Document(s) Generation Success'),
+   active(true),
+   description('The notification sent to a user after an Adverse Event Report successfully generates the submission document(s)'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.adverse_event_report__v'),
+   subject('Adverse Event Report ${Custom.AdverseEventReportName} Succeeded in Generating Submission Document(s)'),
+   notification('<p>Please note that following file(s) have been generated for Adverse Event Report ${Custom.AdverseEventReportType} ${Custom.AdverseEventReportLink}.</p> <p>${Custom.AdverseEventReportDocumentLinks}</p> <p>${Custom.AdverseEventReportTruncationMsgSummary}</p>'),
+   email_body('<p>Please note that following file(s) have been generated for Adverse Event Report ${Custom.AdverseEventReportType} ${Custom.AdverseEventReportLink}.</p> <p>${Custom.AdverseEventReportDocumentLinks}</p> <p>${Custom.AdverseEventReportTruncationMsg}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

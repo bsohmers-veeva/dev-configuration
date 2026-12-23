@@ -1,0 +1,6 @@
+RECREATE Picklist qms_rec_rel_nature__v (
+   label('QMS Record Relationship Nature'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

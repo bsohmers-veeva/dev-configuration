@@ -1,0 +1,8 @@
+RECREATE Pagelayout batch_lot_disposit_quality_team_member__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Batch / Lot Disposit Quality Team Member Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

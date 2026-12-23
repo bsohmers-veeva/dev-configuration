@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_import_template_req_set_failure_inv__v (
+   label('Val: Importing Template Req Set Failure'),
+   active(true),
+   description('The notification is sent to a user when importing of template requirement sets is failed.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_inventory_item__v'),
+   subject('Notification: Unable to import Template requirement sets for ${Object.name__v}'),
+   notification('Please note that an error occurred while attempting to import template requirement sets for ${Object.name__v}.'),
+   email_body('<p>Dear ${recipientName},</p><p>Please note that an error occurred while attempting to import template requirement sets for ${Object.name__v}.</p><p>Summary of template requirements import<br>Number of Duplicates: ${Custom.ValTempReqImportDuplicate}<br>Number of failures: ${Custom.ValTempReqImportFailure}</p><p>For detailed information, please contact Administrator for more details.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

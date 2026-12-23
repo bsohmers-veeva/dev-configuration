@@ -1,0 +1,86 @@
+RECREATE Objectlifecycle controlled_copy_trace_lifecycle__v (
+   label('Controlled Copy Trace Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.active_state__v'),
+   description('This lifecycle allows management of the tracking records for Controlled Copies of documents removed from this vault.'),
+   Objectlifecyclestate active_state__v(
+      label('Active in Use'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('This Controlled Copy is currently in use outside of Vault.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_recall_state__v(
+      label('In Recall'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('This Controlled Copy is currently in use outside of the vault, but a recall has been issued for it to be discontinued.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate recall_confirmed_state__v(
+      label('Recall Confirmed'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description('This Controlled Copy has been removed from use outside of the vault.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.active_state__v',
+         'Objectlifecyclestate.in_recall_state__v',
+         'Objectlifecyclestate.recall_confirmed_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.active_state__v',
+         'Objectlifecyclestate.in_recall_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.active_state__v',
+         'Objectlifecyclestate.in_recall_state__v',
+         'Objectlifecyclestate.recall_confirmed_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.active_state__v',
+         'Objectlifecyclestate.in_recall_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.active_state__v',
+         'Objectlifecyclestate.in_recall_state__v',
+         'Objectlifecyclestate.recall_confirmed_state__v'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

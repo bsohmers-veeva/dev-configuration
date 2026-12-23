@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_script_svo__v.val_delete_dry_run_results_comments__v (
+   label('Delete Dry Run Results and Comments'),
+   description('Delete Dry Run Results and Comments.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.script.DeleteDryRunResultsCommentsAction'),
+   active(true),
+   available_all_states(false)
+);

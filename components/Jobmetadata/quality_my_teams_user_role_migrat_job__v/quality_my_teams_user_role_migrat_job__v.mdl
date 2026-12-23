@@ -1,0 +1,12 @@
+RECREATE Jobmetadata quality_my_teams_user_role_migrat_job__v (
+   label('Quality My Teams User Role Migration'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.myteampage.job.migration.QualityMyTeamsUserRoleMigrationJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

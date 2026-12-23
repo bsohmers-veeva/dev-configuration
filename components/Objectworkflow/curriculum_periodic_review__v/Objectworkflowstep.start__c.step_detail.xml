@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="wad" name="start__c">
+        <vwf:label>Start</vwf:label>
+        <vwf:controls>
+            <vwf:control name="part_participants__v" label="Periodic Reviewers" type="participant">
+                <vwf:roles>
+                    <vwf:role reference="Objectlifecyclerole.training_periodic_reviewer__v" />
+                </vwf:roles>
+            </vwf:control>
+            <vwf:control name="part_training_admin__c" label="Training Administrators" type="participant">
+                <vwf:vaultusergroups>
+                    <vwf:vaultusergroup reference="vault_owners__v" />
+                </vwf:vaultusergroups>
+            </vwf:control>
+            <vwf:control name="date_cpr_due_date__v" label="Due Date" type="date">
+                <vwf:datefield type="date" setworkflowduedate="true" />
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+</vwf:stepdetails>

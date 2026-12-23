@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype implementation_state__v (
+   label('Implementation'),
+   active(true),
+   description('This state type will be assigned to the Document Change Control object record when the documents associated to the record are pending implementation.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.document_change_control_lifecycle__v'),
+   state_required(true)
+);

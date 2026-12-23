@@ -1,0 +1,21 @@
+RECREATE Picklist device_evaluated__v (
+   label('Device Evaluated?'),
+   active(true),
+   Picklistentry yes__v(
+      value('Yes'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry no__v(
+      value('No'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry not_returned_to_manufacturer__v(
+      value('Not Returned to Manufacturer'),
+      order(2),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist training_set_type__sys (
+   label('Training Set Type'),
+   active(true),
+   Picklistentry document_criteria__sys(
+      value('Document Criteria'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry custom_list_of_document_ids__sys(
+      value('Custom List of Document IDs'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

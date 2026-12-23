@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qual_elearning_async_job_failure__v (
+   label('elearningAsyncJobFailure'),
+   active(true),
+   description('E-Learning Async Job Failure Notification'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: E-Learning Content Processing job has failed.'),
+   notification('<p> A job initiated by the System on your behalf has returned an error </p><p> Details </p><ul><li> Errors were encountered during the "E-Learning Content Processing" job </li><ul><li> Document File Name: ${fileName} </li><li> Document ID: ${docId} </li><li> Major Version: ${major_version_number__v} </li><li> Minor Version: ${minor_version_number__v} </li><li> Failure Reason: ${failureReason} </li></ul>'),
+   email_body('${notificationMessage}'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

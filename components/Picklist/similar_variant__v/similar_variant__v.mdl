@@ -1,0 +1,31 @@
+RECREATE Picklist similar_variant__v (
+   label('Similar Variant'),
+   active(true),
+   Picklistentry model__v(
+      value('Model'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry software__v(
+      value('Software'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry lotbatch__v(
+      value('Lot/Batch'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry product_platform__v(
+      value('Product Platform'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry other_variant__v(
+      value('Other variant'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

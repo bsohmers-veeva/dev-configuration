@@ -1,0 +1,21 @@
+RECREATE Picklist periodic_review_verdict__v (
+   label('Periodic Review Verdict'),
+   active(true),
+   Picklistentry no_changes_required__v(
+      value('No Changes Required'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry needs_revision__v(
+      value('Needs Revision'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry retire_curriculum__v(
+      value('Retire Curriculum'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

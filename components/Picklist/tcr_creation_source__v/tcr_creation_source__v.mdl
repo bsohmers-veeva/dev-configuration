@@ -1,0 +1,26 @@
+RECREATE Picklist tcr_creation_source__v (
+   label('Creation Source'),
+   active(true),
+   Picklistentry training_requirement_impact_assessment__v(
+      value('Training Requirement Impact Assessment'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry manual_creation__v(
+      value('Manual Creation'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry manager_homepage__v(
+      value('Manager Homepage'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry curriculum_periodic_review__v(
+      value('Curriculum Periodic Review'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

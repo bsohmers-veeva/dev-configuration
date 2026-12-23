@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation controlled_copy_tr_controlled_copy_in1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.controlled_copy_trace_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.in_recall_state__v'),
+   state_type('Lifecyclestatetype.controlled_copy_in_recall__v')
+);

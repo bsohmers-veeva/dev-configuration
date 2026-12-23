@@ -1,0 +1,40 @@
+RECREATE Messagegroup qms_record_history__v (
+   label('QMS Record History'),
+   active(true),
+   Message doc_field_invalid__v(
+      label(),
+      active(true),
+      default_value('Configured Document Field is invalid. Please contact your system administrator.'),
+      system_managed(true)
+   ),
+   Message doc_missing_permissions__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to view this document'),
+      system_managed(true)
+   ),
+   Message doc_type_invalid__v(
+      label(),
+      active(true),
+      default_value('This document type is no longer valid. Please select a new document type.'),
+      system_managed(true)
+   ),
+   Message doc_type_mismatch__v(
+      label(),
+      active(true),
+      default_value('Invalid Document Type. Document is required to be ${docTypeName} document type as per configuration.'),
+      system_managed(true)
+   ),
+   Message fields_no_longer_valid__v(
+      label(),
+      active(true),
+      default_value('The following fields are no longer valid: ${invalid_fields}.'),
+      system_managed(true)
+   ),
+   Message max_number_of_fields_exceeded__v(
+      label(),
+      active(true),
+      default_value('The document field configuration exceeds the allowed limit of ${max_number_of_fields} fields. Please remove fields to fit within the limit.'),
+      system_managed(true)
+   )
+);

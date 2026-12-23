@@ -1,0 +1,21 @@
+RECREATE Picklist summary_report_verification_status__v (
+   label('Summary Report Verification Status'),
+   active(true),
+   Picklistentry na__v(
+      value('N/A'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry pending_review__v(
+      value('Pending Review'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry verified__v(
+      value('Verified'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

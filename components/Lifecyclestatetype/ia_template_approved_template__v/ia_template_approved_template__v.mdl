@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype ia_template_approved_template__v (
+   label('Approved Template'),
+   active(true),
+   description(),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.impact_assessment_template_lifecycle__v'),
+   state_required(true)
+);

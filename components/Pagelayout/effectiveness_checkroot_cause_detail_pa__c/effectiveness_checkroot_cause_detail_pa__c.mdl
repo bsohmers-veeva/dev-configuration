@@ -1,0 +1,8 @@
+RECREATE Pagelayout effectiveness_checkroot_cause_detail_pa__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Effectiveness Check-Root Cause Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

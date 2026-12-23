@@ -1,0 +1,16 @@
+RECREATE Picklist lims_precision_type__v (
+   label('LIMS Precision Type'),
+   active(true),
+   Picklistentry sig_fig__v(
+      value('Significant Figures'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry decimal_places__v(
+      value('Decimal Places'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

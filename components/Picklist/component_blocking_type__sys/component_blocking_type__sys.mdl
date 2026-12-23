@@ -1,0 +1,21 @@
+RECREATE Picklist component_blocking_type__sys (
+   label('Component Blocking Type'),
+   active(true),
+   Picklistentry block__sys(
+      value('Block'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry cascade_create__sys(
+      value('Create'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry ignore__sys(
+      value('Ignore'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

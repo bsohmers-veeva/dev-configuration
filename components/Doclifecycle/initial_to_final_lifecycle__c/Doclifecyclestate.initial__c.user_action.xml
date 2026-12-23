@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="qc__vs" label="Start QC" publicKey="start_qc__vs" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="final__c" label="Make Final" publicKey="make_final__vs" />
+            </action>
+        </actions>
+    </rule>
+</rules>

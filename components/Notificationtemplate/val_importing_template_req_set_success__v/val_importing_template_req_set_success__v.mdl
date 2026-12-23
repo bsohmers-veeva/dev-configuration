@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_importing_template_req_set_success__v (
+   label('Val: Importing Template Req Set Success'),
+   active(true),
+   description('The notification is sent to a user after a successful importing of template requirement sets.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_entity__v'),
+   subject('Notification: Template requirement sets for ${Object.name__v} have been successfully imported'),
+   notification('New validation requirements have been created and added to the ${Object.name__v}.'),
+   email_body('<p>Dear ${recipientName},</p><p>New validation requirements have been created and added to the ${Object.name__v}.</p><p>Summary of template requirements import<br>Number of success: ${Custom.ValTempReqImportSuccess}<br>Number of Duplicates: ${Custom.ValTempReqImportDuplicate}<br>Number of failures: ${Custom.ValTempReqImportFailure}</p> <p>For detailed information, please contact Administrator.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

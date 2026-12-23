@@ -1,0 +1,16 @@
+RECREATE Picklist change_control_classification__v (
+   label('Change Control Classification'),
+   active(true),
+   Picklistentry routine__v(
+      value('Routine'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry emergency__v(
+      value('Emergency'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

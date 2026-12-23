@@ -1,0 +1,6 @@
+RECREATE Picklist market_distribution_other__v (
+   label('Market Distribution Other'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

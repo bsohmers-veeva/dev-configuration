@@ -1,0 +1,37 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.quality_incident__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="date_occurred__v" />
+            <vault:field reference="summary__v" />
+            <vault:field reference="facility__v" />
+            <vault:field reference="further_action_required__v" />
+            <vault:field reference="suspected_root_cause_category__v" />
+            <vault:field reference="suspected_root_cause_subcategory__v" />
+            <vault:field reference="title__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Signatures" name="signatures__v">
+        <vault:relatedObject relationship="esig__sysr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="signature_name__sys" width="200px" />
+            <vault:field reference="signature_meaning__sys" width="200px" />
+            <vault:field reference="signature_status__sys" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+</vault:page>

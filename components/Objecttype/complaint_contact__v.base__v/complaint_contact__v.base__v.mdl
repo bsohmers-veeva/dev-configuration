@@ -1,0 +1,161 @@
+RECREATE Objecttype complaint_contact__v.base__v (
+   label('Base Complaint Contact'),
+   label_plural('Base Complaint Contacts'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield additional_address_info__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield address1__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield address2__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield address_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield city__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complaint_contact_organization__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complaint_intake__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield consent_to_contact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contact_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield email__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield fax__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield first_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield language__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield master_complaint_contact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield middle_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield new_organization_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield occupation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield phone__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield po_box__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield postal_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield preferred_contact_method__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield prefix__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state_address__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield zip__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield zip_extension__v(
+      source('standard'),
+      required(false)
+   )
+);

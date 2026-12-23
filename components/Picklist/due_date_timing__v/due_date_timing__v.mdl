@@ -1,0 +1,16 @@
+RECREATE Picklist due_date_timing__v (
+   label('Due Date Timing'),
+   active(true),
+   Picklistentry offset__v(
+      value('Offset'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry no_due_date__v(
+      value('No Due Date'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

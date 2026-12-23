@@ -1,0 +1,66 @@
+RECREATE Picklist service_type__v (
+   label('Service Type'),
+   active(true),
+   Picklistentry academic_research_organization__v(
+      value('Academic Research Organization'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry archiving_service__v(
+      value('Archiving Service'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry artwork_studio__v(
+      value('Artwork Studio'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry calibration_services__v(
+      value('Calibration Services'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry cleaning_services__v(
+      value('Cleaning Services'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry clinical_research_organization_cro__v(
+      value('Clinical Research Organization (CRO)'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry engineering_maintenance__v(
+      value('Engineering Maintenance'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry laboratory_services__v(
+      value('Laboratory Services'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry laundry_services__v(
+      value('Laundry Services'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry sterilization_services__v(
+      value('Sterilization Services'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry transportation_services__v(
+      value('Transportation Services'),
+      order(11),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

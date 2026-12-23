@@ -1,0 +1,16 @@
+RECREATE Ainotebook clinical_operations__v (
+   label('Clinical Operations'),
+   active(false),
+   allow_connections(true),
+   description('Use when the question is about a Global or Region Specific Clinical Trial Processes pertaining to Contract Research Organization (CRO) study personnel, Sponsor internal study personnel, Study Start Up Teams, Trial Master File (TMF) specialists or managers, or Study Training Administrators. Processes like Study Startup, Site Activation, Monitoring, Enrollment, Protocol Deviation management, Risk Management, Site Payments, Public Registry Disclosure, Sponsor Oversight, and Safety Distribution may be pertinent. Not for Study Specific Protocols, Plans, or Procedures that would reside in the TMF such as Monitoring Plans.'),
+   notebook_type('LOCAL'),
+   runtime_code('Ainotebookmembershipeventhandler.com.veeva.vault.app.quality.ai.processnavigator.notebookingestion.notebook.ProcessHierarchyManagedNotebookRuntime'),
+   source_connection(),
+   source_notebook(),
+   system_managed(false),
+   Notebookfield doc_type__v(
+      label('Document Type'),
+      active(true),
+      docfield('Docfield.type__v')
+   )
+);

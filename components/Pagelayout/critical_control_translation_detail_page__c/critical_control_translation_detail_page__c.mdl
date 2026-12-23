@@ -1,0 +1,8 @@
+RECREATE Pagelayout critical_control_translation_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Critical Control Translation Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

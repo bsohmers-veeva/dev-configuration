@@ -1,0 +1,21 @@
+RECREATE Picklist curriculum_due_date_calculation_action__v (
+   label('Curriculum Due Date Calculation Action'),
+   active(true),
+   Picklistentry do_not_update__v(
+      value('Do Not Update'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry copy_to_all_training_requirements__v(
+      value('Copy to All Training Requirements'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry copy_to_training_requirement_if_shorter__v(
+      value('Copy to Training Requirement if new Duration is Shorter'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

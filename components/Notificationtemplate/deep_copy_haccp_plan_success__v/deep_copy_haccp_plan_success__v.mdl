@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate deep_copy_haccp_plan_success__v (
+   label('Deep Copy HACCP Plan Success'),
+   active(true),
+   description('Notification template notifying user that the deep copy of the HACCP Plan succeeded.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: HACCP Plan has been successfully created : ${Custom.copyRecordId}'),
+   notification('HACCP Plan has been successfully created. <p>Details:<p>${Custom.relatedObjectLabels}</p></p> Please check the HACCP Plan record ${Custom.copyRecordLabel} ${Custom.copyRecordId} to review the records that were created.'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

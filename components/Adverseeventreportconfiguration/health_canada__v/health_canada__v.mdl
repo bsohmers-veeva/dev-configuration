@@ -1,0 +1,8 @@
+RECREATE Adverseeventreportconfiguration health_canada__v (
+   label('Health Canada'),
+   active(true),
+   aer_type('Objecttype.adverse_event_report__v.health_canada__v'),
+   block_transitive_field_edits(false),
+   description(),
+   use_rpa()
+);

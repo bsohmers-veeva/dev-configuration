@@ -1,0 +1,16 @@
+RECREATE Picklist lims_criteria_indication__v (
+   label('LIMS Criteria Indication'),
+   active(true),
+   Picklistentry out_of_specification__v(
+      value('Out of Specification'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry alert__v(
+      value('Alert'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

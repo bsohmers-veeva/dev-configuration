@@ -1,0 +1,77 @@
+RECREATE Doclifecycle val_doc_instruction_prompt_lifecycle__v (
+   label('Document Instruction Prompt Lifecycle'),
+   active(true),
+   description('Lifecycle for documents that are used for document instruction prompts in Validation Management test'),
+   state_labels('base:general:steady',
+      'base:general:starting',
+      'base:general:planned'),
+   labeled_states('Doclifecyclestate.available_for_use__v',
+      'Doclifecyclestate.draft__v',
+      'Doclifecyclestate.planned__v'),
+   expiration(),
+   signature_pages(),
+   overlays(),
+   Doclifecyclerole editor__v(
+      label('Editor'),
+      active(true),
+      description('System Provided Role'),
+      application_role('editor__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.editor__v.security_options.xml)
+   ),
+   Doclifecyclerole owner__v(
+      label('Owner'),
+      active(true),
+      description('System Provided Role'),
+      application_role('owner__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.owner__v.security_options.xml)
+   ),
+   Doclifecyclerole viewer__v(
+      label('Viewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('viewer__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.viewer__v.security_options.xml)
+   ),
+   Doclifecyclestate available_for_use__v(
+      label('Available for Use'),
+      active(true),
+      description('Document is available for use for test steps in Validation Management'),
+      order(2),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings()
+   ),
+   Doclifecyclestate draft__v(
+      label('Draft'),
+      active(true),
+      description('Document is created for test steps in Validation Management'),
+      order(1),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings()
+   ),
+   Doclifecyclestate planned__v(
+      label('Planned'),
+      active(false),
+      description(''),
+      order(100),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings()
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate lab_result_creation_error__v (
+   label('Lab Result Creation Error'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_sample_test__v'),
+   subject('Results not created'),
+   notification('The Results for ${Custom.sampleTestLink} could not be created'),
+   email_body('The Results for ${Custom.sampleTestLink} could not be created'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

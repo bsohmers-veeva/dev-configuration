@@ -1,0 +1,12 @@
+RECREATE Qualityhaccpplancopyobject hpps_hpi__v (
+   label('Ingredient Involved'),
+   active(true),
+   create_order(40),
+   create_stage(40),
+   join_field('Field.haccp_plan_ingredient__v'),
+   join_reference_object('Object.haccp_plan_ingredient__v'),
+   object('Object.hpps_hpi__v'),
+   reference_field('Field.haccp_plan_process_step__v'),
+   reference_object('Object.haccp_plan_process_step__v'),
+   self_reference_field()
+);

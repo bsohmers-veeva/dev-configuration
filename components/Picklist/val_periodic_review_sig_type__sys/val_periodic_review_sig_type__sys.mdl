@@ -1,0 +1,6 @@
+RECREATE Picklist val_periodic_review_sig_type__sys (
+   label('Validation Periodic Revie Signature Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

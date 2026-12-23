@@ -1,0 +1,12 @@
+RECREATE Jobmetadata complete_related_training_assignments__v (
+   label('Complete Related Training Assignments'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Completes Training Assignments defined as equivalent via Equivalent Substitute Training Requirement Rules when related Training Assignments are completed'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.substitute.job.CompleteRelatedTrainingAssignmentsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

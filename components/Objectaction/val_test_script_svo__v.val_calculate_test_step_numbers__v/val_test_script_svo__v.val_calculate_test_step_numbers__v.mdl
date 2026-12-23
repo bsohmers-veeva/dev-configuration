@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_script_svo__v.val_calculate_test_step_numbers__v (
+   label('Calculate test step numbers'),
+   description('Re-calculation of test script step numbers.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.CalculateTestStepNumbersSvoAction'),
+   active(true),
+   available_all_states(false)
+);

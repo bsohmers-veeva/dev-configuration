@@ -1,0 +1,21 @@
+RECREATE Picklist content_count__v (
+   label('Content Count'),
+   active(true),
+   Picklistentry one__v(
+      value('1'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry more_than_one__v(
+      value('1+'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry zero__v(
+      value('0'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

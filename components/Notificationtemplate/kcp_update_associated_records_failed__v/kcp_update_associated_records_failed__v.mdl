@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate kcp_update_associated_records_failed__v (
+   label('Update Associated Records Failed'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Update Associated Records Failed for ${Custom.recordName}'),
+   notification('Update Associated Records from Profile Failed for ${Custom.recordLink}. View Known Complaint Profile Log <a href="${Custom.KnownComplaintProfileLogRecordUrl}">here</a>.'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

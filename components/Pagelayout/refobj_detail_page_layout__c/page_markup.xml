@@ -1,0 +1,29 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.refobj__c.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="picklist__c" />
+            <vault:field reference="atext__c" />
+            <vault:field reference="object_type__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Record Lock UI" name="recordlocking__c">
+        <vault:relatedObject relationship="cathyobject__cr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="199px" />
+            <vault:field reference="currency__c" width="199px" />
+            <vault:field reference="date__c" width="199px" />
+            <vault:field reference="datetime__c" width="199px" />
+            <vault:field reference="picklist__c" width="199px" />
+            <vault:field reference="refobj__c" width="199px" />
+            <vault:field reference="local_currency__sys" width="199px" />
+            <vault:field reference="text__c" width="199px" />
+            <vault:field reference="yesno__c" width="199px" />
+            <vault:field reference="lookup__c" width="199px" />
+        </vault:relatedObject>
+    </vault:section>
+</vault:page>

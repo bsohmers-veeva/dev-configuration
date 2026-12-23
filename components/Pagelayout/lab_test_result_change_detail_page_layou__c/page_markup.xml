@@ -1,0 +1,33 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.lims_test_result_change__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="change_comments__v" />
+            <vault:field reference="change_reason__v" />
+            <vault:field reference="committed__v" />
+            <vault:field reference="data_entry_source__v" />
+            <vault:field reference="date_result__v" />
+            <vault:field reference="date_time_result__v" />
+            <vault:field reference="formatted_result__v" />
+            <vault:field reference="locked__v" />
+            <vault:field reference="numeric_result__v" />
+            <vault:field reference="picklist__v" />
+            <vault:field reference="picklist_result__v" />
+            <vault:field reference="result_change_signed_by__v" />
+            <vault:field reference="result_changed_by__v" />
+            <vault:field reference="test_result__v" />
+            <vault:field reference="text_result__v" />
+            <vault:field reference="value__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

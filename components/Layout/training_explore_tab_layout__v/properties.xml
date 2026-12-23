@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layoutProperties xmlns="https://www.veevavault.com/schema/vault-sdk/view-model" version="3">
+    <propertyDefinition name="showExploreTab" label="Show Explore Tab?" description="Whether to show the Explore tab on the Learner Homepage">
+        <dataType type="Boolean" required="true"/>
+        <default value="false"/>
+    </propertyDefinition>
+    <sectionDefinition name="filters" label="Filters" required="false">
+        <propertyDefinition name="additionalFilters" label="Additional Filters" description="Object fields associated with Training Requirement that users can use to filter the list of Training Requirements">
+            <dataType type="Component" required="false" multiValue="List">
+                <componentType value="Object.Field"/>
+            </dataType>
+            <editor>
+                <control reference="training_related_object_field_control__v">
+                    <property name="objectName" value="training_requirement__v"/>
+                </control>
+            </editor>
+        </propertyDefinition>
+    </sectionDefinition>
+</layoutProperties>

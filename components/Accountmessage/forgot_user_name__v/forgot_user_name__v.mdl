@@ -1,0 +1,18 @@
+RECREATE Accountmessage forgot_user_name__v (
+   label('forgotUserName'),
+   active(true),
+   default_lang('en'),
+   email_body('<p>We received a request to retrieve the user names for Veeva Vault accounts associated with this email address.</p>
+
+<p>If you did not initiate this request, please inform your Vault administrator.</p>
+
+<p>
+<b>User Names</b><br>
+<#list userNames as name>
+    <a style="text_tecoration:none; color:grey; cursor:defualt">${name}</a><br>
+</#list>
+</p>
+
+<p><a href="${authServiceExtUrl}/login">Click here to log in to Veeva Vault</a></p>'),
+   subject('Veeva Vault user name retrieval request')
+);

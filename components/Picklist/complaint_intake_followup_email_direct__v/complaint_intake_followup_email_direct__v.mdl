@@ -1,0 +1,16 @@
+RECREATE Picklist complaint_intake_followup_email_direct__v (
+   label('Complaint Intake Follow-Up Email Direction'),
+   active(true),
+   Picklistentry inbound__v(
+      value('Inbound'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry outbound__v(
+      value('Outbound'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

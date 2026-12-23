@@ -1,0 +1,37 @@
+RECREATE Qualityhfdinfopanelsection hazard_assessment_sub_section__v (
+   label('Hazard Assessment Subsection'),
+   active(true),
+   description(),
+   hide_section(false),
+   max_fields(5),
+   object('Object.process_hazard_analysis__v'),
+   parent_section('Qualityhfdinfopanelsection.hazard_analysis_section__v'),
+   support_fields(true),
+   Qualityhfdinfopanelsectionfieldmapping likelihood_mapping__v(
+      label('Hazard Analysis Likelihood Mapping'),
+      active(true),
+      description('Likelihood Mapping Field'),
+      field(),
+      field_mapping_key('likelihood'),
+      field_name(),
+      object('Object.process_hazard_analysis__v')
+   ),
+   Qualityhfdinfopanelsectionfieldmapping locallikelihood_mapping__v(
+      label('Hazard Analysis Local likelihood Mapping'),
+      active(true),
+      description('Locallikelihood Mapping Field'),
+      field(),
+      field_mapping_key('localLikelihood'),
+      field_name(),
+      object('Object.process_hazard_analysis__v')
+   ),
+   Qualityhfdinfopanelsectionfieldmapping severity_mapping__v(
+      label('Hazard Analysis Severity Mapping'),
+      active(true),
+      description('Severity Mapping Field'),
+      field(),
+      field_mapping_key('severity'),
+      field_name(),
+      object('Object.process_hazard_analysis__v')
+   )
+);

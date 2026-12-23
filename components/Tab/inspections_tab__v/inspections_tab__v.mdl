@@ -1,0 +1,40 @@
+RECREATE Tab inspections_tab__v (
+   active(false),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Inspections'),
+   modal_create_record(false),
+   order(2700),
+   parent(),
+   prevent_create(false),
+   Subtab inspections__v(
+      active(false),
+      all_view_label('All Inspections'),
+      enable_global_search(false),
+      filter_criteria('[]'),
+      global_search_placeholder(''),
+      label('Inspections'),
+      modal_create_record(false),
+      my_view_label('My Inspections'),
+      object_type('Objecttype.audit__qdm.inspection__v'),
+      order(0),
+      parent('inspections_tab__v'),
+      prevent_create(true),
+      recent_view_label('Recent Inspections')
+   ),
+   Subtab inspection_requests__v(
+      active(false),
+      all_view_label('All Inspection Requests'),
+      enable_global_search(false),
+      filter_criteria('[]'),
+      global_search_placeholder(''),
+      label('Inspection Requests'),
+      modal_create_record(false),
+      my_view_label('My Inspection Requests'),
+      object('inspection_request__v'),
+      order(100),
+      parent('inspections_tab__v'),
+      prevent_create(true),
+      recent_view_label('Recent Inspection Requests')
+   )
+);

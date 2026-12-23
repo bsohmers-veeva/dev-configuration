@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.document_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.doc_version__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.effective_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.next_periodic_review_date__c" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.last_periodic_review_date__c" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.last_periodic_review_decision__c" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="documents.status__v" rightValue="effective__c;;;effective_review_overdue__c" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="INNEXTDAYS" leftValue="documents.next_periodic_review_date__c" rightValue="30" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="ISNOTNULL" leftValue="documents.effective_date__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="documents.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

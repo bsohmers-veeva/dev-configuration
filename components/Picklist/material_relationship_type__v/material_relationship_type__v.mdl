@@ -1,0 +1,11 @@
+RECREATE Picklist material_relationship_type__v (
+   label('Material Relationship Type'),
+   active(true),
+   Picklistentry process_intermediate__v(
+      value('Process Intermediate'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

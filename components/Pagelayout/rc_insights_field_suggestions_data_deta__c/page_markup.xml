@@ -1,0 +1,17 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.rc_insights_field_suggestions_data__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="field_name__v" />
+            <vault:field reference="field_value__v" />
+            <vault:field reference="total__v" />
+            <vault:field reference="verdict__v" />
+            <vault:field reference="record_check_result__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

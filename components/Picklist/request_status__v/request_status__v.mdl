@@ -1,0 +1,26 @@
+RECREATE Picklist request_status__v (
+   label('Request Status'),
+   active(true),
+   Picklistentry in_verification__v(
+      value('In Verification'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry accepted__v(
+      value('Accepted'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry rejected__v(
+      value('Rejected'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry cancelled__v(
+      value('Cancelled'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

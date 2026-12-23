@@ -1,0 +1,21 @@
+RECREATE Picklist inspection_results__v (
+   label('Inspection Results'),
+   active(true),
+   Picklistentry no_report_received__v(
+      value('No Report Received'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry no_response_required__v(
+      value('No Response Required'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry response_required__v(
+      value('Response Required'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

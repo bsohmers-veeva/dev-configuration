@@ -1,0 +1,10 @@
+RECREATE Layout ta_eta_checklisttype_designer_layout__sys (
+   label('Evaluation Training Assignment Checklist ... Designer Layout'),
+   active(true),
+   description(),
+   layout_markup(@layout_markup.xml),
+   page('Page.visual_checklist_designer_page__sys'),
+   properties(@properties.xml),
+   url_path_name('ta-eta-checklisttype'),
+   validator_code('Formvalidatorcode.com.veeva.vault.system.page.ChecklistTypeDesignerConfigValidator')
+);

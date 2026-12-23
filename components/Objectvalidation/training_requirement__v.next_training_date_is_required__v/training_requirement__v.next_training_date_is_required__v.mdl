@@ -1,0 +1,9 @@
+RECREATE Objectvalidation training_requirement__v.next_training_date_is_required__v (
+   label('Next Training Date is required'),
+   active(true),
+   expression('Not(And(recurrence_type__v="absolute__v",isBlank(next_training_date_recurrence__v)))'),
+   description('This validation rule ensures that if Recurrence Type is set to absolute__v, a value is also entered for Next Training Date (Recurrence).'),
+   error_message('Missing value for Next Training Date (Recurrence). Enter a value for the Next Training Date (Recurrence) to continue.'),
+   error_location('next_training_date_recurrence__v',
+      'recurrence_type__v')
+);

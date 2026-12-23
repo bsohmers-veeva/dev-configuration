@@ -1,0 +1,8 @@
+RECREATE Pagelayout inspection_request_deviation_detail_pa__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Inspection Request - Deviation Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

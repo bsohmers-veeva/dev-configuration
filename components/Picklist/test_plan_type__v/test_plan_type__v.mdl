@@ -1,0 +1,31 @@
+RECREATE Picklist test_plan_type__v (
+   label('Test Plan Type'),
+   active(true),
+   Picklistentry confirmatory__v(
+      value('Confirmatory'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry hypothesis__v(
+      value('Hypothesis'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry reanalysis__v(
+      value('Re-Analysis'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry resample__v(
+      value('Re-Sample'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry retest__v(
+      value('Retest'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

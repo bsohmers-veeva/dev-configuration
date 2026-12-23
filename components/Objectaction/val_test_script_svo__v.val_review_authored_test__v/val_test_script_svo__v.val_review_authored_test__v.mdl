@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_script_svo__v.val_review_authored_test__v (
+   label('Review Authored Test'),
+   description('Review an authored Test Script'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.ReviewAuthoredTestSvoAction'),
+   active(true),
+   available_all_states(false)
+);

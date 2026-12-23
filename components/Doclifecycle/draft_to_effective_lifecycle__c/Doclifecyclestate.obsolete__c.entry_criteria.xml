@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="PropertyMeetsRuleCondition">
+                    <expression operator="eq">
+                        <expression operator="field" type="boolean">
+                            <value>Document.obsolescence_approved__c</value>
+                        </expression>
+                        <expression operator="value" type="boolean">
+                            <value>true</value>
+                        </expression>
+                    </expression>
+                </EntryCriterion>
+            </action>
+        </actions>
+    </rule>
+</rules>

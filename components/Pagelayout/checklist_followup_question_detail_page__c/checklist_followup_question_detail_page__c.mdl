@@ -1,0 +1,8 @@
+RECREATE Pagelayout checklist_followup_question_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Checklist Follow-up Question Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

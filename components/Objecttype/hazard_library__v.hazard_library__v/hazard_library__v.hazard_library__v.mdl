@@ -1,0 +1,107 @@
+RECREATE Objecttype hazard_library__v.hazard_library__v (
+   label('Hazard Library'),
+   label_plural('Hazard Library'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield hazard_classification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hazard_classification_group__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hazard_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield term_1__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield term_2__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield term_3__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield term_4__v(
+      source('custom'),
+      required(false)
+   ),
+   Typeaction manage_sharing_settings__sys(
+      action('hazard_library__v.manage_sharing_settings__sys')
+   ),
+   Typeaction secure_audit_trail__sys(
+      action('hazard_library__v.secure_audit_trail__sys')
+   )
+);

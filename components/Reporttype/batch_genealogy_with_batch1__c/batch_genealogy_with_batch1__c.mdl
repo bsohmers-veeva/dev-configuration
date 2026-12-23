@@ -1,0 +1,9 @@
+RECREATE Reporttype batch_genealogy_with_batch1__c (
+   label('Batch Genealogy with Input Batch'),
+   active(true),
+   description('Batch Genealogy with Input Batch'),
+   primary_object('batch_genealogy__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

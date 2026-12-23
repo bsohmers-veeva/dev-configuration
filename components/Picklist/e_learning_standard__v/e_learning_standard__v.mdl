@@ -1,0 +1,21 @@
+RECREATE Picklist e_learning_standard__v (
+   label('E-Learning Standard'),
+   active(true),
+   Picklistentry aicc__v(
+      value('AICC'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry scorm_12__v(
+      value('SCORM 1.2'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry scorm_2004__v(
+      value('SCORM 2004'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

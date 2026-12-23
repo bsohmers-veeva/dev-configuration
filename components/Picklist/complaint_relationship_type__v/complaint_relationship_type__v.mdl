@@ -1,0 +1,16 @@
+RECREATE Picklist complaint_relationship_type__v (
+   label('Complaint Relationship Type'),
+   active(true),
+   Picklistentry is_a_follow_up_of__v(
+      value('Is a Follow-Up Of'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry created_by__v(
+      value('Created By'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

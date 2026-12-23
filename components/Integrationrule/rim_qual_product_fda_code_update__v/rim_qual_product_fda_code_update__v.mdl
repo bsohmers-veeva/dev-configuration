@@ -1,0 +1,37 @@
+RECREATE Integrationrule rim_qual_product_fda_code_update__v (
+   label('2.1 Product - FDA Product Code Update'),
+   active(true),
+   connection('qms_to_rim__v'),
+   integration_point('product_int_point__v'),
+   primary_query_object('product_classification__v'),
+   Fieldrule fda_product_code__v(
+      label('FDA Product Code'),
+      active(true),
+      query_object('product_classification__v'),
+      query_field('classification__vr.classification_code__v'),
+      target_object('Object.product__v'),
+      target_object_field('Field.vps_product_code__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_text__sys'),
+      target_field_lookup()
+   ),
+   Fieldrule link_field__v(
+      label('Product Link ID'),
+      active(true),
+      query_object('product_classification__v'),
+      query_field('product__vr.global_id__sys'),
+      target_object('Object.product__v'),
+      target_object_field('Field.link__sys'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_text__sys'),
+      target_field_lookup()
+   )
+);

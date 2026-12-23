@@ -1,0 +1,21 @@
+RECREATE Picklist caption_exlusions__sys (
+   label('Caption Exclusions'),
+   active(true),
+   Picklistentry table__sys(
+      value('Table'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry figure__sys(
+      value('Figure'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry seq_table_note__sys(
+      value('SeqTableNote'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

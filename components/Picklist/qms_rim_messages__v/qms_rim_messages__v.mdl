@@ -1,0 +1,31 @@
+RECREATE Picklist qms_rim_messages__v (
+   label('Message'),
+   active(true),
+   Picklistentry new_change_event__v(
+      value('New Change Event'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry ready_for_implementation__v(
+      value('Ready for Implementation'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry change_control_closed__v(
+      value('Change Control Closed'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry change_control_cancelled__v(
+      value('Change Control Cancelled'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry update_rim_details__v(
+      value('Update RIM Details'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype controlled_copy_in_recall__v (
+   label('Controlled Copy In Recall'),
+   active(true),
+   description('When a document version is superseded or obsolesced, the "Recall Controlled Copies" document entry action finds all associated Controlled Copy Trace records in the "Controlled Copy In Use" state type and transitions them to this state type.'),
+   document_lifecycle(),
+   label_message_key('quality:controlled_copy:state_type_label_controlled_copy_in_recall'),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.controlled_copy_trace_lifecycle__v'),
+   state_required(true)
+);

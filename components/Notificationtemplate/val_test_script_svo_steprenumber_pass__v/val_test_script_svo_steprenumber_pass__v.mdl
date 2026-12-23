@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_test_script_svo_steprenumber_pass__v (
+   label('Val Test Script Step Renumbering Success'),
+   active(true),
+   description('The notification sent to a user after a successful renumbering of test steps.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_test_script_svo__v'),
+   subject('Successfully renumbered ${Custom.ValTestScriptObjectLabel} ${Custom.ValTriggeringScriptName} steps.'),
+   notification('<p>Successfully renumbered all ${Custom.ValRenumberedStepCount} steps for ${Custom.ValTestScriptObjectLabel} ''${Custom.ValTriggeringScriptLink}''</p>'),
+   email_body('<p>Successfully renumbered all ${Custom.ValRenumberedStepCount} steps for ${Custom.ValTestScriptObjectLabel} ''${Custom.ValTriggeringScriptLink}''</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

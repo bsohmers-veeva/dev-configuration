@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate complete_test_job_failure_svo__v (
+   label('Complete Test Failure'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_sample_test_svo__v'),
+   subject('Test(s) could not be Completed'),
+   notification('Test(s) ''${Custom.testNames}'' could not be completed'),
+   email_body('Test(s) ''${Custom.testNames}'' could not be completed'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,21 @@
+RECREATE Picklist inspector_status__v (
+   label('Inspector Status'),
+   active(true),
+   Picklistentry new__v(
+      value('New'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry in_review__v(
+      value('In Review'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry closed__v(
+      value('Closed'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

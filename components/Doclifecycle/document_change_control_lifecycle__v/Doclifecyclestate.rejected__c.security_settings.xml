@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<permissions>
+    <permission name="change_owner__v" roles="document_control__c,owner__c,qa__c" />
+    <permission name="create_anchors__v" roles="approver__c,document_change_control_approver__v,document_change_control_reviewer__v,document_control__c,editor__c,owner__c,qa__c,reviewer__c,viewer__c" />
+    <permission name="delete__v" roles="document_control__c,owner__c,qa__c" />
+    <permission name="download_source__v" roles="document_control__c,owner__c,qa__c" />
+    <permission name="edit_fields__v" roles="document_control__c,owner__c,qa__c" />
+    <permission name="edit_relationships__v" roles="document_control__c,owner__c,qa__c" />
+    <permission name="edit_sharing_settings__v" roles="document_control__c,owner__c,qa__c" />
+    <permission name="view_document_content__v" roles="approver__c,document_change_control_approver__v,document_change_control_reviewer__v,document_control__c,editor__c,owner__c,qa__c,reviewer__c,viewer__c" />
+    <permission name="view_documents__v" roles="approver__c,document_change_control_approver__v,document_change_control_reviewer__v,document_control__c,editor__c,owner__c,qa__c,reviewer__c,viewer__c" />
+</permissions>

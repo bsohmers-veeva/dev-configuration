@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation medtech_capa_cycletime_stop_state__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.medtech_capa_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.closed_state__v'),
+   state_type('Lifecyclestatetype.cycle_time_stop__v')
+);

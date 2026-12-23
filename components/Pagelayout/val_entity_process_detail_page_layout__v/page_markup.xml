@@ -1,0 +1,56 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.val_entity__v.process__v">
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="asset_number__v" />
+            <vault:field reference="entity_description__v" />
+            <vault:field reference="intended_use__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="validation_inventory_item__v" />
+            <vault:field reference="previous_entity_version__v" />
+            <vault:field reference="production_use_status__v" />
+            <vault:field reference="validation_status__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Risk Profile" name="risk_profile__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="entity_risk_assessment__v" />
+            <vault:field reference="entity_risk_justification__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Periodic Review" name="periodic_review__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="last_periodic_review_date__v" />
+            <vault:field reference="periodic_review_outcome__v" />
+            <vault:field reference="next_periodic_review_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Process Requirements" name="val_requirement_entity_versions__c" helpContent="Lists requirements coming directly from the entity or that are inherited from the entity family. This includes requirements that are optional for the family or mandatory for the family." reference="val_requirement_entity_versions__v" />
+    <vault:section title="Validation Activities" name="validation_activities__c" helpContent="The list of activities which have been, or are being performed against this specific entity.">
+        <vault:relatedObject relationship="validation_activities__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="purpose__v" width="200px" />
+            <vault:field reference="scope__v" width="200px" />
+            <vault:field reference="activity_type__v" width="200px" />
+            <vault:field reference="activity_start_date__v" width="200px" />
+            <vault:field reference="activity_end_date__v" width="200px" />
+            <vault:field reference="activity_risk__v" width="200px" />
+            <vault:field reference="activity_risk_justification__v" width="200px" />
+            <vault:field reference="state__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="System Details" name="system_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

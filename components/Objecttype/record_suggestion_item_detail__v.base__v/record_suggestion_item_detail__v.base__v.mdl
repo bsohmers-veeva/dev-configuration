@@ -1,0 +1,81 @@
+RECREATE Objecttype record_suggestion_item_detail__v.base__v (
+   label('Base Record Suggestion Item Detail'),
+   label_plural('Base Record Suggestion Item Details'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield field_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield field_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield record_suggestion__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield record_suggestion_item__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield related_object__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_object_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield total__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield verdict__v(
+      source('standard'),
+      required(false)
+   )
+);

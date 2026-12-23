@@ -1,0 +1,21 @@
+RECREATE Notificationtemplate qdocs_extcollab_goodbye__v (
+   label('QDocs External Collab Goodbye'),
+   active(true),
+   description('The email sent to a 3rd party collaborator when they are being inactivated by QDocs Automation features.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Thank you for your collaboration: Goodbye from Veeva Vault'),
+   notification('You have completed all open tasks assigned to you, and your user account to our vault has been inactivated.'),
+   email_body('<p>Thank you for your collaboration with MyCompany.
+
+${notificationMessage}
+
+You can learn more about this email and collaboration with MyCompany by clicking <a href=”example.com/”>here.</a>
+
+<p>If you experience problems with the above link, or believe this email was sent in error, contact your contact team at MyCompany: ${workflowInitiatorName}</p>
+
+
+<p>If there are additional document workflow tasks that arise in the future that require your collaboration, you will be contacted either directly by our organization or via Veeva Vault.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

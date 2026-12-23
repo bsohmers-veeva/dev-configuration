@@ -1,0 +1,129 @@
+RECREATE Objecttype product_action__v.safety_notification__v (
+   label('Safety Notification'),
+   label_plural('Safety Notifications'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield comments__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contact_person__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield courier__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_closed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield field_corrective_action__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield from__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield notification_letter__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield notification_letter_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owning_site__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield preferred_contact_method__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_variant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reply_to__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield target_completion_date__v(
+      source('standard'),
+      required(false)
+   )
+);

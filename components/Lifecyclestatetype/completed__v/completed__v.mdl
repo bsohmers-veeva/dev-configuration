@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype completed__v (
+   label('Completed'),
+   active(true),
+   description('This state type will be assigned to the object record when it is deemed completed.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

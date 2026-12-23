@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype rae_pending_review__v (
+   label('Pending Review'),
+   active(true),
+   description(),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.rep_assessment_effects_lifecycle__v'),
+   state_required(true)
+);

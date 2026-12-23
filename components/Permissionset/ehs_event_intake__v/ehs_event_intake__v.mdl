@@ -1,0 +1,6 @@
+RECREATE Permissionset ehs_event_intake__v (
+   label('EHS Event Intake'),
+   active(true),
+   description('This permission set is used in the Veeva EHS application by EHS Event Intake PAL to create an EHS event record on behalf of a non-Vault user.'),
+   page.ehs_event_intake_form__v.page_actions('view')
+);

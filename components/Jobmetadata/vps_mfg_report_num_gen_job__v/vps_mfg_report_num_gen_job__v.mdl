@@ -1,0 +1,12 @@
+RECREATE Jobmetadata vps_mfg_report_num_gen_job__v (
+   label('VPS: Manufacturer Report Number Generation'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Generates the Manufacturer Report Number for Initial AERs before XML generation.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.surveillance.submission.documentgeneration.jobs.ManufacturerReportNumberGenerationJob'),
+   queue(),
+   single_instance_states('running'),
+   timeout_duration()
+);

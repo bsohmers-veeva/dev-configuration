@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_spec_data__v.lims_create_design_data_copy__v (
+   label('Create Design Data Copy'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.versioning.designdataversioning.actions.createcopy.SpecDataCreateCopyAction'),
+   active(true),
+   available_all_states(false)
+);

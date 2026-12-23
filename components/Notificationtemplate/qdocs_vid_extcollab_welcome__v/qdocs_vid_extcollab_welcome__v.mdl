@@ -1,0 +1,22 @@
+RECREATE Notificationtemplate qdocs_vid_extcollab_welcome__v (
+   label('QDocs VeevaID External Collab Welcome'),
+   active(true),
+   description('The email is sent to a 3rd party collaborator when they are first created in the Vault to collaborate on a document review or approval workflow.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Welcome to Veeva Vault: Invitation to Collaborate'),
+   notification('Welcome to Veeva Vault! You''ve been invited to participate as a collaborating partner on a document.'),
+   email_body('<p>${notificationMessage}  You can learn more about this email and collaboration with MyCompany by clicking <a href="example.com">here</a>.</p>
+
+<p>Please click the link below to start the log in process and access MyCompany Vault.</p>
+
+<p><a href="${uiBaseExtUrl}">Click here to log in to Veeva Vault</a></p>
+
+<p>If you experience problems with the above link, please contact your administrator for assistance.</p>
+
+<p>Note that logging in to Vault constitutes agreement to our partnership engagement terms & agreements, and indicates your acceptance of the terms of use of our Vault.</p>
+
+<p>Once again, welcome to Veeva Vault!</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

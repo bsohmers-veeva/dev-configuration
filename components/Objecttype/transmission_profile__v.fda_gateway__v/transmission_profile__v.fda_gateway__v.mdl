@@ -1,0 +1,85 @@
+RECREATE Objecttype transmission_profile__v.fda_gateway__v (
+   label('FDA Gateway Profile'),
+   label_plural('FDA Gateway Profiles'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield destination__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield destination_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield fda_center__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield gateway_profile__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield origin__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield origin_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield routing_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission_type__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,24 @@
+RECREATE Appsecurityrule val_test_step_additional_prompt_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(false),
+   description(),
+   help_content(),
+   Appsecurityassignment val_test_step_additional_prompt_assign__v(
+      label(),
+      active(true),
+      appsecurityfield(),
+      field('Field.validation_inventory_item__v'),
+      object('Object.val_test_step_additional_prompt__v'),
+      securityfield('Appsecurityfield.validation_inventory_item_asf__v'),
+      securityrule('Appsecurityrule.val_test_step_additional_prompt_rule__v')
+   ),
+   Appsecurityfield validation_inventory_item_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.val_inventory_item__v'),
+      picklist(),
+      type('OBJECT')
+   )
+);

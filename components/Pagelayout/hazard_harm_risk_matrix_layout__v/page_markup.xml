@@ -1,0 +1,77 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.risk_matrix__v.risk_matrix_quantitative__v">
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="risk_matrix_dimensions__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="risk_level_assignment__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Severity" name="severity__c">
+        <vault:relatedObject relationship="severity__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="severity_rating__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="column_order__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Probabilities of Hazardous Situations" name="probabilities_of_hazardous_situations__c">
+        <vault:relatedObject relationship="probabilities_of_hazardous_situations__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="prob_rating__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="prob_order__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Probabilities of Harms" name="probabilities_of_harms__c">
+        <vault:relatedObject relationship="probabilities_of_harms__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="prob_rating__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="prob_order__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Occurrence" name="occurrence__c">
+        <vault:relatedObject relationship="occurrence__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="occurrence_rating__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="quant_prob_threshold__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Risk Level" name="risk_level__c">
+        <vault:relatedObject relationship="risk_level__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="risk_level_order__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="max_threshold_value__v" width="200px" />
+            <vault:field reference="risk_level_color__v" width="200px" />
+            <vault:field reference="risk_level_color_icon__v" width="200px" />
+            <vault:field reference="risk_level_reportable__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Risk Matrix Setup" name="risk_matrix_setup__c">
+        <vault:relatedObject relationship="risk_matrix_setup__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="severity__v" width="200px" />
+            <vault:field reference="occurrence__v" width="200px" />
+            <vault:field reference="risk_score__v" width="200px" />
+            <vault:field reference="risk_level__v" width="200px" />
+            <vault:field reference="risk_level_color_icon__v" width="200px" />
+            <vault:field reference="risk_level_qual_color__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Details" name="system_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="state__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

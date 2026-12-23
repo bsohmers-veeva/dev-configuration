@@ -1,0 +1,41 @@
+RECREATE Picklist summary_email_interval__sys (
+   label('Summary Email Interval'),
+   active(true),
+   Picklistentry one_hour__sys(
+      value('1 Hour'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry two_hours__sys(
+      value('2 Hours'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry three_hours__sys(
+      value('3 Hours'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry four_hours__sys(
+      value('4 Hours'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry eight_hours__sys(
+      value('8 Hours'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry twelve_hours__sys(
+      value('12 Hours'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry twenty_four_hours__sys(
+      value('24 Hours'),
+      order(6),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

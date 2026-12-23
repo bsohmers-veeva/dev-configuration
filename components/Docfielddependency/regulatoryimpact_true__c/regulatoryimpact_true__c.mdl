@@ -1,0 +1,13 @@
+RECREATE Docfielddependency regulatoryimpact_true__c (
+   doctype('Doctype.document_change_control__v'),
+   docfield('Docfield.regulatory_impact__c'),
+   docfield_multi_value('true'),
+   docfield_value(),
+   deprule_docfield('Docfield.regulatory_impact_details__c'),
+   deprule_docfield_action('isVisible'),
+   deprule_docfield_multi_values(),
+   deprule_docfield_values(),
+   lifecycle(),
+   state(),
+   role()
+);

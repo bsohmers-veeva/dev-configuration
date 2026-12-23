@@ -1,0 +1,10 @@
+RECREATE Layout qdocs_document_control_landing_page__v (
+   label('QualityDocs Document Control Landing Page Layout'),
+   active(true),
+   description(),
+   layout_markup(@layout_markup.xml),
+   page('Page.qualitydocs_document_control_homepage__v'),
+   properties(@properties.xml),
+   url_path_name('document-control-landing-page-layout'),
+   validator_code('Formvalidatorcode.com.veeva.vault.app.quality.qualitydocs.documentcontrolhomepage.page.DocumentControlHomepageAdminLayoutControlValidator')
+);

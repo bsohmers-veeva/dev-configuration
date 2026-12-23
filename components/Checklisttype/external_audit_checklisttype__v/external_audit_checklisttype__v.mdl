@@ -1,0 +1,7 @@
+RECREATE Checklisttype external_audit_checklisttype__v (
+   label('External Audit Checklist Type'),
+   active(true),
+   target_object('Object.audit__qdm'),
+   target_object_type('Objecttype.audit__qdm.external_audit__qdm'),
+   version_controlled(false)
+);

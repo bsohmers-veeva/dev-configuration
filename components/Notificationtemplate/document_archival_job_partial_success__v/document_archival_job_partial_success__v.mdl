@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate document_archival_job_partial_success__v (
+   label('Document Archival Job Partial Success'),
+   active(true),
+   description('Notification sent to configured recipients when the Document Archival Job completes successfully but some records could not be processed.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Document Archival Job Completed - Some Records Not Processed'),
+   notification('<p>The Document Archival Job has completed successfully. Some records could not be processed. Please review the error_not_started_reason__v field on the affected records and the job log.</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

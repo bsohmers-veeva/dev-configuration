@@ -1,0 +1,16 @@
+RECREATE Picklist val_periodic_review_outcome__v (
+   label('Periodic Review Outcome'),
+   active(true),
+   Picklistentry no_action_required__v(
+      value('No action required'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry revalidation_required__v(
+      value('Revalidation required'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

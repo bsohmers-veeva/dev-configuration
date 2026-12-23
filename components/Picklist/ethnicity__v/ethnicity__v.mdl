@@ -1,0 +1,16 @@
+RECREATE Picklist ethnicity__v (
+   label('Ethnicity'),
+   active(true),
+   Picklistentry hispanic__v(
+      value('Hispanic'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry not_hispanic__v(
+      value('Not Hispanic'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

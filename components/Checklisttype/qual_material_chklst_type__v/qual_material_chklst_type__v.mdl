@@ -1,0 +1,7 @@
+RECREATE Checklisttype qual_material_chklst_type__v (
+   label('Material Checklist Type'),
+   active(true),
+   target_object('Object.qms_org_qualification__v'),
+   target_object_type('Objecttype.qms_org_qualification__v.material__v'),
+   version_controlled(false)
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_requirements_file_generation__v (
+   label('Val: Requirements File Generation'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Generates the requirements file for user download.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.requirement.RequirementFileGenerationJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

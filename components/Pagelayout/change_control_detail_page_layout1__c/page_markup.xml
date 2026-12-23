@@ -1,0 +1,49 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.quality_event__qdm.change_control__qdm">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="implementation_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Impacted Organizations" name="organizations__c">
+        <vault:relatedObject relationship="quality_event_organizations__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="organization__vr.name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Materials" name="materials__c">
+        <vault:relatedObject relationship="quality_event_materials__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="material__vr.name__v" width="200px" />
+            <vault:field reference="material__vr.short_description__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Impacted Products" name="regulatory_change_item__c">
+        <vault:relatedObject relationship="reg_change_item__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="material__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Impacted Markets" name="regulatory_activity_item__c">
+        <vault:relatedObject relationship="reg_activity_item__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="regulatory_change_item__v" width="200px" />
+            <vault:field reference="state__v" width="200px" />
+            <vault:field reference="local_disposition__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Batch Disposition Items" name="batch_disposition_items__c">
+        <vault:relatedObject relationship="batch_disposition_item__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="check__v" width="200px" />
+            <vault:field reference="document__v" width="200px" />
+            <vault:field reference="check_task__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Change Action" name="change_action__c">
+        <vault:relatedObject relationship="change_action__qdmr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

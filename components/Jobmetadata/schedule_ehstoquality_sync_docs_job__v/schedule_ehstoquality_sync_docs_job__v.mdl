@@ -1,0 +1,12 @@
+RECREATE Jobmetadata schedule_ehstoquality_sync_docs_job__v (
+   label('EHS-Quality: Sync Documents (Scheduler)'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('A job to schedule the EHS to Quality Document Sync Job'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.ehs.connections.ehstoquality.job.ScheduleEhsToQualitySyncDocsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

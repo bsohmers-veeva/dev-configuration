@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate lang_translation_entry_action_warning__v (
+   label('Automated Language Translation: Warning'),
+   active(true),
+   description('Notification template notifying users that the Translate Record entry action is completed with warnings.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Language Translation Processing Succeeded with Warnings'),
+   notification('<p>${Custom.failureMessage}</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_download_ts_attachments_na__v (
+   label('Val: No Script Attachments Found'),
+   active(true),
+   description('A notification is sent to a user when there are no attachments for the test script’s steps and/or discrepancies found which could be attached to the test script.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_test_script_svo__v'),
+   subject('Notification: No attachments for ${Custom.ValTriggeringTestScriptName} to be zipped or attached to the test script.'),
+   notification('Please note that no attachments were found on the test steps and/or discrepancies for ${Custom.ValTriggeringTestScriptLink}.'),
+   email_body('<p>Please note that no attachments were found on the test steps and/or discrepancies for ${Custom.ValTriggeringTestScriptLink}. </p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

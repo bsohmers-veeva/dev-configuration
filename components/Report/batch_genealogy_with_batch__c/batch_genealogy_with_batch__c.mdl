@@ -1,0 +1,20 @@
+RECREATE Report batch_genealogy_with_batch__c (
+   label('Batch Genealogy with Batch'),
+   active(true),
+   description(),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.batch_genealogy_with_batch__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('View'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags(),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

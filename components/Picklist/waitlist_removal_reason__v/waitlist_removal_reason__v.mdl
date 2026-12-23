@@ -1,0 +1,31 @@
+RECREATE Picklist waitlist_removal_reason__v (
+   label('Waitlist Removal Reason'),
+   active(true),
+   Picklistentry added_to_this_class__v(
+      value('Added to this class'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry added_to_different_class__v(
+      value('Added to different class'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry learner_removed_themselves__v(
+      value('Learner removed themselves'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry instructor_removed_learner__v(
+      value('Instructor removed learner'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry system_removed_learner__v(
+      value('System removed learner'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

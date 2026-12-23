@@ -1,0 +1,16 @@
+RECREATE Picklist val_procedure_setting__v (
+   label('Procedure Setting'),
+   active(true),
+   Picklistentry procedure_enabled__v(
+      value('Procedure Enabled'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry procedure_disabled__v(
+      value('Procedure Disabled'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

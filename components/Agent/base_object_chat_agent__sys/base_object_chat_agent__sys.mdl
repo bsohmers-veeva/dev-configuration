@@ -1,0 +1,71 @@
+RECREATE Agent base_object_chat_agent__sys (
+   label('Base Object Chat Agent'),
+   active(true),
+   agent_user('[agent]base_object_chat_agent__sys'),
+   class('Agentclass.com.veeva.vault.system.agent.BaseObjectAgent'),
+   description('The Base Object Chat Agent is intended for use in AI Chat. It uses the primary record and its related records from the current layout as context. Users can use this Agent to perform the following Actions: Summarize Record, Translate Record, and Ask Questions, while viewing the current record.'),
+   document_type(),
+   model_level('ADVANCED'),
+   object(),
+   object_type(),
+   objective(),
+   supplemental_objective(),
+   Agentaction ask_questions_on_record__sys(
+      label('Ask Questions'),
+      active(true),
+      api_access(true),
+      description('This action is used for inquiries about the current record and related records. It also handles questions that are not about the data found in the record context view. It can provide answers for vague, unrelated, or off-topic questions, such as "tell me where jim lives", "how many defects?", "who''s michael?", and etc.'),
+      hide_in_chat(),
+      instructions(),
+      supplemental_instructions(),
+      support_chat(true),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   ),
+   Agentaction summarize_record__sys(
+      label('Summarize Record'),
+      active(true),
+      api_access(true),
+      description('This Action summarizes the record context for the user to quickly understand the main theme and key points of the primary record and its related data.'),
+      hide_in_chat(),
+      instructions(),
+      supplemental_instructions(),
+      support_chat(true),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   ),
+   Agentaction translate_record__sys(
+      label('Translate Record'),
+      active(true),
+      api_access(true),
+      description('This Action translates the primary record and its related data to a language specified by the user.'),
+      hide_in_chat(),
+      instructions(),
+      supplemental_instructions(),
+      support_chat(true),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   ),
+   Agentactiontool ask_questions_on_record_ask_user__sys(
+      label(),
+      active(true),
+      action('Agentaction.ask_questions_on_record__sys'),
+      agent('Agent.base_object_chat_agent__sys'),
+      tool('Aitool.ask_user__sys')
+   ),
+   Agentactiontool translate_record_ask_user__sys(
+      label(),
+      active(true),
+      action('Agentaction.translate_record__sys'),
+      agent('Agent.base_object_chat_agent__sys'),
+      tool('Aitool.ask_user__sys')
+   ),
+   Agentcontext object_layout_fields_context__sys(
+      label('Object Layout Fields Context'),
+      active(true),
+      always_include(true),
+      context_configuration(@Agentcontext.object_layout_fields_context__sys.context_configuration.xml),
+      context_type('Aicontexttype.object_layout_fields__sys'),
+      description('This context retrieves all fields in Detail Sections and related records in Related List Sections in the current layout. The field label and value are available for all actions in this agent.')
+   )
+);

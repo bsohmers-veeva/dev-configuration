@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation medtech_capa_mater_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.medtech_capa_material_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.unlocked__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

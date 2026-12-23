@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate ack2_success__v (
+   label('ACK2 Successfully received'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.transmission__v'),
+   subject('${Custom.objectType} ${Custom.transmissionName}: CDRH has received your submission'),
+   notification('<b>ACK 2 Success</b> - Please note CDRH has received your submission ${Custom.transmissionNameLink} for ${Custom.objectType} of ${Custom.AdverseEventReport}'),
+   email_body('<b>ACK 2 Success</b> - Please note CDRH has received your submission ${Custom.transmissionNameLink} for ${Custom.objectType} of ${Custom.AdverseEventReport}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

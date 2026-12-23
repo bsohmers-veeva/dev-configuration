@@ -1,0 +1,73 @@
+RECREATE Objecttype qual_connection_document_source_event__v.base__v (
+   label('Base Connection Document Source Event'),
+   label_plural('Base Connection Document Source Events'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield doc_version_modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_event_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_version_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield target_vault__v(
+      source('standard'),
+      required(false)
+   )
+);

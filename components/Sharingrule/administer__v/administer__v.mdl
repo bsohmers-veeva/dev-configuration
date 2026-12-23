@@ -1,0 +1,13 @@
+RECREATE Sharingrule administer__v (
+   label('Administer'),
+   active(true),
+   description(),
+   object('report__sys'),
+   criteria(),
+   Sharingrole editor__v(
+      members('Group.report_administrators__v')
+   ),
+   Sharingrole owner__v(
+      members('Group.report_owners__v')
+   )
+);

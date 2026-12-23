@@ -1,0 +1,256 @@
+RECREATE Messagegroup qms_external_notifications__v (
+   label('QMS External Notifications'),
+   active(true),
+   Message additional_complaint_contact_types__v(
+      label(),
+      active(true),
+      default_value('Additional Complaint Contact Types (CC)'),
+      system_managed(true)
+   ),
+   Message allow_send_docs_as_attachments__v(
+      label(),
+      active(true),
+      default_value('Allow send Documents as Attachments'),
+      system_managed(true)
+   ),
+   Message cifu_cc_complaint_contacts_label__v(
+      label(),
+      active(true),
+      default_value('CC: Complaint Contacts'),
+      system_managed(true)
+   ),
+   Message cifu_internal_recipients_label__v(
+      label(),
+      active(true),
+      default_value('Internal Recipients'),
+      system_managed(true)
+   ),
+   Message cifu_role_recipients_label__v(
+      label(),
+      active(true),
+      default_value('Users associated to the following Complaint Intake roles'),
+      system_managed(true)
+   ),
+   Message cifu_send_as_bcc__v(
+      label(),
+      active(true),
+      default_value('BCC'),
+      system_managed(true)
+   ),
+   Message cifu_send_as_cc__v(
+      label(),
+      active(true),
+      default_value('CC'),
+      system_managed(true)
+   ),
+   Message cifu_send_as_label__v(
+      label(),
+      active(true),
+      default_value('Send as'),
+      system_managed(true)
+   ),
+   Message cifu_to_label__v(
+      label(),
+      active(true),
+      default_value('To'),
+      system_managed(true)
+   ),
+   Message complaint_contact_types__v(
+      label(),
+      active(true),
+      default_value('Complaint Contact Types'),
+      system_managed(true)
+   ),
+   Message complaint_contacts__v(
+      label(),
+      active(true),
+      default_value('Complaint Contacts'),
+      system_managed(true)
+   ),
+   Message complaint_contacts_admin_label__v(
+      label(),
+      active(true),
+      default_value('Complaint Contacts'),
+      system_managed(true)
+   ),
+   Message contact_is_inactive__v(
+      label(),
+      active(true),
+      default_value('Contact is inactive'),
+      system_managed(true)
+   ),
+   Message contact_missing_email_address__v(
+      label(),
+      active(true),
+      default_value('Contact is missing an email address'),
+      system_managed(true)
+   ),
+   Message contact_not_consented_to_contact__v(
+      label(),
+      active(true),
+      default_value('Contact has not consented to being contacted'),
+      system_managed(true)
+   ),
+   Message custom_text_unavailable__v(
+      label(),
+      active(true),
+      default_value('Custom text for this field is not available with the selected Notification Template.'),
+      system_managed(true)
+   ),
+   Message document_package_link_placeholder__v(
+      label(),
+      active(true),
+      default_value('[Document link will appear here]'),
+      system_managed(true)
+   ),
+   Message dropdown_option_attachment__v(
+      label(),
+      active(true),
+      default_value('Attachments to Email'),
+      system_managed(true)
+   ),
+   Message dropdown_option_link__v(
+      label(),
+      active(true),
+      default_value('Link in Email'),
+      system_managed(true)
+   ),
+   Message email_preview_body_label__v(
+      label(),
+      active(true),
+      default_value('Email Body'),
+      system_managed(true)
+   ),
+   Message email_preview_custom_body_label__v(
+      label(),
+      active(true),
+      default_value('Email Body Custom Text'),
+      system_managed(true)
+   ),
+   Message email_preview_custom_subject_label__v(
+      label(),
+      active(true),
+      default_value('Email Subject Custom Text'),
+      system_managed(true)
+   ),
+   Message email_preview_edit_label__v(
+      label(),
+      active(true),
+      default_value('Edit Email Custom Text'),
+      system_managed(true)
+   ),
+   Message email_preview_edit_tooltip__v(
+      label(),
+      active(true),
+      default_value('Please enter the customizable portion of the fields only.'),
+      system_managed(true)
+   ),
+   Message email_preview_label__v(
+      label(),
+      active(true),
+      default_value('Preview Email'),
+      system_managed(true)
+   ),
+   Message email_preview_subject_label__v(
+      label(),
+      active(true),
+      default_value('Email Subject'),
+      system_managed(true)
+   ),
+   Message include_docs_as__v(
+      label(),
+      active(true),
+      default_value('Include documents as'),
+      system_managed(true)
+   ),
+   Message max_docsize_exceeded__v(
+      label(),
+      active(true),
+      default_value('Total document size may not exceed ${maxAttachmentSize} KB. Please reduce total size of documents or send documents as a link.'),
+      system_managed(true)
+   ),
+   Message max_num_docs_exceeded__v(
+      label(),
+      active(true),
+      default_value('You may select up to ${maxNumAttachments} documents to send as attachments. Please remove some selections or send documents as a link.'),
+      system_managed(true)
+   ),
+   Message persons_recipients_admin_label__v(
+      label(),
+      active(true),
+      default_value('Recipients (Persons)'),
+      system_managed(true)
+   ),
+   Message recipients_option__v(
+      label(),
+      active(true),
+      default_value('Recipients Option'),
+      system_managed(true)
+   ),
+   Message save_field_error__v(
+      label(),
+      active(true),
+      default_value('There was an error updating field [${fieldLabel}] on object [${objectLabel}] record with ID [${recordId}]'),
+      system_managed(true)
+   ),
+   Message send_docs_as_attachment__v(
+      label(),
+      active(true),
+      default_value('Send Documents as Attachment'),
+      system_managed(true)
+   ),
+   Message ser_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Send Email Reply'),
+      system_managed(true)
+   ),
+   Message ser_email_body_label__v(
+      label(),
+      active(true),
+      default_value('Replying to Email'),
+      system_managed(true)
+   ),
+   Message ser_email_reply_text_label__v(
+      label(),
+      active(true),
+      default_value('Enter Email Reply Text'),
+      system_managed(true)
+   ),
+   Message ser_email_reply_text_required__v(
+      label(),
+      active(true),
+      default_value('Email reply text is required.'),
+      system_managed(true)
+   ),
+   Message ser_email_subject_label__v(
+      label(),
+      active(true),
+      default_value('Email Subject'),
+      system_managed(true)
+   ),
+   Message ser_replying_to__v(
+      label(),
+      active(true),
+      default_value('Replying to Email received on ${receivedDate} from ${originalSenderEmail}'),
+      system_managed(true)
+   ),
+   Message text_field_length_limit__v(
+      label(),
+      active(true),
+      default_value('${fieldLabel} cannot be over ${fieldMaxlength} characters long'),
+      system_managed(true)
+   ),
+   Message unable_to_fetch_preview__v(
+      label(),
+      active(true),
+      default_value('Unable to fetch email preview'),
+      system_managed(true)
+   ),
+   Message use_communication_language__v(
+      label(),
+      active(true),
+      default_value('Use Communications Language to translate notifications'),
+      system_managed(true)
+   )
+);

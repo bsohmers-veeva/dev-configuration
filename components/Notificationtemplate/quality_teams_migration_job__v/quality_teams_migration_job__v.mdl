@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate quality_teams_migration_job__v (
+   label('Add Quality Team Members Job Completion Notification'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Add Quality Team Members Job Completed'),
+   notification('<p>Your Add Quality Team Members job ''${jobInstanceId}'' has completed with a status of ''${jobStatus}''</p>
+<ul>
+<li>Results file: <a href=${qualityTeamsMigrationDownloadLink}>${resultsFilename}</a></li>
+</ul>
+</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

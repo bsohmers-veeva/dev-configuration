@@ -1,0 +1,51 @@
+RECREATE Picklist implementation_action_type__v (
+   label('Implementation Action Type'),
+   active(true),
+   Picklistentry communications__v(
+      value('Communications'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry field_action__v(
+      value('Field Action'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry field_action_bulletin__v(
+      value('Field Action: Bulletin'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry field_action_revision__v(
+      value('Field Action: Revision'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry hazard_safety__v(
+      value('Hazard & Safety'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry marketing__v(
+      value('Marketing'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry materials_and_shipping__v(
+      value('Materials and Shipping'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry regulatory__v(
+      value('Regulatory'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry training__v(
+      value('Training'),
+      order(8),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

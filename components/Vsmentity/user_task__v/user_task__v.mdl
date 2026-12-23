@@ -1,0 +1,90 @@
+RECREATE Vsmentity user_task__v (
+   label('User Task'),
+   active(true),
+   description('A user task is an object record with the User Task object class applied. A user task represents an individual unit of work. For example, a Clinical Research Associate at VeePharm may create user tasks to represent the work involved with bringing a site up to compliance after a site visit. User tasks are independent from Workflows.'),
+   synonyms('Ad-hoc tasks',
+      'To-Do',
+      'Manual Assignment'),
+   target('Object.user_task__v'),
+   target_label('User Task'),
+   Vsmfield assigned_to__v(
+      label('Assigned To'),
+      active(true),
+      description('The user who the User task is assigned to'),
+      example_values(),
+      synonyms('Owner',
+         'Assignee'),
+      target('assigned_to__v'),
+      target_label('Assigned To'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield completion_date__v(
+      label('Completion Date'),
+      active(true),
+      description('This field stores the datetime when a user task is completed by the user'),
+      example_values(),
+      synonyms('Completed Date'),
+      target('completion_date__v'),
+      target_label('Completion Date'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield created_by__v(
+      label('Created By'),
+      active(true),
+      description('The user who created or assigned the user task'),
+      example_values(),
+      synonyms('Assignor'),
+      target('created_by__v'),
+      target_label('Created By'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield description__v(
+      label('Description'),
+      active(true),
+      description('This field describes what the user must do to accomplish the user task'),
+      example_values(),
+      synonyms('Details',
+         'Instructions'),
+      target('description__v'),
+      target_label('Description'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield due_date__v(
+      label('Due Date'),
+      active(true),
+      description('This field stores the date when the user task should be completed by'),
+      example_values(),
+      synonyms('Deadline',
+         'Target Date'),
+      target('due_date__v'),
+      target_label('Due Date'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield name__v(
+      label('Name'),
+      active(true),
+      description('This field is a short title of what the user task is. A more detailed description of the task will be provided in the Description field'),
+      example_values(),
+      synonyms('Title'),
+      target('name__v'),
+      target_label('Name'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmrelationship assigned_to__v(
+      label('Assigned To'),
+      active(true),
+      cardinality('MANY_TO_ONE'),
+      description('The relationship to the user who the User task is assigned to'),
+      join_object(),
+      synonyms(),
+      target('assigned_to__vr'),
+      target_label('Assigned To'),
+      target_object('user__sys')
+   )
+);

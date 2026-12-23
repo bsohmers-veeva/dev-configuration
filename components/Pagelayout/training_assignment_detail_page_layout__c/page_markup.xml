@@ -1,0 +1,39 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.training_assignment__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="training_document__v" />
+            <vault:field reference="due_date__v" />
+            <vault:field reference="learner__v" />
+            <vault:field reference="training_requirement__v" />
+            <vault:field reference="latest_automation_update__v" />
+            <vault:field reference="department__v" />
+            <vault:field reference="estimated_time_minutes__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="next_training_date_recurrence__v" />
+            <vault:field reference="assigned_date__v" />
+            <vault:field reference="creation_source__v" />
+            <vault:field reference="proof_required__v" />
+            <vault:field reference="instructions__v" />
+            <vault:field reference="learning_objective__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Signatures" name="signatures__v">
+        <vault:relatedObject relationship="esig__sysr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="signature_name__sys" width="200px" />
+            <vault:field reference="signature_meaning__sys" width="200px" />
+            <vault:field reference="signature_status__sys" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

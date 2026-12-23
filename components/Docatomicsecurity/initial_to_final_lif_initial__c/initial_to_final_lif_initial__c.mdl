@@ -1,0 +1,76 @@
+RECREATE Docatomicsecurity initial_to_final_lif_initial__c (
+   label('Initial to Final L-Initial'),
+   active(true),
+   document_lifecycle('Doclifecycle.initial_to_final_lifecycle__c'),
+   state('Doclifecyclestate.initial__c'),
+   Docactionsecurity approver_hide__c(
+      label('Approver-Hide'),
+      active(true),
+      role('Doclifecyclerole.approver__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.initial__c.make_final__vs',
+         'Doclifecyclestateuseraction.initial__c.start_qc__vs')
+   ),
+   Docactionsecurity consumer_hide__c(
+      label('Consumer-Hide'),
+      active(true),
+      role('Doclifecyclerole.consumer__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.initial__c.make_final__vs',
+         'Doclifecyclestateuseraction.initial__c.start_qc__vs')
+   ),
+   Docactionsecurity document_change_control_approv_hide__c(
+      label('Document Change Co-Hide'),
+      active(true),
+      role('Doclifecyclerole.document_change_control_approver__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.initial__c.make_final__vs',
+         'Doclifecyclestateuseraction.initial__c.start_qc__vs')
+   ),
+   Docactionsecurity document_change_control_review_hide__c(
+      label('Document Change Co-Hide'),
+      active(true),
+      role('Doclifecyclerole.document_change_control_reviewer__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.initial__c.make_final__vs',
+         'Doclifecyclestateuseraction.initial__c.start_qc__vs')
+   ),
+   Docactionsecurity editor_hide__c(
+      label('Editor-Hide'),
+      active(true),
+      role('Doclifecyclerole.editor__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.initial__c.make_final__vs')
+   ),
+   Docactionsecurity owner_hide__c(
+      label('Owner-Hide'),
+      active(true),
+      role('Doclifecyclerole.owner__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.initial__c.make_final__vs')
+   ),
+   Docactionsecurity reviewer_hide__c(
+      label('Reviewer-Hide'),
+      active(true),
+      role('Doclifecyclerole.reviewer__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.initial__c.make_final__vs',
+         'Doclifecyclestateuseraction.initial__c.start_qc__vs')
+   ),
+   Docactionsecurity trainee_hide__c(
+      label('Trainee-Hide'),
+      active(true),
+      role('Doclifecyclerole.trainee__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.initial__c.make_final__vs',
+         'Doclifecyclestateuseraction.initial__c.start_qc__vs')
+   ),
+   Docactionsecurity viewer_hide__c(
+      label('Viewer-Hide'),
+      active(true),
+      role('Doclifecyclerole.viewer__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.initial__c.make_final__vs',
+         'Doclifecyclestateuseraction.initial__c.start_qc__vs')
+   )
+);

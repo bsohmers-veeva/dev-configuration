@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="curriculum__v.curriculum__v.id" joinKey="assignment_detail__v.assignment_detail__v.curriculum__v" nameRef="join_ref_1__v" joinType="inner">
+            <vrt:joinRelationships>
+                <vrt:joinRelationship key="assignment_detail__v.assignment_detail__v.training_assignment__v" joinKey="training_assignment__v.training_assignment__v.id" nameRef="join_ref_2__v" joinType="inner">
+                    <vrt:joinRelationships>
+                        <vrt:joinRelationship key="training_assignment__v.training_assignment__v.learner__v" joinKey="report_view_person__v.person__sys.id" nameRef="join_ref_3__v" joinType="inner">
+                            <vrt:joinRelationships>
+                                <vrt:joinRelationship key="training_assignment__v.training_assignment__v.training_content_set__v" joinKey="tcsd_tcs_documents__v.training_content_set_doc__v___training_content_set__v.id" nameRef="join_ref_4__v" joinType="outer" />
+                            </vrt:joinRelationships>
+                        </vrt:joinRelationship>
+                    </vrt:joinRelationships>
+                </vrt:joinRelationship>
+            </vrt:joinRelationships>
+        </vrt:joinRelationship>
+    </vrt:joinRelationships>
+</vrt:reportType>

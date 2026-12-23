@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_change_analysis__v.lims_ca_find_items__v (
+   label('Find Change Analysis Items'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.versioning.changeanalysis.actions.findchangeanalysisitems.FindChangeAnalysisItemsAction'),
+   active(true),
+   available_all_states(false)
+);

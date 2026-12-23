@@ -1,0 +1,81 @@
+RECREATE Objecttype lims_lab_result_evaluation__v.test_evaluation__v (
+   label('Test Evaluation'),
+   label_plural('Test Evaluations'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield batch__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield evaluated_result_value__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield evaluation_datetime__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lab_result__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield specification__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield specification_criteria__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield specification_evaluation__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

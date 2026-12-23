@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype eligible_state_type__v (
+   label('Eligible'),
+   active(true),
+   description('This state type will be assigned to Person when eligible for Training.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

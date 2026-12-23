@@ -1,0 +1,22 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.lims_criteria_evaluation_history__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="conforms__v" />
+            <vault:field reference="criteria_evaluation__v" />
+            <vault:field reference="evaluated_date__v" />
+            <vault:field reference="evaluated_result__v" />
+            <vault:field reference="evaluated_value__v" />
+            <vault:field reference="result_change__v" />
+            <vault:field reference="spec_data__v" />
+            <vault:field reference="spec_data_criteria__v" />
+            <vault:field reference="spec_execution__v" />
+            <vault:field reference="spec_execution_sample_action__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,8 @@
+RECREATE Pagelayout template_requirement_set_detail_page__v (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Template Requirement Set Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,145 @@
+RECREATE Objecttype haccp_hazard_control__v.oprp__v (
+   label('OPRP'),
+   label_plural('OPRPs'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield action_criteria__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ccp_library__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ccp_library_translation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comparison_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield corrective_action__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield corrective_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield display_label__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield haccp_plan__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield hazard_classification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hazard_classification_group__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield monitoring_action__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield monitoring_frequency__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield monitoring_how__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield monitoring_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield monitoring_what__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield optional__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield validation_action__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield verification_action__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield verification_frequency__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield verification_how__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield verification_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield who__v(
+      source('standard'),
+      required(false)
+   )
+);

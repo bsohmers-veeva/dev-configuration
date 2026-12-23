@@ -1,0 +1,35 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.qms_org_qualification__v.material__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="quality_material__v" />
+            <vault:field reference="supplier__v" />
+            <vault:field reference="qualification_date__v" />
+            <vault:field reference="expiration_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Qualified Finished Materials" name="qualified_finished_materials__c">
+        <vault:relatedObject relationship="qualified_finished_material__vr" preventRecordCreate="false" modalCreateRecord="false" displayAsSimple="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="material__vr.name__v" width="200px" />
+            <vault:field reference="material__vr.external_id__v" width="200px" />
+            <vault:field reference="material__vr.short_description__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Qualified Markets" name="qualified_markets__c">
+        <vault:relatedObject relationship="qualified_market__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Batch Disposition Items" name="batch_disposition_items__c">
+        <vault:relatedObject relationship="batch_disposition_item__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="check__v" width="200px" />
+            <vault:field reference="document__v" width="200px" />
+            <vault:field reference="check_task__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

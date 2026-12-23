@@ -1,0 +1,14 @@
+RECREATE Page batch_release_page__v (
+   label('Batch Release Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('batchrelease_batch_release_page__v'),
+   description('The Batch Release Page allows users to manage batch dispositions and their related records.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.batchrelease.page.controller.BatchReleasePageController'),
+   url_path_name('batch-release-page')
+);

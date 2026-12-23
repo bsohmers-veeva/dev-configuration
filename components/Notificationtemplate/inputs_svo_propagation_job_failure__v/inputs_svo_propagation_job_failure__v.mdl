@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate inputs_svo_propagation_job_failure__v (
+   label('Inputs Propagation Failure'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_lab_test_input_svo__v'),
+   subject('Input(s) could not propagate changes'),
+   notification('Input(s) ''${Custom.inputNames}'' could not be propagated to other Inputs in Test Set ${Custom.testSetLink}'),
+   email_body('Input(s) ''${Custom.inputNames}'' could not be propagated to other Inputs in Test Set ${Custom.testSetLink}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

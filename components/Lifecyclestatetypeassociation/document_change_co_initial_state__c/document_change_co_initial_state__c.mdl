@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation document_change_co_initial_state__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.document_change_control_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.ready_for_approval__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

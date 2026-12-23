@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype apqr_program_approved__v (
+   label('Approved'),
+   active(true),
+   description(),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.apqr_program_lifecycle__v'),
+   state_required(true)
+);

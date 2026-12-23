@@ -1,0 +1,8 @@
+RECREATE Pagelayout product_continuous_improvement_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('product_continuous_improvement_detail__c'),
+   page_markup(@page_markup.xml)
+);

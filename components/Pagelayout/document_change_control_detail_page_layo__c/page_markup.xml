@@ -1,0 +1,60 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.document_change_control__v">
+    <vault:section title="Change Details" name="change_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="reason__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Status Dates" name="status_dates__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_date__v" />
+            <vault:field reference="proposed_implementation_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Documents to be Released" name="documents_to_be_released__v">
+        <vault:multiDocPicker referenceField="release_change_control__v">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="document_number__v" width="200px" />
+            <vault:field reference="type__v" width="200px" />
+            <vault:field reference="subtype__v" width="200px" />
+            <vault:field reference="classification__v" width="200px" />
+            <vault:field reference="status__v" width="200px" />
+        </vault:multiDocPicker>
+    </vault:section>
+    <vault:section title="Documents to be made Obsolete" name="documents_to_be_made_obsolete__v">
+        <vault:multiDocPicker referenceField="obsolete_change_control__v">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="document_number__v" width="200px" />
+            <vault:field reference="type__v" width="200px" />
+            <vault:field reference="subtype__v" width="200px" />
+            <vault:field reference="classification__v" width="200px" />
+            <vault:field reference="status__v" width="200px" />
+        </vault:multiDocPicker>
+    </vault:section>
+    <vault:section title="Associated Change Requests" name="associated_change_requests__v">
+        <vault:multiRecordPicker relationship="change_request__vr">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="reason__v" width="200px" />
+            <vault:field reference="target_document__v" width="200px" />
+            <vault:field reference="requested_implementation_date__v" width="200px" />
+            <vault:field reference="governing_change_control__v" width="200px" />
+        </vault:multiRecordPicker>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="Other Details" name="other_details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="modified_by__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

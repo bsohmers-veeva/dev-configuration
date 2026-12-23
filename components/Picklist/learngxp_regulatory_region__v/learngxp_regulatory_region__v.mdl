@@ -1,0 +1,36 @@
+RECREATE Picklist learngxp_regulatory_region__v (
+   label('LearnGxP Regulatory Region'),
+   active(true),
+   Picklistentry eu__v(
+      value('EU'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry us__v(
+      value('US'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry apac__v(
+      value('APAC'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry south_america__v(
+      value('South America'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry global__v(
+      value('Global'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

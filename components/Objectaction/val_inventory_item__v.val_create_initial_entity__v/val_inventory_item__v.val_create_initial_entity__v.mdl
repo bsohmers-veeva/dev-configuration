@@ -1,0 +1,8 @@
+RECREATE Objectaction val_inventory_item__v.val_create_initial_entity__v (
+   label('Create Initial Validation Entity'),
+   description('Creation of the initial Validation Entity'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.CreateInitialValidationEntityAction'),
+   active(true),
+   available_all_states(false)
+);

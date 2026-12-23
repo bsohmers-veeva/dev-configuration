@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate manager_nudge_notification__v (
+   label('VT: Notify: Manager Nudge Notification'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Reports have been nudged'),
+   notification('
+        <p> You are receiving this notification as a manager. A number of your direct reports have received a nudge message for open training assignments from ${Custom.sender}. The message was sent to ${Custom.numOfReports} in your organization. View your reports'' assignments here ${Custom.managerHomepageLink} </p>
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

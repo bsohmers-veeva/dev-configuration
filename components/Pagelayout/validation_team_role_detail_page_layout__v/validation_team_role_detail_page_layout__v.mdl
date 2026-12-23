@@ -1,0 +1,8 @@
+RECREATE Pagelayout validation_team_role_detail_page_layout__v (
+   active(false),
+   default_layout(false),
+   description('Validation Team Role standard page layout'),
+   display_lifecycle_stages(false),
+   label('Validation Team Role Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,838 @@
+RECREATE Messagegroup quality_training_matrix__v (
+   label('Quality Training Matrix'),
+   active(true),
+   Message action_type_and_detail_mismatch__v(
+      label(),
+      active(true),
+      default_value('For Action Type "${actionType}", only the following Action Type Details are valid: ${supportedDetails}'),
+      system_managed(true)
+   ),
+   Message add_back_item_name__v(
+      label(),
+      active(true),
+      default_value('Add Back ${itemName}'),
+      system_managed(true)
+   ),
+   Message add_or_remove_training_requirement__v(
+      label(),
+      active(true),
+      default_value('Add/Remove Training Requirement'),
+      system_managed(true)
+   ),
+   Message add_section__v(
+      label(),
+      active(true),
+      default_value('Add Section'),
+      system_managed(true)
+   ),
+   Message add_section_name_read_only__v(
+      label(),
+      active(true),
+      default_value('Name cannot be changed from Country name'),
+      system_managed(true)
+   ),
+   Message add_sections_or_roles__v(
+      label(),
+      active(true),
+      default_value('Add Sections or Roles through the add buttons'),
+      system_managed(true)
+   ),
+   Message applying_import__v(
+      label(),
+      active(true),
+      default_value('Applying import.'),
+      system_managed(true)
+   ),
+   Message banner_draft_stale_err__v(
+      label(),
+      active(true),
+      default_value('This Training Matrix Update has been discarded.'),
+      system_managed(true)
+   ),
+   Message banner_tooltip__v(
+      label(),
+      active(true),
+      default_value('For more information on the matrix draft click ${hereHyperlink}'),
+      system_managed(true)
+   ),
+   Message cannot_add_field_if_missing_prequiz__v(
+      label(),
+      active(true),
+      default_value('Training Requirement cannot have field ${fieldName} set if the pre-quiz checklist is unset. Please try again after setting pre-quiz checklist.'),
+      system_managed(true)
+   ),
+   Message cannot_be_both_hub_and_sub__v(
+      label(),
+      active(true),
+      default_value('A Training Requirement cannot have both "Is a Substitute Training Requirement" and "Is a Training Rule Hub" set to yes.'),
+      system_managed(true)
+   ),
+   Message cannot_delete_published_tmu__v(
+      label(),
+      active(true),
+      default_value('Published Training Matrix Updates cannot be deleted.'),
+      system_managed(true)
+   ),
+   Message cannot_make_sub_with_equiv_rule__v(
+      label(),
+      active(true),
+      default_value('A Training Requirement cannot have "Is a Substitute Training Requirement" set to yes if it is referenced by an Equivalent Training Rule.'),
+      system_managed(true)
+   ),
+   Message cannot_move_published_tmu__v(
+      label(),
+      active(true),
+      default_value('Published Training Matrix Updates cannot be moved to other states'),
+      system_managed(true)
+   ),
+   Message cannot_move_tmu_to_published__v(
+      label(),
+      active(true),
+      default_value('Training Matrix Updates cannot be moved to the Published state. Please use the Publish action on the Training Matrix Builder.'),
+      system_managed(true)
+   ),
+   Message cannot_publish_tmu_in_review__v(
+      label(),
+      active(true),
+      default_value('Training Matrix Updates cannot be published while in the In Review state.'),
+      system_managed(true)
+   ),
+   Message cannot_unhub_error__v(
+      label(),
+      active(true),
+      default_value('Is a Training Rule Hub field cannot be set to No if there are multiple Equivalent Training Rules where at least one Training Requirement satisfies another Training Requirement.'),
+      system_managed(true)
+   ),
+   Message cannot_unhub_with_multiple_equivalencies__v(
+      label(),
+      active(true),
+      default_value('Is a Training Rule Hub field can not be set to No if there are multiple Equivalent Training Rules where in a least one the Training Requirement satisfies another Training Requirement.'),
+      system_managed(true)
+   ),
+   Message chain_without_a_hub__v(
+      label(),
+      active(true),
+      default_value('A Training Requirement must have "Is a Training Rule Hub" set to yes to have more than one Equivalent Rule Type Training Rule where it is satisfied by another Training requirement and a rule where it satisfies another Training Requirement. ${middleTR} has “Is a Training Requirement Hub” set to no and is satisfied by ${related} and also satisfies ${anotherPrimary}.'),
+      system_managed(true)
+   ),
+   Message conn_tr_namings_append_version_label__v(
+      label(),
+      active(true),
+      default_value('Append System Document Version'),
+      system_managed(true)
+   ),
+   Message conn_tr_namings_field_count__v(
+      label(),
+      active(true),
+      default_value('Field ${fieldNumber}'),
+      system_managed(true)
+   ),
+   Message conn_tr_namings_header__v(
+      label(),
+      active(true),
+      default_value('Training Requirement Naming'),
+      system_managed(true)
+   ),
+   Message conn_tr_namings_helper_text__v(
+      label(),
+      active(true),
+      default_value('Set the automatic naming format using up to 3 document fields.'),
+      system_managed(true)
+   ),
+   Message copy_checkboxes_to_training_requirements__v(
+      label(),
+      active(true),
+      default_value('Copy Checkboxes to Training Requirements'),
+      system_managed(true)
+   ),
+   Message copy_to__v(
+      label(),
+      active(true),
+      default_value('Copy To'),
+      system_managed(true)
+   ),
+   Message create_draft_stale_err__v(
+      label(),
+      active(true),
+      default_value('A Training Matrix Update has already been created.'),
+      system_managed(true)
+   ),
+   Message create_matrix_update__v(
+      label(),
+      active(true),
+      default_value('Create Matrix Update'),
+      system_managed(true)
+   ),
+   Message curriculum_due_date_val__v(
+      label(),
+      active(true),
+      default_value('Duration and Duration Unit must be populated for Curricula with Duration Due Date Calculation'),
+      system_managed(true)
+   ),
+   Message data_fixed__v(
+      label(),
+      active(true),
+      default_value('Data Fixed'),
+      system_managed(true)
+   ),
+   Message delete_draft__v(
+      label(),
+      active(true),
+      default_value('Delete Draft'),
+      system_managed(true)
+   ),
+   Message discard_draft_stale_err__v(
+      label(),
+      active(true),
+      default_value('This Training Matrix Update has already been discarded.'),
+      system_managed(true)
+   ),
+   Message discard_matrix_update__v(
+      label(),
+      active(true),
+      default_value('Discard Matrix Update'),
+      system_managed(true)
+   ),
+   Message discard_matrix_update_dialog__v(
+      label(),
+      active(true),
+      default_value('This will discard the Training Matrix Update. This process will need to be restarted from the live Training Matrix.'),
+      system_managed(true)
+   ),
+   Message draft__v(
+      label(),
+      active(true),
+      default_value('Draft'),
+      system_managed(true)
+   ),
+   Message draft_banner__v(
+      label(),
+      active(true),
+      default_value('These are proposed Matrix changes. Access the Live Matrix ${hereHyperlink}'),
+      system_managed(true)
+   ),
+   Message draft_in_review_banner__v(
+      label(),
+      active(true),
+      default_value('These proposed changes are currently being reviewed. Access the Live Matrix ${hereHyperlink}'),
+      system_managed(true)
+   ),
+   Message draft_invalid_data_removed__v(
+      label(),
+      active(true),
+      default_value('Certain rows and/or columns of the matrix are no longer valid due to changes to the live matrix. These have been removed.'),
+      system_managed(true)
+   ),
+   Message draft_matrix__v(
+      label(),
+      active(true),
+      default_value('Draft Matrix'),
+      system_managed(true)
+   ),
+   Message draft_updates_stale_err__v(
+      label(),
+      active(true),
+      default_value('There are updates to the Training Matrix.'),
+      system_managed(true)
+   ),
+   Message drop_excel_here_to_upload__v(
+      label(),
+      active(true),
+      default_value('Drop excel file here to upload:'),
+      system_managed(true)
+   ),
+   Message duplicate_study_country__v(
+      label(),
+      active(true),
+      default_value('The selected Study Country already exists on the Matrix.'),
+      system_managed(true)
+   ),
+   Message edit_matrix_update__v(
+      label(),
+      active(true),
+      default_value('Edit Matrix Update'),
+      system_managed(true)
+   ),
+   Message edit_section__v(
+      label(),
+      active(true),
+      default_value('Edit Section'),
+      system_managed(true)
+   ),
+   Message edit_section_name_country_disabled__v(
+      label(),
+      active(true),
+      default_value('Edits cannot be made. To update, create a new Country section.'),
+      system_managed(true)
+   ),
+   Message enable_item_in_removed_section__v(
+      label(),
+      active(true),
+      default_value('Add back the section to edit the ${item}'),
+      system_managed(true)
+   ),
+   Message enable_removed_checkbox__v(
+      label(),
+      active(true),
+      default_value('To enable this checkbox, add back the row or column'),
+      system_managed(true)
+   ),
+   Message enable_select_all__v(
+      label(),
+      active(true),
+      default_value('To select all, add back the column'),
+      system_managed(true)
+   ),
+   Message equiv_has_multiple_trad_subs__v(
+      label(),
+      active(true),
+      default_value('A Training Requirement cannot have an Equivalent Rule when it has a Substitute Rule with a Training Requirement that has multiple substitute rules. ${substituteTR} has multiple Training Rules with Rule Type Substitute.'),
+      system_managed(true)
+   ),
+   Message equiv_training_rule_with_related_sub__v(
+      label(),
+      active(true),
+      default_value('A Training Rule cannot be created in an Equivalent Training Rule Set for a Training Requirement with "Is a Training Rule Hub" set to yes.'),
+      system_managed(true)
+   ),
+   Message equivalent_completion_training_rule__v(
+      label(),
+      active(true),
+      default_value('Between ${startDate} and ${endDate} the ${related} satisfies ${primary} when a Learner is assigned both Training Requirements in their Training Matrix, and the Learner completes ${related}’s Training Assignment.'),
+      system_managed(true)
+   ),
+   Message equivalent_rules_cannot_overlap__v(
+      label(),
+      active(true),
+      default_value('There are multiple rules where ${primaryTR} is satisfied by ${relatedTR} with overlapping start and end dates.'),
+      system_managed(true)
+   ),
+   Message file_size_limit_error__v(
+      label(),
+      active(true),
+      default_value('The file exceeds the maximum size of ${maxFileSizeInMB} MB.'),
+      system_managed(true)
+   ),
+   Message filtered_curricula_help__v(
+      label(),
+      active(true),
+      default_value('Clicking this link will display the Business Admin page for Curricula pre-filtered to ${recordType}'),
+      system_managed(true)
+   ),
+   Message filtered_learner_roles_help__v(
+      label(),
+      active(true),
+      default_value('Clicking this link will display the Business Admin page for Learner Roles pre-filtered to ${recordType}'),
+      system_managed(true)
+   ),
+   Message highlight_proposed_changes__v(
+      label(),
+      active(true),
+      default_value('Highlight Proposed Changes'),
+      system_managed(true)
+   ),
+   Message impact_alert_curr_durr_lm__v(
+      label(),
+      active(true),
+      default_value('Updates to Duration, Duration Unit, or Due Date Calculation will update the Duration or Due Date Calculation of related Training Requirements when Action on Due Date Calculation Change applies. ${learnMore}'),
+      system_managed(true)
+   ),
+   Message impact_alert_curriculum_duration__v(
+      label(),
+      active(true),
+      default_value('Updates to Duration, Duration Unit, or Due Date Calculation will update the Duration or Due Date Calculation of related Training Requirements when Action on Due Date Calculation Change applies.'),
+      system_managed(true)
+   ),
+   Message impact_alert_pre_quiz__v(
+      label(),
+      active(true),
+      default_value('Updates to the Pre-Quiz design will impact up to ${numTA} open Training Assignment. ${learnMore}'),
+      system_managed(true)
+   ),
+   Message impact_alert_pre_quiz_plural__v(
+      label(),
+      active(true),
+      default_value('Updates to the Pre-Quiz design will impact up to ${numTA} open Training Assignments. ${learnMore}'),
+      system_managed(true)
+   ),
+   Message import_error_download__v(
+      label(),
+      active(true),
+      default_value('There are errors on the data. Download the full list ${hereHyperlink}.'),
+      system_managed(true)
+   ),
+   Message invalid_change_item_fields_plural__v(
+      label(),
+      active(true),
+      default_value('For Action Type "${actionType}" and Action Type Detail "${actionTypeDetail}", exactly these fields must be populated: ${supportedFields}'),
+      system_managed(true)
+   ),
+   Message invalid_change_item_fields_singular__v(
+      label(),
+      active(true),
+      default_value('For Action Type "${actionType}" and Action Type Detail "${actionTypeDetail}", exactly this field must be populated: ${supportedField}'),
+      system_managed(true)
+   ),
+   Message invalid_file_type_error__v(
+      label(),
+      active(true),
+      default_value('The file type is not supported.'),
+      system_managed(true)
+   ),
+   Message invalid_training_requirement_hub__v(
+      label(),
+      active(true),
+      default_value('Is a Training Rule Hub field can not be set to Yes if the Training Requirement has equivalency rules with another hub or satisfies a Training Requirement that is satisfied by another hub.'),
+      system_managed(true)
+   ),
+   Message limit_reached__v(
+      label(),
+      active(true),
+      default_value('Limit Reached'),
+      system_managed(true)
+   ),
+   Message limit_reached_in_section__v(
+      label(),
+      active(true),
+      default_value('The limit of ${limit} ${item} in the section has been reached.'),
+      system_managed(true)
+   ),
+   Message live__v(
+      label(),
+      active(true),
+      default_value('Live'),
+      system_managed(true)
+   ),
+   Message live_banner_draft_exists__v(
+      label(),
+      active(true),
+      default_value('This Matrix is Live but proposed changes exist. Access proposed Matrix changes ${hereHyperlink}'),
+      system_managed(true)
+   ),
+   Message live_banner_no_draft_exists__v(
+      label(),
+      active(true),
+      default_value('This is a live Training Matrix'),
+      system_managed(true)
+   ),
+   Message live_matrix__v(
+      label(),
+      active(true),
+      default_value('Live Matrix'),
+      system_managed(true)
+   ),
+   Message load_data__v(
+      label(),
+      active(true),
+      default_value('Load Data'),
+      system_managed(true)
+   ),
+   Message load_data_warning__v(
+      label(),
+      active(true),
+      default_value('Note that uploading a configuration file will override any current Matrix configuration.'),
+      system_managed(true)
+   ),
+   Message matrix_builder_exclusive_action__v(
+      label(),
+      active(true),
+      default_value('This action must be completed within the Training Matrix Builder.'),
+      system_managed(true)
+   ),
+   Message matrix_config_import_success__v(
+      label(),
+      active(true),
+      default_value('Training Matrix Configuration Imported Successfully.'),
+      system_managed(true)
+   ),
+   Message matrix_export_processing__v(
+      label(),
+      active(true),
+      default_value('Currently processing ${matrixView} Training Matrix. You will be emailed when results are complete.'),
+      system_managed(true)
+   ),
+   Message matrix_inaccessible__v(
+      label(),
+      active(true),
+      default_value('You are unable to access the Matrix at this time.'),
+      system_managed(true)
+   ),
+   Message matrix_migration_in_progress__v(
+      label(),
+      active(true),
+      default_value('This Matrix is currently being migrated.'),
+      system_managed(true)
+   ),
+   Message matrix_remove_tr_permission_error__v(
+      label(),
+      active(true),
+      default_value('This ${trainingRequirement} is currently mapped to one or more ${learnerRoles} that you do not have permission to manage.'),
+      system_managed(true)
+   ),
+   Message matrix_template_download_errors__v(
+      label(),
+      active(true),
+      default_value('Download error report'),
+      system_managed(true)
+   ),
+   Message matrix_template_edit__v(
+      label(),
+      active(true),
+      default_value('Edit Template'),
+      system_managed(true)
+   ),
+   Message matrix_template_errors_in_upload__v(
+      label(),
+      active(true),
+      default_value('The uploaded template contains errors.'),
+      system_managed(true)
+   ),
+   Message matrix_template_header__v(
+      label(),
+      active(true),
+      default_value('Training Matrix Template'),
+      system_managed(true)
+   ),
+   Message matrix_template_helper_text__v(
+      label(),
+      active(true),
+      default_value('Save up to 5 templates. The first matching template applies automatically when a Study is created.'),
+      system_managed(true)
+   ),
+   Message matrix_template_matching_field_label__v(
+      label(),
+      active(true),
+      default_value('Matching Study Field'),
+      system_managed(true)
+   ),
+   Message matrix_template_matching_value_label__v(
+      label(),
+      active(true),
+      default_value('Matching Study Value'),
+      system_managed(true)
+   ),
+   Message matrix_template_upload__v(
+      label(),
+      active(true),
+      default_value('Upload Template'),
+      system_managed(true)
+   ),
+   Message matrix_view_to_extract__v(
+      label(),
+      active(true),
+      default_value('Matrix view to extract'),
+      system_managed(true)
+   ),
+   Message matrix_view_to_extract_help_text__v(
+      label(),
+      active(true),
+      default_value('Extract data from the Live view and/or Draft view of the Training Matrix.'),
+      system_managed(true)
+   ),
+   Message matrix_vis_fullscreen_help__v(
+      label(),
+      active(true),
+      default_value('Clicking this link will open the Training Matrix Visualization in full screen mode and will display up to 50 Learner Roles and allow you to scroll through up to 1000 Curriculum.'),
+      system_managed(true)
+   ),
+   Message mcc_api_name_label__v(
+      label(),
+      active(true),
+      default_value('API Name'),
+      system_managed(true)
+   ),
+   Message mcc_clear_all__v(
+      label(),
+      active(true),
+      default_value('Clear All'),
+      system_managed(true)
+   ),
+   Message mcc_description_label__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message mcc_preview_label__v(
+      label(),
+      active(true),
+      default_value('Preview'),
+      system_managed(true)
+   ),
+   Message mcc_select_field__v(
+      label(),
+      active(true),
+      default_value('Select Field'),
+      system_managed(true)
+   ),
+   Message missing_permissions_to_view_matrix__v(
+      label(),
+      active(true),
+      default_value('You do not have the valid permissions to view this matrix.'),
+      system_managed(true)
+   ),
+   Message multiple_equivalent_rule_sets__v(
+      label(),
+      active(true),
+      default_value('Multiple Equivalent Training Rule Sets cannot be created for the same Training Requirement.'),
+      system_managed(true)
+   ),
+   Message multiple_files_error__v(
+      label(),
+      active(true),
+      default_value('Multiple files cannot be uploaded.'),
+      system_managed(true)
+   ),
+   Message multiple_tr_removals_strategy_note__v(
+      label(),
+      active(true),
+      default_value('Note: This verdict applies to all Training Requirements selected.'),
+      system_managed(true)
+   ),
+   Message non_connected_tms_limit_reached__v(
+      label(),
+      active(true),
+      default_value('The limit of ${limit} non-connected sections has been reached.'),
+      system_managed(true)
+   ),
+   Message non_hub_with_multiple_primary__v(
+      label(),
+      active(true),
+      default_value('A Training Requirement must have "Is a Training Rule Hub" set to yes to have more than one Equivalent Rule Type Training Rule where it satisfies another Training requirement. ${relatedTr} has “Is a Training Requirement Hub” set to no and satisfies the following Training Requirements: ${listOfPrimaries}.'),
+      system_managed(true)
+   ),
+   Message one_file_upload_only__v(
+      label(),
+      active(true),
+      default_value('Only one file can be uploaded at a time'),
+      system_managed(true)
+   ),
+   Message open_assignment_handling_strategy__v(
+      label(),
+      active(true),
+      default_value('New assignments will no longer be created for this Training Requirement. Determine how existing Open Assignments should be handled.'),
+      system_managed(true)
+   ),
+   Message open_record__v(
+      label(),
+      active(true),
+      default_value('Open Record'),
+      system_managed(true)
+   ),
+   Message password_protected_excel__v(
+      label(),
+      active(true),
+      default_value('Please ensure the Excel file is not password protected.'),
+      system_managed(true)
+   ),
+   Message publish_matrix_changes__v(
+      label(),
+      active(true),
+      default_value('Publish Matrix Changes'),
+      system_managed(true)
+   ),
+   Message publish_matrix_changes_dialog__v(
+      label(),
+      active(true),
+      default_value('Publishing these changes will make this the Live Matrix'),
+      system_managed(true)
+   ),
+   Message publish_matrix_dialog_with_impact__v(
+      label(),
+      active(true),
+      default_value('Publishing these changes will make this the Live Matrix. This could impact open Training Assignments.'),
+      system_managed(true)
+   ),
+   Message records_do_not_exist__v(
+      label(),
+      active(true),
+      default_value('No Curriculum - Learner Role records exist'),
+      system_managed(true)
+   ),
+   Message refresh_for_live_matrix__v(
+      label(),
+      active(true),
+      default_value('Refresh this page to view the Live Matrix.'),
+      system_managed(true)
+   ),
+   Message related_records_no_view_access__v(
+      label(),
+      active(true),
+      default_value('There are related records that you do not have view access to.'),
+      system_managed(true)
+   ),
+   Message remove_section__v(
+      label(),
+      active(true),
+      default_value('Remove Section'),
+      system_managed(true)
+   ),
+   Message remove_section_invalid_tooltip__v(
+      label(),
+      active(true),
+      default_value('Sections cannot be removed if associated Training Requirements are marked for assignment.'),
+      system_managed(true)
+   ),
+   Message remove_section_warning__v(
+      label(),
+      active(true),
+      default_value('Deleting section will remove all Training Requirements in this section. Training Requirements that are also located in other sections will remain unchanged. Section could be recreated based on upstream data.'),
+      system_managed(true)
+   ),
+   Message removed_invalid_from_tmu__v(
+      label(),
+      active(true),
+      default_value('The system removed an invalid Learner Role, Training Requirement, or other association from the Training Matrix Update.'),
+      system_managed(true)
+   ),
+   Message rulesubtype_does_not_apply_for_primary__v(
+      label(),
+      active(true),
+      default_value('A Training Requirement with Is a Substitute Training Requirement set to No cannot have a Training Rule of Rule Type Substitute'),
+      system_managed(true)
+   ),
+   Message save_draft_unavailable__v(
+      label(),
+      active(true),
+      default_value('Make at least one update to Save'),
+      system_managed(true)
+   ),
+   Message select_rule_type__v(
+      label(),
+      active(true),
+      default_value('Select Rule Type'),
+      system_managed(true)
+   ),
+   Message showing_first_curricula__v(
+      label(),
+      active(true),
+      default_value('Showing first ${curriculaLimit} of ${numCurricula} Curricula'),
+      system_managed(true)
+   ),
+   Message showing_first_learner_roles__v(
+      label(),
+      active(true),
+      default_value('Showing first ${learnerRolesLimit} of ${numLearnerRoles} Learner Roles'),
+      system_managed(true)
+   ),
+   Message snapshot__v(
+      label(),
+      active(true),
+      default_value('Snapshot'),
+      system_managed(true)
+   ),
+   Message spoke_with_multiple_hubs__v(
+      label(),
+      active(true),
+      default_value('A Training Requirement cannot have two or more Training Rules that connect it to multiple Training Requirements with "Is a Training Rule Hub" set to yes. ${spoke} is connected or the rule is connecting it to the following Training Requirements, which are Hubs: ${hubs}.'),
+      system_managed(true)
+   ),
+   Message st_hover_disabled_tab_error_msg__v(
+      label(),
+      active(true),
+      default_value('You are currently editing the ${activeTab} tab. To edit the ${disabledTab} tab, finalize this tab or exit to disregard changes.'),
+      system_managed(true)
+   ),
+   Message st_matrix_control_center__v(
+      label(),
+      active(true),
+      default_value('Study Training Matrix Control Center'),
+      system_managed(true)
+   ),
+   Message sub_cannot_have_sub_rule_set__v(
+      label(),
+      active(true),
+      default_value('A Substitute Training Rule Set cannot be created for a Training Requirement with "Is a Substitute Training Requirement" set to yes.'),
+      system_managed(true)
+   ),
+   Message ta_registry_entry_written__v(
+      label(),
+      active(true),
+      default_value('Registry entry was created for ${trTransferType}'),
+      system_managed(true)
+   ),
+   Message template_applies_to_all_studies__v(
+      label(),
+      active(true),
+      default_value('Template Applies to All Studies'),
+      system_managed(true)
+   ),
+   Message template_applies_to_all_studies_hover__v(
+      label(),
+      active(true),
+      default_value('Template applies to all Studies'),
+      system_managed(true)
+   ),
+   Message template_processing_error__v(
+      label(),
+      active(true),
+      default_value('Errors were encountered while applying a Training Matrix Template. Resolve errors then retry.'),
+      system_managed(true)
+   ),
+   Message template_processing_partial_application__v(
+      label(),
+      active(true),
+      default_value('The Training Matrix Template failed to be fully applied. Resolve errors then retry.'),
+      system_managed(true)
+   ),
+   Message tr_cannot_be_substituted__v(
+      label(),
+      active(true),
+      default_value('You cannot create a substitute training requirement rule that states ${mainTr} is substituted by ${relatedTr} because ${relatedTr} has one or more substitute training requirement rules that state it is substituted by another Training Requirement. The creation of this rule would create a substitute training requirement rule chain, which is not allowed.'),
+      system_managed(true)
+   ),
+   Message tr_cannot_substitute__v(
+      label(),
+      active(true),
+      default_value('You cannot create a substitute training requirement rule that states ${relatedTr} substitutes ${mainTr} because ${mainTr} has one or more substitute training requirement rules that state ${mainTr} substitutes another Training Requirement. The creation of this rule would create a substitute training requirement rule chain, which is not allowed.'),
+      system_managed(true)
+   ),
+   Message tr_has_pre_quiz__v(
+      label(),
+      active(true),
+      default_value('There is a pre-quiz associated with this Training Requirement.'),
+      system_managed(true)
+   ),
+   Message trad_sub_primary_has_equivalent_rules__v(
+      label(),
+      active(true),
+      default_value('A Training Requirement can substitute only one Training Requirement that has an Equivalent Rule Type Training Rule. ${primaryTR} has an Equivalent Rule Type Training Rule with ${relatedTR}.'),
+      system_managed(true)
+   ),
+   Message training_matrix__v(
+      label(),
+      active(true),
+      default_value('Training Matrix'),
+      system_managed(true)
+   ),
+   Message training_matrix_possessive__v(
+      label(),
+      active(true),
+      default_value('${recordName}’s Training Matrix'),
+      system_managed(true)
+   ),
+   Message training_matrix_snapshot__v(
+      label(),
+      active(true),
+      default_value('Training Matrix Snapshot'),
+      system_managed(true)
+   ),
+   Message training_matrix_update__v(
+      label(),
+      active(true),
+      default_value('Training Matrix Update'),
+      system_managed(true)
+   ),
+   Message two_hubs_equivalent_rules__v(
+      label(),
+      active(true),
+      default_value('Creating rules between two Hub Training Requirements is not allowed. ${primaryTR} has “Is a Training Requirement Hub” set to yes, and ${relatedTR} also has “Is a Training Requirement Hub” set to yes.'),
+      system_managed(true)
+   ),
+   Message undo_removal__v(
+      label(),
+      active(true),
+      default_value('Undo Removal'),
+      system_managed(true)
+   )
+);

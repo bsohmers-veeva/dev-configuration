@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate aer_validation_failure__v (
+   label('AER Validation Failure'),
+   active(true),
+   description('The notification sent to a user after an unsuccessful validation of an Adverse Event Report.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.adverse_event_report__v'),
+   subject('Adverse Event Report ${Custom.AdverseEventReportName} validation was unsuccessful'),
+   notification('<p>Please note that an error occurred while validating Adverse Event Report ${Custom.AdverseEventReportType} ${Custom.AdverseEventReportLink}.</p> <p>${Custom.AdverseEventReportErrorMsgSummary}</p> <p>For the complete list of the errors, please refer to the notification sent to your email.</p>'),
+   email_body('<p>Please note that an error occurred while validating the Adverse Event Report ${Custom.AdverseEventReportType} ${Custom.AdverseEventReportLink}.</p> <p>${Custom.AdverseEventReportErrorMsg}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

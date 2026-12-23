@@ -1,0 +1,12 @@
+RECREATE Jobmetadata source_person_type_migration_job__v (
+   label('Source Person Type Migration Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.beyondquality.studytraining.completionstoetmf.job.SourcePersonTypeMigrationJob'),
+   queue(),
+   single_instance_states('running'),
+   timeout_duration()
+);

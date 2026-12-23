@@ -1,0 +1,17 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.singlehop__c">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="ref__c" />
+            <vault:field reference="lookup__c" />
+            <vault:field reference="lookup_date__c" />
+            <vault:field reference="lookup_picklist__c" />
+            <vault:field reference="lookup_longtext__c" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

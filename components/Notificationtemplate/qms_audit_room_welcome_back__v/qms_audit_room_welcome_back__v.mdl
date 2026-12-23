@@ -1,0 +1,17 @@
+RECREATE Notificationtemplate qms_audit_room_welcome_back__v (
+   label('QMS Audit Room - Welcome Back'),
+   active(true),
+   description('The email sent to an Inspector when they are being activated, but already existed as a user.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.audit__qdm'),
+   subject('Welcome back to Veeva Vault'),
+   notification('Welcome back to Veeva Vault!'),
+   email_body('<p>${notificationMessage}</p>
+<p>Please click the link below to start the log in process and access your Inspector Portal.</p>
+<p><a href="${uiBaseExtUrl}">Click here to log in to Veeva Vault</a></p>
+<p>If you experience problems with the above link, please contact your administrator for assistance.</p>
+<p>Note that logging in to Vault constitutes agreement to our partnership engagement terms & agreements, and indicates your acceptance of the terms of use of our Vault.</p>
+<p>Once again, welcome back to Veeva Vault!</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

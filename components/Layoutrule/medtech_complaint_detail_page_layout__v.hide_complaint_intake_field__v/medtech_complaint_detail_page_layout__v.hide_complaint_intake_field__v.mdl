@@ -1,0 +1,15 @@
+RECREATE Layoutrule medtech_complaint_detail_page_layout__v.hide_complaint_intake_field__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('IsBlank(complaint_intake__v)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('complaint_intake__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Complaint Intake Field'),
+   order(500)
+);

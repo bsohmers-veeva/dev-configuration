@@ -1,0 +1,46 @@
+RECREATE Picklist hazop_guideword__v (
+   label('HAZOP Guideword'),
+   active(true),
+   Picklistentry more__v(
+      value('More'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry less__v(
+      value('Less'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry reverse__v(
+      value('Reverse'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry other_than__v(
+      value('Other than'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry part_of__v(
+      value('Part of'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry as_well_as__v(
+      value('As well as'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry no_none__v(
+      value('No / None'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry na__v(
+      value('N/A'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

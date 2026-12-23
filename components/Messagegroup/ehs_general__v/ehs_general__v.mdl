@@ -1,0 +1,10 @@
+RECREATE Messagegroup ehs_general__v (
+   label('EHS General'),
+   active(true),
+   Message ehs_app_not_enabled__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to perform the action because EHS Application is not enabled.'),
+      system_managed(true)
+   )
+);

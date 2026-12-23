@@ -1,0 +1,14 @@
+RECREATE Jobmetadata quality_my_teams_user_role_process_job__v (
+   label('Quality My Teams User Role Processing Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Job that grants User Roles to User Managers and Training Designees.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.myteampage.job.recurring.QualityMyTeamsUserRoleProcessingJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

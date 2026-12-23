@@ -1,0 +1,26 @@
+RECREATE Picklist period__v (
+   label('Period'),
+   active(true),
+   Picklistentry n__v(
+      value('N'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry n1__v(
+      value('N-1'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry n2__v(
+      value('N-2'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry n3__v(
+      value('N-3'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

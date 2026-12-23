@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_script_svo__v.val_deep_copy_test_script__v (
+   label('Deep Copy Test Script'),
+   description('Deep Copy of test script with test steps and requirements.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.DeepCopyTestScriptAction'),
+   active(true),
+   available_all_states(false)
+);

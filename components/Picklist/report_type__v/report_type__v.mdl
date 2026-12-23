@@ -1,0 +1,36 @@
+RECREATE Picklist report_type__v (
+   label('Report Type'),
+   active(true),
+   Picklistentry emdr__v(
+      value('eMDR'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry eu_mir__v(
+      value('EU MIR'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry health_canada__v(
+      value('Health Canada'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry tga__v(
+      value('TGA'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry pmda__v(
+      value('PMDA'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry mhra__v(
+      value('MHRA'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

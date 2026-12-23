@@ -1,0 +1,16 @@
+RECREATE Ainotebook corporate_functions__v (
+   label('Corporate Functions'),
+   active(false),
+   allow_connections(true),
+   description('Use when the question is about corporate, commercial, or business operations topics that are not governed by a GxP regulatory framework. Covers: General business administration, human resources, employee onboarding, legal; finance, non-GxP procurement, non-GxP IT applications and systems.'),
+   notebook_type('LOCAL'),
+   runtime_code('Ainotebookmembershipeventhandler.com.veeva.vault.app.quality.ai.processnavigator.notebookingestion.notebook.ProcessHierarchyManagedNotebookRuntime'),
+   source_connection(),
+   source_notebook(),
+   system_managed(false),
+   Notebookfield doc_type__v(
+      label('Document Type'),
+      active(true),
+      docfield('Docfield.type__v')
+   )
+);

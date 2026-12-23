@@ -1,0 +1,32 @@
+RECREATE Qualityteam deviation_team__c (
+   label('Deviation Team'),
+   active(true),
+   destination_state(),
+   initial_state(),
+   locked_in_states(),
+   object('Object.deviation__v'),
+   objectlifecycle(),
+   objecttype(),
+   process_relationships(),
+   quality_team_member_object_name('deviation_quality_team_member__v'),
+   record_trigger('Recordtrigger.com.veeva.vault.custom.triggers.quality.easyroleassignment.DeviationRecordTrigger'),
+   recordrole_trigger('Recordroletrigger.com.veeva.vault.custom.triggers.quality.easyroleassignment.DeviationRecordRoleTrigger'),
+   Qualityteamrole approver__c(
+      label('Approver'),
+      active(true),
+      cascade_behavior('NOT_APPLICABLE'),
+      cascade_from_multiple_relationship(),
+      cascade_from_relationship(),
+      constraining_role(),
+      display_order(1),
+      exclusive_membership(false),
+      help_content(),
+      linked_application_role(),
+      linked_field(),
+      locked_in_states(),
+      maximum_user_in_role(2),
+      minimum_user_in_role(1),
+      object('Object.deviation__v'),
+      objectlifecycle()
+   )
+);

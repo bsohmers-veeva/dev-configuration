@@ -1,0 +1,61 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.val_deliverable_svo__v.testing_deliverable__v">
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="short_description_title__v" />
+            <vault:field reference="deliverable_details__v" />
+            <vault:field reference="test_structure__v" />
+            <vault:field reference="execute_offline__v" />
+            <vault:field reference="validation_activity__v" />
+            <vault:control reference="val_app_deliverable_user_control__v" name="deliverable_owner__c" label="Deliverable Owner" helpContent="Populate list of users from Validation Team members for: deliverable_owner__v">
+                <vault:bind property="fieldNameToControl" value="deliverable_owner__v" />
+            </vault:control>
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="validation_inventory_item__v" />
+            <vault:field reference="name__v" />
+            <vault:field reference="start_date__v" />
+            <vault:field reference="due_date__v" />
+            <vault:field reference="completion_date__v" />
+            <vault:field reference="vault_document_latest__v" />
+            <vault:field reference="vault_document__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Test Protocols" name="test_protocols__c" helpContent="Create the test scripts that make up the test protocol.">
+        <vault:relatedObject relationship="val_test_protocols_svo_deliverable__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="test_protocol_id__v" width="200px" />
+            <vault:field reference="title__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="author__v" width="200px" />
+            <vault:field reference="executor__v" width="200px" />
+            <vault:field reference="document__v" width="200px" />
+            <vault:field reference="state__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Test Scripts" name="test_scripts__c">
+        <vault:relatedObject relationship="val_test_scripts_svo_deliverable__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="test_script_id__v" width="200px" />
+            <vault:field reference="title__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="test_type__v" width="200px" />
+            <vault:field reference="author__v" width="200px" />
+            <vault:field reference="executor__v" width="200px" />
+            <vault:field reference="state__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="System Details" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation test_plan_closed_state__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.test_plan_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.closed_state__v'),
+   state_type('Lifecyclestatetype.closed__v')
+);

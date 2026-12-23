@@ -1,0 +1,33 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.lims_sample_test_svo__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="approved_by_qa__v" />
+            <vault:field reference="estimated_duration__v" />
+            <vault:field reference="lab_sample__v" />
+            <vault:field reference="pause_duration__v" />
+            <vault:field reference="procedure_document__v" />
+            <vault:field reference="test_end__v" />
+            <vault:field reference="test_order__v" />
+            <vault:field reference="test_start__v" />
+            <vault:field reference="test_owner__v" />
+            <vault:field reference="total_duration__v" />
+            <vault:field reference="based_on__v" />
+            <vault:field reference="lab_test_set__v" />
+            <vault:control reference="lims_missing_steady_doc_error_field_svo__v" name="lims_missing_steady_doc_error_field__c" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

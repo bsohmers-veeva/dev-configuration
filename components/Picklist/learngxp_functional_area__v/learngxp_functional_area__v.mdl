@@ -1,0 +1,56 @@
+RECREATE Picklist learngxp_functional_area__v (
+   label('LearnGxP Functional Area'),
+   active(true),
+   Picklistentry gxp__v(
+      value('General GxP (GxP)'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry gmp__v(
+      value('Good Manufacturing Practices (GMP)'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry gdp__v(
+      value('Good Distribution Practices (GDP)'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry gcp__v(
+      value('Good Clinical Practices (GCP)'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry glp__v(
+      value('Good Laboratory Practices (GLP)'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry gvp__v(
+      value('Good Pharmacovigilance Practices (GVP)'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry gdocp__v(
+      value('Good Documentation Practices (GDocP)'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry ehs__v(
+      value('EH&S'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry corporate_compliance__v(
+      value('Corporate Compliance'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(9),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

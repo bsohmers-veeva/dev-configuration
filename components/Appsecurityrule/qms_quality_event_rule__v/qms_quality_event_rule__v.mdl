@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_quality_event_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_quality_event_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.quality_event__qdm'),
+      picklist(),
+      type('OBJECT')
+   )
+);

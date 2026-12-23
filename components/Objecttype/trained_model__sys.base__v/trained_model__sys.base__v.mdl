@@ -1,0 +1,153 @@
+RECREATE Objecttype trained_model__sys.base__v (
+   label('Base Trained Model'),
+   label_plural('Base Trained Models'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield advanced_model_parameters__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield auto_deploy__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deployed_date__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_criteria_vql__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield minimum_documents_per_document_type__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield prediction_confidence_threshold__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield trained_model_type__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield training_date__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_set_type__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_summary_results__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_window_start_date__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unique_model_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield withdrawn_date__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction archive_model__sys(
+      action('trained_model__sys.archive_model__sys')
+   ),
+   Typeaction attachments_delete__sys(
+      action('trained_model__sys.attachments_delete__sys')
+   ),
+   Typeaction attachments_edit__sys(
+      action('trained_model__sys.attachments_edit__sys')
+   ),
+   Typeaction attachments_upload__sys(
+      action('trained_model__sys.attachments_upload__sys')
+   ),
+   Typeaction attachments_view_download__sys(
+      action('trained_model__sys.attachments_view_download__sys')
+   ),
+   Typeaction deploy_model__sys(
+      action('trained_model__sys.deploy_model__sys')
+   ),
+   Typeaction retrain_model__sys(
+      action('trained_model__sys.retrain_model__sys')
+   ),
+   Typeaction test_metadata_extraction__sys(
+      action('trained_model__sys.test_metadata_extraction__sys')
+   ),
+   Typeaction test_model_from_production_data__sys(
+      action('trained_model__sys.test_model_from_production_data__sys')
+   ),
+   Typeaction train_model__sys(
+      action('trained_model__sys.train_model__sys')
+   ),
+   Typeaction train_model_from_production_data__sys(
+      action('trained_model__sys.train_model_from_production_data__sys')
+   ),
+   Typeaction withdraw_model__sys(
+      action('trained_model__sys.withdraw_model__sys')
+   )
+);

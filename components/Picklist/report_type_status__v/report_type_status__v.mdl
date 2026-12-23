@@ -1,0 +1,16 @@
+RECREATE Picklist report_type_status__v (
+   label('Report Type - Status'),
+   active(true),
+   Picklistentry complete__v(
+      value('Complete'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry incomplete__v(
+      value('Incomplete'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

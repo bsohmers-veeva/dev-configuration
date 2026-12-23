@@ -1,0 +1,15 @@
+RECREATE Layoutrule 5_whys_detail_layout_full_view__v.hide_on_create__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('IsBlank(created_date__v)'),
+   focus_on_layout(false),
+   hidden_pages('system_information_page__c'),
+   hide_controls(),
+   hide_fields(),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide on Create'),
+   order(100)
+);

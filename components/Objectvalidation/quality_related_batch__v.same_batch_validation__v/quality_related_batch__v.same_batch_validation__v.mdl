@@ -1,0 +1,9 @@
+RECREATE Objectvalidation quality_related_batch__v.same_batch_validation__v (
+   label('Same batch Validation'),
+   active(true),
+   expression('primary_batch__vr.global_id__sys!=related_batch__vr.global_id__sys'),
+   description(),
+   error_message('Primary and Related batches cannot be the same.'),
+   error_location('primary_batch__v',
+      'related_batch__v')
+);

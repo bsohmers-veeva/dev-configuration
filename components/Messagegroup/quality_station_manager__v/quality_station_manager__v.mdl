@@ -1,0 +1,112 @@
+RECREATE Messagegroup quality_station_manager__v (
+   label('Quality Station Manager'),
+   active(true),
+   Message auto_sd_state_config_not_steady__v(
+      label(),
+      active(true),
+      default_value('The Document Lifecycle states configured in the "Station Manager: Enable Station Document Assignment Automation" setting in Admin > Settings > Application Settings must be Steady States'),
+      system_managed(true)
+   ),
+   Message confirm_remove_document_from_station__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to remove this document from the ${recordName} Station? Click "Confirm" to continue or "Cancel" to return.'),
+      system_managed(true)
+   ),
+   Message create_station_document_metadata__v(
+      label(),
+      active(true),
+      default_value('Create Station Document Metadata'),
+      system_managed(true)
+   ),
+   Message create_station_manager_config__v(
+      label(),
+      active(true),
+      default_value('Create Station Manager Configuration'),
+      system_managed(true)
+   ),
+   Message duplicate_document_on_station__v(
+      label(),
+      active(true),
+      default_value('This document version (${documentName} v${majorVersion}.${minorVersion}) cannot be added because it already exists on this record.'),
+      system_managed(true)
+   ),
+   Message fields_to_display_in_panel__v(
+      label(),
+      active(true),
+      default_value('Fields to Display in Document Information Page'),
+      system_managed(true)
+   ),
+   Message qr_code_file_download_error__v(
+      label(),
+      active(true),
+      default_value('A PDF file could not be generated for this QR code at this time. Please try again later.'),
+      system_managed(true)
+   ),
+   Message select_field_to_display_sm__v(
+      label(),
+      active(true),
+      default_value('Select which field to display in Station Manager'),
+      system_managed(true)
+   ),
+   Message sm_config_display_fields_help__v(
+      label(),
+      active(true),
+      default_value('Select the fields that you would like to display and the order of those fields when a user accesses a station configured with this Station Manager Configuration. You can configure at most ${maximum_doc_fields} fields.'),
+      system_managed(true)
+   ),
+   Message sm_config_max_fields_notice__v(
+      label(),
+      active(true),
+      default_value('Notice: You may only add up to ${maximum_doc_fields} total document fields for a single Station Manager Configuration.'),
+      system_managed(true)
+   ),
+   Message station_document_metadata__v(
+      label(),
+      active(true),
+      default_value('Station Document Metadata'),
+      system_managed(true)
+   ),
+   Message station_document_state__v(
+      label(),
+      active(true),
+      default_value('Station Document State'),
+      system_managed(true)
+   ),
+   Message station_manager_config__v(
+      label(),
+      active(true),
+      default_value('Station Manager Configurations'),
+      system_managed(true)
+   ),
+   Message station_manager_config_help__v(
+      label(),
+      active(true),
+      default_value('This page allows you to configure a Station Manager Configuration that can then be assigned to a station.'),
+      system_managed(true)
+   ),
+   Message station_metadata_configuration_help__v(
+      label(),
+      active(true),
+      default_value('This page allows you to configure a Station Document Metadata Configuration that can then be assigned to a station.'),
+      system_managed(true)
+   ),
+   Message station_metadata_display_fields_help__v(
+      label(),
+      active(true),
+      default_value('Select the fields that you would like to display and the order of those fields when a user accesses a station configured with this Station Document Metadata Configuration. You can configure at most ${maximum_doc_fields} fields.'),
+      system_managed(true)
+   ),
+   Message station_metadata_max_fields_notice__v(
+      label(),
+      active(true),
+      default_value('Notice: You may only add up to ${maximum_doc_fields} total document fields for a single Station Document Metadata configuration.'),
+      system_managed(true)
+   ),
+   Message stations__v(
+      label(),
+      active(true),
+      default_value('Stations'),
+      system_managed(true)
+   )
+);

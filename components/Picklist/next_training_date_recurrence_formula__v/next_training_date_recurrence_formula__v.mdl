@@ -1,0 +1,16 @@
+RECREATE Picklist next_training_date_recurrence_formula__v (
+   label('Next Training Date (Recurrence) Formula'),
+   active(true),
+   Picklistentry default__v(
+      value('Default (Recurrence Date = Assigned Date/Completion Date + Recurrence/Unit)'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry recur_date_minus_assign_recur_before__v(
+      value('Recurrence Date = Recurrence Date - Assign Recurrence Before/Unit'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

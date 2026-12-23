@@ -1,0 +1,124 @@
+RECREATE Messagegroup ehs_security__v (
+   label('EHS Security'),
+   active(true),
+   Message application_role_max_limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to perform the action. Application Roles exceeds the limit of ${maxAppRoles} roles.'),
+      system_managed(true)
+   ),
+   Message application_roles__v(
+      label(),
+      active(true),
+      default_value('Application Roles'),
+      system_managed(true)
+   ),
+   Message business_function_field__v(
+      label(),
+      active(true),
+      default_value('Business Function Field'),
+      system_managed(true)
+   ),
+   Message ehs_security_setup_configuration__v(
+      label(),
+      active(true),
+      default_value('EHS Security Setup'),
+      system_managed(true)
+   ),
+   Message ehs_security_setup_configuration_plural__v(
+      label(),
+      active(true),
+      default_value('EHS Security Setup'),
+      system_managed(true)
+   ),
+   Message ehs_security_setup_name_length_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to perform the action. Component Name exceeds the limit of ${maxNameLength} characters.'),
+      system_managed(true)
+   ),
+   Message ehs_security_setup_name_not_change_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to perform the action. Component Name field cannot be changed.'),
+      system_managed(true)
+   ),
+   Message ehs_security_setup_object_error__v(
+      label(),
+      active(true),
+      default_value('This object is not supported in EHS Security Setup.'),
+      system_managed(true)
+   ),
+   Message ehs_ura_create_error_rel_record__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to save this record due an error creating the related ${objectLabel} record. Please contact your System Administrator.'),
+      system_managed(true)
+   ),
+   Message ehs_ura_delete_error_rel_record__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to delete this record due an error deleting the related ${objectLabel} record. Please contact your System Administrator.'),
+      system_managed(true)
+   ),
+   Message facility_field__v(
+      label(),
+      active(true),
+      default_value('Facility Field'),
+      system_managed(true)
+   ),
+   Message invalid_application_role_configuration__v(
+      label(),
+      active(true),
+      default_value('Invalid Application Role Configuration for the specified application role.'),
+      system_managed(true)
+   ),
+   Message invalid_application_role_label__v(
+      label(),
+      active(true),
+      default_value('Invalid Application Role'),
+      system_managed(true)
+   ),
+   Message invalid_business_function_configuration__v(
+      label(),
+      active(true),
+      default_value('Invalid EHS Security Setup Configuration for the specified business function field.'),
+      system_managed(true)
+   ),
+   Message invalid_facility_field_configuration__v(
+      label(),
+      active(true),
+      default_value('Invalid EHS Security Setup Configuration for the specified facility field.'),
+      system_managed(true)
+   ),
+   Message object__v(
+      label(),
+      active(true),
+      default_value('Object'),
+      system_managed(true)
+   ),
+   Message ura_app_role_inactive_error__v(
+      label(),
+      active(true),
+      default_value('Selected Application Role is inactive.'),
+      system_managed(true)
+   ),
+   Message ura_app_role_no_permission_set_error__v(
+      label(),
+      active(true),
+      default_value('Selected Application Role does not have a Permission Set associated with it.'),
+      system_managed(true)
+   ),
+   Message ura_app_role_on_security_setup_error__v(
+      label(),
+      active(true),
+      default_value('Selected Application Role does not exist on the EHS Security Setup.'),
+      system_managed(true)
+   ),
+   Message ura_max_limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('Vault cannot save the record. The number of records for the user exceeds the limit of ${maxRecordsPerUser}.'),
+      system_managed(true)
+   )
+);

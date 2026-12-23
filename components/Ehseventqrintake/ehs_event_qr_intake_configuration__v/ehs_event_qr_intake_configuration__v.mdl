@@ -1,0 +1,6 @@
+RECREATE Ehseventqrintake ehs_event_qr_intake_configuration__v (
+   label('EHS Event Intake Configuration'),
+   active(true),
+   header_logo(),
+   qr_code_expiration(120)
+);

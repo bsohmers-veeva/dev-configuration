@@ -1,0 +1,13 @@
+RECREATE Docfielddependency trainingimpactc_true1__c (
+   doctype('Doctype.quality__c.system_template__c'),
+   docfield('Docfield.training_impact__c'),
+   docfield_multi_value('true'),
+   docfield_value(),
+   deprule_docfield('Docfield.departments_to_be_trained__c'),
+   deprule_docfield_action('isRequired'),
+   deprule_docfield_multi_values(),
+   deprule_docfield_values(),
+   lifecycle(),
+   state(),
+   role()
+);

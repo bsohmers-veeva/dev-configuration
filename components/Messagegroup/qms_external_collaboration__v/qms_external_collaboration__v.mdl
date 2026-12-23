@@ -1,0 +1,130 @@
+RECREATE Messagegroup qms_external_collaboration__v (
+   label('QMS External Collaboration'),
+   active(true),
+   Message dac_disabled_checklist_object__v(
+      label(),
+      active(true),
+      default_value('Reassignment of checklist records requires DAC to be enabled on the Checklist Object.'),
+      system_managed(true)
+   ),
+   Message inactivate_error__v(
+      label(),
+      active(true),
+      default_value('Could not inactivate and remove external collaborator.'),
+      system_managed(true)
+   ),
+   Message non_qms_managed_error_msg__v(
+      label(),
+      active(true),
+      default_value('Unable to reassign task to user. User must be be set to managed by QMS Automation. Please contact an admin.'),
+      system_managed(true)
+   ),
+   Message organizations__v(
+      label(),
+      active(true),
+      default_value('Organizations'),
+      system_managed(true)
+   ),
+   Message reassign_action_field_error__v(
+      label(),
+      active(true),
+      default_value('User action cannot be executed because the external_collaborator__v field is not available on the object'),
+      system_managed(true)
+   ),
+   Message reassign_action_user_template_error__v(
+      label(),
+      active(true),
+      default_value('User action cannot be executed because the configured user template is inactive or deleted'),
+      system_managed(true)
+   ),
+   Message reassign_ext_collab__v(
+      label(),
+      active(true),
+      default_value('Reassign External Collaborator'),
+      system_managed(true)
+   ),
+   Message reassign_ext_collab_dialog_text__v(
+      label(),
+      active(true),
+      default_value('Please select the new external collaborator to reassign the workflow tasks.'),
+      system_managed(true)
+   ),
+   Message reassign_ext_collab_include_checklist__v(
+      label(),
+      active(true),
+      default_value('Include Checklist Reassignment'),
+      system_managed(true)
+   ),
+   Message reassign_ext_collab_org_objects__v(
+      label(),
+      active(true),
+      default_value('Organization Objects'),
+      system_managed(true)
+   ),
+   Message reassign_ext_collab_person_types__v(
+      label(),
+      active(true),
+      default_value('Person Object Types'),
+      system_managed(true)
+   ),
+   Message reassign_ext_collab_user_template_field__v(
+      label(),
+      active(true),
+      default_value('User Template'),
+      system_managed(true)
+   ),
+   Message rec_contact_max_add_error__v(
+      label(),
+      active(true),
+      default_value('You can add a maximum of ${limit} contacts at a time. Please add fewer contacts or add them in multiple batches.'),
+      system_managed(true)
+   ),
+   Message rec_contact_max_remove_error__v(
+      label(),
+      active(true),
+      default_value('You can remove a maximum of ${limit} contacts at a time. Please remove fewer contacts or remove them in multiple batches.'),
+      system_managed(true)
+   ),
+   Message rec_contact_remove_confirm_body__v(
+      label(),
+      active(true),
+      default_value('The selected contacts ({0}) will be removed from this record. Their person records will not be deleted.'),
+      system_managed(true)
+   ),
+   Message rec_contact_remove_confirm_title__v(
+      label(),
+      active(true),
+      default_value('Remove Contacts'),
+      system_managed(true)
+   ),
+   Message rec_contact_remove_ref_error__v(
+      label(),
+      active(true),
+      default_value('The following contacts cannot be removed because they are linked to this record by a field on their person record: ${personNames}'),
+      system_managed(true)
+   ),
+   Message rec_contact_remove_ref_help__v(
+      label(),
+      active(true),
+      default_value('To remove these contacts, remove the ${objectLabel} from the reference field on the person object.'),
+      system_managed(true)
+   ),
+   Message rec_contact_select_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Contacts'),
+      system_managed(true)
+   ),
+   Message respondent_reassignment_error__v(
+      label(),
+      active(true),
+      default_value('There was an error adding the New User responsible to the Sharing Settings: ${respondentReassignmentError}.'),
+      system_managed(true)
+   ),
+   Message task_reassignment_error__v(
+      label(),
+      active(true),
+      default_value('There was an error in reassigning the task to the New user responsible: ${taskReassignError}.'),
+      system_managed(true)
+   )
+);

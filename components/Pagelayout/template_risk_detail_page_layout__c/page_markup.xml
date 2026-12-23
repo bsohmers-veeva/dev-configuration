@@ -1,0 +1,19 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.qrm_template_risk__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="failure_cause__v" />
+            <vault:field reference="failure_controls__v" />
+            <vault:field reference="failure_effect__v" />
+            <vault:field reference="failure_mode__v" />
+            <vault:field reference="risk_matrix__v" />
+            <vault:field reference="title__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

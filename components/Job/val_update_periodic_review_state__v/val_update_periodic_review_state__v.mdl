@@ -1,0 +1,27 @@
+RECREATE Job val_update_periodic_review_state__v (
+   active(false),
+   active_after_clone(false),
+   auto_complete_workflow_step(false),
+   day_of_month(0),
+   hourly_interval(),
+   label('VAL: Update Periodic Review State to In Progress'),
+   month_repeat_type(),
+   owner('user:User.System'),
+   priority('normal'),
+   repeat_on_days(),
+   schedule('daily'),
+   Sdkbatchjobaction val_update_periodic_review_state__v(
+      job_metadata('Jobmetadata.val_update_periodic_review_state__v'),
+      label('VAL: Update Periodic Review State to In Progress'),
+      parameters(),
+      primary_action(true)
+   ),
+   time('1:00'),
+   timezone('GMT'),
+   trigger_date(),
+   type('Jobtype.sdk_batch_job__v'),
+   usages(),
+   use_vault_time(false),
+   week_day(),
+   week_number(0)
+);

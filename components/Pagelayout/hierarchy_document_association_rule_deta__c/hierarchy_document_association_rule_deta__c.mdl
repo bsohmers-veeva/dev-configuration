@@ -1,0 +1,8 @@
+RECREATE Pagelayout hierarchy_document_association_rule_deta__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Hierarchy Document Association Rule Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

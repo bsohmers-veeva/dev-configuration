@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_test_table_structure_sync_success__v (
+   label('Val Test Table Structure Sync Success'),
+   active(true),
+   description('The notification sent to a user after a successful syncing of the structure of test step tables.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_test_script_svo__v'),
+   subject('Successfully synced ${Custom.ValTestScriptObjectLabel} ${Custom.ValTriggeringScriptName} step tables.'),
+   notification('<p>Successfully synced all ${Custom.ValTestStepTableCount} step tables for ${Custom.ValTestScriptObjectLabel} ''${Custom.ValTriggeringScriptLink}''</p>'),
+   email_body('<p>Successfully synced all ${Custom.ValTestStepTableCount} step tables for ${Custom.ValTestScriptObjectLabel} ''${Custom.ValTriggeringScriptLink}''</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

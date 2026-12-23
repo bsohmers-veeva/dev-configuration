@@ -1,0 +1,12 @@
+RECREATE Jobmetadata generate_batch_genealogy_job__v (
+   label('Generate Batch Genealogy'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('A job to generate Batch Genealogy for a given batch.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.batchrelease.batchgenealogy.job.GenerateBatchGenealogyJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

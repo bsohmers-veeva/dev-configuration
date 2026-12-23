@@ -1,0 +1,16 @@
+RECREATE Picklist lims_target_result_scope__v (
+   label('LIMS Target Result Scope'),
+   active(true),
+   Picklistentry all_tests_in_sample__v(
+      value('All Tests in Sample'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry all_tests_in_spec_execution__v(
+      value('All Tests in Spec Execution'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

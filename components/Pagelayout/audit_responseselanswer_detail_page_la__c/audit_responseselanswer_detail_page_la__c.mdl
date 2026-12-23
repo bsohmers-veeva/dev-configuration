@@ -1,0 +1,8 @@
+RECREATE Pagelayout audit_responseselanswer_detail_page_la__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Audit Response-Sel-Answer Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

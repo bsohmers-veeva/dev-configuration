@@ -1,0 +1,16 @@
+RECREATE Picklist assessment_type__v (
+   label('Type of Assessment'),
+   active(true),
+   Picklistentry initial_assessment__v(
+      value('Initial Assessment'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry reassessment__v(
+      value('Reassessment'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

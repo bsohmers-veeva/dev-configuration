@@ -1,0 +1,12 @@
+RECREATE Vsmentity risk_factor__v (
+   label('Risk Factor'),
+   active(true),
+   description('Risk factors represent individual elements or conditions that contribute to a Supplier Risk Assessment. This considers factors such as quality, compliance, financial health, geopolitics, and business continuity.'),
+   synonyms('risk factors',
+      'risk',
+      'hazard',
+      'risk element',
+      'risk driver'),
+   target('Object.risk_factor__v'),
+   target_label('Risk Factor')
+);

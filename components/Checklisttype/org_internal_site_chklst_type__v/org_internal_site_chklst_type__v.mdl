@@ -1,0 +1,7 @@
+RECREATE Checklisttype org_internal_site_chklst_type__v (
+   label('Internal Site Checklist Type'),
+   active(true),
+   target_object('Object.qms_organization__qdm'),
+   target_object_type('Objecttype.qms_organization__qdm.internal_site__v'),
+   version_controlled(false)
+);

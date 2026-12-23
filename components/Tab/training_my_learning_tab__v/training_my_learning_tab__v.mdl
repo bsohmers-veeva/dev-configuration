@@ -1,0 +1,10 @@
+RECREATE Tab training_my_learning_tab__v (
+   active(true),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('My Learning'),
+   order(2200),
+   page('Page.training_my_learning_page__v'),
+   parent(),
+   url('https://${Vault.domain}/ui/#app/page/${Page.url_path_name}')
+);

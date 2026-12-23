@@ -1,0 +1,9 @@
+RECREATE Documentchecksection batch_record_check__c (
+   label('Batch Record Checks'),
+   active(true),
+   document_check_count(3),
+   document_type('Doctype.manufacturing__c',
+      'Doctype.quality__c'),
+   help_text(),
+   pending_delete()
+);

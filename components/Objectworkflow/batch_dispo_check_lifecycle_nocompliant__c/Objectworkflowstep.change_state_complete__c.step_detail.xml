@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:rules>
+        <vwf:rule key="nt-0-1718722505532">
+            <actions>
+                <action type="workflowContentAction.base.changeContentRecordLifecycleSt">
+                    <lifecycle>bd_check_lifecycle__v</lifecycle>
+                    <lifecycleState>complete_state__v</lifecycleState>
+                </action>
+            </actions>
+        </vwf:rule>
+    </vwf:rules>
+</vwf:stepdetails>

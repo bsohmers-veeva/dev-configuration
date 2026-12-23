@@ -1,0 +1,59 @@
+RECREATE Vsmpicklist glossary_definition_lifecycle__v (
+   label('Glossary Definition Lifecycle'),
+   active(true),
+   description('Defines the lifecycle states that a glossary definition record moves through, such as draft, review, approved, and withdrawn, governing how glossary terms are created, validated, and maintained within the system.'),
+   synonyms('glossary term lifecycle',
+      'definition workflow states',
+      'glossary entry status',
+      'term approval stages',
+      'definition lifecycle'),
+   target('Objectlifecycle.glossary_definition_lifecycle__sys'),
+   target_label('Glossary Definition Lifecycle'),
+   Vsmvalue approved_state__v(
+      label('Approved'),
+      active(true),
+      description('The glossary definition has been reviewed and officially approved for use across the organization.'),
+      synonyms('published',
+         'active',
+         'finalized',
+         'accepted',
+         'ratified'),
+      target('approved_state__sys'),
+      target_label('Approved')
+   ),
+   Vsmvalue draft_state__v(
+      label('Draft'),
+      active(true),
+      description('The glossary definition is being authored and has not yet been submitted for review.'),
+      synonyms('work in progress',
+         'initial',
+         'pending',
+         'under development',
+         'not yet submitted'),
+      target('draft_state__sys'),
+      target_label('Draft')
+   ),
+   Vsmvalue in_review_state__v(
+      label('In Review'),
+      active(true),
+      description('The glossary definition has been submitted and is currently being evaluated by reviewers before approval.'),
+      synonyms('under review',
+         'awaiting approval',
+         'pending review',
+         'being evaluated'),
+      target('in_review_state__sys'),
+      target_label('In Review')
+   ),
+   Vsmvalue withdrawn_state__v(
+      label('Withdrawn'),
+      active(true),
+      description('The glossary definition has been pulled from active use and is no longer considered valid or current.'),
+      synonyms('retired',
+         'deprecated',
+         'deactivated',
+         'removed',
+         'obsolete'),
+      target('withdrawn_state__sys'),
+      target_label('Withdrawn')
+   )
+);

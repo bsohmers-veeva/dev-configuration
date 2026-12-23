@@ -1,0 +1,36 @@
+RECREATE Picklist val_requirement_source__v (
+   label('Requirement Source'),
+   active(true),
+   Picklistentry business__v(
+      value('Business'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry engineering_design__v(
+      value('Engineering / Design'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry gxp_impact__v(
+      value('GxP Impact'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry regulation_regulatory__v(
+      value('Regulation/Regulatory'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry risk_risk_mitigation__v(
+      value('Risk/Risk Mitigation'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry quality__v(
+      value('Quality'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

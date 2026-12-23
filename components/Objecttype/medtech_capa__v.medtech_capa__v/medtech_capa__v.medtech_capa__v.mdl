@@ -1,0 +1,152 @@
+RECREATE Objecttype medtech_capa__v.medtech_capa__v (
+   label('MedTech CAPA'),
+   label_plural('MedTech CAPAs'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield amendment_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cancellation_reason_justification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield capa_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comments__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield current_due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_closed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield department__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield effectiveness_check_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield implementation_summary__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield justification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield original_due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owning_facility__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_for_change_capture__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_check_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_check_result_state__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield require_effectiveness_check__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction delete_record_and_related_signatures__sys(
+      action('medtech_capa__v.delete_record_and_related_signatures__sys')
+   )
+);

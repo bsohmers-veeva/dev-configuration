@@ -1,0 +1,121 @@
+RECREATE Objecttype lims_material_lab_result_definition__v.base__v (
+   label('Base Material Lab Result Definition'),
+   label_plural('Base Material Lab Result Definitions'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield calculation_formula__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield component__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield data_entry_method__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield decimal_places__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lab_method__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield method_step__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield notation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield order__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield picklist__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield required__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield rounding_rule__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield significant_figures__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield unit_of_measure__v(
+      source('standard'),
+      required(false)
+   )
+);

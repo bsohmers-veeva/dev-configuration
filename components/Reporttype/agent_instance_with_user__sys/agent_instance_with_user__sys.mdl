@@ -1,0 +1,9 @@
+RECREATE Reporttype agent_instance_with_user__sys (
+   label('Agent Instance with User'),
+   active(true),
+   description('Agent Instance with Owner'),
+   primary_object('agent_instance__sys'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

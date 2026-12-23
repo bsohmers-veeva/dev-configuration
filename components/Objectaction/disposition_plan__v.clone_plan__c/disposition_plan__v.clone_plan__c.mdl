@@ -1,0 +1,8 @@
+RECREATE Objectaction disposition_plan__v.clone_plan__c (
+   label('Clone Plan'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.batchrelease.core.action.ClonePlanAction'),
+   active(true),
+   available_all_states(false)
+);

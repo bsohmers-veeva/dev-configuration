@@ -1,0 +1,124 @@
+RECREATE Objecttype checklist_design__sys.service_checklist_design__sys (
+   label('Service Checklist Design'),
+   label_plural('Service Checklist Designs'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield ad_hoc_questions_allowed__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield ad_hoc_sections_allowed__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield aggregate_checklists__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield allow_additional_respondents__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield allow_followups__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield checklist_type__sys(
+      source('system'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield followups_enabled__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owner__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield source_checklist_design__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield translated_checklist__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield version_controlled__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield weightings_enabled__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield welcome_email_subject__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield welcome_email_text__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield welcome_notification_text__sys(
+      source('system'),
+      required(false)
+   ),
+   Typeaction view_visual_designer__sys(
+      action('checklist_design__sys.view_visual_designer__sys')
+   )
+);

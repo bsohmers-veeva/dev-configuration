@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_deep_copy_test_protocol_job__v (
+   label('VAL: Deep Copy Test Protocol'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Deep Copy of test protocol with test scripts, test steps, additional prompts, and requirements'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.DeepCopyTestProtocolJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

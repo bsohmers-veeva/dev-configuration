@@ -1,0 +1,257 @@
+RECREATE Objecttype mt_complaint_details__v.base__v (
+   label('Base Quality Event Device Detail'),
+   label_plural('Base Quality Event Device Details'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield ar_contact_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ar_contact_person__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorized_representative__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complaint__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield control_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield current_device_location__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield current_device_location_other__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_available_evaluation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_evaluated__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_serial__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_usage_duration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_usage_duration_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_usage_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_usage_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield evaluation_summary_attached__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield explant_date_from__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield explant_date_to__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield explant_facility__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield firmware_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield implant_date_from__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield implant_date_known__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield implant_date_to__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield implant_facility__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield importer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield importer_contact_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield incident_healthcare_facility__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturer_contact_person__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield mfg_contact_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield mfg_site_contact_info__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield no_device_evaluation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield operator_other__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield operator_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_categorization__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quality_event__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield reason_for_change_capture__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_no_evaluation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_no_evaluation_other__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield received_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reporter_contact_info__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reporter_occupation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reprocessed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reprocessor__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reprocessor_contact_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield software_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield udi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield udi_pi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield uf_importer_contact_person__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield usage__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield usage_other__v(
+      source('standard'),
+      required(false)
+   )
+);

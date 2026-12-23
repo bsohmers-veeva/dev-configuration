@@ -1,0 +1,11 @@
+RECREATE Picklist gateway_profile__v (
+   label('Gateway Profile'),
+   active(true),
+   Picklistentry surveillance_us_fda_esg__v(
+      value('FDA Gateway Profile'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

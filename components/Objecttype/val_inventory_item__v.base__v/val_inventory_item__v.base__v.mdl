@@ -1,0 +1,166 @@
+RECREATE Objecttype val_inventory_item__v.base__v (
+   label('Base Validation Inventory Item'),
+   label_plural('Base Validation Inventory Items'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield asset__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield asset_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield entity_acronym__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield entity_family__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield facility__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield in_use_entity__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_version_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield is_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield latest_entity__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield latest_periodic_review_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield model_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield next_periodic_review_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield obsolete_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield periodic_review_in_progress__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield periodic_review_required__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield proposed_entity_family__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sku__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield val_impact_classification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield versionable__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction import_req_set_to_latest_version__v(
+      action('val_inventory_item__v.import_req_set_to_latest_version__v')
+   ),
+   Typeaction val_create_activity_from_source_inv__v(
+      action('val_inventory_item__v.val_create_activity_from_source_inv__v')
+   ),
+   Typeaction val_create_initial_entity__v(
+      action('val_inventory_item__v.val_create_initial_entity__v')
+   )
+);

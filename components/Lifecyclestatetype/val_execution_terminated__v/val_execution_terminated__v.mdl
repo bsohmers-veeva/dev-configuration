@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype val_execution_terminated__v (
+   label('Execution Terminated'),
+   active(true),
+   description('This state type is used by test execution UI and shall be utilized to define the state when the test execution is terminated.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(false)
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate process_nav_nb_ingestion_failure__v (
+   label('Process Nav Notebook Ingestion Failure'),
+   active(true),
+   description('Notification sent to the process owner of a notebook when ingestion fails, listing the failure reasons for that notebook.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Process Navigator Notebook Ingestion Failed'),
+   notification('<p>The Process Navigator Notebook Ingestion job has failed to process notebook: ${Custom.notebook_label}.</p><p>Failure reasons:<br/>${Custom.failure_reasons}</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

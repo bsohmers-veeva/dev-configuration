@@ -1,0 +1,16 @@
+RECREATE Picklist val_comment_category__v (
+   label('Comment Category'),
+   active(true),
+   Picklistentry scripting_error__v(
+      value('Scripting Error'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry system_process_error__v(
+      value('System or Process Error'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

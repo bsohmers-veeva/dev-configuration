@@ -1,0 +1,56 @@
+RECREATE Picklist deviation_type__v (
+   label('Deviation Type'),
+   active(true),
+   Picklistentry product__v(
+      value('Product'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry clinical_manufacturing__v(
+      value('Clinical Manufacturing'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry commercial_manufacturing__v(
+      value('Commercial Manufacturing'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry distribution__v(
+      value('Distribution'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry facilities__v(
+      value('Facilities'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry labeling__v(
+      value('Labeling'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry raw_material__v(
+      value('Raw Material'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry stability__v(
+      value('Stability'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry training__v(
+      value('Training'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry validation__v(
+      value('Validation'),
+      order(9),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

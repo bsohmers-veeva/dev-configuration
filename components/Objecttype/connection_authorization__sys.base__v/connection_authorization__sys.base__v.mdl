@@ -1,0 +1,82 @@
+RECREATE Objecttype connection_authorization__sys.base__v (
+   label('Base Connection Authorization'),
+   label_plural('Base Connection Authorizations'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield api_key__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield client_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield client_secret__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield password__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield username__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction set_api_key__sys(
+      action('connection_authorization__sys.set_api_key__sys')
+   ),
+   Typeaction set_client_secret__sys(
+      action('connection_authorization__sys.set_client_secret__sys')
+   ),
+   Typeaction set_password__sys(
+      action('connection_authorization__sys.set_password__sys')
+   )
+);

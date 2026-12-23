@@ -1,0 +1,16 @@
+RECREATE Picklist apply_to_trs_in__v (
+   label('Apply to Training Requirements'),
+   active(true),
+   Picklistentry available_states_only__v(
+      value('Available States Only'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry all_states_except_retired_states__v(
+      value('All States Except Retired States'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

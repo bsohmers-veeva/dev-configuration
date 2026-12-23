@@ -1,0 +1,2215 @@
+RECREATE Picklist subprocess__sys (
+   label('Subprocess'),
+   active(true),
+   Picklistentry otp_5_whys_analysis__sys(
+      value('5 Whys Analysis'),
+      order(0),
+      active(true),
+      controlling_entries('olc_root_cause_analysis__sys')
+   ),
+   Picklistentry otp_activity_product_change__sys(
+      value('Activity Product Change'),
+      order(1),
+      active(true),
+      controlling_entries('olc_regulatory_activity_item__sys')
+   ),
+   Picklistentry otp_affiliate__sys(
+      value('Affiliate'),
+      order(2),
+      active(true),
+      controlling_entries('olc_third_party__sys')
+   ),
+   Picklistentry otp_aicc__sys(
+      value('AICC'),
+      order(3),
+      active(true),
+      controlling_entries('olc_training_completion_criteria_detail__sys')
+   ),
+   Picklistentry otp_aicc1__sys(
+      value('AICC'),
+      order(4),
+      active(true),
+      controlling_entries('olc_training_completion_criteria__sys')
+   ),
+   Picklistentry otp_aicc_status_detail__sys(
+      value('AICC Status Detail'),
+      order(5),
+      active(true),
+      controlling_entries('olc_elearning_status_detail__sys')
+   ),
+   Picklistentry otp_apqr__sys(
+      value('APQR'),
+      order(6),
+      active(true),
+      controlling_entries('olc_management_review_template__sys')
+   ),
+   Picklistentry otp_aq_checklist__sys(
+      value('AQ Checklist'),
+      order(7),
+      active(true),
+      controlling_entries('olc_qualification_checklist__sys')
+   ),
+   Picklistentry otp_asset1__sys(
+      value('Asset'),
+      order(8),
+      active(true),
+      controlling_entries('olc_lab_method_input__sys')
+   ),
+   Picklistentry otp_asset__sys(
+      value('Asset'),
+      order(9),
+      active(true),
+      controlling_entries('olc_lab_input__sys')
+   ),
+   Picklistentry otp_authorized_representative__sys(
+      value('Authorized Representative'),
+      order(10),
+      active(true),
+      controlling_entries('olc_aer_contact__sys')
+   ),
+   Picklistentry otp_base_asset__sys(
+      value('Base Asset'),
+      order(11),
+      active(true),
+      controlling_entries('olc_asset__sys')
+   ),
+   Picklistentry otp_base_available_answer_design__sys(
+      value('Base Available Answer Design'),
+      order(12),
+      active(true),
+      controlling_entries('olc_available_answer_design__sys')
+   ),
+   Picklistentry otp_base_batch_disposition_study__sys(
+      value('Base Batch Disposition - Study'),
+      order(13),
+      active(true),
+      controlling_entries('olc_batch_disposition_study__sys')
+   ),
+   Picklistentry otp_base_cathyobject__sys(
+      value('Base CathyObject'),
+      order(14),
+      active(true),
+      controlling_entries('olc_record_lock_ui__sys')
+   ),
+   Picklistentry otp_base_complaint_checklist__sys(
+      value('Base Complaint Checklist'),
+      order(15),
+      active(true),
+      controlling_entries('olc_complaint_checklist__sys')
+   ),
+   Picklistentry otp_base_controlled_copy_trace__sys(
+      value('Base Controlled Copy Trace'),
+      order(16),
+      active(true),
+      controlling_entries('olc_controlled_copy_trace__sys')
+   ),
+   Picklistentry otp_base_country__sys(
+      value('Base Country'),
+      order(17),
+      active(true),
+      controlling_entries('olc_country__sys')
+   ),
+   Picklistentry otp_base_curriculum__sys(
+      value('Base Curriculum'),
+      order(18),
+      active(true),
+      controlling_entries('olc_curriculum__sys')
+   ),
+   Picklistentry dty_base_document__sys(
+      value('Base Document'),
+      order(19),
+      active(true),
+      controlling_entries('dlc_general__sys')
+   ),
+   Picklistentry otp_base_fmea_risk_event__sys(
+      value('Base FMEA Risk Event'),
+      order(20),
+      active(true),
+      controlling_entries('olc_fmea_risk_event__sys')
+   ),
+   Picklistentry otp_base_haccp_plan__sys(
+      value('Base HACCP Plan'),
+      order(21),
+      active(true),
+      controlling_entries('olc_haccp_plan__sys')
+   ),
+   Picklistentry otp_base_lab_sample__sys(
+      value('Base Lab Sample'),
+      order(22),
+      active(true),
+      controlling_entries('olc_material_lab_sample__sys')
+   ),
+   Picklistentry otp_base_learner_role__sys(
+      value('Base Learner Role'),
+      order(23),
+      active(true),
+      controlling_entries('olc_learner_role__sys')
+   ),
+   Picklistentry otp_base_lims_integration__sys(
+      value('Base LIMS Integration'),
+      order(24),
+      active(true),
+      controlling_entries('olc_lims_integration__sys')
+   ),
+   Picklistentry otp_base_material__sys(
+      value('Base Material'),
+      order(25),
+      active(true),
+      controlling_entries('olc_material__sys')
+   ),
+   Picklistentry otp_base_material_market__sys(
+      value('Base Material - Market'),
+      order(26),
+      active(true),
+      controlling_entries('olc_material_market__sys')
+   ),
+   Picklistentry otp_base_material_batch__sys(
+      value('Base Material Batch'),
+      order(27),
+      active(true),
+      controlling_entries('olc_batch__sys')
+   ),
+   Picklistentry otp_base_material_revision__sys(
+      value('Base Material Revision'),
+      order(28),
+      active(true),
+      controlling_entries('olc_material_revision__sys')
+   ),
+   Picklistentry otp_base_matrix_change_item__sys(
+      value('Base Matrix Change Item'),
+      order(29),
+      active(true),
+      controlling_entries('olc_matrix_change_item__sys')
+   ),
+   Picklistentry otp_base_medtech_capa__sys(
+      value('Base MedTech CAPA'),
+      order(30),
+      active(true),
+      controlling_entries('olc_medtech_capa__sys')
+   ),
+   Picklistentry otp_base_medtech_capa_asset__sys(
+      value('Base MedTech CAPA - Asset'),
+      order(31),
+      active(true),
+      controlling_entries('olc_medtech_capa_asset__sys')
+   ),
+   Picklistentry otp_base_medtech_capa_department__sys(
+      value('Base MedTech CAPA - Department'),
+      order(32),
+      active(true),
+      controlling_entries('olc_medtech_capa_department__sys')
+   ),
+   Picklistentry otp_base_medtech_capa_organization__sys(
+      value('Base MedTech CAPA - Organization'),
+      order(33),
+      active(true),
+      controlling_entries('olc_medtech_capa_organization__sys')
+   ),
+   Picklistentry otp_base_nonconformance__sys(
+      value('Base Nonconformance'),
+      order(34),
+      active(true),
+      controlling_entries('olc_nonconformance__sys')
+   ),
+   Picklistentry otp_base_nonconformance_asset__sys(
+      value('Base Nonconformance - Asset'),
+      order(35),
+      active(true),
+      controlling_entries('olc_nonconformance_asset__sys')
+   ),
+   Picklistentry otp_base_nonconformance_department__sys(
+      value('Base Nonconformance - Department'),
+      order(36),
+      active(true),
+      controlling_entries('olc_nonconformance_department__sys')
+   ),
+   Picklistentry otp_base_nonconformance_organization__sys(
+      value('Base Nonconformance - Organization'),
+      order(37),
+      active(true),
+      controlling_entries('olc_nonconformance_organization__sys')
+   ),
+   Picklistentry otp_base_product__sys(
+      value('Base Product'),
+      order(38),
+      active(true),
+      controlling_entries('olc_product__sys')
+   ),
+   Picklistentry otp_base_quality_event__sys(
+      value('Base Quality Event'),
+      order(39),
+      active(true),
+      controlling_entries('olc_quality_event__sys')
+   ),
+   Picklistentry otp_base_recordpicker_p2__sys(
+      value('Base recordPicker_p2'),
+      order(40),
+      active(true),
+      controlling_entries('olc_recordpicker_p2__sys')
+   ),
+   Picklistentry otp_base_safety_case_assessment__sys(
+      value('Base Safety Case Assessment'),
+      order(41),
+      active(true),
+      controlling_entries('olc_safety_case_assessment__sys')
+   ),
+   Picklistentry otp_base_study_material1__sys(
+      value('Base Study Material'),
+      order(42),
+      active(true),
+      controlling_entries('olc_study_material__sys')
+   ),
+   Picklistentry otp_base_training_change_request__sys(
+      value('Base Training Change Request'),
+      order(43),
+      active(true),
+      controlling_entries('olc_training_change_request__sys')
+   ),
+   Picklistentry otp_base_visual_hierarchy__sys(
+      value('Base Visual Hierarchy'),
+      order(44),
+      active(true),
+      controlling_entries('olc_visual_hierarchy__sys')
+   ),
+   Picklistentry otp_batch__sys(
+      value('Batch'),
+      order(45),
+      active(true),
+      controlling_entries('olc_batch__sys')
+   ),
+   Picklistentry otp_batch_evaluation__sys(
+      value('Batch Evaluation'),
+      order(46),
+      active(true),
+      controlling_entries('olc_lab_result_evaluation__sys')
+   ),
+   Picklistentry otp_batch_release__sys(
+      value('Batch Release'),
+      order(47),
+      active(true),
+      controlling_entries('olc_spec_execution__sys')
+   ),
+   Picklistentry otp_batch_release_spec_data__sys(
+      value('Batch Release Spec Data'),
+      order(48),
+      active(true),
+      controlling_entries('olc_spec_data__sys')
+   ),
+   Picklistentry otp_bill_of_materials_check1__sys(
+      value('Bill of Materials Check'),
+      order(49),
+      active(true),
+      controlling_entries('olc_batch_disposition_check_req__sys')
+   ),
+   Picklistentry otp_bill_of_materials_check__sys(
+      value('Bill of Materials Check'),
+      order(50),
+      active(true),
+      controlling_entries('olc_batch_disposition_check__sys')
+   ),
+   Picklistentry otp_business_partner__sys(
+      value('Business Partner'),
+      order(51),
+      active(true),
+      controlling_entries('olc_third_party__sys')
+   ),
+   Picklistentry dty_certificate_of_analysis__sys(
+      value('Certificate of Analysis'),
+      order(52),
+      active(true),
+      controlling_entries('dlc_initial_to_final__sys')
+   ),
+   Picklistentry otp_change_control1__sys(
+      value('Change Control'),
+      order(53),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_change_control__sys(
+      value('Change Control'),
+      order(54),
+      active(true),
+      controlling_entries('olc_quality_event__sys')
+   ),
+   Picklistentry otp_change_plan1__sys(
+      value('Change Plan'),
+      order(55),
+      active(true),
+      controlling_entries('olc_change_plan__sys')
+   ),
+   Picklistentry otp_change_plan__sys(
+      value('Change Plan'),
+      order(56),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_classroom_impact_assessment__sys(
+      value('Classroom Impact Assessment'),
+      order(57),
+      active(true),
+      controlling_entries('olc_training_requirement_impact_assessme__sys')
+   ),
+   Picklistentry otp_cleaning__sys(
+      value('Cleaning'),
+      order(58),
+      active(true),
+      controlling_entries('olc_validation_inventory__sys')
+   ),
+   Picklistentry otp_cleaning1__sys(
+      value('Cleaning'),
+      order(59),
+      active(true),
+      controlling_entries('olc_validation_entity__sys')
+   ),
+   Picklistentry otp_complainant__sys(
+      value('Complainant'),
+      order(60),
+      active(true),
+      controlling_entries('olc_aer_contact__sys')
+   ),
+   Picklistentry otp_complaint__sys(
+      value('Complaint'),
+      order(61),
+      active(true),
+      controlling_entries('olc_quality_event__sys')
+   ),
+   Picklistentry otp_complaint1__sys(
+      value('Complaint'),
+      order(62),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_complaint2__sys(
+      value('Complaint'),
+      order(63),
+      active(true),
+      controlling_entries('olc_record_suggestion__sys')
+   ),
+   Picklistentry otp_complaint_intake__sys(
+      value('Complaint Intake'),
+      order(64),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_complaint_intake1__sys(
+      value('Complaint Intake'),
+      order(65),
+      active(true),
+      controlling_entries('olc_complaint_intake__sys')
+   ),
+   Picklistentry otp_complaint_intake_followup__sys(
+      value('Complaint Intake Follow-Up'),
+      order(66),
+      active(true),
+      controlling_entries('olc_complaint_intake_followup__sys')
+   ),
+   Picklistentry otp_computer_system__sys(
+      value('Computer System'),
+      order(67),
+      active(true),
+      controlling_entries('olc_validation_inventory__sys')
+   ),
+   Picklistentry otp_computer_system1__sys(
+      value('Computer System'),
+      order(68),
+      active(true),
+      controlling_entries('olc_validation_entity__sys')
+   ),
+   Picklistentry otp_constant__sys(
+      value('Constant'),
+      order(69),
+      active(true),
+      controlling_entries('olc_lab_result_definition_variable__sys')
+   ),
+   Picklistentry otp_consumable1__sys(
+      value('Consumable'),
+      order(70),
+      active(true),
+      controlling_entries('olc_lab_method_input__sys')
+   ),
+   Picklistentry otp_consumable__sys(
+      value('Consumable'),
+      order(71),
+      active(true),
+      controlling_entries('olc_lab_input__sys')
+   ),
+   Picklistentry otp_contact_person__sys(
+      value('Contact Person'),
+      order(72),
+      active(true),
+      controlling_entries('olc_aer_contact__sys')
+   ),
+   Picklistentry otp_containment__sys(
+      value('Containment'),
+      order(73),
+      active(true),
+      controlling_entries('olc_product_material_tracking__sys')
+   ),
+   Picklistentry otp_continuous_improvement__sys(
+      value('Continuous Improvement'),
+      order(74),
+      active(true),
+      controlling_entries('olc_continuous_improvement__sys')
+   ),
+   Picklistentry otp_continuous_improvement1__sys(
+      value('Continuous Improvement'),
+      order(75),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_control_specification__sys(
+      value('Control Specification'),
+      order(76),
+      active(true),
+      controlling_entries('olc_material_analysis_specification_lc__sys')
+   ),
+   Picklistentry otp_country_usage__sys(
+      value('Country Usage'),
+      order(77),
+      active(true),
+      controlling_entries('olc_lot_disposition__sys')
+   ),
+   Picklistentry otp_crossmethod_variable__sys(
+      value('Cross-Method Variable'),
+      order(78),
+      active(true),
+      controlling_entries('olc_lab_result_definition_variable__sys')
+   ),
+   Picklistentry otp_curriculum_facilitated_request__sys(
+      value('Curriculum Facilitated Request'),
+      order(79),
+      active(true),
+      controlling_entries('olc_facilitated_training_request__sys')
+   ),
+   Picklistentry otp_curriculum_request__sys(
+      value('Curriculum Request'),
+      order(80),
+      active(true),
+      controlling_entries('olc_individual_assignment_request__sys')
+   ),
+   Picklistentry otp_custom__sys(
+      value('Custom'),
+      order(81),
+      active(true),
+      controlling_entries('olc_record_lock_ui__sys')
+   ),
+   Picklistentry otp_custom_type__sys(
+      value('Custom Type'),
+      order(82),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_customer__sys(
+      value('Customer'),
+      order(83),
+      active(true),
+      controlling_entries('olc_third_party__sys')
+   ),
+   Picklistentry otp_date_question__sys(
+      value('Date Question'),
+      order(84),
+      active(true),
+      controlling_entries('olc_question_design__sys')
+   ),
+   Picklistentry otp_date_response4__sys(
+      value('Date Response'),
+      order(85),
+      active(true),
+      controlling_entries('olc_ta_response__sys')
+   ),
+   Picklistentry otp_date_response2__sys(
+      value('Date Response'),
+      order(86),
+      active(true),
+      controlling_entries('olc_organization_response__sys')
+   ),
+   Picklistentry otp_date_response1__sys(
+      value('Date Response'),
+      order(87),
+      active(true),
+      controlling_entries('olc_complaint_response__sys')
+   ),
+   Picklistentry otp_date_response3__sys(
+      value('Date Response'),
+      order(88),
+      active(true),
+      controlling_entries('olc_qualification_response__sys')
+   ),
+   Picklistentry otp_date_response__sys(
+      value('Date Response'),
+      order(89),
+      active(true),
+      controlling_entries('olc_audit_response__sys')
+   ),
+   Picklistentry otp_date_response5__sys(
+      value('Date Response'),
+      order(90),
+      active(true),
+      controlling_entries('olc_response__sys')
+   ),
+   Picklistentry otp_date_result1__sys(
+      value('Date Result'),
+      order(91),
+      active(true),
+      controlling_entries('olc_material_lab_result_definition__sys')
+   ),
+   Picklistentry otp_date_result__sys(
+      value('Date Result'),
+      order(92),
+      active(true),
+      controlling_entries('olc_lab_result__sys')
+   ),
+   Picklistentry otp_datetime_response__sys(
+      value('Date/Time Response'),
+      order(93),
+      active(true),
+      controlling_entries('olc_test_step_additional_prompt__sys')
+   ),
+   Picklistentry otp_datetime_result1__sys(
+      value('DateTime Result'),
+      order(94),
+      active(true),
+      controlling_entries('olc_material_lab_result_definition__sys')
+   ),
+   Picklistentry otp_datetime_result__sys(
+      value('DateTime Result'),
+      order(95),
+      active(true),
+      controlling_entries('olc_lab_result__sys')
+   ),
+   Picklistentry otp_design_requirements_deliverable__sys(
+      value('Design / Requirements Deliverable'),
+      order(96),
+      active(true),
+      controlling_entries('olc_validation_deliverable__sys')
+   ),
+   Picklistentry otp_design_specification__sys(
+      value('Design Specification'),
+      order(97),
+      active(true),
+      controlling_entries('olc_template_requirement__sys')
+   ),
+   Picklistentry otp_design_specification1__sys(
+      value('Design Specification'),
+      order(98),
+      active(true),
+      controlling_entries('olc_validation_requirement__sys')
+   ),
+   Picklistentry otp_deviation__sys(
+      value('Deviation'),
+      order(99),
+      active(true),
+      controlling_entries('olc_quality_event__sys')
+   ),
+   Picklistentry otp_deviation1__sys(
+      value('Deviation'),
+      order(100),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_deviation2__sys(
+      value('Deviation'),
+      order(101),
+      active(true),
+      controlling_entries('olc_record_suggestion__sys')
+   ),
+   Picklistentry otp_direct_assignment_request__sys(
+      value('Direct Assignment Request'),
+      order(102),
+      active(true),
+      controlling_entries('olc_direct_assignment_request__sys')
+   ),
+   Picklistentry otp_disposition_check1__sys(
+      value('Disposition Check'),
+      order(103),
+      active(true),
+      controlling_entries('olc_batch_disposition_check_req__sys')
+   ),
+   Picklistentry otp_disposition_check__sys(
+      value('Disposition Check'),
+      order(104),
+      active(true),
+      controlling_entries('olc_batch_disposition_check__sys')
+   ),
+   Picklistentry otp_document1__sys(
+      value('Document'),
+      order(105),
+      active(true),
+      controlling_entries('olc_apqr_item__sys')
+   ),
+   Picklistentry otp_document__sys(
+      value('Document'),
+      order(106),
+      active(true),
+      controlling_entries('olc_qmr_item__sys')
+   ),
+   Picklistentry dty_document__sys(
+      value('Document'),
+      order(107),
+      active(true),
+      controlling_entries('dlc_draft_to_approved__sys')
+   ),
+   Picklistentry dty_document_change_control__sys(
+      value('Document Change Control'),
+      order(108),
+      active(true),
+      controlling_entries('dlc_document_change_control__sys')
+   ),
+   Picklistentry otp_document_check__sys(
+      value('Document Check'),
+      order(109),
+      active(true),
+      controlling_entries('olc_obs_batch_disposition_check__sys')
+   ),
+   Picklistentry otp_document_check2__sys(
+      value('Document Check'),
+      order(110),
+      active(true),
+      controlling_entries('olc_batch_disposition_check_req__sys')
+   ),
+   Picklistentry otp_document_check1__sys(
+      value('Document Check'),
+      order(111),
+      active(true),
+      controlling_entries('olc_batch_disposition_check__sys')
+   ),
+   Picklistentry otp_document_impact_assessment__sys(
+      value('Document Impact Assessment'),
+      order(112),
+      active(true),
+      controlling_entries('olc_training_impact_assessment__sys')
+   ),
+   Picklistentry otp_document_impact_assessment_detail__sys(
+      value('Document Impact Assessment Detail'),
+      order(113),
+      active(true),
+      controlling_entries('olc_training_impact_assessment_details_l__sys')
+   ),
+   Picklistentry otp_dry_run_script_comment__sys(
+      value('Dry Run Script Comment'),
+      order(114),
+      active(true),
+      controlling_entries('olc_validation_test_script_comment__sys')
+   ),
+   Picklistentry otp_dry_run_step_comment__sys(
+      value('Dry Run Step Comment'),
+      order(115),
+      active(true),
+      controlling_entries('olc_validation_test_script_comment__sys')
+   ),
+   Picklistentry otp_elearning_content_status__sys(
+      value('E-Learning Content Status'),
+      order(116),
+      active(true),
+      controlling_entries('olc_training_content_status__sys')
+   ),
+   Picklistentry otp_eo_checklist__sys(
+      value('EO Checklist'),
+      order(117),
+      active(true),
+      controlling_entries('olc_organization_checklist__sys')
+   ),
+   Picklistentry otp_equipment__sys(
+      value('Equipment'),
+      order(118),
+      active(true),
+      controlling_entries('olc_validation_inventory__sys')
+   ),
+   Picklistentry otp_equipment1__sys(
+      value('Equipment'),
+      order(119),
+      active(true),
+      controlling_entries('olc_lab_consumable__sys')
+   ),
+   Picklistentry otp_equipment2__sys(
+      value('Equipment'),
+      order(120),
+      active(true),
+      controlling_entries('olc_validation_entity__sys')
+   ),
+   Picklistentry otp_erp_check__sys(
+      value('ERP Check'),
+      order(121),
+      active(true),
+      controlling_entries('olc_lot_disposition_input__sys')
+   ),
+   Picklistentry otp_eta_checklist__sys(
+      value('ETA Checklist'),
+      order(122),
+      active(true),
+      controlling_entries('olc_ta_checklist__sys')
+   ),
+   Picklistentry otp_evaluation_impact_assessment__sys(
+      value('Evaluation Impact Assessment'),
+      order(123),
+      active(true),
+      controlling_entries('olc_training_requirement_impact_assessme__sys')
+   ),
+   Picklistentry otp_event_category__sys(
+      value('Event Category'),
+      order(124),
+      active(true),
+      controlling_entries('olc_category__sys')
+   ),
+   Picklistentry otp_execution_step__sys(
+      value('Execution Step'),
+      order(125),
+      active(true),
+      controlling_entries('olc_validation_test_step__sys')
+   ),
+   Picklistentry otp_exemption__sys(
+      value('Exemption'),
+      order(126),
+      active(true),
+      controlling_entries('olc_learner_request__sys')
+   ),
+   Picklistentry otp_external__sys(
+      value('External'),
+      order(127),
+      active(true),
+      controlling_entries('olc_connection__sys')
+   ),
+   Picklistentry otp_external_audit__sys(
+      value('External Audit'),
+      order(128),
+      active(true),
+      controlling_entries('olc_proposed_audit_lifeycle__sys')
+   ),
+   Picklistentry otp_external_audit_checklist__sys(
+      value('External Audit Checklist'),
+      order(129),
+      active(true),
+      controlling_entries('olc_audit_checklist__sys')
+   ),
+   Picklistentry otp_external_audit_checklist_design__sys(
+      value('External Audit Checklist Design'),
+      order(130),
+      active(true),
+      controlling_entries('olc_checklist_design__sys')
+   ),
+   Picklistentry otp_external_finding2__sys(
+      value('External Finding'),
+      order(131),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_external_finding1__sys(
+      value('External Finding'),
+      order(132),
+      active(true),
+      controlling_entries('olc_quality_event__sys')
+   ),
+   Picklistentry otp_external_finding__sys(
+      value('External Finding'),
+      order(133),
+      active(true),
+      controlling_entries('olc_finding__sys')
+   ),
+   Picklistentry otp_external_impact_assessment__sys(
+      value('External Impact Assessment'),
+      order(134),
+      active(true),
+      controlling_entries('olc_training_requirement_impact_assessme__sys')
+   ),
+   Picklistentry otp_external_site_checklist__sys(
+      value('External Site Checklist'),
+      order(135),
+      active(true),
+      controlling_entries('olc_organization_checklist__sys')
+   ),
+   Picklistentry otp_facility__sys(
+      value('Facility'),
+      order(136),
+      active(true),
+      controlling_entries('olc_validation_inventory__sys')
+   ),
+   Picklistentry otp_facility1__sys(
+      value('Facility'),
+      order(137),
+      active(true),
+      controlling_entries('olc_validation_entity__sys')
+   ),
+   Picklistentry otp_fda_transmission__sys(
+      value('FDA Transmission'),
+      order(138),
+      active(true),
+      controlling_entries('olc_transmission__sys')
+   ),
+   Picklistentry otp_field_action__sys(
+      value('Field Action'),
+      order(139),
+      active(true),
+      controlling_entries('olc_field_corrective_action__sys')
+   ),
+   Picklistentry otp_finding__sys(
+      value('Finding'),
+      order(140),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_finding_category__sys(
+      value('Finding Category'),
+      order(141),
+      active(true),
+      controlling_entries('olc_category__sys')
+   ),
+   Picklistentry otp_finished_material__sys(
+      value('Finished Material'),
+      order(142),
+      active(true),
+      controlling_entries('olc_material__sys')
+   ),
+   Picklistentry dty_form__sys(
+      value('Form'),
+      order(143),
+      active(true),
+      controlling_entries('dlc_draft_to_effective__sys')
+   ),
+   Picklistentry otp_functional_requirement__sys(
+      value('Functional Requirement'),
+      order(144),
+      active(true),
+      controlling_entries('olc_template_requirement__sys')
+   ),
+   Picklistentry otp_functional_requirement1__sys(
+      value('Functional Requirement'),
+      order(145),
+      active(true),
+      controlling_entries('olc_validation_requirement__sys')
+   ),
+   Picklistentry otp_gcp_deviation__sys(
+      value('GCP Deviation'),
+      order(146),
+      active(true),
+      controlling_entries('olc_deviation__sys')
+   ),
+   Picklistentry otp_general_action__sys(
+      value('General Action'),
+      order(147),
+      active(true),
+      controlling_entries('olc_implementation_action__sys')
+   ),
+   Picklistentry otp_global_reportability_assessment__sys(
+      value('Global Reportability Assessment'),
+      order(148),
+      active(true),
+      controlling_entries('olc_vps_reportability_assessment__sys')
+   ),
+   Picklistentry otp_glp_deviation__sys(
+      value('GLP Deviation'),
+      order(149),
+      active(true),
+      controlling_entries('olc_deviation__sys')
+   ),
+   Picklistentry otp_gmp_change_control__sys(
+      value('GMP Change Control'),
+      order(150),
+      active(true),
+      controlling_entries('olc_change_control__sys')
+   ),
+   Picklistentry otp_gmp_deviation__sys(
+      value('GMP Deviation'),
+      order(151),
+      active(true),
+      controlling_entries('olc_deviation__sys')
+   ),
+   Picklistentry otp_gmp_disposition__sys(
+      value('GMP Disposition'),
+      order(152),
+      active(true),
+      controlling_entries('olc_batch_release_template__sys')
+   ),
+   Picklistentry otp_gmp_disposition1__sys(
+      value('GMP Disposition'),
+      order(153),
+      active(true),
+      controlling_entries('olc_batch_disposition_plan__sys')
+   ),
+   Picklistentry otp_gmp_disposition2__sys(
+      value('GMP Disposition'),
+      order(154),
+      active(true),
+      controlling_entries('olc_batch_disposition__sys')
+   ),
+   Picklistentry otp_harm__sys(
+      value('Harm'),
+      order(155),
+      active(true),
+      controlling_entries('olc_harm__sys')
+   ),
+   Picklistentry otp_hazard__sys(
+      value('Hazard'),
+      order(156),
+      active(true),
+      controlling_entries('olc_ehs_event__sys')
+   ),
+   Picklistentry otp_hazard_library__sys(
+      value('Hazard Library'),
+      order(157),
+      active(true),
+      controlling_entries('olc_hazard_library__sys')
+   ),
+   Picklistentry otp_health_agency__sys(
+      value('Health Agency'),
+      order(158),
+      active(true),
+      controlling_entries('olc_health_authority__sys')
+   ),
+   Picklistentry otp_health_hazard_evaluation__sys(
+      value('Health Hazard Evaluation'),
+      order(159),
+      active(true),
+      controlling_entries('olc_health_hazard_evaluation__sys')
+   ),
+   Picklistentry otp_hospital__sys(
+      value('Hospital'),
+      order(160),
+      active(true),
+      controlling_entries('olc_hospital__sys')
+   ),
+   Picklistentry otp_hospital_site__sys(
+      value('Hospital Site'),
+      order(161),
+      active(true),
+      controlling_entries('olc_hospital__sys')
+   ),
+   Picklistentry otp_impact_assessment__sys(
+      value('Impact Assessment'),
+      order(162),
+      active(true),
+      controlling_entries('olc_impact_assessment_template__sys')
+   ),
+   Picklistentry otp_importer__sys(
+      value('Importer'),
+      order(163),
+      active(true),
+      controlling_entries('olc_aer_contact__sys')
+   ),
+   Picklistentry otp_incident__sys(
+      value('Incident'),
+      order(164),
+      active(true),
+      controlling_entries('olc_ehs_event__sys')
+   ),
+   Picklistentry otp_input_batch_disposition_check__sys(
+      value('Input Batch Disposition Check'),
+      order(165),
+      active(true),
+      controlling_entries('olc_obs_batch_disposition_check__sys')
+   ),
+   Picklistentry otp_inspection_checklist__sys(
+      value('Inspection Checklist'),
+      order(166),
+      active(true),
+      controlling_entries('olc_audit_checklist__sys')
+   ),
+   Picklistentry otp_instrument__sys(
+      value('Instrument'),
+      order(167),
+      active(true),
+      controlling_entries('olc_asset__sys')
+   ),
+   Picklistentry otp_intermediate_material__sys(
+      value('Intermediate Material'),
+      order(168),
+      active(true),
+      controlling_entries('olc_material__sys')
+   ),
+   Picklistentry otp_internal_audit__sys(
+      value('Internal Audit'),
+      order(169),
+      active(true),
+      controlling_entries('olc_proposed_audit_lifeycle__sys')
+   ),
+   Picklistentry otp_internal_audit_checklist__sys(
+      value('Internal Audit Checklist'),
+      order(170),
+      active(true),
+      controlling_entries('olc_audit_checklist__sys')
+   ),
+   Picklistentry otp_internal_audit_checklist_design__sys(
+      value('Internal Audit Checklist Design'),
+      order(171),
+      active(true),
+      controlling_entries('olc_checklist_design__sys')
+   ),
+   Picklistentry otp_internal_finding2__sys(
+      value('Internal Finding'),
+      order(172),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_internal_finding1__sys(
+      value('Internal Finding'),
+      order(173),
+      active(true),
+      controlling_entries('olc_quality_event__sys')
+   ),
+   Picklistentry otp_internal_finding__sys(
+      value('Internal Finding'),
+      order(174),
+      active(true),
+      controlling_entries('olc_finding__sys')
+   ),
+   Picklistentry otp_internal_site_checklist__sys(
+      value('Internal Site Checklist'),
+      order(175),
+      active(true),
+      controlling_entries('olc_organization_checklist__sys')
+   ),
+   Picklistentry otp_international_organization__sys(
+      value('International Organization'),
+      order(176),
+      active(true),
+      controlling_entries('olc_health_authority__sys')
+   ),
+   Picklistentry otp_introduction_section__sys(
+      value('Introduction Section'),
+      order(177),
+      active(true),
+      controlling_entries('olc_section_design__sys')
+   ),
+   Picklistentry otp_io_checklist__sys(
+      value('IO Checklist'),
+      order(178),
+      active(true),
+      controlling_entries('olc_organization_checklist__sys')
+   ),
+   Picklistentry otp_it_change_control__sys(
+      value('IT Change Control'),
+      order(179),
+      active(true),
+      controlling_entries('olc_change_control__sys')
+   ),
+   Picklistentry otp_it_deviation__sys(
+      value('IT Deviation'),
+      order(180),
+      active(true),
+      controlling_entries('olc_deviation__sys')
+   ),
+   Picklistentry dty_job_description__sys(
+      value('Job Description'),
+      order(181),
+      active(true),
+      controlling_entries('dlc_draft_to_effective__sys')
+   ),
+   Picklistentry otp_lab_investigation1__sys(
+      value('Lab Investigation'),
+      order(182),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_lab_investigation__sys(
+      value('Lab Investigation'),
+      order(183),
+      active(true),
+      controlling_entries('olc_quality_event__sys')
+   ),
+   Picklistentry otp_lims_check__sys(
+      value('LIMS Check'),
+      order(184),
+      active(true),
+      controlling_entries('olc_lot_disposition_input__sys')
+   ),
+   Picklistentry otp_llm__sys(
+      value('LLM'),
+      order(185),
+      active(true),
+      controlling_entries('olc_connection__sys')
+   ),
+   Picklistentry otp_local__sys(
+      value('Local'),
+      order(186),
+      active(true),
+      controlling_entries('olc_connection__sys')
+   ),
+   Picklistentry otp_manual_check__sys(
+      value('Manual Check'),
+      order(187),
+      active(true),
+      controlling_entries('olc_batch_disposition_check__sys')
+   ),
+   Picklistentry otp_manual_check1__sys(
+      value('Manual Check'),
+      order(188),
+      active(true),
+      controlling_entries('olc_batch_disposition_check_req__sys')
+   ),
+   Picklistentry otp_manufacturer__sys(
+      value('Manufacturer'),
+      order(189),
+      active(true),
+      controlling_entries('olc_aer_contact__sys')
+   ),
+   Picklistentry dty_manufacturing__sys(
+      value('Manufacturing'),
+      order(190),
+      active(true),
+      controlling_entries('dlc_draft_to_effective__sys')
+   ),
+   Picklistentry otp_manufacturing_site__sys(
+      value('Manufacturing Site'),
+      order(191),
+      active(true),
+      controlling_entries('olc_aer_contact__sys')
+   ),
+   Picklistentry otp_market_ship_decision__sys(
+      value('Market Ship Decision'),
+      order(192),
+      active(true),
+      controlling_entries('olc_batch_disposition_plan__sys')
+   ),
+   Picklistentry otp_market_ship_decision1__sys(
+      value('Market Ship Decision'),
+      order(193),
+      active(true),
+      controlling_entries('olc_batch_disposition__sys')
+   ),
+   Picklistentry otp_material__sys(
+      value('Material'),
+      order(194),
+      active(true),
+      controlling_entries('olc_qualification__sys')
+   ),
+   Picklistentry otp_material_change__sys(
+      value('Material Change'),
+      order(195),
+      active(true),
+      controlling_entries('olc_regulatory_change_item__sys')
+   ),
+   Picklistentry otp_material_checklist__sys(
+      value('Material Checklist'),
+      order(196),
+      active(true),
+      controlling_entries('olc_qualification_checklist__sys')
+   ),
+   Picklistentry otp_medtech_capa__sys(
+      value('MedTech CAPA'),
+      order(197),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_medtech_complaint__sys(
+      value('Medtech Complaint'),
+      order(198),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_mes_check__sys(
+      value('MES Check'),
+      order(199),
+      active(true),
+      controlling_entries('olc_lot_disposition_input__sys')
+   ),
+   Picklistentry otp_method__sys(
+      value('Method'),
+      order(200),
+      active(true),
+      controlling_entries('olc_validation_inventory__sys')
+   ),
+   Picklistentry otp_method1__sys(
+      value('Method'),
+      order(201),
+      active(true),
+      controlling_entries('olc_validation_entity__sys')
+   ),
+   Picklistentry otp_method_variable__sys(
+      value('Method Variable'),
+      order(202),
+      active(true),
+      controlling_entries('olc_lab_result_definition_variable__sys')
+   ),
+   Picklistentry otp_multiobject_facilitated_request__sys(
+      value('Multi-Object Facilitated Request'),
+      order(203),
+      active(true),
+      controlling_entries('olc_facilitated_training_request__sys')
+   ),
+   Picklistentry otp_multiple_choice_question__sys(
+      value('Multiple Choice Question'),
+      order(204),
+      active(true),
+      controlling_entries('olc_question_design__sys')
+   ),
+   Picklistentry otp_multiple_choice_response4__sys(
+      value('Multiple Choice Response'),
+      order(205),
+      active(true),
+      controlling_entries('olc_ta_response__sys')
+   ),
+   Picklistentry otp_multiple_choice_response2__sys(
+      value('Multiple Choice Response'),
+      order(206),
+      active(true),
+      controlling_entries('olc_organization_response__sys')
+   ),
+   Picklistentry otp_multiple_choice_response1__sys(
+      value('Multiple Choice Response'),
+      order(207),
+      active(true),
+      controlling_entries('olc_complaint_response__sys')
+   ),
+   Picklistentry otp_multiple_choice_response3__sys(
+      value('Multiple Choice Response'),
+      order(208),
+      active(true),
+      controlling_entries('olc_qualification_response__sys')
+   ),
+   Picklistentry otp_multiple_choice_response__sys(
+      value('Multiple Choice Response'),
+      order(209),
+      active(true),
+      controlling_entries('olc_audit_response__sys')
+   ),
+   Picklistentry otp_multiple_choice_response5__sys(
+      value('Multiple Choice Response'),
+      order(210),
+      active(true),
+      controlling_entries('olc_response__sys')
+   ),
+   Picklistentry otp_near_miss__sys(
+      value('Near Miss'),
+      order(211),
+      active(true),
+      controlling_entries('olc_ehs_event__sys')
+   ),
+   Picklistentry otp_nontracked_notification2__sys(
+      value('Non-Tracked Notification'),
+      order(212),
+      active(true),
+      controlling_entries('olc_issue_escalation_sent_notif__sys')
+   ),
+   Picklistentry otp_nontracked_notification4__sys(
+      value('Non-Tracked Notification'),
+      order(213),
+      active(true),
+      controlling_entries('olc_medtech_capa_sent_notif__sys')
+   ),
+   Picklistentry otp_nontracked_notification10__sys(
+      value('Non-Tracked Notification'),
+      order(214),
+      active(true),
+      controlling_entries('olc_complaint_sent_notif__sys')
+   ),
+   Picklistentry otp_nontracked_notification8__sys(
+      value('Non-Tracked Notification'),
+      order(215),
+      active(true),
+      controlling_entries('olc_finding_sent_notif__sys')
+   ),
+   Picklistentry otp_nontracked_notification9__sys(
+      value('Non-Tracked Notification'),
+      order(216),
+      active(true),
+      controlling_entries('olc_lab_investigation_sent_notif__sys')
+   ),
+   Picklistentry otp_nontracked_notification1__sys(
+      value('Non-Tracked Notification'),
+      order(217),
+      active(true),
+      controlling_entries('olc_deviation_sent_notif__sys')
+   ),
+   Picklistentry otp_nontracked_notification11__sys(
+      value('Non-Tracked Notification'),
+      order(218),
+      active(true),
+      controlling_entries('olc_complaint_intake_sent_notif__sys')
+   ),
+   Picklistentry otp_nontracked_notification__sys(
+      value('Non-Tracked Notification'),
+      order(219),
+      active(true),
+      controlling_entries('olc_nonconformance_sent_notif__sys')
+   ),
+   Picklistentry otp_nontracked_notification5__sys(
+      value('Non-Tracked Notification'),
+      order(220),
+      active(true),
+      controlling_entries('olc_cont_improvement_sent_notif__sys')
+   ),
+   Picklistentry otp_nontracked_notification7__sys(
+      value('Non-Tracked Notification'),
+      order(221),
+      active(true),
+      controlling_entries('olc_audit_sent_notif__sys')
+   ),
+   Picklistentry otp_nontracked_notification3__sys(
+      value('Non-Tracked Notification'),
+      order(222),
+      active(true),
+      controlling_entries('olc_quality_event_sent_notif__sys')
+   ),
+   Picklistentry otp_nontracked_notification6__sys(
+      value('Non-Tracked Notification'),
+      order(223),
+      active(true),
+      controlling_entries('olc_change_control_sent_notif__sys')
+   ),
+   Picklistentry otp_nonconformance__sys(
+      value('Nonconformance'),
+      order(224),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_nonconformance1__sys(
+      value('Nonconformance'),
+      order(225),
+      active(true),
+      controlling_entries('olc_record_suggestion__sys')
+   ),
+   Picklistentry otp_number_question__sys(
+      value('Number Question'),
+      order(226),
+      active(true),
+      controlling_entries('olc_question_design__sys')
+   ),
+   Picklistentry otp_number_response5__sys(
+      value('Number Response'),
+      order(227),
+      active(true),
+      controlling_entries('olc_ta_response__sys')
+   ),
+   Picklistentry otp_number_response2__sys(
+      value('Number Response'),
+      order(228),
+      active(true),
+      controlling_entries('olc_organization_response__sys')
+   ),
+   Picklistentry otp_number_response1__sys(
+      value('Number Response'),
+      order(229),
+      active(true),
+      controlling_entries('olc_complaint_response__sys')
+   ),
+   Picklistentry otp_number_response4__sys(
+      value('Number Response'),
+      order(230),
+      active(true),
+      controlling_entries('olc_qualification_response__sys')
+   ),
+   Picklistentry otp_number_response__sys(
+      value('Number Response'),
+      order(231),
+      active(true),
+      controlling_entries('olc_audit_response__sys')
+   ),
+   Picklistentry otp_number_response3__sys(
+      value('Number Response'),
+      order(232),
+      active(true),
+      controlling_entries('olc_test_step_additional_prompt__sys')
+   ),
+   Picklistentry otp_number_response6__sys(
+      value('Number Response'),
+      order(233),
+      active(true),
+      controlling_entries('olc_response__sys')
+   ),
+   Picklistentry otp_numeric_result1__sys(
+      value('Numeric Result'),
+      order(234),
+      active(true),
+      controlling_entries('olc_material_lab_result_definition__sys')
+   ),
+   Picklistentry otp_numeric_result__sys(
+      value('Numeric Result'),
+      order(235),
+      active(true),
+      controlling_entries('olc_lab_result__sys')
+   ),
+   Picklistentry otp_observation__sys(
+      value('Observation'),
+      order(236),
+      active(true),
+      controlling_entries('olc_ehs_event__sys')
+   ),
+   Picklistentry dty_operations_document__sys(
+      value('Operations Document'),
+      order(237),
+      active(true),
+      controlling_entries('dlc_draft_to_effective__sys')
+   ),
+   Picklistentry otp_out_of_tolerance_oot__sys(
+      value('Out of Tolerance (OOT)'),
+      order(238),
+      active(true),
+      controlling_entries('olc_lab_investigation__sys')
+   ),
+   Picklistentry otp_out_of_trend__sys(
+      value('Out of Trend'),
+      order(239),
+      active(true),
+      controlling_entries('olc_lab_investigation__sys')
+   ),
+   Picklistentry otp_outofspecification_oos__sys(
+      value('Out-of-Specification (OOS)'),
+      order(240),
+      active(true),
+      controlling_entries('olc_lab_investigation__sys')
+   ),
+   Picklistentry otp_part_checklist__sys(
+      value('Part Checklist'),
+      order(241),
+      active(true),
+      controlling_entries('olc_qualification_checklist__sys')
+   ),
+   Picklistentry otp_periodic_review_extension_request__sys(
+      value('Periodic Review Extension Request'),
+      order(242),
+      active(true),
+      controlling_entries('olc_validation_extension_request__sys')
+   ),
+   Picklistentry otp_pfmea_risk_assessment__sys(
+      value('pFMEA Risk Assessment'),
+      order(243),
+      active(true),
+      controlling_entries('olc_fmea_risk_assessment__sys')
+   ),
+   Picklistentry otp_pharma_complaint__sys(
+      value('Pharma Complaint'),
+      order(244),
+      active(true),
+      controlling_entries('olc_complaint__sys')
+   ),
+   Picklistentry otp_picklist_result1__sys(
+      value('Picklist Result'),
+      order(245),
+      active(true),
+      controlling_entries('olc_material_lab_result_definition__sys')
+   ),
+   Picklistentry otp_picklist_result__sys(
+      value('Picklist Result'),
+      order(246),
+      active(true),
+      controlling_entries('olc_lab_result__sys')
+   ),
+   Picklistentry otp_planning_deliverable__sys(
+      value('Planning Deliverable'),
+      order(247),
+      active(true),
+      controlling_entries('olc_validation_deliverable__sys')
+   ),
+   Picklistentry dty_policy__sys(
+      value('Policy'),
+      order(248),
+      active(true),
+      controlling_entries('dlc_draft_to_effective__sys')
+   ),
+   Picklistentry otp_postmeeting_action_item__sys(
+      value('Post-Meeting Action Item'),
+      order(249),
+      active(true),
+      controlling_entries('olc_qmr_task__sys')
+   ),
+   Picklistentry otp_premeeting_action_item__sys(
+      value('Pre-Meeting Action Item'),
+      order(250),
+      active(true),
+      controlling_entries('olc_qmr_task__sys')
+   ),
+   Picklistentry otp_proactive_initiative__sys(
+      value('Proactive Initiative'),
+      order(251),
+      active(true),
+      controlling_entries('olc_quality_event__sys')
+   ),
+   Picklistentry otp_process__sys(
+      value('Process'),
+      order(252),
+      active(true),
+      controlling_entries('olc_validation_inventory__sys')
+   ),
+   Picklistentry otp_process1__sys(
+      value('Process'),
+      order(253),
+      active(true),
+      controlling_entries('olc_validation_entity__sys')
+   ),
+   Picklistentry otp_product_change__sys(
+      value('Product Change'),
+      order(254),
+      active(true),
+      controlling_entries('olc_regulatory_change_item__sys')
+   ),
+   Picklistentry otp_product_checklist__sys(
+      value('Product Checklist'),
+      order(255),
+      active(true),
+      controlling_entries('olc_qualification_checklist__sys')
+   ),
+   Picklistentry otp_product_return1__sys(
+      value('Product Return'),
+      order(256),
+      active(true),
+      controlling_entries('olc_product_material_tracking__sys')
+   ),
+   Picklistentry otp_product_return__sys(
+      value('Product Return'),
+      order(257),
+      active(true),
+      controlling_entries('olc_product_action__sys')
+   ),
+   Picklistentry otp_psur__sys(
+      value('PSUR'),
+      order(258),
+      active(true),
+      controlling_entries('olc_periodic_report__sys')
+   ),
+   Picklistentry otp_psur1__sys(
+      value('PSUR'),
+      order(259),
+      active(true),
+      controlling_entries('olc_periodic_report_template__sys')
+   ),
+   Picklistentry otp_psur3__sys(
+      value('PSUR'),
+      order(260),
+      active(true),
+      controlling_entries('olc_periodic_report_item__sys')
+   ),
+   Picklistentry otp_psur2__sys(
+      value('PSUR'),
+      order(261),
+      active(true),
+      controlling_entries('olc_periodic_report_template_item__sys')
+   ),
+   Picklistentry otp_pull_sample_action__sys(
+      value('Pull Sample Action'),
+      order(262),
+      active(true),
+      controlling_entries('olc_spec_execution_sample_action__sys')
+   ),
+   Picklistentry otp_qmr__sys(
+      value('QMR'),
+      order(263),
+      active(true),
+      controlling_entries('olc_management_review_template__sys')
+   ),
+   Picklistentry otp_qualification_check__sys(
+      value('Qualification Check'),
+      order(264),
+      active(true),
+      controlling_entries('olc_batch_disposition_check__sys')
+   ),
+   Picklistentry otp_qualification_check1__sys(
+      value('Qualification Check'),
+      order(265),
+      active(true),
+      controlling_entries('olc_batch_disposition_check_req__sys')
+   ),
+   Picklistentry dty_quality__sys(
+      value('Quality'),
+      order(266),
+      active(true),
+      controlling_entries('dlc_draft_to_effective__sys')
+   ),
+   Picklistentry dty_quality_document__sys(
+      value('Quality Document'),
+      order(267),
+      active(true),
+      controlling_entries('dlc_draft_to_approved__sys')
+   ),
+   Picklistentry otp_quality_event_check__sys(
+      value('Quality Event Check'),
+      order(268),
+      active(true),
+      controlling_entries('olc_obs_batch_disposition_check__sys')
+   ),
+   Picklistentry otp_quality_event_check2__sys(
+      value('Quality Event Check'),
+      order(269),
+      active(true),
+      controlling_entries('olc_batch_disposition_check_req__sys')
+   ),
+   Picklistentry otp_quality_event_check1__sys(
+      value('Quality Event Check'),
+      order(270),
+      active(true),
+      controlling_entries('olc_batch_disposition_check__sys')
+   ),
+   Picklistentry otp_quality_event_checklist__sys(
+      value('Quality Event Checklist'),
+      order(271),
+      active(true),
+      controlling_entries('olc_checklist__sys')
+   ),
+   Picklistentry otp_quality_event_checklist_design__sys(
+      value('Quality Event Checklist Design'),
+      order(272),
+      active(true),
+      controlling_entries('olc_checklist_design__sys')
+   ),
+   Picklistentry otp_quality_incident__sys(
+      value('Quality Incident'),
+      order(273),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry dty_quality_manual__sys(
+      value('Quality Manual'),
+      order(274),
+      active(true),
+      controlling_entries('dlc_draft_to_effective__sys')
+   ),
+   Picklistentry otp_quality_usage__sys(
+      value('Quality Usage'),
+      order(275),
+      active(true),
+      controlling_entries('olc_lot_disposition__sys')
+   ),
+   Picklistentry otp_quantitative_probability__sys(
+      value('Quantitative Probability'),
+      order(276),
+      active(true),
+      controlling_entries('olc_prob_of_hazardous_situation__sys')
+   ),
+   Picklistentry otp_quantitative_probability1__sys(
+      value('Quantitative Probability'),
+      order(277),
+      active(true),
+      controlling_entries('olc_probability_of_harm__sys')
+   ),
+   Picklistentry otp_question_dependency__sys(
+      value('Question Dependency'),
+      order(278),
+      active(true),
+      controlling_entries('olc_dependency_design__sys')
+   ),
+   Picklistentry otp_question_section__sys(
+      value('Question Section'),
+      order(279),
+      active(true),
+      controlling_entries('olc_section_design__sys')
+   ),
+   Picklistentry otp_raw_material__sys(
+      value('Raw Material'),
+      order(280),
+      active(true),
+      controlling_entries('olc_material__sys')
+   ),
+   Picklistentry otp_reagent__sys(
+      value('Reagent'),
+      order(281),
+      active(true),
+      controlling_entries('olc_lab_consumable__sys')
+   ),
+   Picklistentry dty_record__sys(
+      value('Record'),
+      order(282),
+      active(true),
+      controlling_entries('dlc_initial_to_final__sys')
+   ),
+   Picklistentry dty_record1__sys(
+      value('Record'),
+      order(283),
+      active(true),
+      controlling_entries('dlc_initial_to_final__sys')
+   ),
+   Picklistentry otp_reference_deliverable__sys(
+      value('Reference Deliverable'),
+      order(284),
+      active(true),
+      controlling_entries('olc_validation_deliverable__sys')
+   ),
+   Picklistentry otp_region_disposition__sys(
+      value('Region Disposition'),
+      order(285),
+      active(true),
+      controlling_entries('olc_batch_release_template__sys')
+   ),
+   Picklistentry otp_regulatory_check1__sys(
+      value('Regulatory Check'),
+      order(286),
+      active(true),
+      controlling_entries('olc_batch_disposition_check_req__sys')
+   ),
+   Picklistentry otp_regulatory_check__sys(
+      value('Regulatory Check'),
+      order(287),
+      active(true),
+      controlling_entries('olc_batch_disposition_check__sys')
+   ),
+   Picklistentry otp_release_specification__sys(
+      value('Release Specification'),
+      order(288),
+      active(true),
+      controlling_entries('olc_material_analysis_specification_lc__sys')
+   ),
+   Picklistentry otp_report_deliverable__sys(
+      value('Report Deliverable'),
+      order(289),
+      active(true),
+      controlling_entries('olc_validation_deliverable__sys')
+   ),
+   Picklistentry otp_reporter__sys(
+      value('Reporter'),
+      order(290),
+      active(true),
+      controlling_entries('olc_aer_contact__sys')
+   ),
+   Picklistentry otp_reprocessor__sys(
+      value('Reprocessor'),
+      order(291),
+      active(true),
+      controlling_entries('olc_aer_contact__sys')
+   ),
+   Picklistentry otp_result_change__sys(
+      value('Result Change'),
+      order(292),
+      active(true),
+      controlling_entries('olc_lab_result_history__sys')
+   ),
+   Picklistentry otp_result_entry__sys(
+      value('Result Entry'),
+      order(293),
+      active(true),
+      controlling_entries('olc_lab_result_history__sys')
+   ),
+   Picklistentry otp_reverted_result__sys(
+      value('Reverted Result'),
+      order(294),
+      active(true),
+      controlling_entries('olc_lab_result_history__sys')
+   ),
+   Picklistentry otp_risk_assessment_deliverable__sys(
+      value('Risk Assessment Deliverable'),
+      order(295),
+      active(true),
+      controlling_entries('olc_validation_deliverable__sys')
+   ),
+   Picklistentry otp_risk_matrix_qualitative__sys(
+      value('Risk Matrix - Qualitative'),
+      order(296),
+      active(true),
+      controlling_entries('olc_risk_matrix__sys')
+   ),
+   Picklistentry otp_risk_matrix_quantitative__sys(
+      value('Risk Matrix - Quantitative'),
+      order(297),
+      active(true),
+      controlling_entries('olc_risk_matrix__sys')
+   ),
+   Picklistentry otp_root_cause_category__sys(
+      value('Root Cause Category'),
+      order(298),
+      active(true),
+      controlling_entries('olc_category__sys')
+   ),
+   Picklistentry otp_sample_evaluation__sys(
+      value('Sample Evaluation'),
+      order(299),
+      active(true),
+      controlling_entries('olc_lab_result_evaluation__sys')
+   ),
+   Picklistentry otp_sample_plan_generated__sys(
+      value('Sample Plan Generated'),
+      order(300),
+      active(true),
+      controlling_entries('olc_change_analysis_item__sys')
+   ),
+   Picklistentry otp_scorm_12__sys(
+      value('SCORM 1.2'),
+      order(301),
+      active(true),
+      controlling_entries('olc_training_completion_criteria_detail__sys')
+   ),
+   Picklistentry otp_scorm_121__sys(
+      value('SCORM 1.2'),
+      order(302),
+      active(true),
+      controlling_entries('olc_training_completion_criteria__sys')
+   ),
+   Picklistentry otp_scorm_12_status_detail__sys(
+      value('SCORM 1.2 Status Detail'),
+      order(303),
+      active(true),
+      controlling_entries('olc_elearning_status_detail__sys')
+   ),
+   Picklistentry otp_scorm_2004__sys(
+      value('SCORM 2004'),
+      order(304),
+      active(true),
+      controlling_entries('olc_training_completion_criteria_detail__sys')
+   ),
+   Picklistentry otp_scorm_20041__sys(
+      value('SCORM 2004'),
+      order(305),
+      active(true),
+      controlling_entries('olc_training_completion_criteria__sys')
+   ),
+   Picklistentry otp_scorm_2004_status_detail__sys(
+      value('SCORM 2004 Status Detail'),
+      order(306),
+      active(true),
+      controlling_entries('olc_elearning_status_detail__sys')
+   ),
+   Picklistentry otp_section_dependency__sys(
+      value('Section Dependency'),
+      order(307),
+      active(true),
+      controlling_entries('olc_dependency_design__sys')
+   ),
+   Picklistentry otp_service__sys(
+      value('Service'),
+      order(308),
+      active(true),
+      controlling_entries('olc_qualification__sys')
+   ),
+   Picklistentry otp_service_checklist__sys(
+      value('Service Checklist'),
+      order(309),
+      active(true),
+      controlling_entries('olc_qualification_checklist__sys')
+   ),
+   Picklistentry otp_service_request1__sys(
+      value('Service Request'),
+      order(310),
+      active(true),
+      controlling_entries('olc_product_material_tracking__sys')
+   ),
+   Picklistentry otp_service_request__sys(
+      value('Service Request'),
+      order(311),
+      active(true),
+      controlling_entries('olc_product_action__sys')
+   ),
+   Picklistentry otp_setup_step__sys(
+      value('Setup Step'),
+      order(312),
+      active(true),
+      controlling_entries('olc_validation_test_step__sys')
+   ),
+   Picklistentry otp_spec_data_generated__sys(
+      value('Spec Data Generated'),
+      order(313),
+      active(true),
+      controlling_entries('olc_change_analysis_item__sys')
+   ),
+   Picklistentry dty_staged__sys(
+      value('Staged'),
+      order(314),
+      active(true),
+      controlling_entries('dlc_staged__sys')
+   ),
+   Picklistentry otp_standard__sys(
+      value('Standard'),
+      order(315),
+      active(true),
+      controlling_entries('olc_lab_consumable__sys')
+   ),
+   Picklistentry dty_standard_operating_procedure__sys(
+      value('Standard Operating Procedure'),
+      order(316),
+      active(true),
+      controlling_entries('dlc_draft_to_effective__sys')
+   ),
+   Picklistentry otp_study_ship_decision1__sys(
+      value('Study Ship Decision'),
+      order(317),
+      active(true),
+      controlling_entries('olc_batch_disposition__sys')
+   ),
+   Picklistentry otp_study_ship_decision2__sys(
+      value('Study Ship Decision'),
+      order(318),
+      active(true),
+      controlling_entries('olc_batch_disposition_plan__sys')
+   ),
+   Picklistentry otp_study_training_matrix_update__sys(
+      value('Study Training Matrix Update'),
+      order(319),
+      active(true),
+      controlling_entries('olc_training_matrix_update__sys')
+   ),
+   Picklistentry otp_submitter__sys(
+      value('Submitter'),
+      order(320),
+      active(true),
+      controlling_entries('olc_aer_contact__sys')
+   ),
+   Picklistentry otp_substitute_training_rule__sys(
+      value('Substitute Training Rule'),
+      order(321),
+      active(true),
+      controlling_entries('olc_training_rule__sys')
+   ),
+   Picklistentry otp_substitute_training_rule_set__sys(
+      value('Substitute Training Rule Set'),
+      order(322),
+      active(true),
+      controlling_entries('olc_training_rule_set__sys')
+   ),
+   Picklistentry otp_supplier_change_notification__sys(
+      value('Supplier Change Notification'),
+      order(323),
+      active(true),
+      controlling_entries('olc_record_check_result__sys')
+   ),
+   Picklistentry otp_supplier_checklist__sys(
+      value('Supplier Checklist'),
+      order(324),
+      active(true),
+      controlling_entries('olc_organization_checklist__sys')
+   ),
+   Picklistentry otp_supplier_site_checklist__sys(
+      value('Supplier Site Checklist'),
+      order(325),
+      active(true),
+      controlling_entries('olc_organization_checklist__sys')
+   ),
+   Picklistentry dty_system_document__sys(
+      value('System Document'),
+      order(326),
+      active(true),
+      controlling_entries('dlc_draft_to_approved__sys')
+   ),
+   Picklistentry dty_system_master_documents__sys(
+      value('System Master Documents'),
+      order(327),
+      active(true),
+      controlling_entries('dlc_draft_to_effective__sys')
+   ),
+   Picklistentry dty_system_record__sys(
+      value('System Record'),
+      order(328),
+      active(true),
+      controlling_entries('dlc_initial_to_final__sys')
+   ),
+   Picklistentry dty_system_template__sys(
+      value('System Template'),
+      order(329),
+      active(true),
+      controlling_entries('dlc_draft_to_effective__sys')
+   ),
+   Picklistentry otp_temporary_change_control__sys(
+      value('Temporary Change Control'),
+      order(330),
+      active(true),
+      controlling_entries('olc_change_control__sys')
+   ),
+   Picklistentry otp_test_definition_generated__sys(
+      value('Test Definition Generated'),
+      order(331),
+      active(true),
+      controlling_entries('olc_change_analysis_item__sys')
+   ),
+   Picklistentry otp_test_evaluation__sys(
+      value('Test Evaluation'),
+      order(332),
+      active(true),
+      controlling_entries('olc_lab_result_evaluation__sys')
+   ),
+   Picklistentry otp_testing_deliverable__sys(
+      value('Testing Deliverable'),
+      order(333),
+      active(true),
+      controlling_entries('olc_validation_deliverable__sys')
+   ),
+   Picklistentry otp_text_instruction__sys(
+      value('Text Instruction'),
+      order(334),
+      active(true),
+      controlling_entries('olc_test_step_additional_prompt__sys')
+   ),
+   Picklistentry otp_text_question__sys(
+      value('Text Question'),
+      order(335),
+      active(true),
+      controlling_entries('olc_question_design__sys')
+   ),
+   Picklistentry otp_text_response5__sys(
+      value('Text Response'),
+      order(336),
+      active(true),
+      controlling_entries('olc_ta_response__sys')
+   ),
+   Picklistentry otp_text_response2__sys(
+      value('Text Response'),
+      order(337),
+      active(true),
+      controlling_entries('olc_organization_response__sys')
+   ),
+   Picklistentry otp_text_response1__sys(
+      value('Text Response'),
+      order(338),
+      active(true),
+      controlling_entries('olc_complaint_response__sys')
+   ),
+   Picklistentry otp_text_response4__sys(
+      value('Text Response'),
+      order(339),
+      active(true),
+      controlling_entries('olc_qualification_response__sys')
+   ),
+   Picklistentry otp_text_response__sys(
+      value('Text Response'),
+      order(340),
+      active(true),
+      controlling_entries('olc_audit_response__sys')
+   ),
+   Picklistentry otp_text_response3__sys(
+      value('Text Response'),
+      order(341),
+      active(true),
+      controlling_entries('olc_test_step_additional_prompt__sys')
+   ),
+   Picklistentry otp_text_response6__sys(
+      value('Text Response'),
+      order(342),
+      active(true),
+      controlling_entries('olc_response__sys')
+   ),
+   Picklistentry otp_text_result1__sys(
+      value('Text Result'),
+      order(343),
+      active(true),
+      controlling_entries('olc_material_lab_result_definition__sys')
+   ),
+   Picklistentry otp_text_result__sys(
+      value('Text Result'),
+      order(344),
+      active(true),
+      controlling_entries('olc_lab_result__sys')
+   ),
+   Picklistentry otp_tracked_notification4__sys(
+      value('Tracked Notification'),
+      order(345),
+      active(true),
+      controlling_entries('olc_complaint_sent_notif__sys')
+   ),
+   Picklistentry otp_tracked_notification1__sys(
+      value('Tracked Notification'),
+      order(346),
+      active(true),
+      controlling_entries('olc_complaint_intake_followup_sent_noti__sys')
+   ),
+   Picklistentry otp_tracked_notification3__sys(
+      value('Tracked Notification'),
+      order(347),
+      active(true),
+      controlling_entries('olc_product_action_sent_notif__sys')
+   ),
+   Picklistentry otp_tracked_notification5__sys(
+      value('Tracked Notification'),
+      order(348),
+      active(true),
+      controlling_entries('olc_complaint_intake_sent_notif__sys')
+   ),
+   Picklistentry otp_tracked_notification__sys(
+      value('Tracked Notification'),
+      order(349),
+      active(true),
+      controlling_entries('olc_aer_sent_notification__sys')
+   ),
+   Picklistentry otp_tracked_notification2__sys(
+      value('Tracked Notification'),
+      order(350),
+      active(true),
+      controlling_entries('olc_quality_event_sent_notif__sys')
+   ),
+   Picklistentry otp_training_requirement_facilitated_req__sys(
+      value('Training Requirement Facilitated Request'),
+      order(351),
+      active(true),
+      controlling_entries('olc_facilitated_training_request__sys')
+   ),
+   Picklistentry otp_translation_provider__sys(
+      value('Translation Provider'),
+      order(352),
+      active(true),
+      controlling_entries('olc_connection__sys')
+   ),
+   Picklistentry otp_type1__sys(
+      value('type1'),
+      order(353),
+      active(true),
+      controlling_entries('olc_recordpicker_p2__sys')
+   ),
+   Picklistentry otp_user_requirement__sys(
+      value('User Requirement'),
+      order(354),
+      active(true),
+      controlling_entries('olc_template_requirement__sys')
+   ),
+   Picklistentry otp_user_requirement1__sys(
+      value('User Requirement'),
+      order(355),
+      active(true),
+      controlling_entries('olc_validation_requirement__sys')
+   ),
+   Picklistentry otp_utility__sys(
+      value('Utility'),
+      order(356),
+      active(true),
+      controlling_entries('olc_validation_inventory__sys')
+   ),
+   Picklistentry otp_utility1__sys(
+      value('Utility'),
+      order(357),
+      active(true),
+      controlling_entries('olc_validation_entity__sys')
+   ),
+   Picklistentry dty_validation__sys(
+      value('Validation'),
+      order(358),
+      active(true),
+      controlling_entries('dlc_draft_to_approved__sys')
+   ),
+   Picklistentry otp_vault_document__sys(
+      value('Vault Document'),
+      order(359),
+      active(true),
+      controlling_entries('olc_lot_disposition_input__sys')
+   ),
+   Picklistentry otp_vault_document_impact_assessment__sys(
+      value('Vault Document Impact Assessment'),
+      order(360),
+      active(true),
+      controlling_entries('olc_training_requirement_impact_assessme__sys')
+   ),
+   Picklistentry otp_vault_document_training_assignment__sys(
+      value('Vault Document Training Assignment'),
+      order(361),
+      active(true),
+      controlling_entries('olc_training_assignment__sys')
+   ),
+   Picklistentry otp_vault_document_training_requirement__sys(
+      value('Vault Document Training Requirement'),
+      order(362),
+      active(true),
+      controlling_entries('olc_training_requirement__sys')
+   ),
+   Picklistentry otp_vault_qms_check__sys(
+      value('Vault QMS Check'),
+      order(363),
+      active(true),
+      controlling_entries('olc_lot_disposition_input__sys')
+   ),
+   Picklistentry otp_vault_to_vault__sys(
+      value('Vault to Vault'),
+      order(364),
+      active(true),
+      controlling_entries('olc_connection__sys')
+   ),
+   Picklistentry otp_vdta_checklist__sys(
+      value('VDTA Checklist'),
+      order(365),
+      active(true),
+      controlling_entries('olc_ta_checklist__sys')
+   ),
+   Picklistentry otp_vdta_checklist_design__sys(
+      value('VDTA Checklist Design'),
+      order(366),
+      active(true),
+      controlling_entries('olc_checklist_design__sys')
+   ),
+   Picklistentry dty_work_instruction__sys(
+      value('Work Instruction'),
+      order(367),
+      active(true),
+      controlling_entries('dlc_draft_to_effective__sys')
+   ),
+   system_managed(true),
+   controlling_picklist('process__sys'),
+   order_type('value_label_desc__sys')
+);

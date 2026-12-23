@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="documents.name__v" type="documentProperty" index="0" columnWidth="385" />
+        <vrp:column key="documents.document_number__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="documents.doc_version__v" type="documentProperty" index="2" columnWidth="90" />
+        <vrp:column key="documents.status__v" type="documentProperty" index="3" columnWidth="200" />
+        <vrp:column key="documents.effective_date__v" type="documentProperty" index="4" columnWidth="101" />
+        <vrp:column key="documents.next_periodic_review_date__c" type="documentProperty" index="5" columnWidth="169" />
+        <vrp:column key="documents.last_periodic_review_date__c" type="documentProperty" index="6" columnWidth="169" />
+        <vrp:column key="documents.last_periodic_review_decision__c" type="documentProperty" index="7" columnWidth="192" />
+    </vrp:columns>
+</vrp:reportFormat>

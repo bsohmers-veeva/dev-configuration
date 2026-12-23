@@ -1,0 +1,16 @@
+RECREATE Picklist trained_model_type__sys (
+   label('Trained Model Type'),
+   active(true),
+   Picklistentry document_classification__sys(
+      value('Document Classification'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry metadata_extraction__sys(
+      value('Metadata Extraction'),
+      order(1),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

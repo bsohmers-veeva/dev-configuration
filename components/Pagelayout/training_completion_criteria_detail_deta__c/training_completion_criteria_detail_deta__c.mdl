@@ -1,0 +1,8 @@
+RECREATE Pagelayout training_completion_criteria_detail_deta__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Training Completion Criteria Detail Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

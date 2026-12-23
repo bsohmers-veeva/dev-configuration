@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_finding_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_finding_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.finding__v'),
+      picklist(),
+      type('OBJECT')
+   )
+);

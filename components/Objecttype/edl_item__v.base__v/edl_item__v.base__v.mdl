@@ -1,0 +1,143 @@
+RECREATE Objecttype edl_item__v.base__v (
+   label('Base EDL Item'),
+   label_plural('Base EDL Items'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield all_doc_count__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield batch_update__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield classification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completeness__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield doc_type_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield edl__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield edl_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield expected_steady_state_count__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield locked_doc_count__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield matching_fields__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield source_edl_item_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_edl_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield steady_state_doc_count__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield subtype__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction add_document__sys(
+      action('edl_item__v.add_document__sys')
+   ),
+   Typeaction create_document_from_template__sys(
+      action('edl_item__v.create_document_from_template__sys')
+   ),
+   Typeaction create_placeholder__sys(
+      action('edl_item__v.create_placeholder__sys')
+   ),
+   Typeaction exclude_document__sys(
+      action('edl_item__v.exclude_document__sys')
+   ),
+   Typeaction include_document__sys(
+      action('edl_item__v.include_document__sys')
+   ),
+   Typeaction lock_version__sys(
+      action('edl_item__v.lock_version__sys')
+   ),
+   Typeaction match_documents__sys(
+      action('edl_item__v.match_documents__sys')
+   ),
+   Typeaction remove_document__sys(
+      action('edl_item__v.remove_document__sys')
+   ),
+   Typeaction unlock_version__sys(
+      action('edl_item__v.unlock_version__sys')
+   ),
+   Typeaction upload_file__sys(
+      action('edl_item__v.upload_file__sys')
+   )
+);

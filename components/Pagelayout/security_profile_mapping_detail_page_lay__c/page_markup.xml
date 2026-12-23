@@ -1,0 +1,14 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.security_profile_mapping__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="clinical_security_profile__v" />
+            <vault:field reference="training_security_profile__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

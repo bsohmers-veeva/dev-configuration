@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_script_svo__v.val_create_dry_run__v (
+   label('Start Dry Run'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.script.CreateDryRunAction'),
+   active(true),
+   available_all_states(false)
+);

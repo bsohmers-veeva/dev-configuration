@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate save_record_check_results_error__v (
+   label('Save Record Check Results Error'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.record_check_result__v'),
+   subject('Save Record Check Results job has encountered errors'),
+   notification('The Save Record Check Results job for <a href=${Custom.currentRecordLink}>${Custom.currentRecordName}</a> failed to complete successfully. Please review the <a href=${Custom.jobHistoryLink}>attached log file</a>. Once the issue has been resolved, click on <a href=${Custom.resultLink}>${Custom.resultName}</a> to complete the record check result to complete the record check.'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

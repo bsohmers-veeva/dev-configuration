@@ -1,0 +1,57 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.val_periodic_review__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+            <vault:field reference="title__v" />
+            <vault:field reference="scope__v" />
+            <vault:field reference="pr_type__v" />
+            <vault:field reference="multiple_entities__v" />
+            <vault:field reference="justification__v" />
+            <vault:field reference="review_frequency__v" />
+            <vault:field reference="review_frequency_unit__v" />
+            <vault:field reference="review_lead_time__v" />
+            <vault:field reference="workday_based_due_dates__v" />
+            <vault:field reference="initial_review_due_date__v" />
+            <vault:field reference="next_review_due_date_behavior__v" />
+            <vault:field reference="analysis__v" />
+            <vault:field reference="conclusion__v" />
+            <vault:field reference="outcome__v" />
+            <vault:field reference="due_date__v" />
+            <vault:field reference="original_due_date__v" />
+            <vault:field reference="date_review_completed__v" />
+            <vault:field reference="date_completed__v" />
+            <vault:field reference="cancellation_justification__v" />
+            <vault:field reference="date_cancelled__v" />
+            <vault:field reference="next_periodic_review__v" />
+            <vault:field reference="first_periodic_review__v" />
+            <vault:field reference="previous_date_completed__v" />
+            <vault:field reference="previous_date_review_completed__v" />
+            <vault:field reference="previous_original_due_date__v" />
+            <vault:field reference="previous_due_date__v" />
+            <vault:field reference="recurring_periodic_review__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Signatures" name="signatures__v">
+        <vault:relatedObject relationship="esig__sysr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="signature_name__sys" width="200px" />
+            <vault:field reference="signature_meaning__sys" width="200px" />
+            <vault:field reference="signature_status__sys" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+</vault:page>

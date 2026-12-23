@@ -1,0 +1,15 @@
+RECREATE Notificationtemplate study_training_matrix_extract_success__v (
+   label('Study Training Matrix Extract Success'),
+   active(true),
+   description('Study Training Matrix Extract job success template.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Study Training Matrix Extract completed successfully'),
+   notification('
+       <p>The job to extract ${Custom.matrixView} for ${Custom.recordName} has completed.</p>
+       <p>File: <a href="${Custom.downloadUrl}" target="_blank">${Custom.fileName}</a></p>
+   '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

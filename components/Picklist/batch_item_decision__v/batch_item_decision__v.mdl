@@ -1,0 +1,16 @@
+RECREATE Picklist batch_item_decision__v (
+   label('Decision'),
+   active(true),
+   Picklistentry compliant__v(
+      value('Compliant'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry not_compliant__v(
+      value('Not Compliant'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

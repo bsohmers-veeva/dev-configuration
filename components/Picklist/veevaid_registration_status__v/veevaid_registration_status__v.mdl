@@ -1,0 +1,41 @@
+RECREATE Picklist veevaid_registration_status__v (
+   label('VeevaID Registration Status'),
+   active(true),
+   Picklistentry invitation_queued__v(
+      value('Invitation Queued'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry invitation_sent__v(
+      value('Invitation Sent'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry registered__v(
+      value('Registered'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry expired__v(
+      value('Expired'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry obsolete__v(
+      value('Obsolete'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry invite_attempts_exhausted__v(
+      value('Invite Attempts Exhausted'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry processing_failure__v(
+      value('Processing Failure'),
+      order(6),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

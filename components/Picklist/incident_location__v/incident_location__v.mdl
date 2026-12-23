@@ -1,0 +1,41 @@
+RECREATE Picklist incident_location__v (
+   label('Location of Incident'),
+   active(true),
+   Picklistentry ambulatory_surgical_facility__v(
+      value('Ambulatory Surgical Facility'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry home__v(
+      value('Home'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry hospital__v(
+      value('Hospital'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry outpatient_treatment_facility__v(
+      value('Outpatient Treatment Facility'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry outpatient_diagnostic_facility__v(
+      value('Outpatient Diagnostic Facility'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry nursing_home__v(
+      value('Nursing Home'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(6),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

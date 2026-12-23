@@ -1,0 +1,133 @@
+RECREATE Objectlifecycle complaint_intake_sent_notif_lc__v (
+   label('Complaint Intake Sent Notif Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.sent_state__v'),
+   description('Tracks the state of emails that were sent through the External Configuration feature for Complaint Intakes'),
+   Objectlifecyclestate delivered_state__v(
+      label('Delivered'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate email_bounced_state__v(
+      label('Email Bounced'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate exception_state__v(
+      label('Exception'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__v(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate opened_state__v(
+      label('Opened'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate sent_state__v(
+      label('Sent'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__v(
+      states('Objectlifecyclestate.delivered_state__v',
+         'Objectlifecyclestate.email_bounced_state__v',
+         'Objectlifecyclestate.exception_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.opened_state__v',
+         'Objectlifecyclestate.sent_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__v(
+      states('Objectlifecyclestate.inactive_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__v(
+      states('Objectlifecyclestate.inactive_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__v(
+      states('Objectlifecyclestate.delivered_state__v',
+         'Objectlifecyclestate.email_bounced_state__v',
+         'Objectlifecyclestate.exception_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.opened_state__v',
+         'Objectlifecyclestate.sent_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__v(
+      states('Objectlifecyclestate.inactive_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__v(
+      states('Objectlifecyclestate.inactive_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__v(
+      states('Objectlifecyclestate.delivered_state__v',
+         'Objectlifecyclestate.email_bounced_state__v',
+         'Objectlifecyclestate.exception_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.opened_state__v',
+         'Objectlifecyclestate.sent_state__v'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

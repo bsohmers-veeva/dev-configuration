@@ -1,0 +1,52 @@
+RECREATE Vsmentity material_genealogy__v (
+   label('Material Genealogy'),
+   active(true),
+   description('Records the parent-child relationships and traceability chain between materials, components, or batches used in manufacturing or production processes. Material Genealogy tracks how raw materials, intermediates, and finished goods are related across production steps, enabling full forward and backward traceability. This object is commonly used in regulated industries such as pharmaceuticals, biotech, and medical devices to support investigations, recalls, and quality reviews by identifying all materials derived from or used in a given source material.'),
+   synonyms('material lineage',
+      'batch genealogy',
+      'material traceability',
+      'component history'),
+   target('Object.material_genealogy__v'),
+   target_label('Material Genealogy'),
+   Vsmfield input_material__v(
+      label('Input Material'),
+      active(true),
+      description('References the material used as an input or source in a manufacturing or formulation process. Use this field to trace which materials were consumed or transformed to produce the output material in the genealogy chain.'),
+      example_values(),
+      synonyms('source material',
+         'raw material',
+         'parent material',
+         'precursor'),
+      target('input_material__v'),
+      target_label('Input Material'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield material__v(
+      label('Material'),
+      active(true),
+      description('References the primary material record associated with this genealogy entry, typically representing the output or finished material. Use this field to identify what was produced or to link the genealogy record back to a specific material in the material master.'),
+      example_values(),
+      synonyms('output material',
+         'produced material',
+         'resulting material',
+         'product'),
+      target('material__v'),
+      target_label('Material'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield name__v(
+      label('Name'),
+      active(true),
+      description('System-generated unique identifier for this Material Genealogy record. Used to uniquely reference and look up a specific genealogy entry.'),
+      example_values(),
+      synonyms('genealogy ID',
+         'record name',
+         'genealogy name'),
+      target('name__v'),
+      target_label('Name'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

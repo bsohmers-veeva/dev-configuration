@@ -1,0 +1,15 @@
+RECREATE Layoutrule periodic_review_owner_user_input_detail__c.hide_status__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('true'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('status__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Status'),
+   order(100)
+);

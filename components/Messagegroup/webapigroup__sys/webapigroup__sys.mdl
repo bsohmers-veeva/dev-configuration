@@ -1,0 +1,28 @@
+RECREATE Messagegroup webapigroup__sys (
+   label('Web API Group Messages'),
+   active(true),
+   Message description__sys(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message webapigroup__sys(
+      label(),
+      active(true),
+      default_value('Web API Group'),
+      system_managed(true)
+   ),
+   Message webapigroups_help_content__sys(
+      label(),
+      active(true),
+      default_value('Use this page to manage Web API Groups, which can be granted to permission sets to execute Custom WebAPIs.'),
+      system_managed(true)
+   ),
+   Message webapigroups_plural__sys(
+      label(),
+      active(true),
+      default_value('Web API Groups'),
+      system_managed(true)
+   )
+);

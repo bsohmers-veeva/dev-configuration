@@ -1,0 +1,8 @@
+RECREATE Pagelayout lab_test_definition_result_detail_page_l__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Lab Test Definition Result Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

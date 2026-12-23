@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_test_script_deep_copy_success__v (
+   label('Val: Test Script Deep Copy Success'),
+   active(true),
+   description('The notification is sent to a user after a successful deep copy of a given test script.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_test_script_svo__v'),
+   subject('Notification: ${Custom.ValTriggeringTestScriptName} with test steps and requirements has been successfully copied'),
+   notification('<p>A new test script ${Custom.ValNewTestScriptLink} has been copied from ${Custom.ValTriggeringTestScriptName} with all test steps and linked requirements.</p>'),
+   email_body('<p>A new test script ${Custom.ValNewTestScriptLink} has been copied from ${Custom.ValTriggeringTestScriptName} with all test steps and linked requirements.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

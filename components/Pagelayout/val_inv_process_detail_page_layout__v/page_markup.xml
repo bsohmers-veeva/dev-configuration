@@ -1,0 +1,173 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.val_inventory_item__v.process__v">
+    <vault:page label="Process Details" name="process_details_page__c">
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="object_type__v" />
+                <vault:field reference="versionable__v" />
+                <vault:field reference="facility__v" />
+                <vault:field reference="in_use_entity__v" />
+                <vault:field reference="latest_entity__v" />
+                <vault:field reference="description__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Validation Team " name="validation_team_assignments__c" helpContent="Select users that are part of the team responsible for performing the process validation.">
+            <vault:relatedObject relationship="validation_team_assignments__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="user__v" width="200px" />
+                <vault:field reference="validation_team_role__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Process Versions" name="process_versions__c" helpContent="Only a single process version shall be displayed unless the process design changes over time.">
+            <vault:relatedObject relationship="validation_entities__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'process__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="entity_description__v" width="200px" />
+                <vault:field reference="validation_status__v" width="200px" />
+                <vault:field reference="production_use_status__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Validation Activities" name="validation_activities_non_vers__c" helpContent="The validation projects that have been performed for the process validation to maintain the validated state.">
+            <vault:relatedObject relationship="validation_activities__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="activity_type__v" width="200px" />
+                <vault:field reference="purpose__v" width="200px" />
+                <vault:field reference="scope__v" width="200px" />
+                <vault:field reference="activity_risk__v" width="200px" />
+                <vault:field reference="activity_risk_justification__v" width="200px" />
+                <vault:field reference="activity_start_date__v" width="200px" />
+                <vault:field reference="activity_end_date__v" width="200px" />
+                <vault:field reference="activity_due_date__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Attachments" name="attachments__v">
+            <vault:attachments />
+        </vault:section>
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Requirements and Specifications" name="requirements_and_specifications__c">
+        <vault:section title="Help Section" name="req_help_content_section_control__c" helpContent="This page displays a list of all of the requirements and/or specifications that are applicable to your process validation. This page only allows you to view records. To create records, navigate to the Process Versions section." reference="help_content_section_control__sys">
+            <vault:bind property="content" value="&lt;p&gt;This page displays a list of all of the requirements and/or specifications that are applicable to your process validation. This page only allows you to view records. If you would like to create new requirements or specifications, perform the following steps:&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Navigate to the Process Versions section on this page&lt;/li&gt;&lt;li&gt;Click on the record for the applicable version&lt;/li&gt;&lt;li&gt;Navigate to the Requirement section&lt;/li&gt;&lt;li&gt;Click Create&amp;nbsp;&lt;/li&gt;&lt;/ol&gt;" />
+            <vault:bind property="displayOnCreate" value="false" />
+        </vault:section>
+        <vault:section title="Process Requirements" name="process_requirements__c" reference="val_entity_requirements__v" />
+        <vault:section title="User Requirements" name="user_requirements__c" helpContent="All user requirements that exist for the process.">
+            <vault:relatedObject relationship="validation_requirements_svo__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'user_requirement__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+                <vault:field reference="description__v" width="200px" />
+                <vault:field reference="requirement_owner__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Functional Requirements" name="functional_requirements__c" helpContent="All functional requirements that exist for the process.">
+            <vault:relatedObject relationship="validation_requirements_svo__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'functional_requirement__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+                <vault:field reference="description__v" width="200px" />
+                <vault:field reference="requirement_owner__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Design Specifications" name="design_specifications__c" helpContent="All design specifications that exist for the process.">
+            <vault:relatedObject relationship="validation_requirements_svo__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'design_specification__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+                <vault:field reference="description__v" width="200px" />
+                <vault:field reference="requirement_owner__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Validation History" name="validation_history__c">
+        <vault:section title="Help Section" name="validation_history_help__c" helpContent="This section displays all validation artifacts for the process validation so that they can be easily accessed from a single location. " reference="help_content_section_control__sys">
+            <vault:bind property="content" value="&lt;p&gt;Keep in mind the following when creating Validation Activities, Deliverables, Test Protocols, or Test Scripts from this page:&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;b&gt;Validation Activities&lt;/b&gt;, which represent a validation project typically as a result of a change control, are always for a particular computer system version (e.g. release). You will need to know which release the activity is for. The validation activity can be though of as the work breakdown structure made up of validation deliverables to demonstrate how the validation was performed and whether it was successful.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Validation Deliverables&lt;/b&gt;, represent a particular document-based or test-based scope of work performed by the validation team for a specific validation activity. This can be a validation plan, test report, validation summary report, or various test scripts used to validate the system. When creating a validation deliverable record, you have to know what validation activity (or project) it is for.&lt;/li&gt;&lt;/ol&gt;" />
+            <vault:bind property="displayOnCreate" value="false" />
+        </vault:section>
+        <vault:section title="Validation Activities" name="validation_activities_vers__c" helpContent="The validation projects that have been performed for the process validation to maintain the validated state.">
+            <vault:relatedObject relationship="validation_activities__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="activity_type__v" width="200px" />
+                <vault:field reference="purpose__v" width="200px" />
+                <vault:field reference="scope__v" width="200px" />
+                <vault:field reference="activity_risk__v" width="200px" />
+                <vault:field reference="activity_risk_justification__v" width="200px" />
+                <vault:field reference="activity_start_date__v" width="200px" />
+                <vault:field reference="activity_end_date__v" width="200px" />
+                <vault:field reference="validation_entity__v" width="200px" />
+                <vault:field reference="activity_due_date__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Validation Deliverables" name="validation_deliverables__c" helpContent="The work packages that prove that the activity was completed and that the process is validated. This includes all document deliverables (e.g. risk/impact assessments, plans, summary reports, supplier/vendor documentation) and test deliverables.">
+            <vault:relatedObject relationship="deliverables_svo__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+                <vault:field reference="completion_status__v" width="200px" />
+                <vault:field reference="short_description_title__v" width="200px" />
+                <vault:field reference="deliverable_owner__v" width="200px" />
+                <vault:field reference="start_date__v" width="200px" />
+                <vault:field reference="due_date__v" width="200px" />
+                <vault:field reference="completion_date__v" width="200px" />
+                <vault:field reference="validation_activity__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Test Protocols" name="test_protocols__c">
+            <vault:relatedObject relationship="test_protocols_svo__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="title__v" width="200px" />
+                <vault:field reference="description__v" width="200px" />
+                <vault:field reference="author__v" width="200px" />
+                <vault:field reference="executor__v" width="200px" />
+                <vault:field reference="deliverable__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Test Scripts" name="test_scripts__c">
+            <vault:relatedObject relationship="test_scripts_svo__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+                <vault:field reference="test_type__v" width="200px" />
+                <vault:field reference="test_script_dry_run__v" width="200px" />
+                <vault:field reference="title__v" width="200px" />
+                <vault:field reference="author__v" width="200px" />
+                <vault:field reference="executor__v" width="200px" />
+                <vault:field reference="deliverable__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Discrepancies" name="discrepancies__c" helpContent="Discrepancies encountered during test execution.">
+            <vault:relatedObject relationship="discrepancies__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+                <vault:field reference="title__v" width="200px" />
+                <vault:field reference="description__v" width="200px" />
+                <vault:field reference="date_occurred__v" width="200px" />
+                <vault:field reference="retest_required__v" width="200px" />
+                <vault:field reference="corrective_actions__v" width="200px" />
+                <vault:field reference="conclusion__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Traceability Matrix" name="traceability_matrix__c">
+            <vault:relatedObject relationship="requirements_traceability_matrix_svo__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="requirement__v" width="200px" />
+                <vault:field reference="external_trace__v" width="200px" />
+                <vault:field reference="test_script__v" width="200px" />
+                <vault:field reference="test_step__v" width="200px" />
+                <vault:field reference="pass_fail_not_applicable__v" width="200px" />
+                <vault:field reference="test_complete__v" width="200px" />
+                <vault:field reference="validation_entity__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+</vault:pages>

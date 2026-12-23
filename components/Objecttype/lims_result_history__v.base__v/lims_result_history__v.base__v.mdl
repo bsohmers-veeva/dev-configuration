@@ -1,0 +1,129 @@
+RECREATE Objecttype lims_result_history__v.base__v (
+   label('Base Lab Result History'),
+   label_plural('Base Lab Results History'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield change_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_signed_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield converted_number_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield datetime_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield decimal_places__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield formatted_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lab_result__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield notation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield picklist__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield picklist_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield result_comments__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield rounding_rule__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield significant_figures__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield text_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unit_of_measure__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield version_created_by__v(
+      source('standard'),
+      required(false)
+   )
+);

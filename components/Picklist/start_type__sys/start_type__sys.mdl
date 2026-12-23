@@ -1,0 +1,16 @@
+RECREATE Picklist start_type__sys (
+   label('Start Type'),
+   active(true),
+   Picklistentry bound__sys(
+      value('Bound'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry unbound__sys(
+      value('Unbound'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

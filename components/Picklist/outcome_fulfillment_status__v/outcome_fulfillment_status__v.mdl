@@ -1,0 +1,21 @@
+RECREATE Picklist outcome_fulfillment_status__v (
+   label('Outcome Fulfillment Status'),
+   active(true),
+   Picklistentry incomplete__v(
+      value('Incomplete'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry complete__v(
+      value('Complete'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry not_applicable__v(
+      value('Not Applicable'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

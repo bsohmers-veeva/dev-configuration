@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation qual_to_complete_complete__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.qualification_to_complete_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.completed_state__v'),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

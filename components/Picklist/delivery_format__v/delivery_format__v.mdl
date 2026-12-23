@@ -1,0 +1,16 @@
+RECREATE Picklist delivery_format__v (
+   label('Delivery Format'),
+   active(true),
+   Picklistentry virtual__v(
+      value('Virtual'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry in_person__v(
+      value('In-person'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

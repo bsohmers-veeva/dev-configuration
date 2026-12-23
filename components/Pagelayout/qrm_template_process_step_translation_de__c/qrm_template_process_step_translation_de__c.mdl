@@ -1,0 +1,8 @@
+RECREATE Pagelayout qrm_template_process_step_translation_de__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Qrm Template Process Step Translation Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

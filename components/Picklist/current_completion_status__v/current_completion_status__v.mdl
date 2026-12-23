@@ -1,0 +1,16 @@
+RECREATE Picklist current_completion_status__v (
+   label('Current Completion Status'),
+   active(true),
+   Picklistentry complete__v(
+      value('Complete'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry incomplete__v(
+      value('Incomplete'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

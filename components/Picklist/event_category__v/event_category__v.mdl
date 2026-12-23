@@ -1,0 +1,31 @@
+RECREATE Picklist event_category__v (
+   label('Event Category'),
+   active(true),
+   Picklistentry injury__v(
+      value('Injury'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry illness__v(
+      value('Illness'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry property_damage__v(
+      value('Property Damage'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry motor_vehicle_accident__v(
+      value('Motor Vehicle Accident'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry environmental_release__v(
+      value('Environmental Release'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

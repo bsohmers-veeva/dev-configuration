@@ -1,0 +1,178 @@
+RECREATE Messagegroup qms_standalone_event__v (
+   label('QMS Standalone Event'),
+   active(true),
+   Message adminlink_name__v(
+      label(),
+      active(true),
+      default_value('Standalone Quality Event Data Model Enablement Page'),
+      system_managed(true)
+   ),
+   Message cannot_create_re_when_bad_atomic_sec__v(
+      label(),
+      active(true),
+      default_value('Cannot reference [${object_record_id}] on field [${field_name}] due to a secured inbound relationship.'),
+      system_managed(true)
+   ),
+   Message checkbox_label__v(
+      label(),
+      active(true),
+      default_value('Enable standalone data model for ${event}'),
+      system_managed(true)
+   ),
+   Message create_recip_error__v(
+      label(),
+      active(true),
+      default_value('Create Reciprocal Link Error Reason'),
+      system_managed(true)
+   ),
+   Message create_related_event__v(
+      label(),
+      active(true),
+      default_value('Create Related Event'),
+      system_managed(true)
+   ),
+   Message description_content__v(
+      label(),
+      active(true),
+      default_value('Use this page to enable the standalone data model for one or more processes. Enabling a standalone data model for a process has the following impacts:'),
+      system_managed(true)
+   ),
+   Message dialog_checkbox_label__v(
+      label(),
+      active(true),
+      default_value('Yes. I confirm to proceed with this change.'),
+      system_managed(true)
+   ),
+   Message dialog_content__v(
+      label(),
+      active(true),
+      default_value('This is a one-way flag and cannot be reversed. Are you sure you want to proceed?'),
+      system_managed(true)
+   ),
+   Message disallow_qe_when_standalone_in_use__v(
+      label(),
+      active(true),
+      default_value('Cannot create ${qe_object_label} ${qe_type_label} when ${sa_object_label} is in use.'),
+      system_managed(true)
+   ),
+   Message disallow_sa_creation_when_qe_in_use__v(
+      label(),
+      active(true),
+      default_value('Cannot create ${sa_object_label} when ${qe_object_label} ${qe_type_label} is in use.'),
+      system_managed(true)
+   ),
+   Message disallow_standalone_when_qe_in_use__v(
+      label(),
+      active(true),
+      default_value('Cannot create ${sa_object_label} when ${qe_object_label} ${qe_type_label} is in use.'),
+      system_managed(true)
+   ),
+   Message edit_related_event__v(
+      label(),
+      active(true),
+      default_value('Edit Related Event'),
+      system_managed(true)
+   ),
+   Message help_content__v(
+      label(),
+      active(true),
+      default_value('Use this page to view and manage Quality Event Data Models. These are permanent changes.'),
+      system_managed(true)
+   ),
+   Message impact_no_config_migration__v(
+      label(),
+      active(true),
+      default_value('Enabling a standalone data model does not migrate configuration. Configuration is required to process a record based on your business requirements.'),
+      system_managed(true)
+   ),
+   Message impact_one_way__v(
+      label(),
+      active(true),
+      default_value('Enabling a standalone data model is a one-way enablement and cannot be reversed.'),
+      system_managed(true)
+   ),
+   Message impact_prevent_qe__v(
+      label(),
+      active(true),
+      default_value('Enabling a standalone data model for a specific process prevents a Quality Event record of the same type from being created. Existing Quality Event records can still be updated and participate in workflows.'),
+      system_managed(true)
+   ),
+   Message invalid_enablement_error__v(
+      label(),
+      active(true),
+      default_value('${eventObject} is not the name of a valid standalone quality event.'),
+      system_managed(true)
+   ),
+   Message no_owner_permission__v(
+      label(),
+      active(true),
+      default_value('Current user does not have Vault Owner Permissions'),
+      system_managed(true)
+   ),
+   Message page_label__v(
+      label(),
+      active(true),
+      default_value('Quality Event Data Model Enablement'),
+      system_managed(true)
+   ),
+   Message rec_chk_result__v(
+      label(),
+      active(true),
+      default_value('Record Check Result'),
+      system_managed(true)
+   ),
+   Message rel_rec_lifecyc_st__v(
+      label(),
+      active(true),
+      default_value('Related Record Lifecycle State'),
+      system_managed(true)
+   ),
+   Message rel_rec_obj_type__v(
+      label(),
+      active(true),
+      default_value('Related Record Object Type'),
+      system_managed(true)
+   ),
+   Message rel_rec_title__v(
+      label(),
+      active(true),
+      default_value('Related Record Title'),
+      system_managed(true)
+   ),
+   Message related_event_rel_fields_blank_error__v(
+      label(),
+      active(true),
+      default_value('One Source relationship field and one related relationship field must be selected.'),
+      system_managed(true)
+   ),
+   Message related_event_section_field_perm_error__v(
+      label(),
+      active(true),
+      default_value('Unable to view Related Event Details: User lacks permission to edit fields on the Related Event object. Please contact your system administrator.'),
+      system_managed(true)
+   ),
+   Message related_event_type__v(
+      label(),
+      active(true),
+      default_value('Related Event Type'),
+      system_managed(true)
+   ),
+   Message related_record__v(
+      label(),
+      active(true),
+      default_value('Related Record'),
+      system_managed(true)
+   ),
+   Message settings_label__v(
+      label(),
+      active(true),
+      default_value('Standalone Data Model Enablement Settings'),
+      system_managed(true)
+   ),
+   Message source_record__v(
+      label(),
+      active(true),
+      default_value('Source Record'),
+      system_managed(true)
+   )
+);

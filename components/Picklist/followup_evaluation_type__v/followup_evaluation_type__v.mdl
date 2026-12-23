@@ -1,0 +1,16 @@
+RECREATE Picklist followup_evaluation_type__v (
+   label('Followup Evaluation Type'),
+   active(true),
+   Picklistentry followup_evaluation_needed__v(
+      value('Followup Evaluation Needed'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry no_evaluation_needed__v(
+      value('No Evaluation Needed'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

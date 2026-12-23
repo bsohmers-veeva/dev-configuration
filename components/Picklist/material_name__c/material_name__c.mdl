@@ -1,0 +1,16 @@
+RECREATE Picklist material_name__c (
+   label('Material Name'),
+   active(false),
+   Picklistentry material_a__c(
+      value('Material A'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry material_b__c(
+      value('Material B'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

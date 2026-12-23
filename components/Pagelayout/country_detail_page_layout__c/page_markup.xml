@@ -1,0 +1,22 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.country__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:spacer />
+            <vault:field reference="code__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Primary Market/Country" name="primary_marketcountry__c">
+        <vault:relatedObject relationship="primary_country_relationships__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Related Market/Country" name="related_marketcountry__c">
+        <vault:relatedObject relationship="related_country_relationships__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

@@ -1,0 +1,8 @@
+RECREATE Objectvalidation training_assignment__v.max_attempts_is_required__v (
+   label('Max Attempts Is Required'),
+   active(true),
+   expression('Or(Not(And(max_attempts_required__v, isBlank(max_attempts__v))),isBlank(max_attempts_required__v))'),
+   description('This validation rule ensures that if ‘Max Attempts Required‘ is set to ‘Yes’, a value is also entered for ‘Max Attempts’.'),
+   error_message('Missing value for Max Attempts. Enter a value for the Max Attempts field to continue.'),
+   error_location('max_attempts__v')
+);

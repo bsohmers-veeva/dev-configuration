@@ -1,0 +1,9 @@
+RECREATE Objectvalidation related_country__v.same_country_validation__v (
+   label('Same Country Validation'),
+   active(true),
+   expression('primary_country__vr.global_id__sys!=related_country__vr.global_id__sys'),
+   description(),
+   error_message('Primary and Related countries cannot be the same.'),
+   error_location('primary_country__v',
+      'related_country__v')
+);

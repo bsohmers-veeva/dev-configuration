@@ -1,0 +1,8 @@
+RECREATE Pagelayout concomitant_product_and_therapy_date_det__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Concomitant Product and Therapy Date Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate vt_ilt_quiz_issued__v (
+   label('Class Quiz Issuance Notification'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.training_assignment__v'),
+   subject('Quiz Issued for Class: ${Custom.className}'),
+   notification('A new quiz has been issued for the Classroom Training Assignment ${Custom.taLink}'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,20 @@
+RECREATE Report ru_compliance_of_vault_user__c (
+   label('R&U Compliance of Vault User'),
+   active(true),
+   description('Specify a user and run this report to get a full list of their progress against assigned R&U tasks across all documents in Vault.'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('ReadAndUnderstand'),
+   report_type(),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags(),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

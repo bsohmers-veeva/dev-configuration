@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qualobsoleteapprovalapproved__c (
+   label('QUAL-ObsoleteApproval-Approved'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Obsolete request for "${docNameNoLink}" has been approved'),
+   notification('${docName} has been made Obsolete. <br> ${taskDecisionComments}'),
+   email_body('<p>${notificationMessage}</p> <p>You can see all of your Notifications on your Vault home page under <a href="${notificationHome}">Notifications</a>.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

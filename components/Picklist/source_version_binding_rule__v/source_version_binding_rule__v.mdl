@@ -1,0 +1,21 @@
+RECREATE Picklist source_version_binding_rule__v (
+   label('Source Binding Rule'),
+   active(true),
+   Picklistentry latest__v(
+      value('Latest version'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry steady_state__v(
+      value('Latest Steady State version'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry version__v(
+      value('Specific document version'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

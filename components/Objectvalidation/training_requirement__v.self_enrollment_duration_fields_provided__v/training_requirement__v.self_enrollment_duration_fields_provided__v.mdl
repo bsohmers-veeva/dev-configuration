@@ -1,0 +1,9 @@
+RECREATE Objectvalidation training_requirement__v.self_enrollment_duration_fields_provided__v (
+   label('Self-Enrollment fields are provided'),
+   active(true),
+   expression('Not(And(self_enrollment_duration_options__v = "self_enrollment_duration__v", Or(isBlank(self_enrollment_duration__v), isBlank(self_enrollment_duration_unit__v))))'),
+   description('This validation rule ensures that if Self-Enrollment Duration is being used, that the duration and duration unit are set.'),
+   error_message('Self Enrollment Duration and Self Enrollment Duration Unit must both be populated if Self Enrollment Duration Option is ‘Self Enrollment Duration’.'),
+   error_location('self_enrollment_duration__v',
+      'self_enrollment_duration_unit__v')
+);

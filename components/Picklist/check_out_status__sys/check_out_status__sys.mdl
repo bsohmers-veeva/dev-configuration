@@ -1,0 +1,46 @@
+RECREATE Picklist check_out_status__sys (
+   label('Checkout Status'),
+   active(true),
+   Picklistentry checking_out__sys(
+      value('Checking Out'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry cancelling_check_out__sys(
+      value('Cancelling Check Out'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry checked_out__sys(
+      value('Checked Out'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry checking_in__sys(
+      value('Checking In'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry cancelling_check_in__sys(
+      value('Cancelling Check In'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry checked_in__sys(
+      value('Checked In'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry cancelled__sys(
+      value('Cancelled'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry checkpointing__sys(
+      value('Checkpointing'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

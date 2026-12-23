@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qms_product_action_email_warning__v (
+   label('Product Action Email Processing: Warning'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.product_action__v'),
+   subject('Email Processing Succeeded with Warnings'),
+   notification('<p>The ${Custom.emailProcessor} Email Processor successfully processed Email Record <a href="${Custom.emailRecordLink}">${Custom.emailRecordName}</a> regarding ${Custom.warningObjectType} Record <a href="${Custom.objectRecordLink}">${Custom.objectRecordName}</a> but completed with warnings:</p><p>${Custom.warningMessage}</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

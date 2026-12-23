@@ -1,0 +1,96 @@
+RECREATE Objecttype veevaid_invite_vault_user_creation__sys.base__v (
+   label('Base VeevaID invite: Vault User Creation'),
+   label_plural('Base VeevaID invites: Vault User Creati'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield application_registration_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield bounce_support__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield failure_reason__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initiating_user__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_type__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield origin__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registrant_email__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield registrant_user__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield security_profile__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield system_registration_id__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield vault_user_creation__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typeaction retry_user_creation__sys(
+      action('veevaid_invite_vault_user_creation__sys.retry_user_creation__sys')
+   )
+);

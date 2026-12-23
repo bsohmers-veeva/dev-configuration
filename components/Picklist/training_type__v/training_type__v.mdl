@@ -1,0 +1,16 @@
+RECREATE Picklist training_type__v (
+   label('Training Type'),
+   active(true),
+   Picklistentry role__v(
+      value('Role'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry responsibility__v(
+      value('Responsibility'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

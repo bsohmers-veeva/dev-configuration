@@ -1,0 +1,19 @@
+RECREATE Layoutrule gmp_deviation_state_layo__v.show_summary_conclusion__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields('investigation_summary_and_conclusion__v',
+      'impact__v',
+      'require_effectiveness_check__v',
+      'impact_analysis__v',
+      'capa_required__v'),
+   expression('not(isBlank(investigation_required__v)) && investigation_required__v=false'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections(),
+   hide_layout(false),
+   label('Show Summary and Conclusion'),
+   order(300)
+);

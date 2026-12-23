@@ -1,0 +1,12 @@
+RECREATE Jobmetadata migrate_curriculum_completion_dates__v (
+   label('Migrate Curriculum Completion Dates'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.curriculumcompletion.upgrade.migration.MigrateCurriculumCompletionDatesJob'),
+   queue(),
+   single_instance_states('running'),
+   timeout_duration()
+);

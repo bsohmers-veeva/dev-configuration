@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation val_periodic_review_in_progress_state__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.val_periodic_review_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.in_progress_state__v'),
+   state_type('Lifecyclestatetype.val_in_progress_periodic_review__v')
+);

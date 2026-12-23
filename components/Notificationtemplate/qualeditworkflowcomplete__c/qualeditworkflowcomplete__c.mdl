@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate qualeditworkflowcomplete__c (
+   label('QUAL-Edit-WorkflowComplete'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Editing workflow complete for "${docNameNoLink}"'),
+   notification('Your workflow participants have indicated that they have finished editing the document "${docNameNoLink}", and have provided comments either inline or through annotations.'),
+   email_body('<p>The Editing workflow has completed: ${notificationMessage}</p>
+<p>Document owner: ${docOwnerName}<br>Workflow owner: ${workflowInitiatorName}</p>
+<p>You can see all of your tasks on your Vault home page under <a href="${taskHome}">Tasks</a>.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

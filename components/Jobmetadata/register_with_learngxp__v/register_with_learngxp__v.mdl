@@ -1,0 +1,12 @@
+RECREATE Jobmetadata register_with_learngxp__v (
+   label('VT: Register With LearnGxP'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Job that will register current Training Vault with LearnGxP'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.learngxp.job.RegisterWithLearnGxPJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout product_family_product_detail_page_layou__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Product Family Product Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

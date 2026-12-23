@@ -1,0 +1,8 @@
+RECREATE Pagelayout lot_disposition_inputquality_event_deta__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Lot Disposition Input-Quality Event Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

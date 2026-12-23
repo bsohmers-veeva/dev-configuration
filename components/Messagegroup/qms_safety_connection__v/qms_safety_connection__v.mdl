@@ -1,0 +1,28 @@
+RECREATE Messagegroup qms_safety_connection__v (
+   label('QMS Safety Connection'),
+   active(true),
+   Message inactive_complaint_intake_source_field__v(
+      label(),
+      active(true),
+      default_value('Transfer to Safety cannot be completed. The [Complaint Intake Source] field must be active on the Complaint/Quality Event and Complaint Intake objects. Please check the configuration and re-execute the action'),
+      system_managed(true)
+   ),
+   Message inactive_connection_component__v(
+      label(),
+      active(true),
+      default_value('Transfer to Safety cannot be completed, one or more connection components are inactive. Please check the configuration and re-execute the action.'),
+      system_managed(true)
+   ),
+   Message transfer_to_safety_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Transfer to Safety'),
+      system_managed(true)
+   ),
+   Message transfer_to_safety_message__v(
+      label(),
+      active(true),
+      default_value('The Complaint information has already been shared with safety on ${lastSentToSafetyDate}, executing the action may result in duplicate data, are you sure you wish to proceed?'),
+      system_managed(true)
+   )
+);

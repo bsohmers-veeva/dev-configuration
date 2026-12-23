@@ -1,0 +1,370 @@
+RECREATE Messagegroup qms_record_check_insight__v (
+   label('QMS Record Check Insight'),
+   active(true),
+   Message accept_all__v(
+      label(),
+      active(true),
+      default_value('Accept All'),
+      system_managed(true)
+   ),
+   Message add_related_record_summary_config__v(
+      label(),
+      active(true),
+      default_value('Add Related Record Summary'),
+      system_managed(true)
+   ),
+   Message blank_field_value__v(
+      label(),
+      active(true),
+      default_value('[blank]'),
+      system_managed(true)
+   ),
+   Message confirm_refresh__v(
+      label(),
+      active(true),
+      default_value('Confirm Insight Refresh'),
+      system_managed(true)
+   ),
+   Message create_field_sugg_insights__v(
+      label(),
+      active(true),
+      default_value('Creating field suggestions insights for Record Check Result with ID [${recordCheckResultId}]'),
+      system_managed(true)
+   ),
+   Message create_field_sugg_insights_success__v(
+      label(),
+      active(true),
+      default_value('Creation of field suggestions insights for Record Check Result with ID [${recordCheckResultId}] was successful'),
+      system_managed(true)
+   ),
+   Message create_record_check_insight__v(
+      label(),
+      active(true),
+      default_value('Create Quality Record Check Insight'),
+      system_managed(true)
+   ),
+   Message create_rrsum_field_insights__v(
+      label(),
+      active(true),
+      default_value('Creating summary field insights for Record Check Result with ID [${recordCheckResultId}]'),
+      system_managed(true)
+   ),
+   Message create_rrsum_field_insights_success__v(
+      label(),
+      active(true),
+      default_value('Creation of summary field insights for Record Check Result with ID [${recordCheckResultId}] was successful'),
+      system_managed(true)
+   ),
+   Message del_field_sugg_insights__v(
+      label(),
+      active(true),
+      default_value('Deleting field suggestions insights for Record Check Result with ID [${recordCheckResultId}]'),
+      system_managed(true)
+   ),
+   Message del_field_sugg_insights_success__v(
+      label(),
+      active(true),
+      default_value('Deletion of field suggestions insights for Record Check Result with ID [${recordCheckResultId}] was successful'),
+      system_managed(true)
+   ),
+   Message del_rrsum_field_insights__v(
+      label(),
+      active(true),
+      default_value('Deleting summary field insights for Record Check Result with ID [${recordCheckResultId}]'),
+      system_managed(true)
+   ),
+   Message del_rrsum_field_insights_success__v(
+      label(),
+      active(true),
+      default_value('Deletion of summary field insights for Record Check Result with ID [${recordCheckResultId}] was successful'),
+      system_managed(true)
+   ),
+   Message dup_related_record_summary_err__v(
+      label(),
+      active(true),
+      default_value('Only one related record summary is allowed per Related Object and Inbound Field combination'),
+      system_managed(true)
+   ),
+   Message end_processing_rc_insights__v(
+      label(),
+      active(true),
+      default_value('Completed insights job for Record Check Result with ID [${recordCheckResultId}]'),
+      system_managed(true)
+   ),
+   Message error_failed_to_fetch__v(
+      label(),
+      active(true),
+      default_value('Failed to fetch associated related records'),
+      system_managed(true)
+   ),
+   Message error_fetching_related__v(
+      label(),
+      active(true),
+      default_value('Error fetching related records'),
+      system_managed(true)
+   ),
+   Message error_no_rcr_id__v(
+      label(),
+      active(true),
+      default_value('The given Record Check Result Record ID must contain a value'),
+      system_managed(true)
+   ),
+   Message error_no_read_related_events__v(
+      label(),
+      active(true),
+      default_value('You do not have permissions to view Related Objects'),
+      system_managed(true)
+   ),
+   Message error_no_source_object_name__v(
+      label(),
+      active(true),
+      default_value('The given Source Object Name must contain a value'),
+      system_managed(true)
+   ),
+   Message error_selected_record_id__v(
+      label(),
+      active(true),
+      default_value('Selected Record IDs must have a value'),
+      system_managed(true)
+   ),
+   Message error_selected_record_ids__v(
+      label(),
+      active(true),
+      default_value('There must be Selected Record IDs'),
+      system_managed(true)
+   ),
+   Message error_selected_records_limit__v(
+      label(),
+      active(true),
+      default_value('Only 20 related records can be selected at a time'),
+      system_managed(true)
+   ),
+   Message error_suggestions__v(
+      label(),
+      active(true),
+      default_value('There was an error while retrieving field suggestions.'),
+      system_managed(true)
+   ),
+   Message error_too_many_records__v(
+      label(),
+      active(true),
+      default_value('Too many records selected'),
+      system_managed(true)
+   ),
+   Message failed_field_permission__v(
+      label(),
+      active(true),
+      default_value('User with ID [${userId}] does not have read permission for field [${fieldName}] on object [${objectName}]'),
+      system_managed(true)
+   ),
+   Message failed_object_permission__v(
+      label(),
+      active(true),
+      default_value('User with ID [${userId}] does not have read permission for object [${objectName}]'),
+      system_managed(true)
+   ),
+   Message failed_object_type_permission__v(
+      label(),
+      active(true),
+      default_value('User with ID [${userId}] does not have read permission for object type [${objectType}] on object [${objectName}]'),
+      system_managed(true)
+   ),
+   Message field_suggestion_prompt__v(
+      label(),
+      active(true),
+      default_value('Update ${fieldLabel} to ${fieldSuggestion}'),
+      system_managed(true)
+   ),
+   Message field_suggestion_tiers__v(
+      label(),
+      active(true),
+      default_value('Field Suggestion Tiers'),
+      system_managed(true)
+   ),
+   Message field_values_to_summarize__v(
+      label(),
+      active(true),
+      default_value('Field Values to Summarize'),
+      system_managed(true)
+   ),
+   Message fields_inactive_error__v(
+      label(),
+      active(true),
+      default_value('Fields [${inactiveFields}] are Inactive.'),
+      system_managed(true)
+   ),
+   Message generating_insights__v(
+      label(),
+      active(true),
+      default_value('New insights are being generated. Please refresh the browser periodically to view updates once they are available.'),
+      system_managed(true)
+   ),
+   Message group_by_field_label__v(
+      label(),
+      active(true),
+      default_value('Group by Field ${groupByFieldNumber}'),
+      system_managed(true)
+   ),
+   Message insight_config_not_active__v(
+      label(),
+      active(true),
+      default_value('Insights configuration for Record Check Result with ID [${recordCheckResultId}] is not active'),
+      system_managed(true)
+   ),
+   Message insights_config_not_found__v(
+      label(),
+      active(true),
+      default_value('Could not find insights configuration for Record Check Result with ID [${recordCheckResultId}]'),
+      system_managed(true)
+   ),
+   Message likely__v(
+      label(),
+      active(true),
+      default_value('Likely'),
+      system_managed(true)
+   ),
+   Message no_field_suggestions_insights__v(
+      label(),
+      active(true),
+      default_value('No field suggestions insights were created for Record Check Result with ID [${recordCheckResultId}]'),
+      system_managed(true)
+   ),
+   Message no_insights_available__v(
+      label(),
+      active(true),
+      default_value('No Insights Available'),
+      system_managed(true)
+   ),
+   Message no_insights_exist__v(
+      label(),
+      active(true),
+      default_value('No recurrences or insights exist for this record.'),
+      system_managed(true)
+   ),
+   Message no_recurrences_found__v(
+      label(),
+      active(true),
+      default_value('Ending insights process because no recurrences were found for Record Check Result with ID [${recordCheckResultId}]'),
+      system_managed(true)
+   ),
+   Message no_suggestions__v(
+      label(),
+      active(true),
+      default_value('No field suggestions were found.'),
+      system_managed(true)
+   ),
+   Message no_summary_field_insights__v(
+      label(),
+      active(true),
+      default_value('No summary field insights were created for Record Check Result with ID [${recordCheckResultId}]'),
+      system_managed(true)
+   ),
+   Message ok__v(
+      label(),
+      active(true),
+      default_value('OK'),
+      system_managed(true)
+   ),
+   Message probable__v(
+      label(),
+      active(true),
+      default_value('Probable'),
+      system_managed(true)
+   ),
+   Message quality_record_check_insights__v(
+      label(),
+      active(true),
+      default_value('Quality Record Check Insights'),
+      system_managed(true)
+   ),
+   Message rcr_type_read_perm__v(
+      label(),
+      active(true),
+      default_value('Record Check Result Object (${rcrObjectTypeLabel} object type) - Read permission'),
+      system_managed(true)
+   ),
+   Message refresh_insights__v(
+      label(),
+      active(true),
+      default_value('Refresh Insights'),
+      system_managed(true)
+   ),
+   Message refresh_warning__v(
+      label(),
+      active(true),
+      default_value('Refreshing will delete existing insights and create new ones. Are you sure you want to proceed?'),
+      system_managed(true)
+   ),
+   Message reject_all__v(
+      label(),
+      active(true),
+      default_value('Reject All'),
+      system_managed(true)
+   ),
+   Message relate_to_source__v(
+      label(),
+      active(true),
+      default_value('Relate to Source'),
+      system_managed(true)
+   ),
+   Message related__v(
+      label(),
+      active(true),
+      default_value('Related'),
+      system_managed(true)
+   ),
+   Message related_record_summaries__v(
+      label(),
+      active(true),
+      default_value('Related Record Summaries'),
+      system_managed(true)
+   ),
+   Message related_records_to_summarize__v(
+      label(),
+      active(true),
+      default_value('Related Records to Summarize'),
+      system_managed(true)
+   ),
+   Message similarity_score_less_than_tier_error__v(
+      label(),
+      active(true),
+      default_value('Select a minimum similarity score (%) that is less than the minimum similarity score for the ${tierName} tier.'),
+      system_managed(true)
+   ),
+   Message start_processing_rc_insights__v(
+      label(),
+      active(true),
+      default_value('Starting insights job for Record Check Result with ID [${recordCheckResultId}]'),
+      system_managed(true)
+   ),
+   Message statistics_text__v(
+      label(),
+      active(true),
+      default_value('These are the top field values amongst recurring ${sourceObjectTypePluralLabel}'),
+      system_managed(true)
+   ),
+   Message summary_fields_selector_size_error__v(
+      label(),
+      active(true),
+      default_value('Select at most ${maxFields} fields to summarize.'),
+      system_managed(true)
+   ),
+   Message view_gathered_insights__v(
+      label(),
+      active(true),
+      default_value('View gathered insights'),
+      system_managed(true)
+   ),
+   Message view_insights_perm_error__v(
+      label(),
+      active(true),
+      default_value('You cannot view these insights because you do not have adequate read permissions on the [${objectName}] object.'),
+      system_managed(true)
+   ),
+   Message view_statistics__v(
+      label(),
+      active(true),
+      default_value('View Statistics'),
+      system_managed(true)
+   )
+);

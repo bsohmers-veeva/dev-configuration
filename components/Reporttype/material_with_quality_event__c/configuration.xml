@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:downRelationships>
+        <vrt:downRelationship key="quality_event_material__v.material__v">
+            <vrt:upRelationships>
+                <vrt:upRelationship key="quality_event_material__v.quality_event__v" />
+            </vrt:upRelationships>
+        </vrt:downRelationship>
+    </vrt:downRelationships>
+</vrt:reportType>

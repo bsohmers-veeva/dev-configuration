@@ -1,0 +1,16 @@
+RECREATE Picklist signature_status__sys (
+   label('Signature Status'),
+   active(true),
+   Picklistentry current__sys(
+      value('Current'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry obsolete__sys(
+      value('Obsolete'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

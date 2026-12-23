@@ -1,0 +1,28 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.controlled_copy_trace__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="autonumber_prefix__v" />
+            <vault:field reference="autonumber_prefix_pattern__v" />
+            <vault:field reference="delivery_package_id__v" />
+            <vault:field reference="include_signature_page__v" />
+            <vault:field reference="migrated__v" />
+            <vault:field reference="number_of_copies_in_package__v" />
+            <vault:field reference="released_from_vault__v" />
+            <vault:field reference="requested_by__v" />
+            <vault:field reference="user_action_label__v" />
+            <vault:field reference="vault_doc__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

@@ -1,0 +1,7 @@
+RECREATE Checklisttype complaint_checklisttype__v (
+   label('Complaint Checklist Type'),
+   active(true),
+   target_object('Object.complaint__v'),
+   target_object_type('Objecttype.complaint__v.base__v'),
+   version_controlled(false)
+);

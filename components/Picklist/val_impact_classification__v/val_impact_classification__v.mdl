@@ -1,0 +1,16 @@
+RECREATE Picklist val_impact_classification__v (
+   label('Classification'),
+   active(true),
+   Picklistentry direct_impact__v(
+      value('Direct Impact'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry no_direct_impact__v(
+      value('No Direct Impact'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

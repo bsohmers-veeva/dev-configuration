@@ -1,0 +1,8 @@
+RECREATE Pagelayout generate_translation_copy_user_input_det__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Generate Translation Copy User Input Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,14 @@
+RECREATE Jobmetadata cifu_auto_retry_job__v (
+   label('Complaint Intake Follow-Up Auto Retry'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Automatically generates subsequent Follow-Up request attempts on Complaint Intakes and sends the external notification where contact method is email.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.complaints.job.ComplaintIntakeFollowUpAutoRetryJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

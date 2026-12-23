@@ -1,0 +1,18 @@
+RECREATE Notificationtemplate val_link_entity_to_family_success__v (
+   label('Val Add Entity to Family Success'),
+   active(true),
+   description('The notification sent to a user after successfully adding a Validation Entity to an Entity Family.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_inventory_item__v'),
+   subject('Successfully synchronized Validation Entity with Entity Family'),
+   notification('
+<p>The job to synchronize entity ${Custom.inventoryItemLink} across entity family ${Custom.newEntityFamilyLink} has completed.
+<br/>
+${Custom.numReqEntVerRecordsSaved} requirement entity version records were created.</p>'),
+   email_body('
+<p>The job to synchronize entity ${Custom.inventoryItemLink} across entity family ${Custom.newEntityFamilyLink} has completed.
+<br/>
+${Custom.numReqEntVerRecordsSaved} requirement entity version records were created.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

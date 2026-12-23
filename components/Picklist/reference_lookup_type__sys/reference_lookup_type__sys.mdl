@@ -1,0 +1,41 @@
+RECREATE Picklist reference_lookup_type__sys (
+   label('Reference Lookup Type'),
+   active(true),
+   Picklistentry picklist__sys(
+      value('Picklist'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry object__sys(
+      value('Object'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry lifecycle_state__sys(
+      value('Lifecycle State'),
+      order(2),
+      active(false)
+   ),
+   Picklistentry object_lifecycle_state__sys(
+      value('Object Lifecycle State'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry document_lifecycle_state__sys(
+      value('Document Lifecycle State'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry document_type__sys(
+      value('Document Type'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry generic__sys(
+      value('Generic'),
+      order(6),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

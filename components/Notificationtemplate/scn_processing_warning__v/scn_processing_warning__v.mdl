@@ -1,0 +1,15 @@
+RECREATE Notificationtemplate scn_processing_warning__v (
+   label('Supplier Change Notification: Warning'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Supplier Change Notification: Processing Succeeded with Warnings'),
+   notification('
+       <p>The Supplier Change Notification Email Processor successfully created Supplier Change Notification Record <a href="${Custom.scnRecordLink}">${Custom.scnRecordName}</a> for Email Record <a href="${Custom.emailRecordLink}">${Custom.emailRecordName}</a> but completed with warnings:</p>
+       <p>${Custom.warningMessage}</p>
+   '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

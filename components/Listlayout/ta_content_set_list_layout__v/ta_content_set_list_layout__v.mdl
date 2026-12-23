@@ -1,0 +1,18 @@
+RECREATE Listlayout ta_content_set_list_layout__v (
+   label('TA Content Set Listlayout'),
+   active(true),
+   description('Listlayout for the Cancelled TA grid that contains a content set column'),
+   object('training_assignment__v'),
+   Listlayoutitem ta_content_set_col__v(
+      label('Content Set'),
+      active(true),
+      control_label('Content Set'),
+      field_key(),
+      is_available(true),
+      is_editable(false),
+      layout_item_type('Control'),
+      object_control('Objectcontrol.ta_content_set__v'),
+      object_control_properties(),
+      omit_header_label()
+   )
+);

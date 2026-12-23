@@ -1,0 +1,46 @@
+RECREATE Picklist number_of_devices_based_on__v (
+   label('Number of Devices based on'),
+   active(true),
+   Picklistentry devices_placed_on_the_market_or_put_into__v(
+      value('Devices placed on the market or put into service'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry units_distributed_within_each_time_perio__v(
+      value('Units distributed within each time period'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry number_of_tests_performed__v(
+      value('Number of tests performed'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry number_of_episodes_of_use_for_reusable__v(
+      value('Number of episodes of use (for reusable devices)'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry active_installed_base__v(
+      value('Active installed base'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry units_distributed_from_the_date_of_decla__v(
+      value('Units distributed from the date of declaration of conformity/CE mark approval to the end date of each time period'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry number_of_devices_implanted__v(
+      value('Number of devices implanted'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry other_describe__v(
+      value('Other - describe'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

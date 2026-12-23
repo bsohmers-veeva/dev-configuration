@@ -1,0 +1,11 @@
+RECREATE Picklist country_relationship_type__v (
+   label('Relationship Type'),
+   active(true),
+   Picklistentry region__v(
+      value('Region'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

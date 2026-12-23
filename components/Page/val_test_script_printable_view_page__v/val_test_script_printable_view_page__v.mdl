@@ -1,0 +1,14 @@
+RECREATE Page val_test_script_printable_view_page__v (
+   label('Validation Printable View for Test Script'),
+   active(true),
+   client_distribution(),
+   default_client_code('validation_test_script_printable_view_page__v'),
+   description('The Test Script page is where printable view on a particular Test Script can be generated.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.val.ui.controller.TestScriptPrintableViewPageController'),
+   url_path_name('validation-test-script-printable-view')
+);

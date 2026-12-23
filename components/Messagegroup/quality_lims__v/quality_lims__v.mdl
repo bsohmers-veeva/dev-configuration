@@ -1,0 +1,1780 @@
+RECREATE Messagegroup quality_lims__v (
+   label('Quality LIMS'),
+   active(true),
+   Message actual__v(
+      label(),
+      active(true),
+      default_value('Actual'),
+      system_managed(true)
+   ),
+   Message actual_result__v(
+      label(),
+      active(true),
+      default_value('Actual Result'),
+      system_managed(true)
+   ),
+   Message add_samples_action_name__v(
+      label(),
+      active(true),
+      default_value('Add Samples'),
+      system_managed(true)
+   ),
+   Message add_tests__v(
+      label(),
+      active(true),
+      default_value('Add Tests'),
+      system_managed(true)
+   ),
+   Message add_tests_to_test_set__v(
+      label(),
+      active(true),
+      default_value('Add Tests to Test Set'),
+      system_managed(true)
+   ),
+   Message additions__v(
+      label(),
+      active(true),
+      default_value('${count} Addition(s)'),
+      system_managed(true)
+   ),
+   Message address_invalid_results__v(
+      label(),
+      active(true),
+      default_value('All invalid or required ${resultObjectPluralLabel} must be addressed before proceeding.'),
+      system_managed(true)
+   ),
+   Message address_results_before_proceeding__v(
+      label(),
+      active(true),
+      default_value('All invalid or required results must be addressed before proceeding.'),
+      system_managed(true)
+   ),
+   Message address_results_before_reviewing__v(
+      label(),
+      active(true),
+      default_value('All invalid or required results must be addressed before reviewing.'),
+      system_managed(true)
+   ),
+   Message alert__v(
+      label(),
+      active(true),
+      default_value('${count} Alert(s)'),
+      system_managed(true)
+   ),
+   Message alert_label__v(
+      label(),
+      active(true),
+      default_value('Alert'),
+      system_managed(true)
+   ),
+   Message amount__v(
+      label(),
+      active(true),
+      default_value('Amount'),
+      system_managed(true)
+   ),
+   Message annotations__v(
+      label(),
+      active(true),
+      default_value('${count} Annotation(s)'),
+      system_managed(true)
+   ),
+   Message auto_mapping_picklist_label__v(
+      label(),
+      active(true),
+      default_value('Spec Data Auto-Mapping Options'),
+      system_managed(true)
+   ),
+   Message block_create_delete_message__v(
+      label(),
+      active(true),
+      default_value('Unable to create or delete this record as this is a system managed record.'),
+      system_managed(true)
+   ),
+   Message cai_blocked_caca_cannot_proceed__v(
+      label(),
+      active(true),
+      default_value('Change Analysis Completion Action cannot proceed as ${recordName} is blocked'),
+      system_managed(true)
+   ),
+   Message cai_impacted_state__v(
+      label(),
+      active(true),
+      default_value('Lifecycle State'),
+      system_managed(true)
+   ),
+   Message cai_impacted_version__v(
+      label(),
+      active(true),
+      default_value('Impacted Version'),
+      system_managed(true)
+   ),
+   Message cai_needs_new_version__v(
+      label(),
+      active(true),
+      default_value('${recordName}: ${changeAnalysisItemObjectLabel} does not have a new version.'),
+      system_managed(true)
+   ),
+   Message cai_new_state__v(
+      label(),
+      active(true),
+      default_value('Lifecycle State'),
+      system_managed(true)
+   ),
+   Message cai_new_version__v(
+      label(),
+      active(true),
+      default_value('New Version'),
+      system_managed(true)
+   ),
+   Message cai_reason_for_change__v(
+      label(),
+      active(true),
+      default_value('Reason For Change'),
+      system_managed(true)
+   ),
+   Message cai_record_type__v(
+      label(),
+      active(true),
+      default_value('Record Type'),
+      system_managed(true)
+   ),
+   Message calc_results_missing_formula__v(
+      label(),
+      active(true),
+      default_value('Calculation Formulas are missing for the following Lab Result Definitions: ${recordName}'),
+      system_managed(true)
+   ),
+   Message calculated_record_edit__v(
+      label(),
+      active(true),
+      default_value('Changes cannot be made to calculated ${pluralObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message calculated_result_has_no_target__v(
+      label(),
+      active(true),
+      default_value('The following calculated ${resultObjectPluralLabel} cannot be resolved because their ${resultVariableObjectPluralLabel} cannot locate a valid target:${errorRecords}'),
+      system_managed(true)
+   ),
+   Message calculated_result_no_target__v(
+      label(),
+      active(true),
+      default_value('The following Calculated Lab Results cannot be resolved because their Calculation Variables have no targets:${recordName}'),
+      system_managed(true)
+   ),
+   Message calculated_result_not_complete__v(
+      label(),
+      active(true),
+      default_value('The following calculated ${resultObjectPluralLabel} cannot be resolved because the target of their ${resultVariableObjectPluralLabel} is not yet complete:${errorRecords}'),
+      system_managed(true)
+   ),
+   Message calculated_result_target_no_value__v(
+      label(),
+      active(true),
+      default_value('The following calculated ${resultObjectPluralLabel} cannot be resolved because the target of their ${resultVariableObjectPluralLabel} have no value:${errorRecords}'),
+      system_managed(true)
+   ),
+   Message calculated_result_test_not_complete__v(
+      label(),
+      active(true),
+      default_value('The following Calculated Lab Results cannot be resolved because one or more Calculation Variables reference Lab Results in Lab Tests that are not yet complete:${recordName}'),
+      system_managed(true)
+   ),
+   Message calculation_steps_wrong_order__v(
+      label(),
+      active(true),
+      default_value('${recordName}: Calculations found in ${testDefinitionResultRecordName} are in incompatible order'),
+      system_managed(true)
+   ),
+   Message cannot_cancel_ca_effective__v(
+      label(),
+      active(true),
+      default_value('Could not Cancel ${changeAnalysisName} because related records are effective.'),
+      system_managed(true)
+   ),
+   Message cannot_cancel_lab_test__v(
+      label(),
+      active(true),
+      default_value('${pluralObjectLabel} that have a ${fieldLabel} ${fieldType} or any ${childObjectLabel} in the Entered state type cannot be cancelled.'),
+      system_managed(true)
+   ),
+   Message cannot_change_version_object_type__v(
+      label(),
+      active(true),
+      default_value('You cannot change the object type of an existing versioned record.'),
+      system_managed(true)
+   ),
+   Message cannot_cnv_change_analysis__v(
+      label(),
+      active(true),
+      default_value('Cannot create new version as ${recordName} is already in active Change Analysis ${caRecordName}'),
+      system_managed(true)
+   ),
+   Message cannot_include_in_reduced_testing__v(
+      label(),
+      active(true),
+      default_value('Unable to save ${sampleActionLabel} with "${sampleActionReducedTestingLabel}" set to true. The associated ${sampleDefLabel}, ${sampleDefinitionName}, has "${sampleDefReducedTestingLabel}" set to false.'),
+      system_managed(true)
+   ),
+   Message cannot_modify_effective_records__v(
+      label(),
+      active(true),
+      default_value('You cannot modify ${objectLabel} records that are Effective, including adding or removing related records.'),
+      system_managed(true)
+   ),
+   Message cannot_transition_state__v(
+      label(),
+      active(true),
+      default_value('Could not transition the record ''${objectLabel}'' to the ''${lifecycleState}'' state type. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message cannot_transition_state_type__v(
+      label(),
+      active(true),
+      default_value('Could not transition ${count} ${objectLabel}(s) to the ''${lifecycleState}'' state type. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message cant_edit_result__v(
+      label(),
+      active(true),
+      default_value('Value cannot be edited if result is complete'),
+      system_managed(true)
+   ),
+   Message change_analysis_blocked__v(
+      label(),
+      active(true),
+      default_value('${recordName}: ${changeAnalysisObjectLabel} is blocked.'),
+      system_managed(true)
+   ),
+   Message change_analysis_original_record__v(
+      label(),
+      active(true),
+      default_value('Original changed record'),
+      system_managed(true)
+   ),
+   Message change_analysis_sd_references_sp__v(
+      label(),
+      active(true),
+      default_value('Spec Data ${impactedRecord} references Sample Plan ${causingRecord}'),
+      system_managed(true)
+   ),
+   Message change_analysis_sd_references_td__v(
+      label(),
+      active(true),
+      default_value('Spec Data ${impactedRecord} references Test Definition ${causingRecord}'),
+      system_managed(true)
+   ),
+   Message change_analysis_td_references_sd__v(
+      label(),
+      active(true),
+      default_value('Test Definition ${impactedRecord} references Spec Data ${causingRecord}'),
+      system_managed(true)
+   ),
+   Message change_analysis_td_references_td__v(
+      label(),
+      active(true),
+      default_value('Test Definition ${impactedRecord} references other Test Definition ${causingRecord}'),
+      system_managed(true)
+   ),
+   Message change_cancelled_version_to__v(
+      label(),
+      active(true),
+      default_value('Change Cancelled ${associatedObjectLabel} Versions To'),
+      system_managed(true)
+   ),
+   Message change_reason__v(
+      label(),
+      active(true),
+      default_value('Change Reason'),
+      system_managed(true)
+   ),
+   Message check_syntax__v(
+      label(),
+      active(true),
+      default_value('Check Syntax'),
+      system_managed(true)
+   ),
+   Message circular_lab_location_reference__v(
+      label(),
+      active(true),
+      default_value('A circular reference has been created within the locations.${locationChain}'),
+      system_managed(true)
+   ),
+   Message circular_lrd_variable_reference__v(
+      label(),
+      active(true),
+      default_value('A circular reference has been created within the variables.${lrdChain}'),
+      system_managed(true)
+   ),
+   Message circular_tdr_var_reference__v(
+      label(),
+      active(true),
+      default_value('A circular reference has been created within the variables.${tdrChain}'),
+      system_managed(true)
+   ),
+   Message comments__v(
+      label(),
+      active(true),
+      default_value('Comments'),
+      system_managed(true)
+   ),
+   Message complete_test_set_with_error__v(
+      label(),
+      active(true),
+      default_value('Unable to Complete Test. Tests ''${testNames}'' are in error'),
+      system_managed(true)
+   ),
+   Message complete_with_error__v(
+      label(),
+      active(true),
+      default_value('Unable to Complete Test. Results ''${resultNames}'' are in error'),
+      system_managed(true)
+   ),
+   Message composed_error__v(
+      label(),
+      active(true),
+      default_value('Criteria: ''${criteria}'' is invalid. Reason: ${reason}'),
+      system_managed(true)
+   ),
+   Message const_value_not_defined__v(
+      label(),
+      active(true),
+      default_value('The following calculation constants have no constant value defined: ${constantList}'),
+      system_managed(true)
+   ),
+   Message constant_error__v(
+      label(),
+      active(true),
+      default_value('Error finding ${objectLabel} record with id ''${recordId}'''),
+      system_managed(true)
+   ),
+   Message constant_val_error__v(
+      label(),
+      active(true),
+      default_value('Error finding ${objectLabel} record for ${constantLabel} with id ''${recordId}'''),
+      system_managed(true)
+   ),
+   Message create_from_inactive__v(
+      label(),
+      active(true),
+      default_value('You cannot create a new version of ${recordName} because it is inactive.'),
+      system_managed(true)
+   ),
+   Message create_from_invalid__v(
+      label(),
+      active(true),
+      default_value('You cannot create a new version of ${recordName} because it is invalid.'),
+      system_managed(true)
+   ),
+   Message create_from_locked_grandparent__v(
+      label(),
+      active(true),
+      default_value('Records associated to ${childObjectPluralName} associated to locked ${parentObjectPluralName} cannot be created.'),
+      system_managed(true)
+   ),
+   Message create_from_locked_parent__v(
+      label(),
+      active(true),
+      default_value('Records associated to locked ${parentObjectPluralName} cannot be created.'),
+      system_managed(true)
+   ),
+   Message create_from_previous_version__v(
+      label(),
+      active(true),
+      default_value('You can only create a new version from the latest version: ${recordName}'),
+      system_managed(true)
+   ),
+   Message create_new_version__v(
+      label(),
+      active(true),
+      default_value('This action creates a new version of this record and its related records, allowing you to make updates without affecting the currently effective record.'),
+      system_managed(true)
+   ),
+   Message create_new_version_header__v(
+      label(),
+      active(true),
+      default_value('Create New Version'),
+      system_managed(true)
+   ),
+   Message create_new_version_pre_effective__v(
+      label(),
+      active(true),
+      default_value('You cannot create a new version when there is a record waiting to become effective.'),
+      system_managed(true)
+   ),
+   Message created_by__v(
+      label(),
+      active(true),
+      default_value('Created By'),
+      system_managed(true)
+   ),
+   Message criteria_name__v(
+      label(),
+      active(true),
+      default_value('Criteria Name'),
+      system_managed(true)
+   ),
+   Message data_entry_method_must_be_calc_error__v(
+      label(),
+      active(true),
+      default_value('${dataEntryFieldLabel} must be ''${calcPicklistLabel}'' if this ${resultDefLabel} has ${resultVarDefPluralLabel} or a ${calcFormulaLabel}.'),
+      system_managed(true)
+   ),
+   Message date_time__v(
+      label(),
+      active(true),
+      default_value('Date Time'),
+      system_managed(true)
+   ),
+   Message dates_not_compatible__v(
+      label(),
+      active(true),
+      default_value('${recordName}: Cannot set effective date. ${recordToSetDateName} cannot have effective date set because ${badDateRecordName}''s dates are not compatible.'),
+      system_managed(true)
+   ),
+   Message default_step_name__v(
+      label(),
+      active(true),
+      default_value('Default Step'),
+      system_managed(true)
+   ),
+   Message default_test_step_name__v(
+      label(),
+      active(true),
+      default_value('Default Step'),
+      system_managed(true)
+   ),
+   Message depends_on_test_definition_result__v(
+      label(),
+      active(true),
+      default_value('Depends on ${testDefResFieldLabel}'),
+      system_managed(true)
+   ),
+   Message diff_protocol_error__v(
+      label(),
+      active(true),
+      default_value('The Protocol on the selected Specification (${selectedProtocol}) does not match the Protocol on another Specification already mapped to this same Material/Country or Material/Organization combination (${existingProtocol}).'),
+      system_managed(true)
+   ),
+   Message do_not_include_mapping__v(
+      label(),
+      active(true),
+      default_value('Do Not Include Spec Data Mapping'),
+      system_managed(true)
+   ),
+   Message edit_permission__v(
+      label(),
+      active(true),
+      default_value('Edit'),
+      system_managed(true)
+   ),
+   Message effective_protocol_missing_sample_def__v(
+      label(),
+      active(true),
+      default_value('Effective Protocols must contain at least one Sample Definition.'),
+      system_managed(true)
+   ),
+   Message effective_required_field_missing__v(
+      label(),
+      active(true),
+      default_value('${recordName}: Effective ${pluralObjectLabel} must have a populated ${fieldLabel} field.'),
+      system_managed(true)
+   ),
+   Message empty_steps_and_inputs__v(
+      label(),
+      active(true),
+      default_value('This test step contains no results or test inputs. Please review the procedure before continuing.'),
+      system_managed(true)
+   ),
+   Message end_date_set__v(
+      label(),
+      active(true),
+      default_value('${recordName}: Cannot set effective date. ${recordWithEndDate} has an upcoming effective end date.'),
+      system_managed(true)
+   ),
+   Message error_reading_record__v(
+      label(),
+      active(true),
+      default_value('Could not find ''${objectName}'' with ID ''${id}'''),
+      system_managed(true)
+   ),
+   Message error_running_cnv_job__v(
+      label(),
+      active(true),
+      default_value('Create New Version action was unable to be run.'),
+      system_managed(true)
+   ),
+   Message evaluation_error__v(
+      label(),
+      active(true),
+      default_value('Error evaluating expression. Reason: ${reason}'),
+      system_managed(true)
+   ),
+   Message exceeds_max_length__v(
+      label(),
+      active(true),
+      default_value('Value exceeds maximum supported length.'),
+      system_managed(true)
+   ),
+   Message exceeds_max_value__v(
+      label(),
+      active(true),
+      default_value('Value exceeds maximum supported value.'),
+      system_managed(true)
+   ),
+   Message exceeds_max_value_error__v(
+      label(),
+      active(true),
+      default_value('Please enter a value less than or equal to ${max_value}.'),
+      system_managed(true)
+   ),
+   Message exceeds_min_value__v(
+      label(),
+      active(true),
+      default_value('Value exceeds minimum supported value.'),
+      system_managed(true)
+   ),
+   Message exit_test_button__v(
+      label(),
+      active(true),
+      default_value('Exit test'),
+      system_managed(true)
+   ),
+   Message expand_document_button_label_hide__v(
+      label(),
+      active(true),
+      default_value('Click to hide document'),
+      system_managed(true)
+   ),
+   Message expand_document_button_label_show__v(
+      label(),
+      active(true),
+      default_value('Click to show document'),
+      system_managed(true)
+   ),
+   Message expected_result__v(
+      label(),
+      active(true),
+      default_value('Expected Result'),
+      system_managed(true)
+   ),
+   Message family__v(
+      label(),
+      active(true),
+      default_value('Family'),
+      system_managed(true)
+   ),
+   Message family_type__v(
+      label(),
+      active(true),
+      default_value('${parentType} > ${childType}'),
+      system_managed(true)
+   ),
+   Message field_not_effective__v(
+      label(),
+      active(true),
+      default_value('The selected ${objectLabel} is not Effective'),
+      system_managed(true)
+   ),
+   Message formula_error__v(
+      label(),
+      active(true),
+      default_value('Formula is invalid: ${reason}'),
+      system_managed(true)
+   ),
+   Message formula_missing__v(
+      label(),
+      active(true),
+      default_value('A formula must be provided.'),
+      system_managed(true)
+   ),
+   Message formula_on_non_calc_result_error__v(
+      label(),
+      active(true),
+      default_value('${calcFormulaLabel} is only applicable for ${resultDefPluralLabel} with a ${dataEntryFieldLabel} of ''${calcPicklistLabel}''.'),
+      system_managed(true)
+   ),
+   Message formula_return_type_invalid__v(
+      label(),
+      active(true),
+      default_value('${variableName} variable expects data type ${expectedDataType} but formula returned ${actualDataType}.'),
+      system_managed(true)
+   ),
+   Message functions__v(
+      label(),
+      active(true),
+      default_value('Functions'),
+      system_managed(true)
+   ),
+   Message generic_integration_error__v(
+      label(),
+      active(true),
+      default_value('Unable to process integration request. Please contact your business administrator.'),
+      system_managed(true)
+   ),
+   Message global_const_value_record_limit__v(
+      label(),
+      active(true),
+      default_value('Global Constants can only have 1 Constant Value record.'),
+      system_managed(true)
+   ),
+   Message group_record_already_exists__v(
+      label(),
+      active(true),
+      default_value('''${existingRecord}'' already exists. Access that record to create a new version, or enter a different ${objectName} record name.'),
+      system_managed(true)
+   ),
+   Message in_protocol_ad_hoc_sample_and_test_error__v(
+      label(),
+      active(true),
+      default_value('''In Protocol'' is a system field and is only ''True'' if LIMS auto generates this record based on the Protocol.'),
+      system_managed(true)
+   ),
+   Message include_mapping__v(
+      label(),
+      active(true),
+      default_value('Include Spec Data Mapping'),
+      system_managed(true)
+   ),
+   Message inputs__v(
+      label(),
+      active(true),
+      default_value('Inputs'),
+      system_managed(true)
+   ),
+   Message insufficient_page_permissions__v(
+      label(),
+      active(true),
+      default_value('You do not have ${level} access to ${objectLabel}. Please contact your business administrator.'),
+      system_managed(true)
+   ),
+   Message insufficient_permissions__v(
+      label(),
+      active(true),
+      default_value('You do not have access to the test procedure. Please contact your business administrator.'),
+      system_managed(true)
+   ),
+   Message insufficient_results_permissions__v(
+      label(),
+      active(true),
+      default_value('You do not have access to edit test results. Please contact your business administrator.'),
+      system_managed(true)
+   ),
+   Message internal__v(
+      label(),
+      active(true),
+      default_value('internal'),
+      system_managed(true)
+   ),
+   Message invalid_base_tracking_url__v(
+      label(),
+      active(true),
+      default_value('Invalid URL. Please review.'),
+      system_managed(true)
+   ),
+   Message invalid_component_type_for_lrd__v(
+      label(),
+      active(true),
+      default_value('The type of the selected Component does not apply to this Lab Result Definition.'),
+      system_managed(true)
+   ),
+   Message invalid_consumable_component_association__v(
+      label(),
+      active(true),
+      default_value('Components cannot be added to purchased consumables nor other locked consumables.'),
+      system_managed(true)
+   ),
+   Message invalid_date__v(
+      label(),
+      active(true),
+      default_value('Must be a valid date format'),
+      system_managed(true)
+   ),
+   Message invalid_datetime__v(
+      label(),
+      active(true),
+      default_value('Must be a valid date/time format'),
+      system_managed(true)
+   ),
+   Message invalid_expression__v(
+      label(),
+      active(true),
+      default_value('Either the variable ''$result'' is missing or an unsupported variable exists.'),
+      system_managed(true)
+   ),
+   Message invalid_number__v(
+      label(),
+      active(true),
+      default_value('Please enter a valid number.'),
+      system_managed(true)
+   ),
+   Message invalid_picklist__v(
+      label(),
+      active(true),
+      default_value('Must be a valid picklist option'),
+      system_managed(true)
+   ),
+   Message invalid_protocol_result_variable_target__v(
+      label(),
+      active(true),
+      default_value('One or more variable target records are incomplete: ${variableTargetName}'),
+      system_managed(true)
+   ),
+   Message invalid_retest_type__v(
+      label(),
+      active(true),
+      default_value('This action can only be performed on ${testPluralLabel} with ${retestTypeLabel} of ''${rejectReplaceLabel}'''),
+      system_managed(true)
+   ),
+   Message invalid_scientific_notation__v(
+      label(),
+      active(true),
+      default_value('Only numbers or scientific notation accepted.'),
+      system_managed(true)
+   ),
+   Message invalid_spec_data_trace_id_field__v(
+      label(),
+      active(true),
+      default_value('Error: Please use the ${specDataField} field control to select a ${specDataLabel} record.'),
+      system_managed(true)
+   ),
+   Message invalid_target_test_def_aggregate__v(
+      label(),
+      active(true),
+      default_value('For ${pluralObjectTypeLabel}, the ${targetDefLabel} and the ${testDefFieldLabel} of ''${resultDefName}'' must be either the same ${testDefLabel} and version or different ${testDefLabel}.'),
+      system_managed(true)
+   ),
+   Message invalid_target_test_def_basic__v(
+      label(),
+      active(true),
+      default_value('For ${pluralObjectTypeLabel}, the ${targetDefLabel} and the ${testDefFieldLabel} of ''${resultDefName}'' must be the same ${testDefLabel} and version.'),
+      system_managed(true)
+   ),
+   Message invalid_target_test_def_cross_test__v(
+      label(),
+      active(true),
+      default_value('For ${pluralObjectTypeLabel}, the ${targetDefLabel} and the ${testDefFieldLabel} of ''${resultDefName}'' cannot be any version of the same ${testDefLabel}.'),
+      system_managed(true)
+   ),
+   Message invalid_variable_name__v(
+      label(),
+      active(true),
+      default_value('${variableObjectLabel} name ''${recordName}'' must be alphanumeric, with no spaces, and at least one letter.'),
+      system_managed(true)
+   ),
+   Message lab_method_not_effective__v(
+      label(),
+      active(true),
+      default_value('You must select a Lab Method that is in the Effective state type.'),
+      system_managed(true)
+   ),
+   Message lab_sample_already_received__v(
+      label(),
+      active(true),
+      default_value('You cannot update the Based On field for a Lab Sample that has already been received.'),
+      system_managed(true)
+   ),
+   Message lab_test_already_initialized__v(
+      label(),
+      active(true),
+      default_value('You cannot update the Based On field for a Lab Test that has already been initialized.'),
+      system_managed(true)
+   ),
+   Message label_print_quantity__v(
+      label(),
+      active(true),
+      default_value('Number of labels to print'),
+      system_managed(true)
+   ),
+   Message label_print_success__v(
+      label(),
+      active(true),
+      default_value('Label printing request sent successfully.'),
+      system_managed(true)
+   ),
+   Message locked_record_changes__v(
+      label(),
+      active(true),
+      default_value('To make changes you must first create a new version.'),
+      system_managed(true)
+   ),
+   Message locked_test_changes__v(
+      label(),
+      active(true),
+      default_value('To make changes to a locked Test you must first reopen the Test.'),
+      system_managed(true)
+   ),
+   Message manual_child_record_generation_failure__v(
+      label(),
+      active(true),
+      default_value('Error creating related records for the following reason(s): [${errorMessages}]'),
+      system_managed(true)
+   ),
+   Message manual_entries__v(
+      label(),
+      active(true),
+      default_value('${count} Manually Entered'),
+      system_managed(true)
+   ),
+   Message matching_field_values_required__v(
+      label(),
+      active(true),
+      default_value('${recordName}: Effective ${pluralObjectLabel} in object type ${objectType} must have a ${fieldLabel} field value that matches the ${associatedFieldLabel} field on its associated ${associatedObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message material_const_value_record_limit__v(
+      label(),
+      active(true),
+      default_value('Material Constants can only have 1 Constant Value record per Material.'),
+      system_managed(true)
+   ),
+   Message material_constant_missing_reference__v(
+      label(),
+      active(true),
+      default_value('The selected ${protocolLabel} ''${protocolName}'' has a ${materialConstantLabel} that does not contain a Constant Value referencing the ${materialLabel} on this ${batchLabel}'),
+      system_managed(true)
+   ),
+   Message material_supplier_unique_error__v(
+      label(),
+      active(true),
+      default_value('The Material/Organization combination must be unique among all ${objectName} records.'),
+      system_managed(true)
+   ),
+   Message max_length__v(
+      label(),
+      active(true),
+      default_value('Value exceeds the max length of ${maxLength}'),
+      system_managed(true)
+   ),
+   Message max_nested_test_definitions__v(
+      label(),
+      active(true),
+      default_value('You cannot select this ${testDefinitionResultLabel} because that record is already ${numOfMaxNesting} levels removed from the first ${testDefinitionLabel} in the chain. ${testDefinitionChain}'),
+      system_managed(true)
+   ),
+   Message method_children_mismatch__v(
+      label(),
+      active(true),
+      default_value('Cannot transition ''${objectName}'' to Effective. Lab Result Definition and Lab Method Step mismatch.'),
+      system_managed(true)
+   ),
+   Message method_step_mismatch__v(
+      label(),
+      active(true),
+      default_value('Cannot transition ''${methodId}'' to Effective. All ''${childObjectLabel1}'' and ''${childObjectLabel2}'' must have a ''${methodStepLabel}'' assigned if a ''${methodStepLabel}'' exists.'),
+      system_managed(true)
+   ),
+   Message mismatched_spec_protocols__v(
+      label(),
+      active(true),
+      default_value('The Protocol on the Release Specification must match the Protocol on the Control Specification.'),
+      system_managed(true)
+   ),
+   Message missing_associated_record__v(
+      label(),
+      active(true),
+      default_value('${recordName}: ${pluralObjectLabel} must have at least one associated ${associatedObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message missing_associated_record_or__v(
+      label(),
+      active(true),
+      default_value('${recordName}: ${pluralObjectLabel} must have at least one associated ${associatedObjectLabel} or ${associatedObjectLabel2}.'),
+      system_managed(true)
+   ),
+   Message missing_component__v(
+      label(),
+      active(true),
+      default_value('Please select a Component.'),
+      system_managed(true)
+   ),
+   Message missing_field__v(
+      label(),
+      active(true),
+      default_value('There is no ${objectLabel} selected'),
+      system_managed(true)
+   ),
+   Message missing_global_constants__v(
+      label(),
+      active(true),
+      default_value('The selected ${protocolLabel} ''${protocolName}'' contains a ${globalConstantLabel} ''${constantName}'' that does not have any Constant Values'),
+      system_managed(true)
+   ),
+   Message missing_lab_result_definition__v(
+      label(),
+      active(true),
+      default_value('There must be at least one Lab Result Definition for a Lab Method to be effective.'),
+      system_managed(true)
+   ),
+   Message missing_lab_results__v(
+      label(),
+      active(true),
+      default_value('Unable to proceed. No Lab Results exist for Sample Test: ${sampleTestName}'),
+      system_managed(true)
+   ),
+   Message missing_lab_test_set__v(
+      label(),
+      active(true),
+      default_value('An error has occurred. This Lab Test is not part of a Test Set.'),
+      system_managed(true)
+   ),
+   Message missing_sample__v(
+      label(),
+      active(true),
+      default_value('You must select a ${sampleLabel} before you can generate ${testLabel}.'),
+      system_managed(true)
+   ),
+   Message missing_sample_def__v(
+      label(),
+      active(true),
+      default_value('No associated ${sampleDefLabel} for ${sampleActionLabel} with id ''${recordId}'''),
+      system_managed(true)
+   ),
+   Message missing_sample_definition__v(
+      label(),
+      active(true),
+      default_value('${protocolName} ${protocolId} has no associated ${sampleDefinition}'),
+      system_managed(true)
+   ),
+   Message most_recent_not_in_state_type_error__v(
+      label(),
+      active(true),
+      default_value('Most recent ${childObjectName} for ${objectName} with ID ${recordId} is not in state type ${stateType}'),
+      system_managed(true)
+   ),
+   Message new_value__v(
+      label(),
+      active(true),
+      default_value('New Value'),
+      system_managed(true)
+   ),
+   Message no_effective_protocol_error__v(
+      label(),
+      active(true),
+      default_value('You must select a Protocol that is in the Effective state type.'),
+      system_managed(true)
+   ),
+   Message no_effective_version__v(
+      label(),
+      active(true),
+      default_value('No effective version'),
+      system_managed(true)
+   ),
+   Message no_lab_result_definitions__v(
+      label(),
+      active(true),
+      default_value('Effective Lab Methods must contain at least one Lab Result Definition.'),
+      system_managed(true)
+   ),
+   Message no_material_protocol_specification__v(
+      label(),
+      active(true),
+      default_value('You must first specify the Protocol and Specification to use for the ''Material and Country'' or ''Material and Supplier'' combination of this Batch.'),
+      system_managed(true)
+   ),
+   Message no_test_non_calculated_result__v(
+      label(),
+      active(true),
+      default_value('${objectLabel} that do not have an associated ${parentObjectLabel} must have a ${dataEntryFieldLabel} of ${dataEntryValueName}.'),
+      system_managed(true)
+   ),
+   Message no_values_found_error__v(
+      label(),
+      active(true),
+      default_value('No ${recordName} found for ${objectName} with ID ${recordId}'),
+      system_managed(true)
+   ),
+   Message not_boolean__v(
+      label(),
+      active(true),
+      default_value('''${expression}'' is not a valid boolean expression'),
+      system_managed(true)
+   ),
+   Message object_type_required_field_missing__v(
+      label(),
+      active(true),
+      default_value('${recordName}: Effective ${pluralObjectLabel} in object type ${objectType} must have a populated ${fieldLabel} field.'),
+      system_managed(true)
+   ),
+   Message object_types_required_field_missing__v(
+      label(),
+      active(true),
+      default_value('${recordName}: Effective ${pluralObjectLabel} in object types ${objectType} or ${objectType2} must have a populated ${fieldLabel} field.'),
+      system_managed(true)
+   ),
+   Message operators__v(
+      label(),
+      active(true),
+      default_value('Operators'),
+      system_managed(true)
+   ),
+   Message out_of_control__v(
+      label(),
+      active(true),
+      default_value('${count} Result(s) Out of Control'),
+      system_managed(true)
+   ),
+   Message out_of_spec_label__v(
+      label(),
+      active(true),
+      default_value('Out of Specification'),
+      system_managed(true)
+   ),
+   Message out_of_specification__v(
+      label(),
+      active(true),
+      default_value('${count} Result(s) Out of Specification'),
+      system_managed(true)
+   ),
+   Message parse_exception__v(
+      label(),
+      active(true),
+      default_value('An error occurred when parsing the expression ${expression}'),
+      system_managed(true)
+   ),
+   Message pending_lab_results_on_test__v(
+      label(),
+      active(true),
+      default_value('You cannot Complete the test until all Pending lab results have been addressed.'),
+      system_managed(true)
+   ),
+   Message pending_results_on_test_step__v(
+      label(),
+      active(true),
+      default_value('You cannot complete this test step until all ''Pending'' lab results have been addressed.'),
+      system_managed(true)
+   ),
+   Message post_analysis_processes_not_complete__v(
+      label(),
+      active(true),
+      default_value('Post-analysis processes are not complete. Please try again later.'),
+      system_managed(true)
+   ),
+   Message prev_out_of_spec_label__v(
+      label(),
+      active(true),
+      default_value('Previously Out of Specification'),
+      system_managed(true)
+   ),
+   Message previous_value__v(
+      label(),
+      active(true),
+      default_value('Previous Value'),
+      system_managed(true)
+   ),
+   Message previously_out_of_spec__v(
+      label(),
+      active(true),
+      default_value('${count} Result(s) Previously Out of Specification'),
+      system_managed(true)
+   ),
+   Message primary_material_is_intermediate__v(
+      label(),
+      active(true),
+      default_value('The Primary material on the current record is already designated as an intermediate material for ${materialName}. Intermediate materials cannot have additional intermediates associated to them.'),
+      system_managed(true)
+   ),
+   Message print_button__v(
+      label(),
+      active(true),
+      default_value('Print'),
+      system_managed(true)
+   ),
+   Message print_label_header__v(
+      label(),
+      active(true),
+      default_value('Print Labels'),
+      system_managed(true)
+   ),
+   Message print_quantity_zero__v(
+      label(),
+      active(true),
+      default_value('Print quantity must be greater than 0'),
+      system_managed(true)
+   ),
+   Message procedure_document_not_found__v(
+      label(),
+      active(true),
+      default_value('Unable to proceed. Please select a procedure document.'),
+      system_managed(true)
+   ),
+   Message pull_count_exceeds_collected_count__v(
+      label(),
+      active(true),
+      default_value('The Lab Sample pull count exceeds the Lab Sample collected count.'),
+      system_managed(true)
+   ),
+   Message recalculation_required__v(
+      label(),
+      active(true),
+      default_value('Some ${testResultPluralLabel} require recalculation. Please re-evaluate to refresh ${testResultPluralLabel}.'),
+      system_managed(true)
+   ),
+   Message recalculation_required_label__v(
+      label(),
+      active(true),
+      default_value('${resultLabel} requires recalculation'),
+      system_managed(true)
+   ),
+   Message record_missing_field__v(
+      label(),
+      active(true),
+      default_value('${objectLabel} with id ${recordId} is missing ${fieldLabel} field.'),
+      system_managed(true)
+   ),
+   Message record_query_failure__v(
+      label(),
+      active(true),
+      default_value('Error reading ${objectLabel} with id ${recordId}.'),
+      system_managed(true)
+   ),
+   Message reduced_testing_flag_error__v(
+      label(),
+      active(true),
+      default_value('Unable to save Sample Definition Method with Reduced Testing enabled. The joined Sample Definition ${sampleDefinitionName} has Reduced Testing disabled.'),
+      system_managed(true)
+   ),
+   Message reevaluate__v(
+      label(),
+      active(true),
+      default_value('Re-evaluate'),
+      system_managed(true)
+   ),
+   Message referenced_variable_delete_error__v(
+      label(),
+      active(true),
+      default_value('Error: You cannot delete this ${testDefResVarLabel} because it is referenced in the calculation formula.'),
+      system_managed(true)
+   ),
+   Message referenced_variable_update_error__v(
+      label(),
+      active(true),
+      default_value('Error: You cannot make changes to this ${testDefResVarLabel} because it is referenced in the calculation formula.'),
+      system_managed(true)
+   ),
+   Message related_material_has_associated__v(
+      label(),
+      active(true),
+      default_value('The Related material: ${materialName} on the current record already has associated materials defined. A Primary material with related materials cannot also be an Intermediate material.'),
+      system_managed(true)
+   ),
+   Message related_material_has_intermediates__v(
+      label(),
+      active(true),
+      default_value('The Related Material: ${materialName} on the current record is already associated with process intermediates. A Primary material with process intermediates cannot also be an Intermediate material.'),
+      system_managed(true)
+   ),
+   Message reopened__v(
+      label(),
+      active(true),
+      default_value('${count} Lab Test(s) Reopened'),
+      system_managed(true)
+   ),
+   Message required_field__v(
+      label(),
+      active(true),
+      default_value('Criteria is a required field.'),
+      system_managed(true)
+   ),
+   Message required_field_missing_associated_type__v(
+      label(),
+      active(true),
+      default_value('${recordName}: Effective ${pluralObjectLabel} with an associated ${associatedObjectLabel} in object type ${objectType} must have a populated ${fieldLabel} field.'),
+      system_managed(true)
+   ),
+   Message required_field_missing_associated_types__v(
+      label(),
+      active(true),
+      default_value('${recordName}: Effective ${pluralObjectLabel} with an associated ${associatedObjectLabel} in object types ${objectType} or ${objectType2} must have a populated ${fieldLabel} field.'),
+      system_managed(true)
+   ),
+   Message required_field_missing_calculation__v(
+      label(),
+      active(true),
+      default_value('${recordName}: Effective calculation ${pluralObjectLabel} must have a populated ${fieldLabel} field.'),
+      system_managed(true)
+   ),
+   Message resolve_dependencies__v(
+      label(),
+      active(true),
+      default_value('${recordName}: ${changeAnalysisLabel} surfaced additional ${changeAnalysisItemLabel}(s). Please resolve and run check again.'),
+      system_managed(true)
+   ),
+   Message result_already_committed__v(
+      label(),
+      active(true),
+      default_value('This result has already been committed.'),
+      system_managed(true)
+   ),
+   Message result_has_revisions__v(
+      label(),
+      active(true),
+      default_value('Result has revisions'),
+      system_managed(true)
+   ),
+   Message result_in_change_control__v(
+      label(),
+      active(true),
+      default_value('This result is under change control and cannot be changed in this way.'),
+      system_managed(true)
+   ),
+   Message result_invalid_objecttype__v(
+      label(),
+      active(true),
+      default_value('Error reviewing results. ''${objectType}'' is not a valid object type for Result'),
+      system_managed(true)
+   ),
+   Message result_link__v(
+      label(),
+      active(true),
+      default_value('Result Link'),
+      system_managed(true)
+   ),
+   Message result_manual_entries__v(
+      label(),
+      active(true),
+      default_value('Result has been manually entered'),
+      system_managed(true)
+   ),
+   Message result_out_of_control__v(
+      label(),
+      active(true),
+      default_value('Result is out of control'),
+      system_managed(true)
+   ),
+   Message result_out_of_specification__v(
+      label(),
+      active(true),
+      default_value('Result is out of specification'),
+      system_managed(true)
+   ),
+   Message result_previously_out_of_spec__v(
+      label(),
+      active(true),
+      default_value('Result is previously out of specification'),
+      system_managed(true)
+   ),
+   Message result_value_invalid__v(
+      label(),
+      active(true),
+      default_value('Result value is invalid, so it cannot be committed.'),
+      system_managed(true)
+   ),
+   Message result_variable_target_system_managed__v(
+      label(),
+      active(true),
+      default_value('This is a system managed record, and is required for LIMS Calculations.'),
+      system_managed(true)
+   ),
+   Message results_review__v(
+      label(),
+      active(true),
+      default_value('Results Review'),
+      system_managed(true)
+   ),
+   Message retested__v(
+      label(),
+      active(true),
+      default_value('${count} Lab Test(s) Retested'),
+      system_managed(true)
+   ),
+   Message revisions__v(
+      label(),
+      active(true),
+      default_value('${count} Revision(s)'),
+      system_managed(true)
+   ),
+   Message sample_already_associated__v(
+      label(),
+      active(true),
+      default_value('${sampleLabel} is already associated with a ${actionLabel}.'),
+      system_managed(true)
+   ),
+   Message sample_def_cascade_confirmation__v(
+      label(),
+      active(true),
+      default_value('You have set the ${fieldLabel} option for this ${objectLabel} to false. The ${fieldLabel} option for all ${sdmPlural} in this ${objectLabel} will also be set to false. Click OK to continue or Cancel to discard your changes.'),
+      system_managed(true)
+   ),
+   Message sample_def_method_not_effective__v(
+      label(),
+      active(true),
+      default_value('All Lab Methods in this Protocol must be Effective before the Protocol can be made Effective.'),
+      system_managed(true)
+   ),
+   Message sample_def_no_effective_methods__v(
+      label(),
+      active(true),
+      default_value('The Lab Sample Definition does not contain any effective Lab Methods.'),
+      system_managed(true)
+   ),
+   Message sample_test_cross_method_variable_error__v(
+      label(),
+      active(true),
+      default_value('You cannot add ${objectLabel} that contain cross-sample or cross-test calculated results.'),
+      system_managed(true)
+   ),
+   Message save_input_expired_consumable__v(
+      label(),
+      active(true),
+      default_value('Unable to save ${inputLabel} ''${inputRecord}''. ${consumableLabel} ''${consumableRecord}'' is expired'),
+      system_managed(true)
+   ),
+   Message save_input_invalid_consumable_state__v(
+      label(),
+      active(true),
+      default_value('Unable to save ${inputLabel} ''${inputRecord}''. ${consumableLabel} ''${consumableRecord}'' is in the ${initialStateType} or ${completeStateType} state type'),
+      system_managed(true)
+   ),
+   Message save_input_out_of_service_instrument__v(
+      label(),
+      active(true),
+      default_value('Unable to save ${inputLabel} ''${inputRecord}''. ${instrumentLabel} ''${instrumentRecord}'' is not in service'),
+      system_managed(true)
+   ),
+   Message save_input_past_due_instrument__v(
+      label(),
+      active(true),
+      default_value('Unable to save ${inputLabel} ''${inputRecord}''. ${instrumentLabel} ''${instrumentRecord}'' is past its due date'),
+      system_managed(true)
+   ),
+   Message save_input_unexpected_asset_family__v(
+      label(),
+      active(true),
+      default_value('Unable to save ${inputLabel} ''${inputRecord}''. Expected an ${assetLabel} from ${assetFamilyLabel} ''${expectedAssetFamilyRecord}'' but received an ${assetLabel} from ${assetFamilyLabel} ''${actualAssetFamilyRecord}'''),
+      system_managed(true)
+   ),
+   Message save_input_unexpected_consumable_family__v(
+      label(),
+      active(true),
+      default_value('Unable to save ${inputLabel} ''${inputRecord}''. Expected a ${consumableLabel} from {$consumableFamilyLabel} ''${expectedConsumableFamilyRecord}'' but received a ${consumableLabel} from {$consumableFamilyLabel} ''${actualConsumableFamilyRecord}'''),
+      system_managed(true)
+   ),
+   Message save_result_error_prefix__v(
+      label(),
+      active(true),
+      default_value('Unable to save Result. Reason: ${reason}'),
+      system_managed(true)
+   ),
+   Message search_functions__v(
+      label(),
+      active(true),
+      default_value('Search Functions'),
+      system_managed(true)
+   ),
+   Message search_operators__v(
+      label(),
+      active(true),
+      default_value('Search Operators'),
+      system_managed(true)
+   ),
+   Message search_variables__v(
+      label(),
+      active(true),
+      default_value('Search Variables'),
+      system_managed(true)
+   ),
+   Message select_a_lrd__v(
+      label(),
+      active(true),
+      default_value('Please select a ${objectName}.'),
+      system_managed(true)
+   ),
+   Message select_label_definition__v(
+      label(),
+      active(true),
+      default_value('Selected Label Definition'),
+      system_managed(true)
+   ),
+   Message selection__v(
+      label(),
+      active(true),
+      default_value('Selection'),
+      system_managed(true)
+   ),
+   Message set_ca_effective_date__v(
+      label(),
+      active(true),
+      default_value('Change Analysis Effective Date must be set in order to complete this action.'),
+      system_managed(true)
+   ),
+   Message signed_by__v(
+      label(),
+      active(true),
+      default_value('Signed By'),
+      system_managed(true)
+   ),
+   Message soe_ctrl_additions__v(
+      label(),
+      active(true),
+      default_value('Additions'),
+      system_managed(true)
+   ),
+   Message soe_ctrl_alert__v(
+      label(),
+      active(true),
+      default_value('Alerts'),
+      system_managed(true)
+   ),
+   Message soe_ctrl_annotations__v(
+      label(),
+      active(true),
+      default_value('Annotations'),
+      system_managed(true)
+   ),
+   Message soe_ctrl_manual_entries__v(
+      label(),
+      active(true),
+      default_value('Manual Entries'),
+      system_managed(true)
+   ),
+   Message soe_ctrl_out_of_control__v(
+      label(),
+      active(true),
+      default_value('Out of Control'),
+      system_managed(true)
+   ),
+   Message soe_ctrl_out_of_spec__v(
+      label(),
+      active(true),
+      default_value('Out of Specification'),
+      system_managed(true)
+   ),
+   Message soe_ctrl_previously_out_of_spec__v(
+      label(),
+      active(true),
+      default_value('Previously Out of Specification'),
+      system_managed(true)
+   ),
+   Message soe_ctrl_reopened__v(
+      label(),
+      active(true),
+      default_value('Reopened'),
+      system_managed(true)
+   ),
+   Message soe_ctrl_retested__v(
+      label(),
+      active(true),
+      default_value('Retested'),
+      system_managed(true)
+   ),
+   Message soe_ctrl_revisions__v(
+      label(),
+      active(true),
+      default_value('Revisions'),
+      system_managed(true)
+   ),
+   Message soe_ctrl_total__v(
+      label(),
+      active(true),
+      default_value('Exceptions'),
+      system_managed(true)
+   ),
+   Message spec_criteria_invalid_identifer__v(
+      label(),
+      active(true),
+      default_value('only ''$result'' is allowed as an identifier'),
+      system_managed(true)
+   ),
+   Message spec_criteria_invalid_identifier__v(
+      label(),
+      active(true),
+      default_value('only ''$result'' is allowed as an identifier'),
+      system_managed(true)
+   ),
+   Message spec_data_missing_plan__v(
+      label(),
+      active(true),
+      default_value('${specDataLabel} ''${recordName}'' is missing an effective ${samplePlanLabel}.'),
+      system_managed(true)
+   ),
+   Message spec_data_not_effective__v(
+      label(),
+      active(true),
+      default_value('${specDataLabel} ''${recordName}'' is not effective.'),
+      system_managed(true)
+   ),
+   Message spec_no_effective_protocol__v(
+      label(),
+      active(true),
+      default_value('The selected Protocol must be Effective before this Specification can be made Effective.'),
+      system_managed(true)
+   ),
+   Message specexec_batch_type_exist__v(
+      label(),
+      active(true),
+      default_value('The ${objectTypeLabel} ${objectLabel} has already been generated.'),
+      system_managed(true)
+   ),
+   Message state_type_not_configured__v(
+      label(),
+      active(true),
+      default_value('State type ''${stateType}'' has not been configured on the lifecycle, unable to proceed.'),
+      system_managed(true)
+   ),
+   Message system_managed_record__v(
+      label(),
+      active(true),
+      default_value('This is a system managed record, you cannot Create/Update/Delete any records at this time.'),
+      system_managed(true)
+   ),
+   Message test_detail__v(
+      label(),
+      active(true),
+      default_value('Test Detail'),
+      system_managed(true)
+   ),
+   Message test_not_completed__v(
+      label(),
+      active(true),
+      default_value('The ${testLabel} has not been completed due to ${testResultPluralLabel} requiring recalculation. The ${testResultPluralLabel} in question have been re-evaluated and the ${testLabel} may now be re-reviewed.'),
+      system_managed(true)
+   ),
+   Message test_review__v(
+      label(),
+      active(true),
+      default_value('Test Review: ${methodName}'),
+      system_managed(true)
+   ),
+   Message test_set_data_mismatch__v(
+      label(),
+      active(true),
+      default_value('The Lab Test cannot be added because its Results, Inputs, and Steps do not match the other Tests in this Test Set.'),
+      system_managed(true)
+   ),
+   Message test_set_not_created__v(
+      label(),
+      active(true),
+      default_value('Cannot create lab sample test set. No steady state version found for the document on lab sample test.'),
+      system_managed(true)
+   ),
+   Message test_set_sample_received_date_invalid__v(
+      label(),
+      active(true),
+      default_value('You cannot add this ${testObjectLabel} to the ${testSetObjectLabel} before its ${sampleObjectLabel} has been received.'),
+      system_managed(true)
+   ),
+   Message test_set_steady_state_document_not_found__v(
+      label(),
+      active(true),
+      default_value('${objectLabel} cannot be started due to ${fieldLabel} not being in a steady state.'),
+      system_managed(true)
+   ),
+   Message test_steady_state_document_not_found__v(
+      label(),
+      active(true),
+      default_value('Steady version Test Instruction is missing.'),
+      system_managed(true)
+   ),
+   Message test_steps_selector_position__v(
+      label(),
+      active(true),
+      default_value('Step ${currentStep} of ${totalSteps}'),
+      system_managed(true)
+   ),
+   Message test_steps_selector_tooltip__v(
+      label(),
+      active(true),
+      default_value('Select Step'),
+      system_managed(true)
+   ),
+   Message too_many_target_results_found__v(
+      label(),
+      active(true),
+      default_value('The following calculated ${resultObjectPluralLabel} cannot be resolved because their ${resultVariableObjectPluralLabel} found multiple valid targets but expected only one:${errorRecords}'),
+      system_managed(true)
+   ),
+   Message type__v(
+      label(),
+      active(true),
+      default_value('Type'),
+      system_managed(true)
+   ),
+   Message typed_object_ref_typed_record__v(
+      label(),
+      active(true),
+      default_value('${recordName}: ${pluralObjectLabel} of type ${objectType} must reference a ${referencedObjectLabel} of type ${objectType2}'),
+      system_managed(true)
+   ),
+   Message unable_to_calculate__v(
+      label(),
+      active(true),
+      default_value('Unable to calculate value'),
+      system_managed(true)
+   ),
+   Message unable_to_initiate__v(
+      label(),
+      active(true),
+      default_value('Unable to initiate ${specExecutionLabel}. Reason: ${reason}'),
+      system_managed(true)
+   ),
+   Message unable_to_resolve_variable__v(
+      label(),
+      active(true),
+      default_value('Unable to resolve all variables'),
+      system_managed(true)
+   ),
+   Message unable_to_start_workflow__v(
+      label(),
+      active(true),
+      default_value('Unable to start workflow for ${resultChangeLabel}: ''${resultChangeId}'' on ''${resultName}''. Reason: ${reason}'),
+      system_managed(true)
+   ),
+   Message unexpected_error__v(
+      label(),
+      active(true),
+      default_value('Unexpected error occurred.'),
+      system_managed(true)
+   ),
+   Message unexpected_lab_test_set__v(
+      label(),
+      active(true),
+      default_value('Begin Test is not valid for this Lab Test because it has already started. Please contact your Vault administrator.'),
+      system_managed(true)
+   ),
+   Message unique_constraint_3_fields__v(
+      label(),
+      active(true),
+      default_value('There can only be one ${objectName} record for each combination of ${fieldLabel1}, ${fieldLabel2}, and ${fieldLabel3}.'),
+      system_managed(true)
+   ),
+   Message unique_material_protocol_spec_error__v(
+      label(),
+      active(true),
+      default_value('There can only be one Material Protocol Specification record for each combination of Material, Country, and Organization.'),
+      system_managed(true)
+   ),
+   Message unique_spec_mapping_error__v(
+      label(),
+      active(true),
+      default_value('There can only be one ${objectName} record for each combination of ${fieldLabels}.'),
+      system_managed(true)
+   ),
+   Message unresolved_calculated_result_error__v(
+      label(),
+      active(true),
+      default_value('Lab Result ''${recordName}'' cannot be resolved because one or more of its variables has no value entered.'),
+      system_managed(true)
+   ),
+   Message unsupported_target_data_type__v(
+      label(),
+      active(true),
+      default_value('Cannot validate formula: ${testDefinitionResultLabel} object type ''${objectType}'' is not supported for calculation'),
+      system_managed(true)
+   ),
+   Message unsupported_variable_type__v(
+      label(),
+      active(true),
+      default_value('Cannot validate formula: ${testDefResultVarLabel} object type ''${objectType}'' is not supported for calculation'),
+      system_managed(true)
+   ),
+   Message update_inputs_error__v(
+      label(),
+      active(true),
+      default_value('Error saving inputs. Please review inputs and complete any missing or invalid fields.'),
+      system_managed(true)
+   ),
+   Message update_inputs_error_reason__v(
+      label(),
+      active(true),
+      default_value('Unable to save inputs. Reason: ${reason}'),
+      system_managed(true)
+   ),
+   Message valid_expression__v(
+      label(),
+      active(true),
+      default_value('Expression is Valid!'),
+      system_managed(true)
+   ),
+   Message valid_formula__v(
+      label(),
+      active(true),
+      default_value('Formula is Valid!'),
+      system_managed(true)
+   ),
+   Message variable_definition_parent_error__v(
+      label(),
+      active(true),
+      default_value('Lab Result Definition Variable ${objectName} must belong to a Numeric Lab Result Definition whose data entry method is Calculation.'),
+      system_managed(true)
+   ),
+   Message variable_missing_target__v(
+      label(),
+      active(true),
+      default_value('Could not get the target ${objectLabel} for ${objectName}.'),
+      system_managed(true)
+   ),
+   Message variable_name_not_alphanumeric__v(
+      label(),
+      active(true),
+      default_value('Variable name ''${recordName}'' must be alphanumeric, with no spaces.'),
+      system_managed(true)
+   ),
+   Message variable_name_prefix_error__v(
+      label(),
+      active(true),
+      default_value('Validation error: Identifier(s) ${variableNames} are not supported, all Variable names must be prefixed with $.'),
+      system_managed(true)
+   ),
+   Message variable_targets_subsequent_result__v(
+      label(),
+      active(true),
+      default_value('${recordName}: ${recordName} targets a ${targetResultObjectLabel} in a subsequent ${stepObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message variables__v(
+      label(),
+      active(true),
+      default_value('Variables'),
+      system_managed(true)
+   ),
+   Message variables_target_later_step__v(
+      label(),
+      active(true),
+      default_value('The following Lab Result Definitions need to be moved to an earlier Method Step, due to calculation variables that reference them in later Steps: ${recordList}'),
+      system_managed(true)
+   ),
+   Message vars_on_non_calc_result_error__v(
+      label(),
+      active(true),
+      default_value('${resultVarDefPluralLabel} can only be added to ${resultDefPluralLabel} with a ${dataEntryFieldLabel} of ''${calcPicklistLabel}''.'),
+      system_managed(true)
+   ),
+   Message version_check_error_summary__v(
+      label(),
+      active(true),
+      default_value('Record ${recordName} cannot be made effective due to missing validations: {errorList}'),
+      system_managed(true)
+   ),
+   Message view_history__v(
+      label(),
+      active(true),
+      default_value('View History'),
+      system_managed(true)
+   ),
+   Message view_history_header__v(
+      label(),
+      active(true),
+      default_value('Lab Result History'),
+      system_managed(true)
+   ),
+   Message view_permission__v(
+      label(),
+      active(true),
+      default_value('View'),
+      system_managed(true)
+   ),
+   Message view_result_changes__v(
+      label(),
+      active(true),
+      default_value('View Result Changes'),
+      system_managed(true)
+   ),
+   Message view_result_changes_header__v(
+      label(),
+      active(true),
+      default_value('Lab Test Result Changes'),
+      system_managed(true)
+   )
+);

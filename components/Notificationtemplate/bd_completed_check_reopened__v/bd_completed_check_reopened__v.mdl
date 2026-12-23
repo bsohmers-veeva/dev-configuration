@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate bd_completed_check_reopened__v (
+   label('Batch Disposition Check Reopened'),
+   active(true),
+   description('Notification sent to the disposition check owner when a completed check is set to open state as new open item is added'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.batch_disposition_check__v'),
+   subject('Batch Disposition Completed Checks Reopened'),
+   notification('${Custom.checkTitle} for <a href = "${Custom.dispositionLink}">${Custom.dispositionTitle}</a> has been reopened'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

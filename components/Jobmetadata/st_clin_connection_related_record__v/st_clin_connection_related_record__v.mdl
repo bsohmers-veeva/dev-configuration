@@ -1,0 +1,12 @@
+RECREATE Jobmetadata st_clin_connection_related_record__v (
+   label('Study Training/ClinOps Connection Related Record'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Executes logic to manage records related to the records created or updated by the Study Training to Clinical Connection'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.connections.clinops.matrixautomation.job.StudyTrainingClinOpsConnectionRelatedRecordJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

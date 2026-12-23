@@ -1,0 +1,12 @@
+RECREATE Jobmetadata qdocs_mdcc_auto_close_job__v (
+   label('Check and Close Document Change Control'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job closes the Document Change Control when all documents are in the target state.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qualitydocs.mdcc.autocloseaction.job.AutoCloseJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

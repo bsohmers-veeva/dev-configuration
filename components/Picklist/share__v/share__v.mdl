@@ -1,0 +1,16 @@
+RECREATE Picklist share__v (
+   label('Required Share'),
+   active(true),
+   Picklistentry yes__v(
+      value('Yes'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry no__v(
+      value('No'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

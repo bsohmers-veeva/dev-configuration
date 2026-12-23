@@ -1,0 +1,10 @@
+RECREATE Objectvalidation training_requirement__v.recur_formula_assign_recur_before_blank__v (
+   label('Recurrence: Assign Recur Before empty'),
+   active(true),
+   expression('Not(And(Or(next_training_date_recurrence_formula__v="default__v", IsBlank(next_training_date_recurrence_formula__v)), Or(Not(IsBlank(assign_recurrence_before__v)), Not(IsBlank(assign_recurrence_before_unit__v)))))'),
+   description('If Recurrence Formula is ''Default'' or blank, Assign Recurrence Before and Assign Recurrence Before Unit must be empty.'),
+   error_message('If the Recurrence Formula is ''Default'' or blank, Assign Recurrence Before and Assign Recurrence Before Unit must be blank.'),
+   error_location('assign_recurrence_before__v',
+      'assign_recurrence_before_unit__v',
+      'next_training_date_recurrence_formula__v')
+);

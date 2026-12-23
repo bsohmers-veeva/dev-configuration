@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_download_ts_attachments_success__v (
+   label('Val: Zip Script Attachments Success'),
+   active(true),
+   description('A notification is sent to a user when the attachments for the test script’s steps and/or discrepancies have been attached to the test script.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_test_script_svo__v'),
+   subject('Notification: Attachments for ${Custom.ValTriggeringTestScriptName} are ready for download on the Test Script.'),
+   notification('Attachments for ${Custom.ValTriggeringTestScriptName} are ready for download and attached as a zip file on the test script.  Click ${Custom.ValTriggeringTestScriptLink} to view the Test Script.'),
+   email_body('Attachments for ${Custom.ValTriggeringTestScriptName} are ready for download and attached as a zip file on the test script.  Click ${Custom.ValTriggeringTestScriptLink} to view the Test Script.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

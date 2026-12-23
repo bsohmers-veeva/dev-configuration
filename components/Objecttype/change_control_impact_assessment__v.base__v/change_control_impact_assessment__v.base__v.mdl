@@ -1,0 +1,161 @@
+RECREATE Objecttype change_control_impact_assessment__v.base__v (
+   label('Base Impact Assessment'),
+   label_plural('Base Impact Assessments'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield allow_user_to_modify__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield assessment_summary__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield business_function__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_control__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_control_in_impact_assessment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_plan_in_impact_assessment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ci_in_impact_assessment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield collaborate_externally__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield continuous_improvement__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_completed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation_in_impact_assessment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_collaborator__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield organization_location__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owning_facility__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owning_organization__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quality_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_for_change_capture__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield rim_event_guid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield summary__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield supplier__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield template_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield type__v(
+      source('standard'),
+      required(false)
+   )
+);

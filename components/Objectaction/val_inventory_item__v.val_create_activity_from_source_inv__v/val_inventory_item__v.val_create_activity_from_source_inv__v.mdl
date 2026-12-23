@@ -1,0 +1,8 @@
+RECREATE Objectaction val_inventory_item__v.val_create_activity_from_source_inv__v (
+   label('Create Activity From Source'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.entity.CreateActivityFromSourceEntityAction'),
+   active(true),
+   available_all_states(false)
+);

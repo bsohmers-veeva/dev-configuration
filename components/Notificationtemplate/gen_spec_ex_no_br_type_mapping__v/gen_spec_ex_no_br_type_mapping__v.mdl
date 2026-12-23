@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate gen_spec_ex_no_br_type_mapping__v (
+   label('Generate SpecExec:Spec Data type error'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_spec_execution__v'),
+   subject('Mapped ${Custom.specDataLabel} has incompatible object type with ${Custom.specExecLabel}'),
+   notification('Incompatible object types found in ${Custom.specDataMappingLabel} record. ${Custom.specDataMappingLabel} could not return ${Custom.specDataLabel} record for ${Custom.specExecRecordLink}'),
+   email_body('Incompatible object types found in ${Custom.specDataMappingLabel} record. ${Custom.specDataMappingLabel} could not return ${Custom.specDataLabel} record for ${Custom.specExecRecordLink}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

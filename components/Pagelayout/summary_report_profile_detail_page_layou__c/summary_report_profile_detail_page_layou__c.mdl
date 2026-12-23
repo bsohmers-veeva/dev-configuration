@@ -1,0 +1,8 @@
+RECREATE Pagelayout summary_report_profile_detail_page_layou__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Summary Report Profile Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

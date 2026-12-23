@@ -1,0 +1,46 @@
+RECREATE Picklist device_available_for_evaluation__v (
+   label('Device available for evaluation?'),
+   active(true),
+   Picklistentry destroyed__v(
+      value('Destroyed'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry returned_to_manufacturerimporter__v(
+      value('Returned to Manufacturer/Importer'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry neither_with_explanation__v(
+      value('Neither (with explanation) (Canada)'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry collected__v(
+      value('Collected (Japan)'),
+      order(3),
+      active(false)
+   ),
+   Picklistentry not_collected__v(
+      value('Not Collected (Japan)'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry unknown__v(
+      value('Unknown (Japan)'),
+      order(5),
+      active(false)
+   ),
+   Picklistentry yes__v(
+      value('Yes'),
+      order(6),
+      active(false)
+   ),
+   Picklistentry no__v(
+      value('No'),
+      order(7),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

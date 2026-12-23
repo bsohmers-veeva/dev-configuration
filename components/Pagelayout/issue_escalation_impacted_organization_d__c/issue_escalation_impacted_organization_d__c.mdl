@@ -1,0 +1,8 @@
+RECREATE Pagelayout issue_escalation_impacted_organization_d__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Issue Escalation Impacted Organization Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

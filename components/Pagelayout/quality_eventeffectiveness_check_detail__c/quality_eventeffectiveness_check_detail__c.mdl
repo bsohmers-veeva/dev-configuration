@@ -1,0 +1,8 @@
+RECREATE Pagelayout quality_eventeffectiveness_check_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Quality Event-Effectiveness Check Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

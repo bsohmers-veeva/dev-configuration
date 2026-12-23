@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate generate_doc_from_report_success__v (
+   label('Generate Document From Report - Success'),
+   active(true),
+   description('The notification sent to a user after the Generate Document From Report job succeeds in generating a document'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Generate Document From Report success for ${Custom.recordName}'),
+   notification('The Generate Document from Report job for <a href=${Custom.recordUrl}>${Custom.recordName}</a> completed successfully.'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

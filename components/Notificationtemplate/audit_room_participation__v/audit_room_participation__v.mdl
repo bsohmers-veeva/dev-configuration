@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate audit_room_participation__v (
+   label('Audit Room Participation'),
+   active(true),
+   description('Notification utilized in the Audit Room.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.audit__qdm'),
+   subject('Action Required – Audit Room Participation'),
+   notification('<p> You have been requested to participate as an SME in the current on-going Inspection. </p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,15 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.qdocs_ext_collab_pal_context__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="document_version__v" />
+            <vault:field reference="contact_person__v" />
+            <vault:field reference="token__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

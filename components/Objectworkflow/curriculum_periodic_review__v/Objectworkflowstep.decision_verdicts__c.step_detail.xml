@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:rules>
+        <vwf:rule key="decision-verdict-not-blank">
+            <expression operator="function" qualifier="platform.all.decisionStepObjectFieldConditi">
+                <expression operator="method" qualifier="platform.all.decisionStepObjectFieldConditi" type="string">
+                    <value>NONE_BLANK</value>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP0</value>
+                    <expression operator="argument" type="string">
+                        <value>Object.curriculum_periodic_review__v.periodic_review_verdict__v</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP2</value>
+                    <expression operator="argument" type="string">
+                        <value>string</value>
+                    </expression>
+                </expression>
+            </expression>
+            <actions>
+                <action type="veeva.ecm.flow.application.impl.decision.FlowNextStepAction">
+                    <nextSteps>
+                        <nextStep>Objectworkflowstep.change_state_reviewer_complete__c</nextStep>
+                    </nextSteps>
+                </action>
+            </actions>
+        </vwf:rule>
+        <vwf:rule>
+            <actions>
+                <action type="veeva.ecm.flow.application.impl.decision.FlowNextStepAction">
+                    <nextSteps>
+                        <nextStep>Objectworkflowstep.resolve_verdicts__c</nextStep>
+                    </nextSteps>
+                </action>
+            </actions>
+        </vwf:rule>
+    </vwf:rules>
+</vwf:stepdetails>

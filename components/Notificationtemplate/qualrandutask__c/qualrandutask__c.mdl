@@ -1,0 +1,21 @@
+RECREATE Notificationtemplate qualrandutask__c (
+   label('QUAL-RandU-Task'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('New Task: Read and understand "${docNameNoLink}"'),
+   notification('The document ${docName} has been approved for use.  Use the link provided above to access the document and confirm that you have read and understood its content.  If you have any questions, contact the Training Manager.'),
+   email_body('<p>You have been assigned a task for <b>${docName}</b>.  
+${notificationMessage}</p>
+
+
+<br><b>Task Information:</b><br>
+Due date: ${taskDueDate}<br>
+Workflow owner: ${workflowInitiatorName}<br>
+Additional task instructions: ${taskInstructions}<br>
+
+<p>You can see all of your tasks on your Vault home page under <a href="${taskHome}">Tasks</a>.</p>'),
+   entity_type('document'),
+   notification_category('tasks__sys')
+);

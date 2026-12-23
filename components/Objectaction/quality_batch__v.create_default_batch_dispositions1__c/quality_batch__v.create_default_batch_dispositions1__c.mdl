@@ -1,0 +1,8 @@
+RECREATE Objectaction quality_batch__v.create_default_batch_dispositions1__c (
+   label('Create Default Batch Dispositions'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.batchrelease.core.action.CreateDefaultBatchDispositionsAction'),
+   active(true),
+   available_all_states(false)
+);

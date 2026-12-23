@@ -1,0 +1,8 @@
+RECREATE Pagelayout individual_assignment_requestperson_det__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('individual_assignment_requestperson_det__c'),
+   page_markup(@page_markup.xml)
+);

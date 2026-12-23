@@ -1,0 +1,17 @@
+RECREATE Notificationtemplate remove_subsequent_step_group_success__v (
+   label('Remove Subsequent Steps/Groups Success'),
+   active(true),
+   description('This email notification is sent when the subsequent steps or groups are removed successfully'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.process_hazard_analysis__v'),
+   subject('Notification: ${Custom.subsequentStepOrGroupSectionLabel} were successfully removed'),
+   notification('
+        <p>${Custom.subsequentStepOrGroupSectionLabel} were successfully removed.</p>
+        <br>Details:
+        <p>Review the list of records in the ${Custom.subsequentStepOrGroupSectionLabel} section from ${Custom.phaRecordName} in the HACCP Plan <a href="${Custom.haccpPlanRecordUrl}">${Custom.haccpPlanRecordName}</a> associated with the following ${Custom.hppsOrHppsgObjectPluralLabel}:</p>
+        <p>${Custom.listOfRecordsAssociated}</p>
+   '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

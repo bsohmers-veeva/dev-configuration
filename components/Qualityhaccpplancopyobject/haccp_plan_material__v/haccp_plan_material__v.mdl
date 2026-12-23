@@ -1,0 +1,12 @@
+RECREATE Qualityhaccpplancopyobject haccp_plan_material__v (
+   label('HACCP Plan Material'),
+   active(true),
+   create_order(190),
+   create_stage(190),
+   join_field(),
+   join_reference_object(),
+   object('Object.haccp_plan_quality_material__v'),
+   reference_field('Field.haccp_plan__v'),
+   reference_object('Object.haccp_plan__v'),
+   self_reference_field()
+);

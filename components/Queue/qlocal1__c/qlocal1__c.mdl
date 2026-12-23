@@ -1,0 +1,19 @@
+RECREATE Queue qlocal1__c (
+   label('qlocal1'),
+   active(false),
+   description(),
+   message_delivery_event_handler(),
+   message_delivery_event_handler_user(),
+   message_processor('Messageprocessor.com.veeva.vault.custom.ObjectMetadata_MP'),
+   message_processor_user(''),
+   rollback_on_error(true),
+   sequential(false),
+   type('inbound'),
+   Queueconnection qlocal1_local__c(
+      label(),
+      active(false),
+      connection_name('local'),
+      connection_type('local__sys'),
+      deliver_to_queue()
+   )
+);

@@ -1,0 +1,14 @@
+RECREATE Docfieldlayout adverse_event_report__v (
+   label('Adverse Event Report'),
+   active(true),
+   icon('UNDEFINED'),
+   order(28),
+   fields('Docfield.ha_transmission__v',
+      'Docfield.include_in_xml__v',
+      'Docfield.reportable_event__v',
+      'Docfield.adverse_event_report__v',
+      'Docfield.transmission__v'),
+   show_in_edit_mode(true),
+   allow_field_assignment(true),
+   panel('Documentpanel.doc_info_information__sys')
+);

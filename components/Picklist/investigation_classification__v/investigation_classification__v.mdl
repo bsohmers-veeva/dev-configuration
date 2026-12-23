@@ -1,0 +1,21 @@
+RECREATE Picklist investigation_classification__v (
+   label('Investigation Classification'),
+   active(true),
+   Picklistentry lab_error__v(
+      value('Lab Error'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry oos__v(
+      value('Out of Specification (OOS)'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry oot__v(
+      value('Out of Tolerance (OOT)'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,38 @@
+RECREATE Vsmentity quality_event_document__v (
+   label('Quality Event-Document'),
+   active(false),
+   description('A junction object that represents the relationship between a Quality Event and a Document in the Vault library. This object captures the association linking specific documents (such as SOPs, Work Instructions, investigation reports, CAPAs, deviation records, or supporting evidence) to their corresponding quality events. It is commonly used to trace which documents are referenced, generated, or required as part of a quality event workflow. Quality and compliance teams query this object to audit document completeness and ensure all required documentation is attached to quality events.'),
+   synonyms('quality event doc',
+      'related document',
+      'impacted document'),
+   target('Object.quality_event_document__v'),
+   target_label('Quality Event-Document'),
+   Vsmfield document__v(
+      label('Document'),
+      active(false),
+      description('Reference to the Vault document associated with this quality event. Use this field to identify which documents are linked to a specific quality event or to find all quality events tied to a particular document.'),
+      example_values(),
+      synonyms('doc',
+         'linked document',
+         'associated document',
+         'related doc'),
+      target('document__v'),
+      target_label('Document'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield quality_event__v(
+      label('Quality Event'),
+      active(false),
+      description('Reference to the quality event associated with this document relationship. Use this field to navigate from a document link back to the parent quality event, or to filter document associations by a specific quality event.'),
+      example_values(),
+      synonyms('QE',
+         'linked event',
+         'associated event',
+         'related quality event'),
+      target('quality_event__v'),
+      target_label('Quality Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

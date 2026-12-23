@@ -1,0 +1,16 @@
+RECREATE Picklist class_completion_criteria__v (
+   label('Class Completion Criteria'),
+   active(true),
+   Picklistentry system_sets_class_completion_status__v(
+      value('System sets Class Completion Status'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry instructor_sets_class_completion_status__v(
+      value('Instructor sets Class Completion Status'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

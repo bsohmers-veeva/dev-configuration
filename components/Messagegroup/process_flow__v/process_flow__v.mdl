@@ -1,0 +1,1024 @@
+RECREATE Messagegroup process_flow__v (
+   label('Process Flow Message'),
+   active(true),
+   Message add_subsequent_groups__v(
+      label(),
+      active(true),
+      default_value('Add Subsequent Groups'),
+      system_managed(true)
+   ),
+   Message add_subsequent_steps__v(
+      label(),
+      active(true),
+      default_value('Add Subsequent Steps'),
+      system_managed(true)
+   ),
+   Message async_action_in_progress__v(
+      label(),
+      active(true),
+      default_value('Vault is updating the diagram. You can view but not edit the diagram during this process. You will receive a notification and the diagram will be unlocked when the updates are complete.'),
+      system_managed(true)
+   ),
+   Message cannot_display_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Cannot display; limit reached'),
+      system_managed(true)
+   ),
+   Message cannot_execute_non_whitelist_action__v(
+      label(),
+      active(true),
+      default_value('Vault cannot execute the action because it is not whitelisted.'),
+      system_managed(true)
+   ),
+   Message completeness_check_button_tooltip__v(
+      label(),
+      active(true),
+      default_value('Hazard Analysis Completeness Check'),
+      system_managed(true)
+   ),
+   Message completeness_check_toggle_tooltip__v(
+      label(),
+      active(true),
+      default_value('Completeness Check'),
+      system_managed(true)
+   ),
+   Message connector_name_placeholder_text__v(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message consolidated_hazard_count_tooltip__v(
+      label(),
+      active(true),
+      default_value('Showing ${max_display_count} of total records. Please apply filters to narrow down the results.'),
+      system_managed(true)
+   ),
+   Message consolidated_hazard_not_deferred__v(
+      label(),
+      active(true),
+      default_value('No hazards available. Consolidated hazard grids apply only to ${target_pha_field_label}.'),
+      system_managed(true)
+   ),
+   Message create_ssg_circular_dependency_error__v(
+      label(),
+      active(true),
+      default_value('Unable to save changes. This action creates a circular dependency with an upstream ancestor ${pha_label}.'),
+      system_managed(true)
+   ),
+   Message create_target_pha_consolidate_limit_tip__v(
+      label(),
+      active(true),
+      default_value('Up to ${limit} records can be consolidated.'),
+      system_managed(true)
+   ),
+   Message create_target_pha_consolidate_limit_warn__v(
+      label(),
+      active(true),
+      default_value('You''ve surpassed the allowable limit of ${limit} records for consolidation.'),
+      system_managed(true)
+   ),
+   Message create_target_pha_consolidation_error__v(
+      label(),
+      active(true),
+      default_value('Only records with matching ${hazard_classification_field_label} and ${risk_matrix_field_label} can be consolidated.'),
+      system_managed(true)
+   ),
+   Message create_target_pha_group_radio__v(
+      label(),
+      active(true),
+      default_value('Group as a new record'),
+      system_managed(true)
+   ),
+   Message create_target_pha_individual_limit_tip__v(
+      label(),
+      active(true),
+      default_value('Up to ${limit} records can be saved individually.'),
+      system_managed(true)
+   ),
+   Message create_target_pha_individual_limit_warn__v(
+      label(),
+      active(true),
+      default_value('You''ve surpassed the allowable limit of ${limit} records for saving individually.'),
+      system_managed(true)
+   ),
+   Message create_target_pha_individual_radio__v(
+      label(),
+      active(true),
+      default_value('Save as individual record(s)'),
+      system_managed(true)
+   ),
+   Message create_target_pha_max_depth_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot proceed with the selected ${ssg_plural_object_label} because one or more source PHAs have reached the maximum hierarchy depth of ${max_deferral_depth} levels. ${target_pha_field_label} cannot be created from this level.'),
+      system_managed(true)
+   ),
+   Message create_target_pha_review_grouped__v(
+      label(),
+      active(true),
+      default_value('New consolidated record will be created from ${numOfRecords} pending records. Record ID and details will populate on save.'),
+      system_managed(true)
+   ),
+   Message create_target_pha_review_individual__v(
+      label(),
+      active(true),
+      default_value('New individual record(s) will be created. Record ID(s) and details will populate on save.'),
+      system_managed(true)
+   ),
+   Message create_target_pha_title__v(
+      label(),
+      active(true),
+      default_value('Create ${pha_label} from ${pending_status_label}'),
+      system_managed(true)
+   ),
+   Message data_display_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Data Display limit reached.'),
+      system_managed(true)
+   ),
+   Message decision_tree_notice_text__v(
+      label(),
+      active(true),
+      default_value('All fields are required to be filled in.'),
+      system_managed(true)
+   ),
+   Message decision_tree_section_label__v(
+      label(),
+      active(true),
+      default_value('Categorization of Control Measures'),
+      system_managed(true)
+   ),
+   Message description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message deselect_records_to_continue__v(
+      label(),
+      active(true),
+      default_value('De-select some records to continue.'),
+      system_managed(true)
+   ),
+   Message detected_new_steps_in_group_warning__v(
+      label(),
+      active(true),
+      default_value('Vault has detected membership update(s) affecting some ${hppsg_plural_object_label}. Refresh the page to see the latest changes.'),
+      system_managed(true)
+   ),
+   Message diagram__v(
+      label(),
+      active(true),
+      default_value('Diagram'),
+      system_managed(true)
+   ),
+   Message diagram_connector_symbol_label__v(
+      label(),
+      active(true),
+      default_value('Connector'),
+      system_managed(true)
+   ),
+   Message diagram_elements_permission_error__v(
+      label(),
+      active(true),
+      default_value('You do not have the required permissions to view some or all diagram elements. Contact your Admin.'),
+      system_managed(true)
+   ),
+   Message diagram_load_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to display the diagram for the following reason:'),
+      system_managed(true)
+   ),
+   Message diagram_outdated_error__v(
+      label(),
+      active(true),
+      default_value('You are viewing a previous version of the diagram. Please refresh the diagram.'),
+      system_managed(true)
+   ),
+   Message diagram_title__v(
+      label(),
+      active(true),
+      default_value('HACCP Flow Diagram'),
+      system_managed(true)
+   ),
+   Message diagram_uneditable__v(
+      label(),
+      active(true),
+      default_value('Diagram is uneditable'),
+      system_managed(true)
+   ),
+   Message directly_associate_deassociate_dpha__v(
+      label(),
+      active(true),
+      default_value('Cannot directly associate or deassociate a related downstream ${target_pha_label} to a step or group. They are managed through the HACCP Flow Diagram using the ${pha_label} section.'),
+      system_managed(true)
+   ),
+   Message directly_update_related_hppsg__v(
+      label(),
+      active(true),
+      default_value('Cannot directly update the related ${hppsg_label}. This is managed through the HACCP Flow Diagram using the ${pha_label} section.'),
+      system_managed(true)
+   ),
+   Message display_order__v(
+      label(),
+      active(true),
+      default_value('Display Order'),
+      system_managed(true)
+   ),
+   Message dpha_associate_hazards_not_allowed__v(
+      label(),
+      active(true),
+      default_value('Cannot associate hazards directly with the record ${dpha_name}. ${pha_hazard_object_label} must be consolidated automatically from upstream steps via ${ssg_object_label}.'),
+      system_managed(true)
+   ),
+   Message dpha_creation_not_allowed__v(
+      label(),
+      active(true),
+      default_value('${target_pha_field_label} records can only be created from the HACCP Flow diagram within the ${pha_label} section'),
+      system_managed(true)
+   ),
+   Message dpha_risk_matrix_uneditable__v(
+      label(),
+      active(true),
+      default_value('Downstream ${pha_plural_label} must retain the same ${risk_matrix_field_label} as their associated ${source_pha_label}.'),
+      system_managed(true)
+   ),
+   Message dpha_select_hazard_button_tooltip__v(
+      label(),
+      active(true),
+      default_value('${hazard_plural_label} can only be modified at the step or group where they are first identified'),
+      system_managed(true)
+   ),
+   Message dpha_single_association_error__v(
+      label(),
+      active(true),
+      default_value('The ${pha_label} can only be associated with single ${hpps_label}.'),
+      system_managed(true)
+   ),
+   Message edit_mode_button_label__v(
+      label(),
+      active(true),
+      default_value('View Mode'),
+      system_managed(true)
+   ),
+   Message edit_mode_button_tooltip__v(
+      label(),
+      active(true),
+      default_value('Switch to View Mode'),
+      system_managed(true)
+   ),
+   Message empty_info_panel_text__v(
+      label(),
+      active(true),
+      default_value('Select one element from the canvas to view its information.'),
+      system_managed(true)
+   ),
+   Message enter_edit_mode_error__v(
+      label(),
+      active(true),
+      default_value('Vault encountered an error when entering edit mode.'),
+      system_managed(true)
+   ),
+   Message error_refresh_dialog_message__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to perform the action. Clicking Refresh will return the diagram to its default state after a full refresh.'),
+      system_managed(true)
+   ),
+   Message field__v(
+      label(),
+      active(true),
+      default_value('Field'),
+      system_managed(true)
+   ),
+   Message field_mapping_key__v(
+      label(),
+      active(true),
+      default_value('Field Mapping Key'),
+      system_managed(true)
+   ),
+   Message field_name__v(
+      label(),
+      active(true),
+      default_value('Field Name'),
+      system_managed(true)
+   ),
+   Message filter_mismatch_disclaimer_tooltip__v(
+      label(),
+      active(true),
+      default_value('Edits to a record may cause it to no longer match applied filters. If you see records you don’t expect, reapply filters or refresh the page.'),
+      system_managed(true)
+   ),
+   Message generate_doc_haccp_plan_field_inactive__v(
+      label(),
+      active(true),
+      default_value('Vault cannot execute the action. Set the HACCP Plan (haccp_plan__v) document field to Active and try again.'),
+      system_managed(true)
+   ),
+   Message generate_doc_haccp_plan_field_missing__v(
+      label(),
+      active(true),
+      default_value('Vault cannot execute the action. Add the haccp_plan__v field to the ${haccp_doctype_name} document classification and try again.'),
+      system_managed(true)
+   ),
+   Message generate_doc_haccp_plan_unselect_elem__v(
+      label(),
+      active(true),
+      default_value('Vault cannot execute the action. Please deselect all diagram elements and try again.'),
+      system_managed(true)
+   ),
+   Message generate_haccp_binder_no_create_perm__v(
+      label(),
+      active(true),
+      default_value('You do not have the required permissions to create a binder using [${haccp_doctype_name}].'),
+      system_managed(true)
+   ),
+   Message generate_haccp_plan_data_doc_sdk_error__v(
+      label(),
+      active(true),
+      default_value('Vault encountered an error when trying to create HACCP Plan Data Document. Contact your Admin for more details.'),
+      system_managed(true)
+   ),
+   Message generate_haccp_plan_report__v(
+      label(),
+      active(true),
+      default_value('Generate HACCP Plan Report'),
+      system_managed(true)
+   ),
+   Message generate_haccp_report_binder_sdk_error__v(
+      label(),
+      active(true),
+      default_value('Vault encountered an error when trying to create HACCP Plan Binder. Contact your Admin for more details.'),
+      system_managed(true)
+   ),
+   Message generate_haccp_report_doctype_disable__v(
+      label(),
+      active(true),
+      default_value('The document type [${haccp_doctype_label}] must be active to generate document(s) for the selected template.'),
+      system_managed(true)
+   ),
+   Message generate_haccp_report_hfd_doc_sdk_error__v(
+      label(),
+      active(true),
+      default_value('Vault encountered an error when trying to create HACCP Flow Diagram Document. Contact your Admin for more details.'),
+      system_managed(true)
+   ),
+   Message generate_haccp_report_link_to_binder__v(
+      label(),
+      active(true),
+      default_value('here.'),
+      system_managed(true)
+   ),
+   Message generate_haccp_report_loading__v(
+      label(),
+      active(true),
+      default_value('Document(s) are being created. Do not refresh or close your browser.'),
+      system_managed(true)
+   ),
+   Message generate_haccp_report_loading_header__v(
+      label(),
+      active(true),
+      default_value('Generating Document(s)'),
+      system_managed(true)
+   ),
+   Message generate_haccp_report_miss_merge_field__v(
+      label(),
+      active(true),
+      default_value('To use the merge fields feature, the [${haccp_merge_fields_name}] document field must be configured on [${haccp_doctype_name}].'),
+      system_managed(true)
+   ),
+   Message generate_haccp_report_no_create_doc_perm__v(
+      label(),
+      active(true),
+      default_value('You do not have the required permissions to create a document using [${haccp_doctype_name}].'),
+      system_managed(true)
+   ),
+   Message generate_haccp_report_no_required_field__v(
+      label(),
+      active(true),
+      default_value('A required document field is missing for [${haccp_doctype_name}]'),
+      system_managed(true)
+   ),
+   Message generate_haccp_report_success_banner__v(
+      label(),
+      active(true),
+      default_value('Document(s) created successfully for ${haccp_plan_record_name} and available in the Vault Library. Document rendition may take additional time. Your Binder is available'),
+      system_managed(true)
+   ),
+   Message gridlines__v(
+      label(),
+      active(true),
+      default_value('Gridlines'),
+      system_managed(true)
+   ),
+   Message haccpflowdiagramaction_invalid_lc__v(
+      label(),
+      active(true),
+      default_value('Vault cannot save the record. Set the object_lc attribute to a lifecycle defined for the HACCP Plan (haccp_plan__v) object and try again.'),
+      system_managed(true)
+   ),
+   Message haccpflowdiagramaction_invalid_lc_action__v(
+      label(),
+      active(true),
+      default_value('Vault cannot save the record. Set the object_lc_state_user_action attribute to a valid user action defined for the lifecycle and try again.'),
+      system_managed(true)
+   ),
+   Message hazard_assessment_section_label__v(
+      label(),
+      active(true),
+      default_value('Hazard Assessment'),
+      system_managed(true)
+   ),
+   Message hfdsection_plural_label__v(
+      label(),
+      active(true),
+      default_value('HACCP Flow Diagram Info Panel Sections'),
+      system_managed(true)
+   ),
+   Message hfdsection_singular_label__v(
+      label(),
+      active(true),
+      default_value('HACCP Flow Diagram Info Panel Section'),
+      system_managed(true)
+   ),
+   Message hfdsectionfield_plural_label__v(
+      label(),
+      active(true),
+      default_value('HACCP Flow Diagram Info Panel Section Fields'),
+      system_managed(true)
+   ),
+   Message hfdsectionfield_singular_label__v(
+      label(),
+      active(true),
+      default_value('HACCP Flow Diagram Info Panel Section Field'),
+      system_managed(true)
+   ),
+   Message hfdsectionfieldmapping_plural_label__v(
+      label(),
+      active(true),
+      default_value('HACCP Flow Diagram Info Panel Section Field Mappings'),
+      system_managed(true)
+   ),
+   Message hfdsectionfieldmapping_singular_label__v(
+      label(),
+      active(true),
+      default_value('HACCP Flow Diagram Info Panel Section Field Mapping'),
+      system_managed(true)
+   ),
+   Message hide_section__v(
+      label(),
+      active(true),
+      default_value('Hide Section'),
+      system_managed(true)
+   ),
+   Message hpps_hazard_analysis_sort_indicator__v(
+      label(),
+      active(true),
+      default_value('Records in this section are sorted by the date on which they were added. Most recently added records display at the top. Edits to a record do not affect its positioning.'),
+      system_managed(true)
+   ),
+   Message hppsg_hazard_analysis_sort_indicator__v(
+      label(),
+      active(true),
+      default_value('Records in this section are sorted by the date on which they were added or last edited. Most recently added or edited records display at the top.'),
+      system_managed(true)
+   ),
+   Message import_dialog_choose_file__v(
+      label(),
+      active(true),
+      default_value('Choose File'),
+      system_managed(true)
+   ),
+   Message import_dialog_content__v(
+      label(),
+      active(true),
+      default_value('Select a file with translation strings in the correct format for HACCP Plan translation.'),
+      system_managed(true)
+   ),
+   Message import_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Import Strings'),
+      system_managed(true)
+   ),
+   Message ingredients_placeholder__v(
+      label(),
+      active(true),
+      default_value('Ingredients visible on click and on print.'),
+      system_managed(true)
+   ),
+   Message invalid_deferral_hierarchy_cycle_error__v(
+      label(),
+      active(true),
+      default_value('Circular Dependency is identified in deferral hierarchy structure. To recover from this state, create a new ${haccp_plan_object_label} using Deep Copy action without copying ${ssg_object_label} records.'),
+      system_managed(true)
+   ),
+   Message invalid_deferral_hierarchy_depth_error__v(
+      label(),
+      active(true),
+      default_value('Invalid deferral hierarchy structure is identified (tree depth exceeding the maximum limit of ${max_deferral_depth} levels). Please remove ${ssg_plural_object_label} associated with ${source_pha_label} that have reached maximum depth.'),
+      system_managed(true)
+   ),
+   Message invalid_step_size_position__v(
+      label(),
+      active(true),
+      default_value('Vault cannot save the requested changes because the step''s size or position would cause part of the step to go beyond the permitted boundaries.'),
+      system_managed(true)
+   ),
+   Message likelihood__v(
+      label(),
+      active(true),
+      default_value('Likelihood'),
+      system_managed(true)
+   ),
+   Message logistics_step_dropdown_placeholder_text__v(
+      label(),
+      active(true),
+      default_value('Select Logistics Step'),
+      system_managed(true)
+   ),
+   Message logistics_step_symbol_label__v(
+      label(),
+      active(true),
+      default_value('Logistics Step'),
+      system_managed(true)
+   ),
+   Message logistics_symbol_label__v(
+      label(),
+      active(true),
+      default_value('Logistics'),
+      system_managed(true)
+   ),
+   Message manage_groups__v(
+      label(),
+      active(true),
+      default_value('Manage Groups'),
+      system_managed(true)
+   ),
+   Message manage_steps__v(
+      label(),
+      active(true),
+      default_value('Manage Steps'),
+      system_managed(true)
+   ),
+   Message manage_target_pha_remove_help__v(
+      label(),
+      active(true),
+      default_value('Records being removed will be sent back to ${pending_status_label} status. If all members are removed, the parent consolidated record will be deleted.'),
+      system_managed(true)
+   ),
+   Message manage_target_pha_remove_limit_tip__v(
+      label(),
+      active(true),
+      default_value('Up to ${limit} records can be removed.'),
+      system_managed(true)
+   ),
+   Message manage_target_pha_remove_limit_warn__v(
+      label(),
+      active(true),
+      default_value('You''ve surpassed the allowable limit of ${limit} records for removal.'),
+      system_managed(true)
+   ),
+   Message material_step_symbol_label__v(
+      label(),
+      active(true),
+      default_value('Material Step'),
+      system_managed(true)
+   ),
+   Message materials_symbol_label__v(
+      label(),
+      active(true),
+      default_value('Materials'),
+      system_managed(true)
+   ),
+   Message max_diagram_entities_create_action_error__v(
+      label(),
+      active(true),
+      default_value('An error occurred while performing the action: Maximum number of items on this diagram exceeded, please contact your Admin.'),
+      system_managed(true)
+   ),
+   Message max_diagram_entities_error__v(
+      label(),
+      active(true),
+      default_value('Maximum number of items on this diagram exceeded, please contact your Admin.'),
+      system_managed(true)
+   ),
+   Message max_fields_in_section_error__v(
+      label(),
+      active(true),
+      default_value('This section has reached the maximum number of fields.'),
+      system_managed(true)
+   ),
+   Message max_pha_configurable_fields_error__v(
+      label(),
+      active(true),
+      default_value('Please select no more than ${max_pha_configurable_fields_limit} fields.'),
+      system_managed(true)
+   ),
+   Message missing_data_view_detail_page__v(
+      label(),
+      active(true),
+      default_value('Missing data can be viewed from the record details page.'),
+      system_managed(true)
+   ),
+   Message missing_pha_field_on_ccp__v(
+      label(),
+      active(true),
+      default_value('Unable to refresh ${ccp_plural_object_label} for ${pha_plural_object_label} due to missing permissions. Refresh the page to see the latest changes.'),
+      system_managed(true)
+   ),
+   Message new_added_record_dot_tooltip__v(
+      label(),
+      active(true),
+      default_value('Record to be added on save'),
+      system_managed(true)
+   ),
+   Message new_target_pha_tooltip__v(
+      label(),
+      active(true),
+      default_value('New ${pha_label} Record. Record ID will populate on save.'),
+      system_managed(true)
+   ),
+   Message no_ingredients_added__v(
+      label(),
+      active(true),
+      default_value('No ingredients added yet.'),
+      system_managed(true)
+   ),
+   Message no_templates_available__v(
+      label(),
+      active(true),
+      default_value('No templates available.'),
+      system_managed(true)
+   ),
+   Message num_records_selected__v(
+      label(),
+      active(true),
+      default_value('${count} Record(s) selected.'),
+      system_managed(true)
+   ),
+   Message object__v(
+      label(),
+      active(true),
+      default_value('Object'),
+      system_managed(true)
+   ),
+   Message operation_on_locked_haccp_object_error__v(
+      label(),
+      active(true),
+      default_value('The user is not allowed to make any changes when the HACCP Flow Diagram is locked'),
+      system_managed(true)
+   ),
+   Message parent_section__v(
+      label(),
+      active(true),
+      default_value('Parent Section'),
+      system_managed(true)
+   ),
+   Message pending_action_description__v(
+      label(),
+      active(true),
+      default_value('Upstream hazards from ${source_pha_label} require action.'),
+      system_managed(true)
+   ),
+   Message pending_action_title__v(
+      label(),
+      active(true),
+      default_value('Pending Action'),
+      system_managed(true)
+   ),
+   Message pending_icon_tooltip__v(
+      label(),
+      active(true),
+      default_value('Hazards from the ${source_pha_label} are pending review from the side panel.'),
+      system_managed(true)
+   ),
+   Message pha_cannot_associate_process_step__v(
+      label(),
+      active(true),
+      default_value('Vault successfully created your ${pha_label} records but could not associate them with the selected ${hpps_label}. Click the binoculars and select the appropriate ${pha_label} records to associate with the process step.'),
+      system_managed(true)
+   ),
+   Message potential_hazard_description_label__v(
+      label(),
+      active(true),
+      default_value('Potential Hazard Description'),
+      system_managed(true)
+   ),
+   Message process_step_dropdown_placeholder_text__v(
+      label(),
+      active(true),
+      default_value('Select Process Step'),
+      system_managed(true)
+   ),
+   Message process_step_symbol_label__v(
+      label(),
+      active(true),
+      default_value('Processing Step'),
+      system_managed(true)
+   ),
+   Message process_symbol_label__v(
+      label(),
+      active(true),
+      default_value('Process'),
+      system_managed(true)
+   ),
+   Message properties_panel_icon_tooltip__v(
+      label(),
+      active(true),
+      default_value('Additional Information'),
+      system_managed(true)
+   ),
+   Message properties_panel_label__v(
+      label(),
+      active(true),
+      default_value('Properties Panel'),
+      system_managed(true)
+   ),
+   Message properties_panel_refresh_prompt__v(
+      label(),
+      active(true),
+      default_value('Refresh this panel to see any updated records'),
+      system_managed(true)
+   ),
+   Message properties_panel_refresh_tooltip__v(
+      label(),
+      active(true),
+      default_value('Refresh records in this panel'),
+      system_managed(true)
+   ),
+   Message properties_panel_title__v(
+      label(),
+      active(true),
+      default_value('Details'),
+      system_managed(true)
+   ),
+   Message refresh_diagram__v(
+      label(),
+      active(true),
+      default_value('Refresh Diagram'),
+      system_managed(true)
+   ),
+   Message refresh_diagram_error_dialog_message__v(
+      label(),
+      active(true),
+      default_value('Vault cannot refresh and preserve the diagram''s state. Clicking Refresh will return the diagram to its default state after a full refresh.'),
+      system_managed(true)
+   ),
+   Message refresh_diagram_tooltip_non_mac_shortcut__v(
+      label(),
+      active(true),
+      default_value('Ctrl + Alt + R'),
+      system_managed(true)
+   ),
+   Message refresh_diagram_tooltip_prompt__v(
+      label(),
+      active(true),
+      default_value('Records displayed on the diagram may have been recently edited. Refresh the diagram to view any updates.'),
+      system_managed(true)
+   ),
+   Message remove_member_records__v(
+      label(),
+      active(true),
+      default_value('Remove member record(s)'),
+      system_managed(true)
+   ),
+   Message remove_records_description1__v(
+      label(),
+      active(true),
+      default_value('${count} child records will be removed from the consolidated ${target_pha_field_label} and their status reverted to ${pending_status_label}. Any data associated with their hazard assessment will also be lost.'),
+      system_managed(true)
+   ),
+   Message remove_records_description2__v(
+      label(),
+      active(true),
+      default_value('Additionally, the parent consolidated record will be deleted if all child records are removed.'),
+      system_managed(true)
+   ),
+   Message remove_subsequent_groups__v(
+      label(),
+      active(true),
+      default_value('Remove Subsequent Groups'),
+      system_managed(true)
+   ),
+   Message remove_subsequent_step_group_banner__v(
+      label(),
+      active(true),
+      default_value('${subsequent_step_or_group_plural_label} are being removed. You will be notified when the action completes.'),
+      system_managed(true)
+   ),
+   Message remove_subsequent_step_group_warning__v(
+      label(),
+      active(true),
+      default_value('Saving this change may impact downstream risk assessments. Please review the Risk Assessment for downstream deferred hazards to ensure accuracy.'),
+      system_managed(true)
+   ),
+   Message remove_subsequent_steps__v(
+      label(),
+      active(true),
+      default_value('Remove Subsequent Steps'),
+      system_managed(true)
+   ),
+   Message repeat_lock_on_haccp_diagram_error__v(
+      label(),
+      active(true),
+      default_value('The Process Flow Diagram is already locked.'),
+      system_managed(true)
+   ),
+   Message repeat_unlock_on_haccp_diagram_error__v(
+      label(),
+      active(true),
+      default_value('The Process Flow Diagram is already unlocked.'),
+      system_managed(true)
+   ),
+   Message reposition_nodes_max_error__v(
+      label(),
+      active(true),
+      default_value('You are attempting to reposition too many nodes at once. Please refine your selection before repositioning nodes again.'),
+      system_managed(true)
+   ),
+   Message resizing_not_supported__v(
+      label(),
+      active(true),
+      default_value('Vault cannot save the requested changes because resizing the width and height of this step type is not supported.'),
+      system_managed(true)
+   ),
+   Message risk_matrix_downstream_ssg_uneditable__v(
+      label(),
+      active(true),
+      default_value('Cannot change the ${risk_matrix_field_label} because it has one or more related ${ssg_plural_label} linked to downstream ${target_pha_field_label}.'),
+      system_managed(true)
+   ),
+   Message search_bar_search_label__v(
+      label(),
+      active(true),
+      default_value('Search steps:'),
+      system_managed(true)
+   ),
+   Message search_diagram__v(
+      label(),
+      active(true),
+      default_value('Search Diagram'),
+      system_managed(true)
+   ),
+   Message search_toggle_tooltip__v(
+      label(),
+      active(true),
+      default_value('Search Diagram (${shortcut})'),
+      system_managed(true)
+   ),
+   Message search_toggle_tooltip_non_mac_shortcut__v(
+      label(),
+      active(true),
+      default_value('Ctrl + Alt + S'),
+      system_managed(true)
+   ),
+   Message select_records_from_list_below__v(
+      label(),
+      active(true),
+      default_value('Select records from the list below.'),
+      system_managed(true)
+   ),
+   Message ssg_dup_record_error__v(
+      label(),
+      active(true),
+      default_value('${object_label} record with the specified ${first_field} and ${second_field} combination already exists.'),
+      system_managed(true)
+   ),
+   Message ssg_outdated_error__v(
+      label(),
+      active(true),
+      default_value('Unable to save changes. Some selected ${ssg_plural_object_label} have already been updated. Please return to the previous screen to review the latest data.'),
+      system_managed(true)
+   ),
+   Message ssg_target_pha_exists_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot save changes because related ${ssg_plural_label} records with a ${target_pha_field_label} exist. Remove associated ${ssg_plural_label} before saving.'),
+      system_managed(true)
+   ),
+   Message ssg_target_pha_not_downstream_error__v(
+      label(),
+      active(true),
+      default_value('The selected ${target_pha_field_label} is a standard ${pha_label}. Only downstream ${pha_label} can be linked as a ${target_pha_field_label}.'),
+      system_managed(true)
+   ),
+   Message ssg_target_pha_not_link_hpps_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot save changes. The ${target_pha_field_label} must be linked directly to the selected Step or Step Group.'),
+      system_managed(true)
+   ),
+   Message subsequent_groups_section_label__v(
+      label(),
+      active(true),
+      default_value('Subsequent Groups'),
+      system_managed(true)
+   ),
+   Message subsequent_steps_section_label__v(
+      label(),
+      active(true),
+      default_value('Subsequent Steps'),
+      system_managed(true)
+   ),
+   Message symbols_panel_help_tooltip__v(
+      label(),
+      active(true),
+      default_value('Drag shapes onto the canvas in edit mode to build your diagram.'),
+      system_managed(true)
+   ),
+   Message symbols_panel_icon_tooltip__v(
+      label(),
+      active(true),
+      default_value('Flowchart Shapes'),
+      system_managed(true)
+   ),
+   Message symbols_panel_title__v(
+      label(),
+      active(true),
+      default_value('Diagram Symbols'),
+      system_managed(true)
+   ),
+   Message symbols_panel_title_diagram_shapes__v(
+      label(),
+      active(true),
+      default_value('Diagram Shapes'),
+      system_managed(true)
+   ),
+   Message target_pha_deleted_member_updated__v(
+      label(),
+      active(true),
+      default_value('${pha_label} is successfully deleted. All member ${ssg_object_label} records have been returned to ${pending_status_label} status.'),
+      system_managed(true)
+   ),
+   Message target_pha_member_updated__v(
+      label(),
+      active(true),
+      default_value('Members of ${pha_label} have been successfully updated.'),
+      system_managed(true)
+   ),
+   Message target_pha_risk_matrix_mismatch_error__v(
+      label(),
+      active(true),
+      default_value('The selected ${target_pha_field_label} must have the same ${risk_matrix_field_label} and ${hazard_classification_field_label} as the ${source_pha_label}.'),
+      system_managed(true)
+   ),
+   Message target_pha_status_modification_error__v(
+      label(),
+      active(true),
+      default_value('The ${target_pha_status_field_label} value cannot be modified because a ${target_pha_field_label} is already assigned.'),
+      system_managed(true)
+   ),
+   Message target_pha_system_managed_error__v(
+      label(),
+      active(true),
+      default_value('The ${target_pha_field_label} field is managed by system and cannot be modified manually. Please use the HACCP Flow Diagram interface to manage ${ssg_object_label} records.'),
+      system_managed(true)
+   ),
+   Message template__v(
+      label(),
+      active(true),
+      default_value('Template'),
+      system_managed(true)
+   ),
+   Message unsaved_changes_dialog_message__v(
+      label(),
+      active(true),
+      default_value('Save or cancel any changes to the section you’re currently editing before navigating away.'),
+      system_managed(true)
+   ),
+   Message unsaved_changes_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Section may have unsaved changes'),
+      system_managed(true)
+   ),
+   Message view_in_detail_page__v(
+      label(),
+      active(true),
+      default_value('View in detail page'),
+      system_managed(true)
+   ),
+   Message view_mode_button_label__v(
+      label(),
+      active(true),
+      default_value('Edit Mode'),
+      system_managed(true)
+   ),
+   Message view_mode_button_tooltip__v(
+      label(),
+      active(true),
+      default_value('Switch to Edit Mode'),
+      system_managed(true)
+   ),
+   Message warning_refresh_dialog_message__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to perform the action. Clicking Refresh will display the latest information and preserve the diagram''s state.'),
+      system_managed(true)
+   )
+);

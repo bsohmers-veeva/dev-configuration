@@ -1,0 +1,11 @@
+RECREATE Vsmentity batch_disposition_country__v (
+   label('Batch Disposition - Country'),
+   active(true),
+   description('Represents the disposition decision or market-ship decision for a specific market/country, capturing whether a batch has been approved, rejected, or conditionally released for a particular market or region. This object is used in quality and regulatory workflows where batch release decisions may vary by country due to local regulatory requirements or market-specific criteria. It links batch records to country-specific release outcomes, enabling quality assurance teams and regulatory affairs personnel to track and audit disposition status across multiple markets. Common use cases include querying which countries have approved or rejected a given batch and ensuring compliance with country-specific release obligations.'),
+   synonyms('country batch disposition',
+      'batch release by country',
+      'country release decision',
+      'national batch disposition'),
+   target('Object.batch_disposition_country__v'),
+   target_label('Batch Disposition - Market')
+);

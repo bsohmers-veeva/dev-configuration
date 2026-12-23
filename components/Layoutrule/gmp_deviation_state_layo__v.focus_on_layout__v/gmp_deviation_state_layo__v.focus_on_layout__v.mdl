@@ -1,0 +1,15 @@
+RECREATE Layoutrule gmp_deviation_state_layo__v.focus_on_layout__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('state__v=''initiated_state__v'''),
+   focus_on_layout(true),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections(),
+   hide_layout(false),
+   label('Focus on Layout'),
+   order(200)
+);

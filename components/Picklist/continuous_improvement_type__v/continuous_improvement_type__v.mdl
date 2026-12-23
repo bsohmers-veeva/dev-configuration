@@ -1,0 +1,36 @@
+RECREATE Picklist continuous_improvement_type__v (
+   label('Continuous Improvement Type'),
+   active(true),
+   Picklistentry conference_intelligence__v(
+      value('Conference Intelligence'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry industry_journal__v(
+      value('Industry Journal'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry management_initiative__v(
+      value('Management Initiative'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry trends_in_enforcement__v(
+      value('Trends in Enforcement'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry corrective_action__v(
+      value('Corrective Action'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry preventive_action__v(
+      value('Preventive Action'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

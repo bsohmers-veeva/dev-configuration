@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="periodic_review__vs" label="Start Periodic Review" publicKey="start_periodic_review__vs" />
+            </action>
+        </actions>
+    </rule>
+</rules>

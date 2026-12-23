@@ -1,0 +1,8 @@
+RECREATE Pagelayout vm_related_entity_detail_page_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('VM Related Entity Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

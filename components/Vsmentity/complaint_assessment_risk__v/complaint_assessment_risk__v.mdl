@@ -1,0 +1,11 @@
+RECREATE Vsmentity complaint_assessment_risk__v (
+   label('Complaint - Assessment Risk'),
+   active(true),
+   description('Represents the assessment risk associated with a customer or product complaint, capturing the evaluated level of risk or severity assigned during the complaint handling process. This object is used in quality workflows to classify complaints based on potential impact, enabling prioritization and appropriate escalation. It supports compliance with post-market surveillance and adverse event reporting requirements by ensuring each complaint is systematically evaluated for risk before resolution.'),
+   synonyms('complaint risk',
+      'risk assessment',
+      'complaint risk rating',
+      'complaint severity'),
+   target('Object.complaint_assessment_risk__v'),
+   target_label('Complaint - Assessment Risk')
+);

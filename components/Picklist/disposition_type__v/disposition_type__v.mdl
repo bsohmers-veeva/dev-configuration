@@ -1,0 +1,6 @@
+RECREATE Picklist disposition_type__v (
+   label('Disposition Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

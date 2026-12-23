@@ -1,0 +1,11 @@
+RECREATE Picklist document_creation_source__v (
+   label('Document Creation Source'),
+   active(true),
+   Picklistentry system__v(
+      value('System'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

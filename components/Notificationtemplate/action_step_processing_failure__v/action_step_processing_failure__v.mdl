@@ -1,0 +1,15 @@
+RECREATE Notificationtemplate action_step_processing_failure__v (
+   label('Action Step Processing Failure'),
+   active(true),
+   description('Notification sent after the Action Step Processing Job fails containing the results of the job.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Actions Failed to Change State'),
+   notification('
+       <p>The job to process ${Custom.actionObjectLabel} records has failed. One or more ${Custom.actionObjectLabel} records have failed a state change for ${Custom.parentRecordName}.</p>
+       <p>Job Log can be accessed here: ${Custom.jobLog}</p>
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

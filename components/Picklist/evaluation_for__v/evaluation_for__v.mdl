@@ -1,0 +1,11 @@
+RECREATE Picklist evaluation_for__v (
+   label('Evaluation For'),
+   active(true),
+   Picklistentry supplier_risk_assessment__v(
+      value('Supplier Risk Assessment'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

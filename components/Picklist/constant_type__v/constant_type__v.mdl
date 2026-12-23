@@ -1,0 +1,16 @@
+RECREATE Picklist constant_type__v (
+   label('Constant Type'),
+   active(true),
+   Picklistentry global__v(
+      value('Global'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry material__v(
+      value('Material'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

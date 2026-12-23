@@ -1,0 +1,14 @@
+RECREATE Page pre_training_quiz_page__v (
+   label('Vault Training: Pre-assessment Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('training_pre_assessment_page__v'),
+   description(),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.prequiz.page.PreAssessmentPageController'),
+   url_path_name('pre-assessment-page')
+);

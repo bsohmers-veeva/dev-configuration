@@ -1,0 +1,23 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.batch_disposition_check_requirement__v.qualification_check__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="check_title__v" />
+            <vault:field reference="description__v" />
+            <vault:control reference="batchrelease_change_control_state__v" name="batchrelease_change_control_state__c" label="Monitored States" />
+            <vault:field reference="automatic__v" />
+            <vault:field reference="due_date_buffer_days__v" />
+            <vault:field reference="include_genealogy__v" />
+            <vault:field reference="check_behavior__v" />
+            <vault:field reference="item_behavior__v" />
+            <vault:field reference="procedure__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Plans" name="bd_plans__c">
+        <vault:relatedObject relationship="batch_disposition_plan_check_requirement__vr" preventRecordCreate="false" modalCreateRecord="false" displayAsSimple="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="disposition_plan__vr.name__v" width="200px" />
+            <vault:field reference="disposition_plan__vr.effective_end_date__v" width="200px" />
+            <vault:field reference="disposition_plan__vr.effective_start_date__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+</vault:page>

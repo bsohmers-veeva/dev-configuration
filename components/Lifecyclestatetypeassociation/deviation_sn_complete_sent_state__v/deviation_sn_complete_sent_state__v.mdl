@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation deviation_sn_complete_sent_state__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.deviation_sent_notif_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.sent_state__v'),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

@@ -1,0 +1,26 @@
+RECREATE Picklist severity__v (
+   label('Severity'),
+   active(true),
+   Picklistentry public_health_threat__v(
+      value('Public Health Threat'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry death__v(
+      value('Death'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry serious_injury__v(
+      value('Serious Injury'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry product_malfunction_problem__v(
+      value('Product Malfunction / Problem'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

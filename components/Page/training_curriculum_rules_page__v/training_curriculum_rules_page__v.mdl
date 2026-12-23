@@ -1,0 +1,14 @@
+RECREATE Page training_curriculum_rules_page__v (
+   label('Veeva Training: Curriculum Rules Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('training_curriculum_rules_page__v'),
+   description(),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.curriculumsequencing.ui.controller.CurriculumSequencingPageController'),
+   url_path_name('training-curriculum-rules')
+);

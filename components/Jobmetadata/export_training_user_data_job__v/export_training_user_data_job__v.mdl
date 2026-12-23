@@ -1,0 +1,12 @@
+RECREATE Jobmetadata export_training_user_data_job__v (
+   label('Training: Export Training User Data'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('A Job that will export user data of learners to a CSV'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.api.job.ExportTrainingUserData'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

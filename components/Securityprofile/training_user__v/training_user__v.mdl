@@ -1,0 +1,6 @@
+RECREATE Securityprofile training_user__v (
+   label('Training User'),
+   active(true),
+   description('Security Profile with base permissions to view and/or complete Training. The system uses this security profile when automatically creating users.'),
+   permission_sets('learner_user_actions__v')
+);

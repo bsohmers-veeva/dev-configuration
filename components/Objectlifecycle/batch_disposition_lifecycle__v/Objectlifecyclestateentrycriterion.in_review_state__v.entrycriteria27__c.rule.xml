@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="LIFECYCLE_ENTRY_CRITERIA_FIELD" actionPublicKey="lifecycle_entry_criteria_f_1k70zy7lzoarj__c">
+            <expression operator="isNotBlank">
+                <expression operator="field" type="string">
+                    <value>Object.batch_disposition__v.decision__v</value>
+                </expression>
+            </expression>
+        </action>
+        <action type="objectLifecycleEntryCriteria.all.validateRelatedRecordEntryCrit" actionPublicKey="validate_related_record_en_1agua4ryc2fh6__c">
+            <expression operator="function" qualifier="platform.all.validateRelatedRecord">
+                <expression operator="method" qualifier="platform.all.validateRelatedRecord" type="string">
+                    <value>ALL_EQUALS</value>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP1</value>
+                    <expression operator="argument" type="string">
+                        <value>Object.batch_disposition_check__v.disposition__v</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP2</value>
+                    <expression operator="argument" type="string">
+                        <value>Objectlifecycle.bd_check_lifecycle__v.complete_state__v</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP3</value>
+                    <expression operator="argument" type="string">
+                        <value>INBOUND</value>
+                    </expression>
+                </expression>
+            </expression>
+        </action>
+    </actions>
+</rule>

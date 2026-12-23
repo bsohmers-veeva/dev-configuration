@@ -1,0 +1,149 @@
+RECREATE Objecttype val_deliverable_svo__v.testing_deliverable__v (
+   label('Testing Deliverable'),
+   label_plural('Testing Deliverables'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield automatically_rebind_selected_document__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield completion_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield copied_from_deliverable__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deliverable_details__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield deliverable_owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield execute_offline__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield is_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield short_description_title__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield test_protocol_latest_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_script_latest_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_structure__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield validation_activity__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield validation_inventory_item__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield validation_phase__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield vault_document__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield vault_document_latest__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield vault_document_latest_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield vault_document_unbound__v(
+      source('custom'),
+      required(false)
+   )
+);

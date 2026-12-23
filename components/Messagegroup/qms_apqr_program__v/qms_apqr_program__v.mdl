@@ -1,0 +1,28 @@
+RECREATE Messagegroup qms_apqr_program__v (
+   label('QMS APQR Program'),
+   active(true),
+   Message apqr_program_object_type_invalid__v(
+      label(),
+      active(true),
+      default_value('There is no active ${apqrProgramTemplateObjectType} object type on the ${apqrProgramObject} object.'),
+      system_managed(true)
+   ),
+   Message apqr_template_not_apqr_type_error__v(
+      label(),
+      active(true),
+      default_value('Reference to ${managementReviewTemplateRecord} is not allowed. The ${apqrTemplateField} field value must reference a ${managementReviewTemplateObject} record with the ${apqrObjectType} object type.'),
+      system_managed(true)
+   ),
+   Message invalid_object_type_err__v(
+      label(),
+      active(true),
+      default_value('Object Type [${objectTypeName}] is not a valid and active Object Type of [${objectName}].'),
+      system_managed(true)
+   ),
+   Message view_generated_apqr_program__v(
+      label(),
+      active(true),
+      default_value('View Generated APQR Program.'),
+      system_managed(true)
+   )
+);

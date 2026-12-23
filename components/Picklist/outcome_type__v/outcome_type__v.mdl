@@ -1,0 +1,31 @@
+RECREATE Picklist outcome_type__v (
+   label('Outcome Type'),
+   active(true),
+   Picklistentry add_application_role__v(
+      value('Add Application Role'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry add_group__v(
+      value('Add Group'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry remove_group__v(
+      value('Remove Group'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry add_learner_role__v(
+      value('Add Learner Role'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry study_training_clinical_access__v(
+      value('Study Training Clinical Access'),
+      order(4),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

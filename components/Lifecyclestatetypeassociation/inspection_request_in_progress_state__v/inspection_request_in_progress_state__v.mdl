@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation inspection_request_in_progress_state__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.inspection_request_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.in_progress__v'),
+   state_type('Lifecyclestatetype.in_progress_state_type__v')
+);

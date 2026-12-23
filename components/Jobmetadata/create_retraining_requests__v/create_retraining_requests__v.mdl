@@ -1,0 +1,12 @@
+RECREATE Jobmetadata create_retraining_requests__v (
+   label('VT: Create Retraining Requests'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Creates Retraining Request records from Retraining Request User Input records'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.requireretraining.job.CreateRetrainingRequestJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

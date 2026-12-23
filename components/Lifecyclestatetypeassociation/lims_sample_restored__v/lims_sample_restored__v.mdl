@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation lims_sample_restored__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.lims_sample_old_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.restored_state__c'),
+   state_type('Lifecyclestatetype.restored_state_type__v')
+);

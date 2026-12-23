@@ -1,0 +1,20 @@
+RECREATE Notificationtemplate direct_assignment_action_failure__v (
+   label('Direct Assignment Action Failure Notification'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Direct Assignment job has encountered errors'),
+   notification('<p>A job initiated by the System on your behalf has returned an error.</p>
+<p>Details:
+<ul>
+<li>Errors were encountered during the "Direct Assignment" job.</li>
+<li>${Custom.numErrors} Direct Assignment Request records were not created. Training Assignments for these were not issued.</li>
+<li>${Custom.numSuccesses} Direct Assignment Request records were successfully created.</li>
+<li>For more information on why records were not created, see the log available <a href=${Custom.jobHistoryLink}>here</a></li>
+</ul>
+</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

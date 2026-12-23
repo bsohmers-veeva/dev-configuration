@@ -1,0 +1,304 @@
+RECREATE Messagegroup quality_training_task_pages__v (
+   label('Quality Training Task Pages'),
+   active(true),
+   Message change_training_choices__v(
+      label(),
+      active(true),
+      default_value('Change Training Choices'),
+      system_managed(true)
+   ),
+   Message classroom_learner_task_page_header__v(
+      label(),
+      active(true),
+      default_value('Classroom Training'),
+      system_managed(true)
+   ),
+   Message continue_upload_unsupported_files__v(
+      label(),
+      active(true),
+      default_value('The following files are not supported and will be excluded from the upload. Do you still want to continue?'),
+      system_managed(true)
+   ),
+   Message correct_ans_score__v(
+      label(),
+      active(true),
+      default_value('There is a misconfiguration in the answer. The score is less than or equal to 0 and the answer is marked as a correct answer. An answer must have a positive score if it is a correct answer or a score less than or equal to 0 if it is an incorrect answer.'),
+      system_managed(true)
+   ),
+   Message correct_answers__v(
+      label(),
+      active(true),
+      default_value('Correct Answers'),
+      system_managed(true)
+   ),
+   Message evaluation_forms__v(
+      label(),
+      active(true),
+      default_value('Evaluation Forms'),
+      system_managed(true)
+   ),
+   Message evaluators__v(
+      label(),
+      active(true),
+      default_value('Evaluators'),
+      system_managed(true)
+   ),
+   Message external_gcp_assigned_exempt_body__v(
+      label(),
+      active(true),
+      default_value('Vault detected you have previously completed GCP Training and has submitted an exemption request on your behalf. It is currently pending review. To cancel the exemption and complete the assignment normally, click "${button}"'),
+      system_managed(true)
+   ),
+   Message external_gcp_assigned_exempt_header__v(
+      label(),
+      active(true),
+      default_value('Completion Detected'),
+      system_managed(true)
+   ),
+   Message external_gcp_complete_body__v(
+      label(),
+      active(true),
+      default_value('Vault will store your completion certificate and will automatically submit it on your behalf for future GCP training assignments.'),
+      system_managed(true)
+   ),
+   Message external_gcp_complete_header__v(
+      label(),
+      active(true),
+      default_value('Assignment Completed'),
+      system_managed(true)
+   ),
+   Message external_gcp_in_verification_body__v(
+      label(),
+      active(true),
+      default_value('Once reviewed, Vault will store your completion certificate and will automatically submit it on your behalf for future GCP training assignments.'),
+      system_managed(true)
+   ),
+   Message external_gcp_in_verification_header__v(
+      label(),
+      active(true),
+      default_value('Assignment Submitted'),
+      system_managed(true)
+   ),
+   Message external_training_button_disabled__v(
+      label(),
+      active(true),
+      default_value('Upload proof of completion to proceed'),
+      system_managed(true)
+   ),
+   Message external_verification_task_verdict__v(
+      label(),
+      active(true),
+      default_value('${verdict} by ${assignee}'),
+      system_managed(true)
+   ),
+   Message failed_pre_quiz__v(
+      label(),
+      active(true),
+      default_value('You have not passed the Pre-Quiz. You will not be able to re-take the Pre-Quiz.'),
+      system_managed(true)
+   ),
+   Message incorrect_ans_score__v(
+      label(),
+      active(true),
+      default_value('There is a misconfiguration in the answer. The score is greater than 0 and the answer is marked as a incorrect answer. An answer must have a positive score if it is a correct answer or a score less than or equal to 0 if it is an incorrect answer.'),
+      system_managed(true)
+   ),
+   Message last_modified_by__v(
+      label(),
+      active(true),
+      default_value('Last modified by ${lastModifiedBy}'),
+      system_managed(true)
+   ),
+   Message learner_exemption_block_pre_quiz__v(
+      label(),
+      active(true),
+      default_value('Pre-quiz is unavailable while a Learner Exemption request is pending review for this Training Assignment. Contact your training administrator for more details.'),
+      system_managed(true)
+   ),
+   Message no_class_info_available__v(
+      label(),
+      active(true),
+      default_value('No Class Information Available'),
+      system_managed(true)
+   ),
+   Message no_session_info_available__v(
+      label(),
+      active(true),
+      default_value('No Session Information Available'),
+      system_managed(true)
+   ),
+   Message no_supported_files_selected__v(
+      label(),
+      active(true),
+      default_value('No supported files were selected. Please try uploading again.'),
+      system_managed(true)
+   ),
+   Message partial_credit_warning__v(
+      label(),
+      active(true),
+      default_value('A Learner can receive partial credit equal to the correct answers minus incorrect answers rounded to a minimum of 0 and multiplied by ${questionTotalPoints} and rounded to the nearest whole number.'),
+      system_managed(true)
+   ),
+   Message partial_credit_warning_sum__v(
+      label(),
+      active(true),
+      default_value('A Learner can receive partial credit for this question based on the total of all selected answer scores rounded up to a minimum score of 0.'),
+      system_managed(true)
+   ),
+   Message pre_assessment_completes_training__v(
+      label(),
+      active(true),
+      default_value('Pass the Pre-Quiz to bypass this training'),
+      system_managed(true)
+   ),
+   Message pre_quiz_passed_training_pending__v(
+      label(),
+      active(true),
+      default_value('You have passed the Pre-Quiz. You are still required to complete this Training.'),
+      system_managed(true)
+   ),
+   Message pre_quiz_unexpected_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error occurred with the Pre-Quiz. Please try again later.'),
+      system_managed(true)
+   ),
+   Message proof_of_completion_optional__v(
+      label(),
+      active(true),
+      default_value('Proof of completion is optional for this training'),
+      system_managed(true)
+   ),
+   Message proof_of_completion_required__v(
+      label(),
+      active(true),
+      default_value('Proof of completion is required for this training'),
+      system_managed(true)
+   ),
+   Message question_ans_points__v(
+      label(),
+      active(true),
+      default_value('Quiz Question Points must be greater than or equal to 0'),
+      system_managed(true)
+   ),
+   Message question_points__v(
+      label(),
+      active(true),
+      default_value('Question Points'),
+      system_managed(true)
+   ),
+   Message quiz_time_remaining_banner__v(
+      label(),
+      active(true),
+      default_value('You have until ${deadlineDate} at ${deadlineTime} to complete this quiz.'),
+      system_managed(true)
+   ),
+   Message referenced_materials__v(
+      label(),
+      active(true),
+      default_value('Referenced Materials'),
+      system_managed(true)
+   ),
+   Message required_materials__v(
+      label(),
+      active(true),
+      default_value('Required Materials (${numItems})'),
+      system_managed(true)
+   ),
+   Message same_question_score_validation__v(
+      label(),
+      active(true),
+      default_value('A Checklist Design with the Question Score Calculation value ''Same Question Score'' must have a ''Points For All Questions'' value greater than 0'),
+      system_managed(true)
+   ),
+   Message select_evaluator__v(
+      label(),
+      active(true),
+      default_value('Select an Evaluator'),
+      system_managed(true)
+   ),
+   Message select_evaluator_error_msg__v(
+      label(),
+      active(true),
+      default_value('You can select at most 10 evaluators for this training assignment.'),
+      system_managed(true)
+   ),
+   Message select_evaluator_error_title__v(
+      label(),
+      active(true),
+      default_value('Error selecting evaluators'),
+      system_managed(true)
+   ),
+   Message skip_pre_quiz_confirmation__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to skip the Pre-Quiz?'),
+      system_managed(true)
+   ),
+   Message take_pre_assessment_quiz__v(
+      label(),
+      active(true),
+      default_value('Take this Quiz for a pre-training assessment'),
+      system_managed(true)
+   ),
+   Message take_pre_quiz__v(
+      label(),
+      active(true),
+      default_value('Take Pre-Quiz'),
+      system_managed(true)
+   ),
+   Message take_quiz_automatic_failure__v(
+      label(),
+      active(true),
+      default_value('If you do not finish the quiz on time, it will result in automatic failure.'),
+      system_managed(true)
+   ),
+   Message take_timed_pre_quiz__v(
+      label(),
+      active(true),
+      default_value('Take Timed Pre-Quiz'),
+      system_managed(true)
+   ),
+   Message take_timed_quiz__v(
+      label(),
+      active(true),
+      default_value('Take Timed Quiz'),
+      system_managed(true)
+   ),
+   Message timed_quiz_deadline__v(
+      label(),
+      active(true),
+      default_value('You will have until {0} at {1} to complete the quiz if you start now.'),
+      system_managed(true)
+   ),
+   Message timed_quiz_notice__v(
+      label(),
+      active(true),
+      default_value('This is a timed quiz on "{0}".'),
+      system_managed(true)
+   ),
+   Message unassigned_user__v(
+      label(),
+      active(true),
+      default_value('Unassigned'),
+      system_managed(true)
+   ),
+   Message uploading_ongoing__v(
+      label(),
+      active(true),
+      default_value('Uploading files...'),
+      system_managed(true)
+   ),
+   Message uploading_progress__v(
+      label(),
+      active(true),
+      default_value('Uploading file ${numItem} of ${numTotal}'),
+      system_managed(true)
+   ),
+   Message uploading_wait__v(
+      label(),
+      active(true),
+      default_value('Please wait while we upload your attachments'),
+      system_managed(true)
+   )
+);

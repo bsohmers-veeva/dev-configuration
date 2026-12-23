@@ -1,0 +1,14 @@
+RECREATE Page process_flow_diagram_page__v (
+   label('Process Flow Diagram'),
+   active(true),
+   client_distribution(),
+   default_client_code('process_flow_diagram_page__v'),
+   description(),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.haccp.core.page.ProcessFlowDiagramPage'),
+   url_path_name('process-flow-diagram')
+);

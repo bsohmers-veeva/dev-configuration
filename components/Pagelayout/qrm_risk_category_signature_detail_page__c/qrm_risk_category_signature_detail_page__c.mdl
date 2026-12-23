@@ -1,0 +1,8 @@
+RECREATE Pagelayout qrm_risk_category_signature_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('QRM Risk Category Signature Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

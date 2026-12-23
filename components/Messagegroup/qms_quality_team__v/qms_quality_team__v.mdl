@@ -1,0 +1,178 @@
+RECREATE Messagegroup qms_quality_team__v (
+   label('QMS Quality Team'),
+   active(true),
+   Message add_selection_summary__v(
+      label(),
+      active(true),
+      default_value('Add User: "${replacementUserName}" in Role "${teamRoleName}"'),
+      system_managed(true)
+   ),
+   Message add_user__v(
+      label(),
+      active(true),
+      default_value('Add User'),
+      system_managed(true)
+   ),
+   Message additional_filters_label__v(
+      label(),
+      active(true),
+      default_value('Additional Filters (${numFilters})'),
+      system_managed(true)
+   ),
+   Message app_role_object_already_related_object__v(
+      label(),
+      active(true),
+      default_value('Cannot save [${recordName}] Quality Team Role. The Application Role [${appRole}] is already configured for object [${objectName}] as a Related Object to Secure on Quality Team(s) [${teamName}]. Remove it from Related Objects to Secure before associating the role.'),
+      system_managed(true)
+   ),
+   Message application_role__v(
+      label(),
+      active(true),
+      default_value('Application Role'),
+      system_managed(true)
+   ),
+   Message bulk_success_banner__v(
+      label(),
+      active(true),
+      default_value('Successfully started "Update Quality Team Members Job"'),
+      system_managed(true)
+   ),
+   Message click_to_populate_all__v(
+      label(),
+      active(true),
+      default_value('Click this to populate all records.'),
+      system_managed(true)
+   ),
+   Message deselect_all__v(
+      label(),
+      active(true),
+      default_value('Deselect All'),
+      system_managed(true)
+   ),
+   Message lifecycle_state__v(
+      label(),
+      active(true),
+      default_value('Lifecycle State'),
+      system_managed(true)
+   ),
+   Message manage_qt_tooltip__v(
+      label(),
+      active(true),
+      default_value('Use this page to manage Quality Team Membership for multiple records.'),
+      system_managed(true)
+   ),
+   Message manage_quality_teams__v(
+      label(),
+      active(true),
+      default_value('Manage Quality Teams'),
+      system_managed(true)
+   ),
+   Message max_records_selected__v(
+      label(),
+      active(true),
+      default_value('You have reached the maximum number of records to update'),
+      system_managed(true)
+   ),
+   Message qt_api_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permission to perform this operation.'),
+      system_managed(true)
+   ),
+   Message record__v(
+      label(),
+      active(true),
+      default_value('Record'),
+      system_managed(true)
+   ),
+   Message records_to_update_count__v(
+      label(),
+      active(true),
+      default_value('${numRecords} records to be updated'),
+      system_managed(true)
+   ),
+   Message remove_selection_summary__v(
+      label(),
+      active(true),
+      default_value('Remove User: "${currentUserName}" in Role "${teamRoleName}" on record "${recordId}"'),
+      system_managed(true)
+   ),
+   Message remove_user__v(
+      label(),
+      active(true),
+      default_value('Remove User'),
+      system_managed(true)
+   ),
+   Message replace_selection_summary__v(
+      label(),
+      active(true),
+      default_value('Replace User: "${currentUserName}" in Role "${teamRoleName}" on record "${recordId}" with User "${replacementUserName}"'),
+      system_managed(true)
+   ),
+   Message replace_user__v(
+      label(),
+      active(true),
+      default_value('Replace User'),
+      system_managed(true)
+   ),
+   Message select_action__v(
+      label(),
+      active(true),
+      default_value('Select Action'),
+      system_managed(true)
+   ),
+   Message select_all__v(
+      label(),
+      active(true),
+      default_value('Select All'),
+      system_managed(true)
+   ),
+   Message select_hint__v(
+      label(),
+      active(true),
+      default_value('Up to ${max_records} records may be updated'),
+      system_managed(true)
+   ),
+   Message select_quality_team__v(
+      label(),
+      active(true),
+      default_value('Select Quality Team'),
+      system_managed(true)
+   ),
+   Message select_replacement_user__v(
+      label(),
+      active(true),
+      default_value('Select Replacement User'),
+      system_managed(true)
+   ),
+   Message select_user__v(
+      label(),
+      active(true),
+      default_value('Select User'),
+      system_managed(true)
+   ),
+   Message summary_label__v(
+      label(),
+      active(true),
+      default_value('Summary'),
+      system_managed(true)
+   ),
+   Message summary_record_count__v(
+      label(),
+      active(true),
+      default_value('${numRecords} records selected'),
+      system_managed(true)
+   ),
+   Message team_type__v(
+      label(),
+      active(true),
+      default_value('Team Type'),
+      system_managed(true)
+   ),
+   Message user_search_hint__v(
+      label(),
+      active(true),
+      default_value('Type to search for users'),
+      system_managed(true)
+   )
+);

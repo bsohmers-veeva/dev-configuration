@@ -1,0 +1,14 @@
+RECREATE Jobmetadata document_retention_job__v (
+   label('Document Retention Job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('This job identifies documents that have reached their retention period and triggers the document retention workflow.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qualitydocs.documentretentionmanagement.job.DocumentRetentionJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

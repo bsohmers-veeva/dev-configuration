@@ -1,0 +1,31 @@
+RECREATE Picklist file_security__sys (
+   label('File Security'),
+   active(true),
+   Picklistentry no_protection__sys(
+      value('No Protection'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry read_only__sys(
+      value('Read Only'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry no_read_access__sys(
+      value('No Read Access'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry restricted_permissions__sys(
+      value('Restricted Permissions'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry signed_certified__sys(
+      value('Signed/Certified'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

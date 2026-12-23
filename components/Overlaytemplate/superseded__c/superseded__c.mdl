@@ -1,0 +1,19 @@
+RECREATE Overlaytemplate superseded__c (
+   label('Superseded'),
+   active(true),
+   allow_download_without_overlay(),
+   bottom_margin_size(),
+   footer_01(),
+   footer_02(),
+   footer_richtext(),
+   header_01('Number: ${document_number__v}               Version: ${major_version_number__v}.${minor_version_number__v}               Status: ${status__v}    Superseded Date: ${superseded_date__c}
+'),
+   header_02('${name__v}'),
+   header_richtext('<p style="text-align: center;"><span style="font-family: Times New Roman,serif;font-size: 11pt;">Number: ${document_number__v}               Version: ${major_version_number__v}.${minor_version_number__v}               Status: ${status__v}    Superseded Date: ${superseded_date__c}
+</span></p><p style="text-align: center;"><span style="font-family: Times New Roman,serif;font-size: 11pt;">${name__v}</span></p>'),
+   overlay_override_page_match(),
+   schema_version(),
+   top_margin_size(),
+   watermark('${status__v}'),
+   watermark_richtext('<p style="text-align: center;"><span style="font-family: Times New Roman,serif;">${status__v}</span></p>')
+);

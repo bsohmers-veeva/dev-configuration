@@ -1,0 +1,214 @@
+RECREATE Messagegroup agent__sys (
+   label('Agent Messages'),
+   active(true),
+   Message action__sys(
+      label(),
+      active(true),
+      default_value('Action'),
+      system_managed(true)
+   ),
+   Message actions__sys(
+      label(),
+      active(true),
+      default_value('Actions'),
+      system_managed(true)
+   ),
+   Message agent__sys(
+      label(),
+      active(true),
+      default_value('Agent'),
+      system_managed(true)
+   ),
+   Message agent_class__sys(
+      label(),
+      active(true),
+      default_value('Agent Class'),
+      system_managed(true)
+   ),
+   Message agent_help_content__sys(
+      label(),
+      active(true),
+      default_value('Use this page to manage Agent configurations.'),
+      system_managed(true)
+   ),
+   Message agent_plural__sys(
+      label(),
+      active(true),
+      default_value('Agents'),
+      system_managed(true)
+   ),
+   Message agent_user__sys(
+      label(),
+      active(true),
+      default_value('Agent User'),
+      system_managed(true)
+   ),
+   Message always_include__sys(
+      label(),
+      active(true),
+      default_value('Always Include'),
+      system_managed(true)
+   ),
+   Message api_access__sys(
+      label(),
+      active(true),
+      default_value('API Access'),
+      system_managed(true)
+   ),
+   Message available_context__sys(
+      label(),
+      active(true),
+      default_value('Available Context'),
+      system_managed(true)
+   ),
+   Message available_tools__sys(
+      label(),
+      active(true),
+      default_value('Available Tools'),
+      system_managed(true)
+   ),
+   Message class__sys(
+      label(),
+      active(true),
+      default_value('Agent Class'),
+      system_managed(true)
+   ),
+   Message configuration__sys(
+      label(),
+      active(true),
+      default_value('Configuration'),
+      system_managed(true)
+   ),
+   Message context__sys(
+      label(),
+      active(true),
+      default_value('Context'),
+      system_managed(true)
+   ),
+   Message description__sys(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message document_fields__sys(
+      label(),
+      active(true),
+      default_value('Document Fields'),
+      system_managed(true)
+   ),
+   Message document_type__sys(
+      label(),
+      active(true),
+      default_value('Document Type'),
+      system_managed(true)
+   ),
+   Message document_version__sys(
+      label(),
+      active(true),
+      default_value('Document Version'),
+      system_managed(true)
+   ),
+   Message hide_in_chat__sys(
+      label(),
+      active(true),
+      default_value('Hide in Chat Action List'),
+      system_managed(true)
+   ),
+   Message include_document_content__sys(
+      label(),
+      active(true),
+      default_value('Include Document Content'),
+      system_managed(true)
+   ),
+   Message instructions__sys(
+      label(),
+      active(true),
+      default_value('Instructions'),
+      system_managed(true)
+   ),
+   Message model_level__sys(
+      label(),
+      active(true),
+      default_value('Model Level'),
+      system_managed(true)
+   ),
+   Message object__sys(
+      label(),
+      active(true),
+      default_value('Primary Object'),
+      system_managed(true)
+   ),
+   Message object_fields__sys(
+      label(),
+      active(true),
+      default_value('Object Fields'),
+      system_managed(true)
+   ),
+   Message object_type__sys(
+      label(),
+      active(true),
+      default_value('Object Type'),
+      system_managed(true)
+   ),
+   Message objective__sys(
+      label(),
+      active(true),
+      default_value('Objective'),
+      system_managed(true)
+   ),
+   Message relationship_type__sys(
+      label(),
+      active(true),
+      default_value('Relationship Type'),
+      system_managed(true)
+   ),
+   Message source_document_version__sys(
+      label(),
+      active(true),
+      default_value('Source Document Version'),
+      system_managed(true)
+   ),
+   Message supplemental_instructions__sys(
+      label(),
+      active(true),
+      default_value('Supplemental Instructions'),
+      system_managed(true)
+   ),
+   Message supplemental_objective__sys(
+      label(),
+      active(true),
+      default_value('Supplemental Objective'),
+      system_managed(true)
+   ),
+   Message support_chat__sys(
+      label(),
+      active(true),
+      default_value('Support Chat'),
+      system_managed(true)
+   ),
+   Message tool__sys(
+      label(),
+      active(true),
+      default_value('Tool'),
+      system_managed(true)
+   ),
+   Message tool_evaluation__sys(
+      label(),
+      active(true),
+      default_value('Tool Evaluation'),
+      system_managed(true)
+   ),
+   Message type__sys(
+      label(),
+      active(true),
+      default_value('Type'),
+      system_managed(true)
+   ),
+   Message use_structured_text__sys(
+      label(),
+      active(true),
+      default_value('Use Structured Text Format'),
+      system_managed(true)
+   )
+);

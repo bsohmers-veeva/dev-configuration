@@ -1,0 +1,34 @@
+RECREATE Vsmentity change_control_material__v (
+   label('Change Control - Material'),
+   active(true),
+   description('Object that maps a change control to the specific raw materials, intermediate materials, or finished materials undergoing modification. In the semantic layer, it enables VQL queries to perform supply chain impact mapping, trace material-specific compliance risks, and aggregate all pending or historical manufacturing modifications tied to a single material asset.'),
+   synonyms(),
+   target('Object.change_control_material__v'),
+   target_label('Change Control - Material'),
+   Vsmfield change_control__v(
+      label('Change Control'),
+      active(true),
+      description('Reference to the parent Change Control record associated with this material change. Use this field to identify which change control process governs the material, or to retrieve all materials linked to a specific change control.'),
+      example_values(),
+      synonyms('CC',
+         'parent change control',
+         'linked CC'),
+      target('change_control__v'),
+      target_label('Change Control'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield material__v(
+      label('Material'),
+      active(true),
+      description('Reference to the Material record associated with this change control entry. Identifies which specific material is subject to the change control process, enabling traceability between materials and their governing change controls.'),
+      example_values(),
+      synonyms('material record',
+         'linked material',
+         'affected material'),
+      target('material__v'),
+      target_label('Material'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist record_suggestion_item_detail_verdict__v (
+   label('Record Suggestion Item Detail Verdict'),
+   active(true),
+   Picklistentry accepted__v(
+      value('Accepted'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry rejected__v(
+      value('Rejected'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

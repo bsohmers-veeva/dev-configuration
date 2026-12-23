@@ -1,0 +1,8 @@
+RECREATE Pagelayout glp_deviation_detail_page_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('GLP Deviation Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

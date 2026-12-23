@@ -1,0 +1,19 @@
+RECREATE Queue qual_lims_lab_inv_outbound_queue__v (
+   label('Quality - LIMS Lab Investigation Outbound Queue'),
+   active(true),
+   description('Handle sending messages to Quality Inbound Queue'),
+   message_delivery_event_handler(),
+   message_delivery_event_handler_user(''),
+   message_processor(),
+   message_processor_user(),
+   rollback_on_error(true),
+   sequential(false),
+   type('outbound'),
+   Queueconnection qual_lims_lab_inv_outbound_connection__v(
+      label('Quality - LIMS Lab Investigation Outbound Connection'),
+      active(true),
+      connection_name('quality_to_lims__v'),
+      connection_type('vault_to_vault__sys'),
+      deliver_to_queue('lims_qual_lab_inv_inbound_queue__v')
+   )
+);

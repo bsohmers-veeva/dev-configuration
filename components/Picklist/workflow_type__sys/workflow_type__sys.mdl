@@ -1,0 +1,16 @@
+RECREATE Picklist workflow_type__sys (
+   label('Workflow Type'),
+   active(true),
+   Picklistentry document__sys(
+      value('Document'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry object__sys(
+      value('Object'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

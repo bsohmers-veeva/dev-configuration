@@ -1,0 +1,36 @@
+RECREATE Picklist training_change_action_type__v (
+   label('Training Change Action Type'),
+   active(true),
+   Picklistentry add_matrix_association__v(
+      value('Add Matrix Association'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry remove_matrix_association__v(
+      value('Remove Matrix Association'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry create__v(
+      value('Create'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry retire__v(
+      value('Retire'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry update_metadata__v(
+      value('Update Metadata'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry require_retraining__v(
+      value('Require Retraining'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

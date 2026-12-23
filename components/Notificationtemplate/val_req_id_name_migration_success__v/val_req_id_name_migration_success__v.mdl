@@ -1,0 +1,13 @@
+RECREATE Notificationtemplate val_req_id_name_migration_success__v (
+   label('Val: Requirements Migration Success'),
+   active(true),
+   description('The notification is sent to a user after a successful migration of Requirement ID (requirement_id__v) and Name (name__v) of Validation Requirements.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_requirement_svo__v'),
+   subject('Notification: ${Custom.idLabel} and ${Custom.nameLabel} for ${Custom.objectLabel} have been successfully migrated.'),
+   notification('${Custom.idLabel} and ${Custom.nameLabel} for ${Custom.objectLabel} have been successfully migrated.'),
+   email_body('<p>Dear ${recipientName},</p><p>${Custom.idLabel} and ${Custom.nameLabel} for ${Custom.objectLabel} have been successfully migrated.</p><p><b>Summary of migration</b><br>Number of ${Custom.objectLabel}: ${Custom.MigratedRecords}
+               <p>For detailed information, please check the job log for the below job ID.<br>Job ID: ${Custom.ValJobID}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

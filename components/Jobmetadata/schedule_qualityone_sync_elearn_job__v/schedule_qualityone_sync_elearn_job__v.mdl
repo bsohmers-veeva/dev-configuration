@@ -1,0 +1,12 @@
+RECREATE Jobmetadata schedule_qualityone_sync_elearn_job__v (
+   label('QualityOne Sync E-Learning Job Scheduler'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('A job to schedule the QualityOne E-Learning Document Sync Job'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.connections.qualityone.job.ScheduleQualityOneELearningDocsSyncJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

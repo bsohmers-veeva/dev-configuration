@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation direct_assignment_complete_state__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.direct_assignment_request_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.issued_state__v'),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

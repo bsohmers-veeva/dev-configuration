@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layout xmlns="https://www.veevavault.com/schema/vault-sdk/view-model" version="3">
+    <section name="batchInformation">
+        <property name="batchFields">
+            <list>
+                <item value="name__v"/>
+                <item value="material__v"/>
+                <item value="manufacture_date__v"/>
+                <item value="quantity__v"/>
+                <item value="organization__v"/>
+            </list>
+        </property>
+    </section>
+    <section name="batchDisposition">
+        <property name="dispositionFields">
+            <list>
+                <item value="batch_disposition__v.owner__v"/>
+                <item value="batch_disposition__v.decision__v"/>
+                <item value="batch_disposition__v.due_date_only__v"/>
+                <item value="batch_disposition__v.justification__v"/>
+                <item value="batch_disposition__v.genealogy_report__v"/>
+            </list>
+        </property>
+    </section>
+    <section name="marketShipDisposition">
+        <property name="dispositionFields">
+            <list>
+                <item value="batch_disposition__v.owner__v"/>
+                <item value="batch_disposition__v.decision__v"/>
+                <item value="batch_disposition__v.due_date_only__v"/>
+                <item value="batch_disposition__v.justification__v"/>
+                <item value="batch_disposition__v.genealogy_report__v"/>
+            </list>
+        </property>
+    </section>
+    <section name="studyShipDisposition">
+        <property name="dispositionFields">
+            <list>
+                <item value="batch_disposition__v.owner__v"/>
+                <item value="batch_disposition__v.decision__v"/>
+                <item value="batch_disposition__v.due_date_only__v"/>
+                <item value="batch_disposition__v.justification__v"/>
+                <item value="batch_disposition__v.genealogy_report__v"/>
+            </list>
+        </property>
+    </section>
+    <section name="checksGrid">
+        <property name="columns">
+            <list>
+                <item value="batch_disposition_check_task__v.assigned_to__v"/>
+                <item value="batch_disposition_check_task__v.state__v"/>
+                <item value="batch_disposition_check_task__v.decision__v"/>
+                <item value="batch_disposition_check_task__v.justification__v"/>
+                <item value="batch_disposition_check_task__v.long_description__v"/>
+                <item value="batch_disposition_check_task__v.completion_date__v"/>
+                <item value="batch_disposition_item__v.material__v"/>
+                <item value="batch_disposition_item__v.input_batch__v"/>
+                <item value="batch_disposition_check_task__v.due_date__v"/>
+            </list>
+        </property>
+    </section>
+</layout>

@@ -1,0 +1,22 @@
+RECREATE Messagegroup qms_sqm__v (
+   label('QMS Supplier Quality Management'),
+   active(true),
+   Message factor_fields_not_present__v(
+      label(),
+      active(true),
+      default_value('Assessment cannot be processed. Both Assessment Score and Suggested Risk Level fields must be present on the object type before continuing'),
+      system_managed(true)
+   ),
+   Message history_records_no_permissions__v(
+      label(),
+      active(true),
+      default_value('Insufficient permissions to view history records data.'),
+      system_managed(true)
+   ),
+   Message version__v(
+      label(),
+      active(true),
+      default_value('Version'),
+      system_managed(true)
+   )
+);

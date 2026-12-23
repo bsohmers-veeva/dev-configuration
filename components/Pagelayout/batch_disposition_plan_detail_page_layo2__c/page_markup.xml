@@ -1,0 +1,73 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.disposition_plan__v.market_ship_decision__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="disposition_title__v" />
+            <vault:field reference="auto_generate_disposition__v" />
+            <vault:field reference="parent_plan__v" />
+            <vault:field reference="owner__v" />
+            <vault:field reference="due_date_offset_days__v" />
+            <vault:field reference="procedure__v" />
+            <vault:control reference="batchrelease_shared_documents__v" name="batchrelease_shared_documents__c" label="Shared Documents" />
+            <vault:control reference="batchrelease_due_date_reference_field__v" name="batchrelease_due_date_reference_field__c" label="Due Date Reference Field" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Materials" name="materials__c">
+        <vault:relatedObject relationship="batch_disposition_plan_materials__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="material__vr.name__v" width="200px" />
+            <vault:field reference="material__vr.external_id__v" width="200px" />
+            <vault:field reference="material__vr.short_description__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Check Requirements" name="bd_check_requirements__c">
+        <vault:relatedObject relationship="batch_disposition_plan_check_requirement__vr" preventRecordCreate="false" modalCreateRecord="false" displayAsSimple="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="batch_disposition_plan_check_req__vr.name__v" width="200px" />
+            <vault:field reference="batch_disposition_plan_check_req__vr.check_title__v" width="200px" />
+            <vault:field reference="batch_disposition_plan_check_req__vr.document_type__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Dependent Disposition Plans" name="primary_disposition_plans1__c">
+        <vault:relatedObject relationship="primary_disposition_plans1__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Manufacturing Site" name="mfrsite__c">
+        <vault:relatedObject relationship="batch_disposition_plan_organization__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="organization__vr.name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Persons" name="persons1__c">
+        <vault:relatedObject relationship="persons__vr" preventRecordCreate="false" modalCreateRecord="false" displayAsSimple="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="person__vr.name__v" width="200px" />
+            <vault:field reference="person__vr.email__sys" width="200px" />
+            <vault:field reference="person__vr.mobile_phone__sys" width="200px" />
+            <vault:field reference="person__vr.department__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Markets" name="batch_disposition_plans_countries__c">
+        <vault:relatedObject relationship="batch_disposition_plan_country__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="country__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Batch Dispositions" name="batch_dispositions__c">
+        <vault:relatedObject relationship="batch_disposition__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="batch__v" width="200px" />
+            <vault:field reference="title__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Details" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="name__v" />
+            <vault:field reference="effective_start_date__v" />
+            <vault:field reference="effective_end_date__v" />
+            <vault:field reference="disposition_plan_id_autonumber__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

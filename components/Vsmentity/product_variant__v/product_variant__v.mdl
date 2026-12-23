@@ -1,0 +1,90 @@
+RECREATE Vsmentity product_variant__v (
+   label('Product Variant'),
+   active(true),
+   description('A standard object capturing the most granular commercial or clinical presentation of a product, defining its specific strength, dosage form, concentration, or unique packaging configuration.Product variants allow a single parent product to have multiple distinct versions that may differ in formulation, presentation, or market applicability. This object is commonly used to track and manage the full portfolio of a product\''s available forms, supporting regulatory, commercial, and supply chain workflows.'),
+   synonyms('variant',
+      'product configuration'),
+   target('Object.product_variant__v'),
+   target_label('Product Variant'),
+   Vsmfield deleted_in_rim__v(
+      label('Deleted in RIM?'),
+      active(true),
+      description('Boolean flag indicating whether this product variant has been deleted or removed from the Regulatory Information Management (RIM) system. Use this field to identify product variants that are no longer present in RIM or to filter out records that have been retired from regulatory tracking.'),
+      example_values(),
+      synonyms(),
+      target('deleted_in_rim__v'),
+      target_label('Deleted in RIM?'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield external_id__v(
+      label('External ID'),
+      active(true),
+      description('Unique identifier used to reference this product variant in external or upstream systems. Commonly used for data integration, cross-system reconciliation, and mapping records imported from outside Vault. This field is used as an identifier if the Quality-RIM Product Integration is enabled.'),
+      example_values(),
+      synonyms('unique identifier'),
+      target('external_id__v'),
+      target_label('External ID'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield link__v(
+      label('Link'),
+      active(true),
+      description('System generated ID containing the Global ID of the source Product variant record in Veeva RIM used to create this respective record.'),
+      example_values(),
+      synonyms(),
+      target('link__sys'),
+      target_label('Link'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield name__v(
+      label('Product Variant Name'),
+      active(true),
+      description('The official name of the product variant, used to group related products under a common brand or therapeutic line. This is the primary display name for the product variant across Vault and regulatory submissions.'),
+      example_values(),
+      synonyms(),
+      target('name__v'),
+      target_label('Product Variant Name'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield rim_status__v(
+      label('RIM Status'),
+      active(true),
+      description('Current status of the product variant within the Regulatory Information Management (RIM) Vault. Use this field to filter active or inactive product variants within connected Veeva RIM Vault.'),
+      example_values(),
+      synonyms(),
+      target('rim_status__v'),
+      target_label('RIM Status'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmrelationship product_family__v(
+      label('Product Family'),
+      active(true),
+      cardinality('MANY_TO_ONE'),
+      description('The product family this variant belongs to, representing the broader product line or grouping. Use this to filter variants by their parent family.'),
+      join_object(),
+      synonyms('parent family',
+         'product line',
+         'belongs to',
+         'product group'),
+      target('product_family__vr'),
+      target_label('Product Family'),
+      target_object('product_family__v')
+   ),
+   Vsmrelationship reg_change_item__v(
+      label('Reg Change Item'),
+      active(true),
+      cardinality('ONE_TO_MANY'),
+      description('Regulatory change items that reference this product variant, linking it to specific regulatory change tracking records. Use this to find all regulatory changes associated with a given product variant.'),
+      join_object(),
+      synonyms('change item',
+         'RCI'),
+      target('reg_change_item__vr'),
+      target_label('Regulatory Change Item'),
+      target_object('regulatory_change_item__v')
+   )
+);

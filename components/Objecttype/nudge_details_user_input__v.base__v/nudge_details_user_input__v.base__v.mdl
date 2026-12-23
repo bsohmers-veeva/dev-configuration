@@ -1,0 +1,73 @@
+RECREATE Objecttype nudge_details_user_input__v.base__v (
+   label('Base Nudge Details User Input'),
+   label_plural('Base Nudge Details User Inputs'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield message_body__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield nudge_input_context__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield nudges_sent__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield persons_team_sent_to__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sender__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield subject__v(
+      source('standard'),
+      required(true)
+   )
+);

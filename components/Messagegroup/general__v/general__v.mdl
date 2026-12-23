@@ -1,0 +1,682 @@
+RECREATE Messagegroup general__v (
+   label('General Message'),
+   active(true),
+   Message action_not_supported_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot perform the action because this action is not supported.'),
+      system_managed(true)
+   ),
+   Message action_not_supported_field_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot perform the action because the selected field type is not supported.'),
+      system_managed(true)
+   ),
+   Message action_not_supported_object_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot perform the action because this action is not supported for ${name}.'),
+      system_managed(true)
+   ),
+   Message action_unavailable_error__v(
+      label(),
+      active(true),
+      default_value('This action is not available. Please contact system admin for more details.'),
+      system_managed(true)
+   ),
+   Message actions__v(
+      label(),
+      active(true),
+      default_value('Actions'),
+      system_managed(true)
+   ),
+   Message add__v(
+      label(),
+      active(true),
+      default_value('Add'),
+      system_managed(true)
+   ),
+   Message add_section_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to add this section. Please contact your System Administrator.'),
+      system_managed(true)
+   ),
+   Message all__v(
+      label(),
+      active(true),
+      default_value('All'),
+      system_managed(true)
+   ),
+   Message and_more__v(
+      label(),
+      active(true),
+      default_value('And ${number} more'),
+      system_managed(true)
+   ),
+   Message apply__v(
+      label(),
+      active(true),
+      default_value('Apply'),
+      system_managed(true)
+   ),
+   Message back__v(
+      label(),
+      active(true),
+      default_value('Back'),
+      system_managed(true)
+   ),
+   Message cancel__v(
+      label(),
+      active(true),
+      default_value('Cancel'),
+      system_managed(true)
+   ),
+   Message cannot_delete_associated_record_error__v(
+      label(),
+      active(true),
+      default_value('The ${target_object_label} record cannot be deleted because it is associated with a ${related_object_label} record.'),
+      system_managed(true)
+   ),
+   Message cannot_edit_field_values__v(
+      label(),
+      active(true),
+      default_value('You cannot edit the following field values: ${field_labels}'),
+      system_managed(true)
+   ),
+   Message cannot_edit_object_type__v(
+      label(),
+      active(true),
+      default_value('Unable to change object type. Changing types is not a supported operation.'),
+      system_managed(true)
+   ),
+   Message clear__v(
+      label(),
+      active(true),
+      default_value('Clear'),
+      system_managed(true)
+   ),
+   Message collapse__v(
+      label(),
+      active(true),
+      default_value('Collapse'),
+      system_managed(true)
+   ),
+   Message complete__v(
+      label(),
+      active(true),
+      default_value('Complete'),
+      system_managed(true)
+   ),
+   Message component_creation_unsupported_error__v(
+      label(),
+      active(true),
+      default_value('The creation of ${component_label_plural} is not supported.'),
+      system_managed(true)
+   ),
+   Message component_deletion_unsupported_error__v(
+      label(),
+      active(true),
+      default_value('The deletion of ${component_label_plural} is not supported.'),
+      system_managed(true)
+   ),
+   Message continue__v(
+      label(),
+      active(true),
+      default_value('Continue'),
+      system_managed(true)
+   ),
+   Message count_range__v(
+      label(),
+      active(true),
+      default_value('${start}-${end} of ${total}'),
+      system_managed(true)
+   ),
+   Message create_button_tooltip__v(
+      label(),
+      active(true),
+      default_value('Create new record'),
+      system_managed(true)
+   ),
+   Message create_new__v(
+      label(),
+      active(true),
+      default_value('Create new'),
+      system_managed(true)
+   ),
+   Message delete__v(
+      label(),
+      active(true),
+      default_value('Delete'),
+      system_managed(true)
+   ),
+   Message delete_blocked_related_record_error__v(
+      label(),
+      active(true),
+      default_value('Unable to delete record. You must delete all related records before removing this ${object_label}.'),
+      system_managed(true)
+   ),
+   Message delete_record__v(
+      label(),
+      active(true),
+      default_value('Delete Record'),
+      system_managed(true)
+   ),
+   Message delete_record_confirmation__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete this ${object_label} record from Vault?'),
+      system_managed(true)
+   ),
+   Message delete_record_tooltip__v(
+      label(),
+      active(true),
+      default_value('Delete record'),
+      system_managed(true)
+   ),
+   Message do_you_wish_to_continue__v(
+      label(),
+      active(true),
+      default_value('Do you wish to continue?'),
+      system_managed(true)
+   ),
+   Message edit__v(
+      label(),
+      active(true),
+      default_value('Edit'),
+      system_managed(true)
+   ),
+   Message edit_record_tooltip__v(
+      label(),
+      active(true),
+      default_value('Edit record'),
+      system_managed(true)
+   ),
+   Message edit_section_tooltip__v(
+      label(),
+      active(true),
+      default_value('Edit section'),
+      system_managed(true)
+   ),
+   Message either_field_is_required__v(
+      label(),
+      active(true),
+      default_value('Either ${first_field} or ${second_field} is required.'),
+      system_managed(true)
+   ),
+   Message error__v(
+      label(),
+      active(true),
+      default_value('Error'),
+      system_managed(true)
+   ),
+   Message error_encountered__v(
+      label(),
+      active(true),
+      default_value('Error Encountered. Please try again.'),
+      system_managed(true)
+   ),
+   Message expand__v(
+      label(),
+      active(true),
+      default_value('Expand'),
+      system_managed(true)
+   ),
+   Message field_is_required__v(
+      label(),
+      active(true),
+      default_value('${required_field} is required.'),
+      system_managed(true)
+   ),
+   Message field_label__v(
+      label(),
+      active(true),
+      default_value('Field Label'),
+      system_managed(true)
+   ),
+   Message field_not_object_reference__v(
+      label(),
+      active(true),
+      default_value('${field_name} must be an object/parent reference field.'),
+      system_managed(true)
+   ),
+   Message file_size_exceeds_limit_mb__v(
+      label(),
+      active(true),
+      default_value('File size exceeds limit (${size_limit} MB).'),
+      system_managed(true)
+   ),
+   Message filters__v(
+      label(),
+      active(true),
+      default_value('Filters'),
+      system_managed(true)
+   ),
+   Message general__v(
+      label(),
+      active(true),
+      default_value('General'),
+      system_managed(true)
+   ),
+   Message generate__v(
+      label(),
+      active(true),
+      default_value('Generate'),
+      system_managed(true)
+   ),
+   Message inactivate_active_relationship_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot inactivate the ${object_label} record because it is associated with an active ${related_object_label}.'),
+      system_managed(true)
+   ),
+   Message inactive_object_type__v(
+      label(),
+      active(true),
+      default_value('Object type ${objectTypeLabel} is inactive.'),
+      system_managed(true)
+   ),
+   Message inactive_or_nonexistent_field__v(
+      label(),
+      active(true),
+      default_value('This field is inactive or no longer exists.'),
+      system_managed(true)
+   ),
+   Message inactive_or_nonexistent_name__v(
+      label(),
+      active(true),
+      default_value('${name} is inactive or no longer exists.'),
+      system_managed(true)
+   ),
+   Message inactive_referenced_object__v(
+      label(),
+      active(true),
+      default_value('The object referenced by ${field_name} is inactive.'),
+      system_managed(true)
+   ),
+   Message includes__v(
+      label(),
+      active(true),
+      default_value('Includes'),
+      system_managed(true)
+   ),
+   Message incomplete__v(
+      label(),
+      active(true),
+      default_value('Incomplete'),
+      system_managed(true)
+   ),
+   Message incorrect_permission__v(
+      label(),
+      active(true),
+      default_value('Vault cannot perform the action because you do not have the correct permissions.'),
+      system_managed(true)
+   ),
+   Message information__v(
+      label(),
+      active(true),
+      default_value('Information'),
+      system_managed(true)
+   ),
+   Message insignificant__v(
+      label(),
+      active(true),
+      default_value('Insignificant'),
+      system_managed(true)
+   ),
+   Message insufficient_access_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to perform the action because the user doesn''t have sufficient permission to perform the action.'),
+      system_managed(true)
+   ),
+   Message invalid_data_error__v(
+      label(),
+      active(true),
+      default_value('Invalid data.'),
+      system_managed(true)
+   ),
+   Message invalid_field_value_error__v(
+      label(),
+      active(true),
+      default_value('Invalid value: [${field_value}] specified for parameter [${field_name}]'),
+      system_managed(true)
+   ),
+   Message job_start_failure__v(
+      label(),
+      active(true),
+      default_value('Job (${job_label}) failed to start due to an unknown error. Please contact your System Administrator.'),
+      system_managed(true)
+   ),
+   Message last_saved_at__v(
+      label(),
+      active(true),
+      default_value('Last saved at'),
+      system_managed(true)
+   ),
+   Message malformed_url_error__v(
+      label(),
+      active(true),
+      default_value('The specified resource cannot be found.'),
+      system_managed(true)
+   ),
+   Message mapping_exists_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot perform the action because similar mapping already exists.'),
+      system_managed(true)
+   ),
+   Message max_add_remove_limit_error__v(
+      label(),
+      active(true),
+      default_value('The number of records to add or remove exceeds the maximum limit of ${limit}. Update your selection and try again.'),
+      system_managed(true)
+   ),
+   Message max_batch_limit_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot execute this action. The number of records to process exceeds the limit of ${max_batch_size}. Reduce the number of records and try again.'),
+      system_managed(true)
+   ),
+   Message max_related_records_reached_error__v(
+      label(),
+      active(true),
+      default_value('The maximum limit of ${limit} related records has been reached.'),
+      system_managed(true)
+   ),
+   Message missing_required_field__v(
+      label(),
+      active(true),
+      default_value('This field is required.'),
+      system_managed(true)
+   ),
+   Message missing_required_fields__v(
+      label(),
+      active(true),
+      default_value('The following fields are required: ${fieldLabels}.'),
+      system_managed(true)
+   ),
+   Message new_object_record__v(
+      label(),
+      active(true),
+      default_value('New ${object_label} Record'),
+      system_managed(true)
+   ),
+   Message next__v(
+      label(),
+      active(true),
+      default_value('Next'),
+      system_managed(true)
+   ),
+   Message next_result__v(
+      label(),
+      active(true),
+      default_value('Next result'),
+      system_managed(true)
+   ),
+   Message no__v(
+      label(),
+      active(true),
+      default_value('No'),
+      system_managed(true)
+   ),
+   Message no_actions_available__v(
+      label(),
+      active(true),
+      default_value('No actions available.'),
+      system_managed(true)
+   ),
+   Message no_fields_available__v(
+      label(),
+      active(true),
+      default_value('No fields available.'),
+      system_managed(true)
+   ),
+   Message no_items_found__v(
+      label(),
+      active(true),
+      default_value('No items found.'),
+      system_managed(true)
+   ),
+   Message no_record_view_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to view this record.'),
+      system_managed(true)
+   ),
+   Message non_significant__v(
+      label(),
+      active(true),
+      default_value('Non-significant'),
+      system_managed(true)
+   ),
+   Message object_in_wrong_lifecycle_state__v(
+      label(),
+      active(true),
+      default_value('The associated ${object_label} record is not in the expected Lifecycle State (${lc_state_label}).'),
+      system_managed(true)
+   ),
+   Message ok__v(
+      label(),
+      active(true),
+      default_value('OK'),
+      system_managed(true)
+   ),
+   Message operation_not_allowed_error__v(
+      label(),
+      active(true),
+      default_value('The operation is not allowed.'),
+      system_managed(true)
+   ),
+   Message preview__v(
+      label(),
+      active(true),
+      default_value('Preview'),
+      system_managed(true)
+   ),
+   Message previous_result__v(
+      label(),
+      active(true),
+      default_value('Previous result'),
+      system_managed(true)
+   ),
+   Message record_creation_not_supported__v(
+      label(),
+      active(true),
+      default_value('Record creation by the user is not supported.'),
+      system_managed(true)
+   ),
+   Message record_deletion_not_supported__v(
+      label(),
+      active(true),
+      default_value('Record deletion by the user is not supported.'),
+      system_managed(true)
+   ),
+   Message record_inactivation_not_supported__v(
+      label(),
+      active(true),
+      default_value('The system does not support setting the ${object_label} records to inactive. Please contact your System Administrator.'),
+      system_managed(true)
+   ),
+   Message record_not_found_or_no_permission__v(
+      label(),
+      active(true),
+      default_value('The associated ${object_label} record is not found or the user does not have permissions.'),
+      system_managed(true)
+   ),
+   Message refresh__v(
+      label(),
+      active(true),
+      default_value('Refresh'),
+      system_managed(true)
+   ),
+   Message remove__v(
+      label(),
+      active(true),
+      default_value('Remove'),
+      system_managed(true)
+   ),
+   Message remove_records_prompt_title__v(
+      label(),
+      active(true),
+      default_value('Remove records for ${label}?'),
+      system_managed(true)
+   ),
+   Message remove_records_title__v(
+      label(),
+      active(true),
+      default_value('Remove Records for ${label}'),
+      system_managed(true)
+   ),
+   Message review__v(
+      label(),
+      active(true),
+      default_value('Review'),
+      system_managed(true)
+   ),
+   Message save__v(
+      label(),
+      active(true),
+      default_value('Save'),
+      system_managed(true)
+   ),
+   Message save_record_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to save this record. Please contact your System Administrator.'),
+      system_managed(true)
+   ),
+   Message saving__v(
+      label(),
+      active(true),
+      default_value('Saving...'),
+      system_managed(true)
+   ),
+   Message search__v(
+      label(),
+      active(true),
+      default_value('Search'),
+      system_managed(true)
+   ),
+   Message select_button_tooltip__v(
+      label(),
+      active(true),
+      default_value('Select or unselect existing record(s)'),
+      system_managed(true)
+   ),
+   Message select_existing__v(
+      label(),
+      active(true),
+      default_value('Select existing'),
+      system_managed(true)
+   ),
+   Message select_value__v(
+      label(),
+      active(true),
+      default_value('Select a value'),
+      system_managed(true)
+   ),
+   Message showing__v(
+      label(),
+      active(true),
+      default_value('Showing'),
+      system_managed(true)
+   ),
+   Message showing_first_records__v(
+      label(),
+      active(true),
+      default_value('Showing first ${recordLimit} of ${recordTotal} records'),
+      system_managed(true)
+   ),
+   Message significant__v(
+      label(),
+      active(true),
+      default_value('Significant'),
+      system_managed(true)
+   ),
+   Message submit__v(
+      label(),
+      active(true),
+      default_value('Submit'),
+      system_managed(true)
+   ),
+   Message system_managed_field_not_editable__v(
+      label(),
+      active(true),
+      default_value('${field_label} field is managed by the system and cannot be updated manually.'),
+      system_managed(true)
+   ),
+   Message unexpected_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error has occurred. Please contact your System Administrator.'),
+      system_managed(true)
+   ),
+   Message user_role_insufficient_access_error__v(
+      label(),
+      active(true),
+      default_value('User does not have sufficient privileges to perform the action.'),
+      system_managed(true)
+   ),
+   Message value__v(
+      label(),
+      active(true),
+      default_value('Value'),
+      system_managed(true)
+   ),
+   Message value_generated_by_system__v(
+      label(),
+      active(true),
+      default_value('This value will be generated by the System.'),
+      system_managed(true)
+   ),
+   Message vault_can_not_perform_action_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to perform the action due to an error.'),
+      system_managed(true)
+   ),
+   Message vcf_exceed_maximum_records__v(
+      label(),
+      active(true),
+      default_value('Maximum number of VCF records reached. Please delete existing records to create new ones.'),
+      system_managed(true)
+   ),
+   Message vcf_invalid_record__v(
+      label(),
+      active(true),
+      default_value('Vault cannot execute the action due to an invalid configuration for ${vcf_record_label}. Contact your System Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message vcf_no_active_record__v(
+      label(),
+      active(true),
+      default_value('Vault cannot execute the action because no active ${vcf_component_label} records exist. Contact your System Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message vcf_no_crud_permission__v(
+      label(),
+      active(true),
+      default_value('Vault cannot complete the action. You must have the Vault Owner or System Administrator security profile to read, create, edit, or delete this record.'),
+      system_managed(true)
+   ),
+   Message view_all_records__v(
+      label(),
+      active(true),
+      default_value('View all records'),
+      system_managed(true)
+   ),
+   Message warning__v(
+      label(),
+      active(true),
+      default_value('Warning'),
+      system_managed(true)
+   ),
+   Message yes__v(
+      label(),
+      active(true),
+      default_value('Yes'),
+      system_managed(true)
+   )
+);

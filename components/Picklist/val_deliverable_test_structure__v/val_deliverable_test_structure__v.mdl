@@ -1,0 +1,16 @@
+RECREATE Picklist val_deliverable_test_structure__v (
+   label('Test Structure'),
+   active(true),
+   Picklistentry test_script__v(
+      value('Test Script'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry test_protocol__v(
+      value('Test Protocol'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata matrix_finalize_job__v (
+   label('Finalize Matrix'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Finalizes a Training Matrix'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.matrixbuilder.job.MatrixFinalizeJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layout xmlns="https://www.veevavault.com/schema/vault-sdk/view-model" version="3">
+    <section name="resourcesSection"/>
+</layout>

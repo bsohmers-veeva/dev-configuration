@@ -1,0 +1,31 @@
+RECREATE Picklist org_capacity__v (
+   label('Organization Capacity'),
+   active(true),
+   Picklistentry manufacturer__v(
+      value('Manufacturer'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry authorized_representative__v(
+      value('Authorized Representative'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry system_procedure_pack_producer__v(
+      value('System & Procedure Pack Producer'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry importer__v(
+      value('Importer'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry manufacturing_site__v(
+      value('Manufacturing Site'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

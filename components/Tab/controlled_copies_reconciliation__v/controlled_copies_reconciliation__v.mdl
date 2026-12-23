@@ -1,0 +1,10 @@
+RECREATE Tab controlled_copies_reconciliation__v (
+   active(false),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Controlled Copies for Reconciliation'),
+   order(300),
+   page('Page.qdocs_controlled_copies_reconciliation__v'),
+   parent(),
+   url('https://${Vault.domain}/ui/#app/page/${Page.url_path_name}')
+);

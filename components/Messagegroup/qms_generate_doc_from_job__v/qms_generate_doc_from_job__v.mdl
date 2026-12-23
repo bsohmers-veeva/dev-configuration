@@ -1,0 +1,226 @@
+RECREATE Messagegroup qms_generate_doc_from_job__v (
+   label('QMS Generate Document From Job'),
+   active(true),
+   Message auto_complete_workflow_error__v(
+      label(),
+      active(true),
+      default_value('The Auto Complete Workflow Step is enabled for job ${job_name}, please disable this option to generate the document.'),
+      system_managed(true)
+   ),
+   Message blank_user_field__v(
+      label(),
+      active(true),
+      default_value('A document cannot be generated because a user has not been selected to be the owner of the document. Select a user in the ${ownerFrom} field to continue.'),
+      system_managed(true)
+   ),
+   Message doc_lc_steady_state_missing__v(
+      label(),
+      active(true),
+      default_value('Document cannot be generated. Document lifecycle ${document_lifecycle} does not have its Steady State state type assigned to a state. Please contact your Vault Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message doc_lifecycle_error__v(
+      label(),
+      active(true),
+      default_value('Document cannot be generated. Expected document lifecycle is not available for the document type. Please contact your Vault Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message doc_obj_field_missing__v(
+      label(),
+      active(true),
+      default_value('Document cannot be generated. Expected object field on the document type does not exist. Please contact your Vault Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message doc_ref_field_on_object_param__v(
+      label(),
+      active(true),
+      default_value('Document Reference Field on Object'),
+      system_managed(true)
+   ),
+   Message doc_req_field_missing__v(
+      label(),
+      active(true),
+      default_value('Document cannot be generated. Document field(s) ${document_field} could not be populated. Please contact your Vault Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message doc_type_missing_inactive__v(
+      label(),
+      active(true),
+      default_value('Document cannot be generated. Expected document type does not exist. Please contact your Vault Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message fo_template_or_layout_missing__v(
+      label(),
+      active(true),
+      default_value('Document cannot be generated. Formatted Output template / Layout not found. Please contact your Vault Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message generate_doc_action_complete_notif_param__v(
+      label(),
+      active(true),
+      default_value('Action Completion Notification Recipients'),
+      system_managed(true)
+   ),
+   Message generate_doc_document_lifecycle_param__v(
+      label(),
+      active(true),
+      default_value('Document Lifecycle'),
+      system_managed(true)
+   ),
+   Message generate_doc_document_type_param__v(
+      label(),
+      active(true),
+      default_value('Document Type'),
+      system_managed(true)
+   ),
+   Message generate_doc_from_param__v(
+      label(),
+      active(true),
+      default_value('Generate Document From'),
+      system_managed(true)
+   ),
+   Message generate_doc_pop_app_roles_param__v(
+      label(),
+      active(true),
+      default_value('Populate Users for the following Application Roles'),
+      system_managed(true)
+   ),
+   Message generate_doc_populate_owner_from_param__v(
+      label(),
+      active(true),
+      default_value('Populate Owner From'),
+      system_managed(true)
+   ),
+   Message generate_doc_quality_team_param__v(
+      label(),
+      active(true),
+      default_value('Quality Team'),
+      system_managed(true)
+   ),
+   Message generate_doc_quality_team_role_param__v(
+      label(),
+      active(true),
+      default_value('Quality Team Role'),
+      system_managed(true)
+   ),
+   Message generate_doc_trnstion_steady_state_param__v(
+      label(),
+      active(true),
+      default_value('Transition Document to Steady State Upon Completion'),
+      system_managed(true)
+   ),
+   Message generate_doc_user_field_param__v(
+      label(),
+      active(true),
+      default_value('User Field'),
+      system_managed(true)
+   ),
+   Message misc_error__v(
+      label(),
+      active(true),
+      default_value('Document cannot be generated due to the following error: ${errorMessage}. Please contact your Vault Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message missing_team_member_error__v(
+      label(),
+      active(true),
+      default_value('A document cannot be generated because a user has not been selected to be the owner of the document. Select a user in the ${qualityTeamRole} Team Role to continue.'),
+      system_managed(true)
+   ),
+   Message multi_workflow_error__v(
+      label(),
+      active(true),
+      default_value('${workflowLabel} cannot be run on multi- record workflows.'),
+      system_managed(true)
+   ),
+   Message obj_doc_field_missing__v(
+      label(),
+      active(true),
+      default_value('Document cannot be generated. Expected document reference field defined does not exist on ${objectLabel}. Please contact your Vault Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message obj_ref_field_on_doc_param__v(
+      label(),
+      active(true),
+      default_value('Object Reference Field on Document'),
+      system_managed(true)
+   ),
+   Message object_and_type_error__v(
+      label(),
+      active(true),
+      default_value('Document cannot be generated. ${recordName} does not match the object and/or object type defined in the job definition for document generation. Please contact your Vault Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message object_dac_error__v(
+      label(),
+      active(true),
+      default_value('Document cannot be generated. ${objectLabel} does not have DAC enabled. Please contact your Vault Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message object_param__v(
+      label(),
+      active(true),
+      default_value('Object'),
+      system_managed(true)
+   ),
+   Message object_type_param__v(
+      label(),
+      active(true),
+      default_value('Object Type'),
+      system_managed(true)
+   ),
+   Message orientation_param__v(
+      label(),
+      active(true),
+      default_value('Orientation'),
+      system_managed(true)
+   ),
+   Message record_layout_param__v(
+      label(),
+      active(true),
+      default_value('Record Layout'),
+      system_managed(true)
+   ),
+   Message template_param__v(
+      label(),
+      active(true),
+      default_value('Template'),
+      system_managed(true)
+   ),
+   Message unexpected_doc_state_transition_error__v(
+      label(),
+      active(true),
+      default_value('Document cannot be transitioned to steady state due to an unexpected error. Please contact your Vault Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message unexpected_document_generation_error__v(
+      label(),
+      active(true),
+      default_value('Unexpected error creating/up-versioning document'),
+      system_managed(true)
+   ),
+   Message unexpected_fo_generation_error__v(
+      label(),
+      active(true),
+      default_value('Unexpected error generating a document from a formatted output'),
+      system_managed(true)
+   ),
+   Message unexpected_record_update_error__v(
+      label(),
+      active(true),
+      default_value('Unexpected error updating the record with the document reference'),
+      system_managed(true)
+   ),
+   Message unexpected_rl_generation_error__v(
+      label(),
+      active(true),
+      default_value('Unexpected error generating a document from a record layout'),
+      system_managed(true)
+   ),
+   Message wrong_document_type_error__v(
+      label(),
+      active(true),
+      default_value('Document cannot be generated. Expected document type does not match with the existing document. Please contact your Vault Administrator for assistance.'),
+      system_managed(true)
+   )
+);

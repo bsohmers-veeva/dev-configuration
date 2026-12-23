@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_change_action_template_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_change_action_template_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.change_action_template__v'),
+      picklist(),
+      type('OBJECT')
+   )
+);

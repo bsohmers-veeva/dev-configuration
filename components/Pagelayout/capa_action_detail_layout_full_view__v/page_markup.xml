@@ -1,0 +1,88 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.capa_action__qdm">
+    <vault:page label="Responsible People and Tasks" name="responsible_people_tasks_page__c">
+        <vault:section title="Team" name="quality_team__c">
+            <vault:uiwidget name="quality_team_widget__v" />
+        </vault:section>
+    </vault:page>
+    <vault:page label="CAPA Action Details" name="capa_action_details_page__c">
+        <vault:section title="CAPA Action Details" name="capa_action_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="deviation__v" />
+                <vault:field reference="finding__v" />
+                <vault:field reference="continuous_improvement__v" />
+                <vault:field reference="medtech_capa__v" />
+                <vault:field reference="name__v" />
+                <vault:field reference="title__v" />
+                <vault:field reference="action_type__qdm" />
+                <vault:field reference="category__v" />
+                <vault:field reference="due_date__qdm" />
+                <vault:field reference="comments__v" />
+                <vault:field reference="collaborate_externally__v" />
+                <vault:field reference="external_organization__v" />
+                <vault:field reference="external_collaborator__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Processes" name="related_processes__c">
+        <vault:section title="Related Continuous Improvements" name="continuous_improvements__c">
+            <vault:relatedObject relationship="capa_continuous_improvements__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="continuous_improvement__vr.name__v" width="200px" />
+                <vault:field reference="continuous_improvement__vr.object_type__v" width="200px" />
+                <vault:field reference="continuous_improvement__vr.ci_type__v" width="200px" />
+                <vault:field reference="continuous_improvement__vr.title__v" width="200px" />
+                <vault:field reference="continuous_improvement__vr.description__v" width="200px" />
+                <vault:field reference="continuous_improvement__vr.owner__v" width="200px" />
+                <vault:field reference="continuous_improvement__vr.due_date__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Related Deviations" name="related_deviations__c">
+            <vault:relatedObject relationship="capa_deviations__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="deviation__vr.name__v" width="200px" />
+                <vault:field reference="deviation__vr.object_type__v" width="200px" />
+                <vault:field reference="deviation__vr.deviation_type__v" width="200px" />
+                <vault:field reference="deviation__vr.title__v" width="200px" />
+                <vault:field reference="deviation__vr.description__v" width="200px" />
+                <vault:field reference="deviation__vr.owner__v" width="200px" />
+                <vault:field reference="deviation__vr.due_date__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Related Findings" name="related_findings__c">
+            <vault:relatedObject relationship="capa_findings__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="finding__vr.name__v" width="200px" />
+                <vault:field reference="finding__vr.object_type__v" width="200px" />
+                <vault:field reference="finding__vr.finding_type__v" width="200px" />
+                <vault:field reference="finding__vr.title__v" width="200px" />
+                <vault:field reference="finding__vr.description__v" width="200px" />
+                <vault:field reference="finding__vr.owner__v" width="200px" />
+                <vault:field reference="finding__vr.due_date__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Related Extension Requests" name="related_extension_requests__c">
+            <vault:relatedObject relationship="extension_requests__qdmr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'extension_request_capa__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="date_requested__qdm" width="200px" />
+                <vault:field reference="justification__v" width="200px" />
+                <vault:field reference="date_granted__qdm" width="200px" />
+                <vault:field reference="reason__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Attachments &amp; References" name="attachments_references_page__c">
+        <vault:section title="Attachments" name="attachments__v">
+            <vault:attachments />
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information_page__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="original_due_date__v" />
+                <vault:field reference="date_closed__qdm" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

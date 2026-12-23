@@ -1,0 +1,8 @@
+RECREATE Pagelayout reportable_event_problem_code_detail_pag__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Reportable Event Problem Code Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

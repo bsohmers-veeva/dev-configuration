@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_entity_versioncreate_failure__v (
+   label('Val Entity Version Creation Failure'),
+   active(true),
+   description('The notification sent to a user after an unsuccessful creation of an entity version.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_entity__v'),
+   subject('Val Entity Version creation for ${Custom.ValTriggeringEntityName} was unsuccessful.'),
+   notification('<p>Please note that an error occurred while attempting to create an Entity Version from ${Custom.ValTriggeringEntityLink}</p> <p>For the complete list of the errors, please refer to the notification sent to your email.</p>'),
+   email_body('<p>Please note that an error occurred while attempting to create an Entity Version from ${Custom.ValTriggeringEntityLink}</p> <p>${Custom.ValEntityVersionCreateErrorMsgSummary}</p> '),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,10 @@
+RECREATE Sharingrule administer_process_monitor__v (
+   label('Administer Process Monitor'),
+   active(true),
+   description(),
+   object('process_view__sys'),
+   criteria(),
+   Sharingrole owner__v(
+      members('Group.process_monitor_administrators__v')
+   )
+);

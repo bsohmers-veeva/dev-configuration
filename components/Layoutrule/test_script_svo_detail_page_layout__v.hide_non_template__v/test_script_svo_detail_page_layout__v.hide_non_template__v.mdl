@@ -1,0 +1,18 @@
+RECREATE Layoutrule test_script_svo_detail_page_layout__v.hide_non_template__v (
+   active(true),
+   description('Hide non-Template related fields if this test script is a template.'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('is_template__v'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls('lead_executor__c'),
+   hide_fields('test_run_number__v',
+      'source_script__v',
+      'test_script_dry_run__v',
+      'deliverable__v'),
+   hide_sections('test_script_execution_changes__c'),
+   hide_layout(false),
+   label('Hide Non-Template fields/controls'),
+   order(200)
+);

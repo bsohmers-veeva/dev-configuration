@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation apqr_program_approved__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.apqr_program_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.approved_state__v'),
+   state_type('Lifecyclestatetype.apqr_program_approved__v')
+);

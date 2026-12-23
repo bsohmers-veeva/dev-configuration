@@ -1,0 +1,14 @@
+RECREATE Page training_instructor_led_class_page__v (
+   label('Veeva Training Instructor Led Training: Class Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('training_instructor_led_class_page__v'),
+   description('The Class Page is a single page through which most setup and administration can happen for Instructor Led Training. This page allows Instructors/Admins to take attendance, issue a quiz, add additional materials, and submit class results.'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.instructorled.page.InstructorLedTrainingPageController'),
+   url_path_name('ilt-class-page')
+);

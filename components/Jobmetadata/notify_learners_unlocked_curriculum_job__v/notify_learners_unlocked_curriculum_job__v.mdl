@@ -1,0 +1,12 @@
+RECREATE Jobmetadata notify_learners_unlocked_curriculum_job__v (
+   label('Training: Notify Learners of Unlocked Curriculum'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Notifies Learners when a curriculum is unlocked for them to start training'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.curriculumprerequisite.job.NotifyLearnersUnlockedCurriculumJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

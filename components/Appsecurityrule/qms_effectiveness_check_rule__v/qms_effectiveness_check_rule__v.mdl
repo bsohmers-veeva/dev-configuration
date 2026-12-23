@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_effectiveness_check_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_effectiveness_check_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.effectiveness_check__qdm'),
+      picklist(),
+      type('OBJECT')
+   )
+);

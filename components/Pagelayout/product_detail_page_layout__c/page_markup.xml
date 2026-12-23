@@ -1,0 +1,47 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.product__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="product_family__c" />
+            <vault:field reference="object_type__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Material - Products" name="material_products__c">
+        <vault:relatedObject relationship="material_products__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Record Lock UI" name="record_lock_ui__c">
+        <vault:relatedObject relationship="record_lock_ui__cr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="198px" />
+            <vault:field reference="currency__c" width="198px" />
+            <vault:field reference="date__c" width="198px" />
+            <vault:field reference="datetime__c" width="198px" />
+            <vault:field reference="picklist__c" width="198px" />
+            <vault:field reference="refobj__c" width="198px" />
+            <vault:field reference="local_currency__sys" width="198px" />
+            <vault:field reference="text__c" width="198px" />
+            <vault:field reference="yesno__c" width="198px" />
+            <vault:field reference="lookup__c" width="198px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Product-Quality Event" name="productquality_event__c">
+        <vault:relatedObject relationship="product_quality_event__qdmr" preventRecordCreate="false" modalCreateRecord="false" displayAsSimple="false">
+            <vault:field reference="name__v" width="198px" />
+            <vault:field reference="quality_event__qdmr.name__v" width="198px" />
+            <vault:field reference="quality_event__qdmr.object_type__v" width="198px" />
+            <vault:field reference="quality_event__qdmr.awareness_date__qdm" width="198px" />
+            <vault:field reference="quality_event__qdmr.date_closed__qdm" width="198px" />
+            <vault:field reference="quality_event__qdmr.date_occurred__qdm" width="198px" />
+            <vault:field reference="quality_event__qdmr.date_of_event__qdm" width="198px" />
+            <vault:field reference="quality_event__qdmr.due_date__qdm" width="198px" />
+            <vault:field reference="quality_event__qdmr.impact__qdm" width="198px" />
+            <vault:field reference="quality_event__qdmr.justification__qdm" width="198px" />
+            <vault:field reference="quality_event__qdmr.priority__qdm" width="198px" />
+            <vault:field reference="quality_event__qdmr.response_due_date__qdm" width="198px" />
+        </vault:relatedObject>
+    </vault:section>
+</vault:page>

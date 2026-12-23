@@ -1,0 +1,10 @@
+RECREATE Objectvalidation training_requirement__v.recurrence_assign_recurrence_before_req__v (
+   label('Recurrence: Assign Recurrence Before req'),
+   active(true),
+   expression('Not(And(next_training_date_recurrence_formula__v="recur_date_minus_assign_recur_before__v", Or(IsBlank(assign_recurrence_before__v), IsBlank(assign_recurrence_before_unit__v))))'),
+   description('If Recurrence Formula is ''Recurrence - Assign Recurrence Before'', Assign Recurrence Before and Assign Recurrence Before Unit must be populated.'),
+   error_message('Missing value for Assign Recurrence Before and Assign Recurrence Before Unit. If the Recurrence Formula is ''Recurrence - Assign Recurrence Before'', ensure both fields are populated to continue.'),
+   error_location('assign_recurrence_before__v',
+      'assign_recurrence_before_unit__v',
+      'next_training_date_recurrence_formula__v')
+);

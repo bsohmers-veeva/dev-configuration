@@ -1,0 +1,8 @@
+RECREATE Pagelayout val_periodic_review_team_detail_page__v (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Validation Periodic Review Team Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

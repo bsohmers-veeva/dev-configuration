@@ -1,0 +1,12 @@
+RECREATE Jobmetadata async_direct_assignment_job__v (
+   label('Direct Assignment'),
+   active(true),
+   chunk_size(50),
+   continue_on_error(true),
+   description('Issues Training Assignments to Learners because of the Direct Assignment action'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.directassignment.job.AsyncDirectAssignmentJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

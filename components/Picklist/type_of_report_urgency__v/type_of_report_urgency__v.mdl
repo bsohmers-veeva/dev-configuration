@@ -1,0 +1,71 @@
+RECREATE Picklist type_of_report_urgency__v (
+   label('Type of Report Urgency'),
+   active(true),
+   Picklistentry 5day__v(
+      value('5-Day'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry 15day__v(
+      value('15-Day'),
+      order(1),
+      active(false)
+   ),
+   Picklistentry 30day__v(
+      value('30-Day'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry followup__v(
+      value('Follow-up'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry initial__v(
+      value('Initial'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry combined_initial_and_final__v(
+      value('Combined initial and final'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry final__v(
+      value('Final'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry final_reportable_incident__v(
+      value('Final (Reportable incident)'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry final_nonreportable_incident__v(
+      value('Final (Non-reportable incident)'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry preliminary__v(
+      value('Preliminary'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry update__v(
+      value('Update'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry preliminary_final__v(
+      value('Preliminary & Final'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry trend__v(
+      value('Trend'),
+      order(12),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

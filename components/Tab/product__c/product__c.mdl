@@ -1,0 +1,15 @@
+RECREATE Tab product__c (
+   active(false),
+   all_view_label('All Product'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Product'),
+   modal_create_record(false),
+   my_view_label('My Product'),
+   object_type('Objecttype.product__v.base__v'),
+   order(800),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Product')
+);

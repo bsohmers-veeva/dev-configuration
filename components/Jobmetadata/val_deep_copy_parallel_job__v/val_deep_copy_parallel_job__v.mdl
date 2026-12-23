@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_deep_copy_parallel_job__v (
+   label('VAL: Deep Copy Parallel Job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Executes the parallel creation of records during a Deep Copy. This job also executes the parallel deletion of records that are in Pending Deletion.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.scalabledeepcopy.DeepCopyParallelJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

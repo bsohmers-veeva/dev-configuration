@@ -1,0 +1,10 @@
+RECREATE Layout internal_audit_checklist_designer_layout__sys (
+   label('Internal Audit Checklist Type Designer Layout'),
+   active(true),
+   description(),
+   layout_markup(@layout_markup.xml),
+   page('Page.visual_checklist_designer_page__sys'),
+   properties(@properties.xml),
+   url_path_name('internal-audit-checklisttype'),
+   validator_code('Formvalidatorcode.com.veeva.vault.system.page.ChecklistTypeDesignerConfigValidator')
+);

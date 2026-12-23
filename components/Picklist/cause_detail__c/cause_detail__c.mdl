@@ -1,0 +1,6 @@
+RECREATE Picklist cause_detail__c (
+   label('Cause Detail'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

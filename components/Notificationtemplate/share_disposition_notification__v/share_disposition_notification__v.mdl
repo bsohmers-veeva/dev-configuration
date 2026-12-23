@@ -1,0 +1,13 @@
+RECREATE Notificationtemplate share_disposition_notification__v (
+   label('Batch Disposition Share'),
+   active(true),
+   description('Notification used by the Batch Disposition Share Action when sharing Batch Dispositions.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.batch_disposition__v'),
+   subject('Batch Disposition Share with you: ${Custom.dispositionName}'),
+   notification('Batch Disposition - <a href = "${Custom.pageUrl}">${Custom.dispositionName}</a> has been shared with you. View and download associated documents <a href = "${Custom.pageUrl}">here</a>.
+      <br>${Custom.recipientMessage}'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

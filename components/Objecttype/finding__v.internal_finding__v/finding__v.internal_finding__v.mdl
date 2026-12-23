@@ -1,0 +1,231 @@
+RECREATE Objecttype finding__v.internal_finding__v (
+   label('Internal Finding'),
+   label_plural('Internal Findings'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield amendment_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield audit__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield audit_checklist__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield audit_checklist_display_order__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield audit_checklist_question__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield audit_checklist_response__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield audit_checklist_section__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield audit_response__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield cancellation_reason_justification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield capa_due_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield capa_recommendations__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield capa_required__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield category__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield collaborate_externally__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comments__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_closed__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield department__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield due_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield effectiveness_check_plan__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield external_collaborator__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield finding_type__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield impact__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield original_due_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_for_change_capture__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_check_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_check_result_state__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_issue_escalation__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield require_effectiveness_check__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield response_due_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield response_summary__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield study__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield study_country__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield study_site__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield title__v(
+      source('custom'),
+      required(true)
+   ),
+   Typeaction attachments_delete__sys(
+      action('finding__v.attachments_delete__sys')
+   ),
+   Typeaction attachments_edit__sys(
+      action('finding__v.attachments_edit__sys')
+   ),
+   Typeaction attachments_upload__sys(
+      action('finding__v.attachments_upload__sys')
+   ),
+   Typeaction attachments_view_download__sys(
+      action('finding__v.attachments_view_download__sys')
+   ),
+   Typeaction manage_sharing_settings__sys(
+      action('finding__v.manage_sharing_settings__sys')
+   ),
+   Typeaction secure_audit_trail__sys(
+      action('finding__v.secure_audit_trail__sys')
+   )
+);

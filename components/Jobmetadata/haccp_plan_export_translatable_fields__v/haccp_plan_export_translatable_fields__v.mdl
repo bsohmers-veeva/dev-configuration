@@ -1,0 +1,12 @@
+RECREATE Jobmetadata haccp_plan_export_translatable_fields__v (
+   label('HACCP Plan - Export Translatable Fields'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job exports translatable fields from a HACCP Plan Translation Copy'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.haccp.haccpplanlocalization.exportfields.jobs.HaccpPlanExportTranslatableFieldsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

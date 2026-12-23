@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation qual_ret_sched_cancelled__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.quality_retention_schedule_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.cancelled__v'),
+   state_type('Lifecyclestatetype.cancelled__v')
+);

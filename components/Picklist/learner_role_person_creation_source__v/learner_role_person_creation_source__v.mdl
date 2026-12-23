@@ -1,0 +1,11 @@
+RECREATE Picklist learner_role_person_creation_source__v (
+   label('Learner Role-Person Creation Source'),
+   active(true),
+   Picklistentry dynamic_enrollment__v(
+      value('Dynamic Enrollment'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

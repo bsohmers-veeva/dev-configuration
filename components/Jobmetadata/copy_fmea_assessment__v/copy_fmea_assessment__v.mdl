@@ -1,0 +1,12 @@
+RECREATE Jobmetadata copy_fmea_assessment__v (
+   label('Copy FMEA Risk Assessment'),
+   active(true),
+   chunk_size(50),
+   continue_on_error(true),
+   description('Copies an FMEA Assessment and derived records'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.riskmanagement.job.CopyFmeaRiskAssessmentJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

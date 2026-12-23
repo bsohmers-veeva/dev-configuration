@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate result_var_creation_error__v (
+   label('Result Variable Creation Error'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_result__v'),
+   subject('${Custom.resultVariableLabel} not created'),
+   notification('The ${Custom.resultVariablePluralLabel} could not be created for the following ${Custom.resultPluralLabel}: ${Custom.recordLinks}'),
+   email_body('The ${Custom.resultVariablePluralLabel} could not be created for the following ${Custom.resultPluralLabel}: ${Custom.recordLinks}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

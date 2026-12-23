@@ -1,0 +1,14 @@
+RECREATE Page quality_event_bulk_management_page__v (
+   label('Quality Teams Bulk Management'),
+   active(true),
+   client_distribution(),
+   default_client_code('quality_teams_bulk_management_page__v'),
+   description('Quality Teams Bulk Management Page'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qms.easyroleassignment.bulkmanagement.page.controller.QualityTeamsBulkManagementPageController'),
+   url_path_name('quality-teams-bulk-management')
+);

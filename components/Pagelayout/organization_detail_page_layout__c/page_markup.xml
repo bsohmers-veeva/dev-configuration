@@ -1,0 +1,29 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.qms_organization__qdm.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Batches" name="batches__c">
+        <vault:relatedObject relationship="batches__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="due_date__v" width="200px" />
+            <vault:field reference="external_batch_id__v" width="200px" />
+            <vault:field reference="country__v" width="200px" />
+            <vault:field reference="release_specification__v" width="200px" />
+            <vault:field reference="material__v" width="200px" />
+            <vault:field reference="protocol__v" width="200px" />
+            <vault:field reference="organization__v" width="200px" />
+            <vault:field reference="quantity__v" width="200px" />
+            <vault:field reference="manufacture_date__v" width="200px" />
+            <vault:field reference="unit_of_measure__v" width="200px" />
+            <vault:field reference="expiration_date__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Qualifications" name="qualifications__c">
+        <vault:relatedObject relationship="qualification_to_supplier__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+</vault:page>

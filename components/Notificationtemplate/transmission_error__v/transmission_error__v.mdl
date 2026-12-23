@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate transmission_error__v (
+   label('Transmission Error'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.transmission__v'),
+   subject('${Custom.objectType} ${Custom.transmissionName} Error'),
+   notification('Please note that an error has occurred in submitting ${Custom.transmissionNameLink} for ${Custom.objectType} of ${Custom.AdverseEventReport}. <p>See below for reason: ${Custom.errorReasons}</p>'),
+   email_body('Please note that an error has occurred in submitting ${Custom.transmissionNameLink} for ${Custom.objectType} of ${Custom.AdverseEventReport}. <p>See below for reason: ${Custom.errorReasons}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

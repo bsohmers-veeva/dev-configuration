@@ -1,0 +1,173 @@
+RECREATE Objecttype issue_escalation__v.base__v (
+   label('Base Issue Escalation'),
+   label_plural('Base Issue Escalations'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield amendment_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield amendment_summary__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield approver__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield closed_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completed_issue_escalation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completed_issue_escalation_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield department__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield history_record_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield is_product_impacted__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield is_product_onhold__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield issue_source__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield issue_subtype__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield issue_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield notification_error_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield occurrence_date__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield organization__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_for_change_capture__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_external_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield requires_ha_notification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield triggering_audit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield triggering_complaint__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield triggering_deviation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield triggering_quality_event__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,26 @@
+RECREATE Picklist val_software_gamp_category__v (
+   label('Software GAMP Category'),
+   active(true),
+   Picklistentry sw_cat_1_infra__v(
+      value('Infrastructure Software (CAT 1)'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry sw_nonconfigured_cat_3__v(
+      value('Non-Configured (CAT 3)'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry sw_configured_cat_4__v(
+      value('Configured (CAT 4)'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry sw_custom_cat_5__v(
+      value('Custom (CAT 5)'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

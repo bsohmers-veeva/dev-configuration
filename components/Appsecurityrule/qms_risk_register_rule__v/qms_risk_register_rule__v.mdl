@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_risk_register_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_risk_register_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.risk_register__v'),
+      picklist(),
+      type('OBJECT')
+   )
+);

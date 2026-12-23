@@ -1,0 +1,8 @@
+RECREATE Objectaction val_entity__v.val_create_entity_version__v (
+   label('Create Validation Entity Version'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.CreateValidationEntityVersionAction'),
+   active(true),
+   available_all_states(false)
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout change_control_sent_notification_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Change Control Sent Notification Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

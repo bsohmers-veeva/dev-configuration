@@ -1,0 +1,11 @@
+RECREATE Picklist assessment_risk_flag__v (
+   label('Assessment Risk Flag'),
+   active(true),
+   Picklistentry flagged_for_review__v(
+      value('Flagged for Review'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

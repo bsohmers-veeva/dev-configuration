@@ -1,0 +1,21 @@
+RECREATE Picklist item_creation_status__v (
+   label('Item Creation Status'),
+   active(true),
+   Picklistentry done__v(
+      value('Done'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry in_progress__v(
+      value('In Progress'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry failed__v(
+      value('Failed'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

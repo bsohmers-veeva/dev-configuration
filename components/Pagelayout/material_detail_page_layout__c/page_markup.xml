@@ -1,0 +1,73 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.quality_material__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="short_description__v" />
+            <vault:field reference="object_type__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Markets" name="countries__c">
+        <vault:relatedObject relationship="material_market__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="market__vr.name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Qualified Manufacturing Sites" name="qualificationmaterial__c">
+        <vault:relatedObject relationship="qualification_material__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Batches" name="batches__c">
+        <vault:relatedObject relationship="batches__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="due_date__v" width="200px" />
+            <vault:field reference="external_batch_id__v" width="200px" />
+            <vault:field reference="country__v" width="200px" />
+            <vault:field reference="release_specification__v" width="200px" />
+            <vault:field reference="material__v" width="200px" />
+            <vault:field reference="protocol__v" width="200px" />
+            <vault:field reference="organization__v" width="200px" />
+            <vault:field reference="quantity__v" width="200px" />
+            <vault:field reference="manufacture_date__v" width="200px" />
+            <vault:field reference="unit_of_measure__v" width="200px" />
+            <vault:field reference="expiration_date__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Studies" name="studies__c">
+        <vault:relatedObject relationship="study_material__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="study__vr.name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Input Materials" name="input_materials__c">
+        <vault:relatedObject relationship="related_materials__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="material_relationship__v" width="200px" />
+            <vault:field reference="primary_material__v" width="200px" />
+            <vault:field reference="related_material__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Output Materials" name="output_materials__c">
+        <vault:relatedObject relationship="related_materials1__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="material_relationship__v" width="200px" />
+            <vault:field reference="primary_material__v" width="200px" />
+            <vault:field reference="related_material__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="All Input Materials" name="material__c">
+        <vault:relatedObject relationship="material__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="input_material__v" width="200px" />
+            <vault:field reference="material__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Material - Products" name="material_products__c">
+        <vault:relatedObject relationship="material_products__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Disposition Plans" name="batch_disposition_plans_materials__c">
+        <vault:relatedObject relationship="batch_disposition_plan_material__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+</vault:page>

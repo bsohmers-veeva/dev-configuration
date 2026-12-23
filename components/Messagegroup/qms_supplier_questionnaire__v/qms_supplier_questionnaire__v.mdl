@@ -1,0 +1,322 @@
+RECREATE Messagegroup qms_supplier_questionnaire__v (
+   label('QMS Supplier Questionnaire'),
+   active(true),
+   Message add_followup__v(
+      label(),
+      active(true),
+      default_value('Add Follow-up'),
+      system_managed(true)
+   ),
+   Message cannot_create_follow_up_error__v(
+      label(),
+      active(true),
+      default_value('Checklist Follow-up Question cannot be created because another follow-up remains unanswered'),
+      system_managed(true)
+   ),
+   Message cannot_disable_followups_err__v(
+      label(),
+      active(true),
+      default_value('Follow-ups cannot be disabled for this Checklist Design'),
+      system_managed(true)
+   ),
+   Message collapse_followup__v(
+      label(),
+      active(true),
+      default_value('Collapse Follow-up'),
+      system_managed(true)
+   ),
+   Message collapse_followups__v(
+      label(),
+      active(true),
+      default_value('Collapse Follow-ups'),
+      system_managed(true)
+   ),
+   Message copied__v(
+      label(),
+      active(true),
+      default_value('Copied'),
+      system_managed(true)
+   ),
+   Message dac_not_enabled_on_target_object__v(
+      label(),
+      active(true),
+      default_value('Target Object [${targetObjectName}] does not have DAC enabled.'),
+      system_managed(true)
+   ),
+   Message delete_followup_dialog_body__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete this follow-up question?'),
+      system_managed(true)
+   ),
+   Message delete_followup_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Delete Follow-Up Question?'),
+      system_managed(true)
+   ),
+   Message empty_external_collab_field_err__v(
+      label(),
+      active(true),
+      default_value('[${targetObjectName}] record [${targetObjectRecordName}] has no value for its [${externalCollaboratorFieldName}] field.'),
+      system_managed(true)
+   ),
+   Message expand_followup__v(
+      label(),
+      active(true),
+      default_value('Expand Follow-up'),
+      system_managed(true)
+   ),
+   Message expand_followups__v(
+      label(),
+      active(true),
+      default_value('Expand Follow-ups'),
+      system_managed(true)
+   ),
+   Message feature_enablement_unsupported__v(
+      label(),
+      active(true),
+      default_value('[${fields}] can only be configured for [${objects}] checklist types. This checklist design is associated with an unsupported object.'),
+      system_managed(true)
+   ),
+   Message follow_up_question_state_error__v(
+      label(),
+      active(true),
+      default_value('Checklist Follow-up Question record operation cannot be completed while Checklist [${checklistId}] is not in the In Review lifecycle state'),
+      system_managed(true)
+   ),
+   Message follow_up_response_state_error__v(
+      label(),
+      active(true),
+      default_value('Checklist Follow-up Response record operation cannot be completed while Checklist [${checklistId}] is not in the In Follow-Up lifecycle state'),
+      system_managed(true)
+   ),
+   Message followup__v(
+      label(),
+      active(true),
+      default_value('Follow-up'),
+      system_managed(true)
+   ),
+   Message followup_count__v(
+      label(),
+      active(true),
+      default_value('${followupCount} Follow-ups'),
+      system_managed(true)
+   ),
+   Message invalid_object_for_action__v(
+      label(),
+      active(true),
+      default_value('Target Object is not supported for this action'),
+      system_managed(true)
+   ),
+   Message invite_respondents__v(
+      label(),
+      active(true),
+      default_value('Invite Respondents'),
+      system_managed(true)
+   ),
+   Message invite_respondents_via_email__v(
+      label(),
+      active(true),
+      default_value('Invite Respondents Via Email'),
+      system_managed(true)
+   ),
+   Message no_checklist_found__v(
+      label(),
+      active(true),
+      default_value('No ${checklistObjectName} record with ID [${checklistId}] was found.'),
+      system_managed(true)
+   ),
+   Message no_external_collab_user_err__v(
+      label(),
+      active(true),
+      default_value('[${targetObjectName}] record [${targetObjectRecordName}] has [${personObjectName}] record [${personRecordName}] as its [${externalCollaboratorFieldName}]. [${personObjectName}] record [${personRecordName}] is not associated to a [${userObjectName}] record via its [${userFieldName}] field.'),
+      system_managed(true)
+   ),
+   Message no_follow_up_questions_checklist_found__v(
+      label(),
+      active(true),
+      default_value('No Checklist was found for Follow-up Questions with record IDs [${followupQuestionIdSet}]'),
+      system_managed(true)
+   ),
+   Message no_follow_up_siblings_found_error__v(
+      label(),
+      active(true),
+      default_value('Could not retrieve Checklist Follow-up Questions for Checklist Response ID [${checklistResponseId}]'),
+      system_managed(true)
+   ),
+   Message no_question_response_error__v(
+      label(),
+      active(true),
+      default_value('Checklist Follow-up Question creation cannot be completed because it is missing the Checklist Response ID field value'),
+      system_managed(true)
+   ),
+   Message no_responses_pending__v(
+      label(),
+      active(true),
+      default_value('No Responses Pending'),
+      system_managed(true)
+   ),
+   Message no_unanswered_follow_ups__v(
+      label(),
+      active(true),
+      default_value('Checklist [${checklistId}] is expected to have at least 1 unanswered follow-up question, but all of its follow-up questions are answered'),
+      system_managed(true)
+   ),
+   Message not_last_followup_response_error__v(
+      label(),
+      active(true),
+      default_value('Checklist Follow-up Response record operation cannot be completed because target Follow-up Response is not the most recent one'),
+      system_managed(true)
+   ),
+   Message one_followup__v(
+      label(),
+      active(true),
+      default_value('1 Follow-up'),
+      system_managed(true)
+   ),
+   Message pal_complete_dialog__v(
+      label(),
+      active(true),
+      default_value('Thank you for your responses. You may close this window.'),
+      system_managed(true)
+   ),
+   Message pal_share_body_1__v(
+      label(),
+      active(true),
+      default_value('Welcome to Veeva Vault! You''ve been invited to participate as a collaborating partner on a questionnaire.'),
+      system_managed(true)
+   ),
+   Message pal_share_body_2__v(
+      label(),
+      active(true),
+      default_value('To collaborate on this Questionnaire, please use the following link:'),
+      system_managed(true)
+   ),
+   Message pal_share_body_3__v(
+      label(),
+      active(true),
+      default_value('If you experience problems with the above link please contact your administrator for assistance, or the team member listed above.'),
+      system_managed(true)
+   ),
+   Message pal_share_body_4__v(
+      label(),
+      active(true),
+      default_value('Note that logging in to Vault constitutes agreement to our Supplier engagement terms & agreements and indicates your acceptance of the terms of use of our Vault.'),
+      system_managed(true)
+   ),
+   Message pal_share_body_5__v(
+      label(),
+      active(true),
+      default_value('Once again, welcome to Veeva Vault!'),
+      system_managed(true)
+   ),
+   Message pal_share_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Correspondence for Respondents'),
+      system_managed(true)
+   ),
+   Message pal_share_subject__v(
+      label(),
+      active(true),
+      default_value('Welcome to Veeva Vault: Questionnaire'),
+      system_managed(true)
+   ),
+   Message pending__v(
+      label(),
+      active(true),
+      default_value('(Pending)'),
+      system_managed(true)
+   ),
+   Message response__v(
+      label(),
+      active(true),
+      default_value('Response'),
+      system_managed(true)
+   ),
+   Message response_pending__v(
+      label(),
+      active(true),
+      default_value('1 Response Pending'),
+      system_managed(true)
+   ),
+   Message responses_pending__v(
+      label(),
+      active(true),
+      default_value('${number} Responses Pending'),
+      system_managed(true)
+   ),
+   Message target_obj_lifecycle_missing_role__v(
+      label(),
+      active(true),
+      default_value('Workflow Object [${workflowObjectName}] has [${targetObjectName}] as its Target Object. [${targetObjectName}] uses [${targetObjectLifecycleName}] as its lifecycle. [${targetObjectLifecycleName}] is missing the [${roleName}] role.'),
+      system_managed(true)
+   ),
+   Message target_record_has_no_users_in_role__v(
+      label(),
+      active(true),
+      default_value('[${targetObjectName}] record [${targetObjectRecordName}] has no active users in the [${roleName}] role.'),
+      system_managed(true)
+   ),
+   Message tgt_obj_invalid_for_ext_collab__v(
+      label(),
+      active(true),
+      default_value('Workflow Object [${workflowObjectName}] has [${targetObjectName}] as its Target Object. [${targetObjectName}] is an invalid Target Object for External Collaboration.'),
+      system_managed(true)
+   ),
+   Message too_many_checklists_found__v(
+      label(),
+      active(true),
+      default_value('More than 1 Checklist was found for Follow-up Questions with record IDs [${followupQuestionIdSet}]'),
+      system_managed(true)
+   ),
+   Message too_many_checklists_from_questions_found__v(
+      label(),
+      active(true),
+      default_value('More than 1 Checklist was found from received Follow-up Questions records'),
+      system_managed(true)
+   ),
+   Message too_many_question_responses_error__v(
+      label(),
+      active(true),
+      default_value('Checklist Follow-up Question creation cannot be completed because more than 1 Checklist Response is targeted'),
+      system_managed(true)
+   ),
+   Message unanswered_follow_ups__v(
+      label(),
+      active(true),
+      default_value('Checklist [${checklistId}] is expected to have all follow-up questions answered, but has at least 1 unanswered follow-up question'),
+      system_managed(true)
+   ),
+   Message wf_complete_action_param_label__v(
+      label(),
+      active(true),
+      default_value('Workflow Target Object'),
+      system_managed(true)
+   ),
+   Message wf_dac_not_enabled_on_target_object__v(
+      label(),
+      active(true),
+      default_value('Workflow Object [${workflowObjectName}] has [${targetObjectName}] as its Target Object. [${targetObjectName}] must have DAC enabled.'),
+      system_managed(true)
+   ),
+   Message wf_obj_lifecycle_missing_role__v(
+      label(),
+      active(true),
+      default_value('Workflow object [${workflowObjectName}] uses [${workflowObjectLifecycleName}] as its lifecycle. [${workflowObjectLifecycleName}] is missing the [${roleName}] role.'),
+      system_managed(true)
+   ),
+   Message wf_object_is_not_a_checklist__v(
+      label(),
+      active(true),
+      default_value('This system action can only be applied to workflows associated with a Checklist object.'),
+      system_managed(true)
+   ),
+   Message workflow_object__v(
+      label(),
+      active(true),
+      default_value('Workflow Object'),
+      system_managed(true)
+   )
+);

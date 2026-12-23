@@ -1,0 +1,18 @@
+<state__vs>
+    <value_overrides>
+        <value_override>
+            <name>canceled_state__v</name>
+            <label>Canceled</label>
+            <description>The parent disposition has been canceled, canceling this and all child checks.</description>
+        </value_override>
+        <value_override>
+            <name>closed_state__v</name>
+            <label>Closed</label>
+            <description>The parent Disposition has been closed, which closes this and all child checks.</description>
+        </value_override>
+        <value_override>
+            <name>inactive_state__v</name>
+            <label>Inactive</label>
+        </value_override>
+    </value_overrides>
+</state__vs>

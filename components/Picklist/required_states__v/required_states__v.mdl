@@ -1,0 +1,21 @@
+RECREATE Picklist required_states__v (
+   label('Required States'),
+   active(true),
+   Picklistentry conditional__v(
+      value('Conditional'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry in_review__v(
+      value('In Review'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry closed__v(
+      value('Closed'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

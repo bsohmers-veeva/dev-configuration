@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate auditor_role_to_profile_job_result__v (
+   label('Add Auditor Roles to Auditor Profile Job'),
+   active(true),
+   description('Notification sent to the executing user of the Associate Auditor Role to Auditor Profile Job containing the results of the job.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Add Auditor Roles to Auditor Profile Job Completed'),
+   notification('<p>Your Add Roles to Auditor Profile Job Completed</p><p>Details:</p><ul><li>Success: ${Custom.numSuccesses}</li><li>Failed: ${Custom.numFailed}</li><li>Results: <a href=${Custom.vaultAddAuditorRolesResultsFileLink}>${Custom.jobResultName}</a></li></ul>'),
+   email_body('<p>Your Add Roles to Auditor Profile Job Completed</p><p>Results are available here: <a href=${Custom.vaultAddAuditorRolesResultsFileLink}>${Custom.jobResultName}</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

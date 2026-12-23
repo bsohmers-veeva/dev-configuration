@@ -1,0 +1,37 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.issue_escalation__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="title__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="occurrence_date__v" />
+            <vault:field reference="issue_source__v" />
+            <vault:field reference="organization__v" />
+            <vault:field reference="department__v" />
+            <vault:field reference="issue_type__v" />
+            <vault:field reference="issue_subtype__v" />
+            <vault:field reference="is_product_impacted__v" />
+            <vault:field reference="is_product_onhold__v" />
+            <vault:field reference="requires_ha_notification__v" />
+            <vault:field reference="closed_date__v" />
+            <vault:field reference="triggering_quality_event__v" />
+            <vault:field reference="triggering_audit__v" />
+            <vault:field reference="related_external_event__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

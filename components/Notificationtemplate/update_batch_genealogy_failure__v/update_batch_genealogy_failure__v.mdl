@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate update_batch_genealogy_failure__v (
+   label('Update Batch Genealogy Failure'),
+   active(true),
+   description('Notification sent to the job owner when updating batch genealogy fails.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.batch_genealogy__v'),
+   subject('Update Batch Genealogy Failed'),
+   notification('There was an error when updating the genealogy records for the primary batch(es) ${Custom.batchNames}.'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist default_status__v (
+   label('Default Status'),
+   active(true),
+   Picklistentry active__v(
+      value('Active'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry inactive__v(
+      value('Inactive'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

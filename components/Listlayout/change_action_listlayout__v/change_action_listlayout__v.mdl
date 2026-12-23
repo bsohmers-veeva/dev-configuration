@@ -1,0 +1,18 @@
+RECREATE Listlayout change_action_listlayout__v (
+   label('Change Action Listlayout'),
+   active(true),
+   description('Listlayout for Change Action to display Valid Action Step as a column'),
+   object('change_action__qdm'),
+   Listlayoutitem valid_action_step_col__v(
+      label('Valid Action Step Column Listlayoutitem'),
+      active(true),
+      control_label('Valid Action Step'),
+      field_key(),
+      is_available(true),
+      is_editable(true),
+      layout_item_type('Control'),
+      object_control('Objectcontrol.change_action_step_selector_column__v'),
+      object_control_properties(),
+      omit_header_label()
+   )
+);

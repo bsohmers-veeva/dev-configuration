@@ -1,0 +1,11 @@
+RECREATE Picklist device_type__v (
+   label('Device Type'),
+   active(true),
+   Picklistentry capital_equipment__v(
+      value('Capital Equipment'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

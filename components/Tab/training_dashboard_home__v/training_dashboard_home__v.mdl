@@ -1,0 +1,9 @@
+RECREATE Tab training_dashboard_home__v (
+   active(true),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Training Dashboard'),
+   order(1200),
+   parent(),
+   vault_target('training_coordinator_home__v')
+);

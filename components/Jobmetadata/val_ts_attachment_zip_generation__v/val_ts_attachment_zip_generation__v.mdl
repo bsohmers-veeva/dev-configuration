@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_ts_attachment_zip_generation__v (
+   label('Val: Test Script Attachment Zip Generation'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Generates a zip file containing the test step and/or discrepancy attachments for a test script and attaches it to the test script.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.GenerateTestScriptAttachmentsZipJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

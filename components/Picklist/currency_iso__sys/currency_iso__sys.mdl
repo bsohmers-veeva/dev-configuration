@@ -1,0 +1,1161 @@
+RECREATE Picklist currency_iso__sys (
+   label('Currency ISO'),
+   active(true),
+   Picklistentry adp__sys(
+      value('ADP'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry aed__sys(
+      value('AED'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry afa__sys(
+      value('AFA'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry afn__sys(
+      value('AFN'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry all__sys(
+      value('ALL'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry amd__sys(
+      value('AMD'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry ang__sys(
+      value('ANG'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry aoa__sys(
+      value('AOA'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry ars__sys(
+      value('ARS'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry ats__sys(
+      value('ATS'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry aud__sys(
+      value('AUD'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry awg__sys(
+      value('AWG'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry aym__sys(
+      value('AYM'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry azm__sys(
+      value('AZM'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry azn__sys(
+      value('AZN'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry bam__sys(
+      value('BAM'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry bbd__sys(
+      value('BBD'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry bdt__sys(
+      value('BDT'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry bef__sys(
+      value('BEF'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry bgl__sys(
+      value('BGL'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry bgn__sys(
+      value('BGN'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry bhd__sys(
+      value('BHD'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry bif__sys(
+      value('BIF'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry bmd__sys(
+      value('BMD'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry bnd__sys(
+      value('BND'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry bob__sys(
+      value('BOB'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry bov__sys(
+      value('BOV'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry brl__sys(
+      value('BRL'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry bsd__sys(
+      value('BSD'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry btn__sys(
+      value('BTN'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry bwp__sys(
+      value('BWP'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry byb__sys(
+      value('BYB'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry byn__sys(
+      value('BYN'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry byr__sys(
+      value('BYR'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry bzd__sys(
+      value('BZD'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry cad__sys(
+      value('CAD'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry cdf__sys(
+      value('CDF'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry che__sys(
+      value('CHE'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry chf__sys(
+      value('CHF'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry chw__sys(
+      value('CHW'),
+      order(39),
+      active(true)
+   ),
+   Picklistentry clf__sys(
+      value('CLF'),
+      order(40),
+      active(true)
+   ),
+   Picklistentry clp__sys(
+      value('CLP'),
+      order(41),
+      active(true)
+   ),
+   Picklistentry cny__sys(
+      value('CNY'),
+      order(42),
+      active(true)
+   ),
+   Picklistentry cop__sys(
+      value('COP'),
+      order(43),
+      active(true)
+   ),
+   Picklistentry cou__sys(
+      value('COU'),
+      order(44),
+      active(true)
+   ),
+   Picklistentry crc__sys(
+      value('CRC'),
+      order(45),
+      active(true)
+   ),
+   Picklistentry csd__sys(
+      value('CSD'),
+      order(46),
+      active(true)
+   ),
+   Picklistentry cuc__sys(
+      value('CUC'),
+      order(47),
+      active(true)
+   ),
+   Picklistentry cup__sys(
+      value('CUP'),
+      order(48),
+      active(true)
+   ),
+   Picklistentry cve__sys(
+      value('CVE'),
+      order(49),
+      active(true)
+   ),
+   Picklistentry cyp__sys(
+      value('CYP'),
+      order(50),
+      active(true)
+   ),
+   Picklistentry czk__sys(
+      value('CZK'),
+      order(51),
+      active(true)
+   ),
+   Picklistentry dem__sys(
+      value('DEM'),
+      order(52),
+      active(true)
+   ),
+   Picklistentry djf__sys(
+      value('DJF'),
+      order(53),
+      active(true)
+   ),
+   Picklistentry dkk__sys(
+      value('DKK'),
+      order(54),
+      active(true)
+   ),
+   Picklistentry dop__sys(
+      value('DOP'),
+      order(55),
+      active(true)
+   ),
+   Picklistentry dzd__sys(
+      value('DZD'),
+      order(56),
+      active(true)
+   ),
+   Picklistentry eek__sys(
+      value('EEK'),
+      order(57),
+      active(true)
+   ),
+   Picklistentry egp__sys(
+      value('EGP'),
+      order(58),
+      active(true)
+   ),
+   Picklistentry ern__sys(
+      value('ERN'),
+      order(59),
+      active(true)
+   ),
+   Picklistentry esp__sys(
+      value('ESP'),
+      order(60),
+      active(true)
+   ),
+   Picklistentry etb__sys(
+      value('ETB'),
+      order(61),
+      active(true)
+   ),
+   Picklistentry eur__sys(
+      value('EUR'),
+      order(62),
+      active(true)
+   ),
+   Picklistentry fim__sys(
+      value('FIM'),
+      order(63),
+      active(true)
+   ),
+   Picklistentry fjd__sys(
+      value('FJD'),
+      order(64),
+      active(true)
+   ),
+   Picklistentry fkp__sys(
+      value('FKP'),
+      order(65),
+      active(true)
+   ),
+   Picklistentry frf__sys(
+      value('FRF'),
+      order(66),
+      active(true)
+   ),
+   Picklistentry gbp__sys(
+      value('GBP'),
+      order(67),
+      active(true)
+   ),
+   Picklistentry gel__sys(
+      value('GEL'),
+      order(68),
+      active(true)
+   ),
+   Picklistentry ghc__sys(
+      value('GHC'),
+      order(69),
+      active(true)
+   ),
+   Picklistentry ghs__sys(
+      value('GHS'),
+      order(70),
+      active(true)
+   ),
+   Picklistentry gip__sys(
+      value('GIP'),
+      order(71),
+      active(true)
+   ),
+   Picklistentry gmd__sys(
+      value('GMD'),
+      order(72),
+      active(true)
+   ),
+   Picklistentry gnf__sys(
+      value('GNF'),
+      order(73),
+      active(true)
+   ),
+   Picklistentry grd__sys(
+      value('GRD'),
+      order(74),
+      active(true)
+   ),
+   Picklistentry gtq__sys(
+      value('GTQ'),
+      order(75),
+      active(true)
+   ),
+   Picklistentry gwp__sys(
+      value('GWP'),
+      order(76),
+      active(true)
+   ),
+   Picklistentry gyd__sys(
+      value('GYD'),
+      order(77),
+      active(true)
+   ),
+   Picklistentry hkd__sys(
+      value('HKD'),
+      order(78),
+      active(true)
+   ),
+   Picklistentry hnl__sys(
+      value('HNL'),
+      order(79),
+      active(true)
+   ),
+   Picklistentry hrk__sys(
+      value('HRK'),
+      order(80),
+      active(true)
+   ),
+   Picklistentry htg__sys(
+      value('HTG'),
+      order(81),
+      active(true)
+   ),
+   Picklistentry huf__sys(
+      value('HUF'),
+      order(82),
+      active(true)
+   ),
+   Picklistentry idr__sys(
+      value('IDR'),
+      order(83),
+      active(true)
+   ),
+   Picklistentry iep__sys(
+      value('IEP'),
+      order(84),
+      active(true)
+   ),
+   Picklistentry ils__sys(
+      value('ILS'),
+      order(85),
+      active(true)
+   ),
+   Picklistentry inr__sys(
+      value('INR'),
+      order(86),
+      active(true)
+   ),
+   Picklistentry iqd__sys(
+      value('IQD'),
+      order(87),
+      active(true)
+   ),
+   Picklistentry irr__sys(
+      value('IRR'),
+      order(88),
+      active(true)
+   ),
+   Picklistentry isk__sys(
+      value('ISK'),
+      order(89),
+      active(true)
+   ),
+   Picklistentry itl__sys(
+      value('ITL'),
+      order(90),
+      active(true)
+   ),
+   Picklistentry jmd__sys(
+      value('JMD'),
+      order(91),
+      active(true)
+   ),
+   Picklistentry jod__sys(
+      value('JOD'),
+      order(92),
+      active(true)
+   ),
+   Picklistentry jpy__sys(
+      value('JPY'),
+      order(93),
+      active(true)
+   ),
+   Picklistentry kes__sys(
+      value('KES'),
+      order(94),
+      active(true)
+   ),
+   Picklistentry kgs__sys(
+      value('KGS'),
+      order(95),
+      active(true)
+   ),
+   Picklistentry khr__sys(
+      value('KHR'),
+      order(96),
+      active(true)
+   ),
+   Picklistentry kmf__sys(
+      value('KMF'),
+      order(97),
+      active(true)
+   ),
+   Picklistentry kpw__sys(
+      value('KPW'),
+      order(98),
+      active(true)
+   ),
+   Picklistentry krw__sys(
+      value('KRW'),
+      order(99),
+      active(true)
+   ),
+   Picklistentry kwd__sys(
+      value('KWD'),
+      order(100),
+      active(true)
+   ),
+   Picklistentry kyd__sys(
+      value('KYD'),
+      order(101),
+      active(true)
+   ),
+   Picklistentry kzt__sys(
+      value('KZT'),
+      order(102),
+      active(true)
+   ),
+   Picklistentry lak__sys(
+      value('LAK'),
+      order(103),
+      active(true)
+   ),
+   Picklistentry lbp__sys(
+      value('LBP'),
+      order(104),
+      active(true)
+   ),
+   Picklistentry lkr__sys(
+      value('LKR'),
+      order(105),
+      active(true)
+   ),
+   Picklistentry lrd__sys(
+      value('LRD'),
+      order(106),
+      active(true)
+   ),
+   Picklistentry lsl__sys(
+      value('LSL'),
+      order(107),
+      active(true)
+   ),
+   Picklistentry ltl__sys(
+      value('LTL'),
+      order(108),
+      active(true)
+   ),
+   Picklistentry luf__sys(
+      value('LUF'),
+      order(109),
+      active(true)
+   ),
+   Picklistentry lvl__sys(
+      value('LVL'),
+      order(110),
+      active(true)
+   ),
+   Picklistentry lyd__sys(
+      value('LYD'),
+      order(111),
+      active(true)
+   ),
+   Picklistentry mad__sys(
+      value('MAD'),
+      order(112),
+      active(true)
+   ),
+   Picklistentry mdl__sys(
+      value('MDL'),
+      order(113),
+      active(true)
+   ),
+   Picklistentry mga__sys(
+      value('MGA'),
+      order(114),
+      active(true)
+   ),
+   Picklistentry mgf__sys(
+      value('MGF'),
+      order(115),
+      active(true)
+   ),
+   Picklistentry mkd__sys(
+      value('MKD'),
+      order(116),
+      active(true)
+   ),
+   Picklistentry mmk__sys(
+      value('MMK'),
+      order(117),
+      active(true)
+   ),
+   Picklistentry mnt__sys(
+      value('MNT'),
+      order(118),
+      active(true)
+   ),
+   Picklistentry mop__sys(
+      value('MOP'),
+      order(119),
+      active(true)
+   ),
+   Picklistentry mro__sys(
+      value('MRO'),
+      order(120),
+      active(true)
+   ),
+   Picklistentry mru__sys(
+      value('MRU'),
+      order(121),
+      active(true)
+   ),
+   Picklistentry mtl__sys(
+      value('MTL'),
+      order(122),
+      active(true)
+   ),
+   Picklistentry mur__sys(
+      value('MUR'),
+      order(123),
+      active(true)
+   ),
+   Picklistentry mvr__sys(
+      value('MVR'),
+      order(124),
+      active(true)
+   ),
+   Picklistentry mwk__sys(
+      value('MWK'),
+      order(125),
+      active(true)
+   ),
+   Picklistentry mxn__sys(
+      value('MXN'),
+      order(126),
+      active(true)
+   ),
+   Picklistentry mxv__sys(
+      value('MXV'),
+      order(127),
+      active(true)
+   ),
+   Picklistentry myr__sys(
+      value('MYR'),
+      order(128),
+      active(true)
+   ),
+   Picklistentry mzm__sys(
+      value('MZM'),
+      order(129),
+      active(true)
+   ),
+   Picklistentry mzn__sys(
+      value('MZN'),
+      order(130),
+      active(true)
+   ),
+   Picklistentry nad__sys(
+      value('NAD'),
+      order(131),
+      active(true)
+   ),
+   Picklistentry ngn__sys(
+      value('NGN'),
+      order(132),
+      active(true)
+   ),
+   Picklistentry nio__sys(
+      value('NIO'),
+      order(133),
+      active(true)
+   ),
+   Picklistentry nlg__sys(
+      value('NLG'),
+      order(134),
+      active(true)
+   ),
+   Picklistentry nok__sys(
+      value('NOK'),
+      order(135),
+      active(true)
+   ),
+   Picklistentry npr__sys(
+      value('NPR'),
+      order(136),
+      active(true)
+   ),
+   Picklistentry nzd__sys(
+      value('NZD'),
+      order(137),
+      active(true)
+   ),
+   Picklistentry omr__sys(
+      value('OMR'),
+      order(138),
+      active(true)
+   ),
+   Picklistentry pab__sys(
+      value('PAB'),
+      order(139),
+      active(true)
+   ),
+   Picklistentry pen__sys(
+      value('PEN'),
+      order(140),
+      active(true)
+   ),
+   Picklistentry pgk__sys(
+      value('PGK'),
+      order(141),
+      active(true)
+   ),
+   Picklistentry php__sys(
+      value('PHP'),
+      order(142),
+      active(true)
+   ),
+   Picklistentry pkr__sys(
+      value('PKR'),
+      order(143),
+      active(true)
+   ),
+   Picklistentry pln__sys(
+      value('PLN'),
+      order(144),
+      active(true)
+   ),
+   Picklistentry pte__sys(
+      value('PTE'),
+      order(145),
+      active(true)
+   ),
+   Picklistentry pyg__sys(
+      value('PYG'),
+      order(146),
+      active(true)
+   ),
+   Picklistentry qar__sys(
+      value('QAR'),
+      order(147),
+      active(true)
+   ),
+   Picklistentry rol__sys(
+      value('ROL'),
+      order(148),
+      active(true)
+   ),
+   Picklistentry ron__sys(
+      value('RON'),
+      order(149),
+      active(true)
+   ),
+   Picklistentry rsd__sys(
+      value('RSD'),
+      order(150),
+      active(true)
+   ),
+   Picklistentry rub__sys(
+      value('RUB'),
+      order(151),
+      active(true)
+   ),
+   Picklistentry rur__sys(
+      value('RUR'),
+      order(152),
+      active(true)
+   ),
+   Picklistentry rwf__sys(
+      value('RWF'),
+      order(153),
+      active(true)
+   ),
+   Picklistentry sar__sys(
+      value('SAR'),
+      order(154),
+      active(true)
+   ),
+   Picklistentry sbd__sys(
+      value('SBD'),
+      order(155),
+      active(true)
+   ),
+   Picklistentry scr__sys(
+      value('SCR'),
+      order(156),
+      active(true)
+   ),
+   Picklistentry sdd__sys(
+      value('SDD'),
+      order(157),
+      active(true)
+   ),
+   Picklistentry sdg__sys(
+      value('SDG'),
+      order(158),
+      active(true)
+   ),
+   Picklistentry sek__sys(
+      value('SEK'),
+      order(159),
+      active(true)
+   ),
+   Picklistentry sgd__sys(
+      value('SGD'),
+      order(160),
+      active(true)
+   ),
+   Picklistentry shp__sys(
+      value('SHP'),
+      order(161),
+      active(true)
+   ),
+   Picklistentry sit__sys(
+      value('SIT'),
+      order(162),
+      active(true)
+   ),
+   Picklistentry skk__sys(
+      value('SKK'),
+      order(163),
+      active(true)
+   ),
+   Picklistentry sle__sys(
+      value('SLE'),
+      order(164),
+      active(true)
+   ),
+   Picklistentry sll__sys(
+      value('SLL'),
+      order(165),
+      active(true)
+   ),
+   Picklistentry sos__sys(
+      value('SOS'),
+      order(166),
+      active(true)
+   ),
+   Picklistentry srd__sys(
+      value('SRD'),
+      order(167),
+      active(true)
+   ),
+   Picklistentry srg__sys(
+      value('SRG'),
+      order(168),
+      active(true)
+   ),
+   Picklistentry ssp__sys(
+      value('SSP'),
+      order(169),
+      active(true)
+   ),
+   Picklistentry std__sys(
+      value('STD'),
+      order(170),
+      active(true)
+   ),
+   Picklistentry stn__sys(
+      value('STN'),
+      order(171),
+      active(true)
+   ),
+   Picklistentry svc__sys(
+      value('SVC'),
+      order(172),
+      active(true)
+   ),
+   Picklistentry syp__sys(
+      value('SYP'),
+      order(173),
+      active(true)
+   ),
+   Picklistentry szl__sys(
+      value('SZL'),
+      order(174),
+      active(true)
+   ),
+   Picklistentry thb__sys(
+      value('THB'),
+      order(175),
+      active(true)
+   ),
+   Picklistentry tjs__sys(
+      value('TJS'),
+      order(176),
+      active(true)
+   ),
+   Picklistentry tmm__sys(
+      value('TMM'),
+      order(177),
+      active(true)
+   ),
+   Picklistentry tmt__sys(
+      value('TMT'),
+      order(178),
+      active(true)
+   ),
+   Picklistentry tnd__sys(
+      value('TND'),
+      order(179),
+      active(true)
+   ),
+   Picklistentry top__sys(
+      value('TOP'),
+      order(180),
+      active(true)
+   ),
+   Picklistentry tpe__sys(
+      value('TPE'),
+      order(181),
+      active(true)
+   ),
+   Picklistentry trl__sys(
+      value('TRL'),
+      order(182),
+      active(true)
+   ),
+   Picklistentry try__sys(
+      value('TRY'),
+      order(183),
+      active(true)
+   ),
+   Picklistentry ttd__sys(
+      value('TTD'),
+      order(184),
+      active(true)
+   ),
+   Picklistentry twd__sys(
+      value('TWD'),
+      order(185),
+      active(true)
+   ),
+   Picklistentry tzs__sys(
+      value('TZS'),
+      order(186),
+      active(true)
+   ),
+   Picklistentry uah__sys(
+      value('UAH'),
+      order(187),
+      active(true)
+   ),
+   Picklistentry ugx__sys(
+      value('UGX'),
+      order(188),
+      active(true)
+   ),
+   Picklistentry usd__sys(
+      value('USD'),
+      order(189),
+      active(true)
+   ),
+   Picklistentry usn__sys(
+      value('USN'),
+      order(190),
+      active(true)
+   ),
+   Picklistentry uss__sys(
+      value('USS'),
+      order(191),
+      active(true)
+   ),
+   Picklistentry uyi__sys(
+      value('UYI'),
+      order(192),
+      active(true)
+   ),
+   Picklistentry uyu__sys(
+      value('UYU'),
+      order(193),
+      active(true)
+   ),
+   Picklistentry uyw__sys(
+      value('UYW'),
+      order(194),
+      active(true)
+   ),
+   Picklistentry uzs__sys(
+      value('UZS'),
+      order(195),
+      active(true)
+   ),
+   Picklistentry veb__sys(
+      value('VEB'),
+      order(196),
+      active(true)
+   ),
+   Picklistentry ved__sys(
+      value('VED'),
+      order(197),
+      active(true)
+   ),
+   Picklistentry vef__sys(
+      value('VEF'),
+      order(198),
+      active(true)
+   ),
+   Picklistentry ves__sys(
+      value('VES'),
+      order(199),
+      active(true)
+   ),
+   Picklistentry vnd__sys(
+      value('VND'),
+      order(200),
+      active(true)
+   ),
+   Picklistentry vuv__sys(
+      value('VUV'),
+      order(201),
+      active(true)
+   ),
+   Picklistentry wst__sys(
+      value('WST'),
+      order(202),
+      active(true)
+   ),
+   Picklistentry xaf__sys(
+      value('XAF'),
+      order(203),
+      active(true)
+   ),
+   Picklistentry xag__sys(
+      value('XAG'),
+      order(204),
+      active(true)
+   ),
+   Picklistentry xau__sys(
+      value('XAU'),
+      order(205),
+      active(true)
+   ),
+   Picklistentry xba__sys(
+      value('XBA'),
+      order(206),
+      active(true)
+   ),
+   Picklistentry xbb__sys(
+      value('XBB'),
+      order(207),
+      active(true)
+   ),
+   Picklistentry xbc__sys(
+      value('XBC'),
+      order(208),
+      active(true)
+   ),
+   Picklistentry xbd__sys(
+      value('XBD'),
+      order(209),
+      active(true)
+   ),
+   Picklistentry xcd__sys(
+      value('XCD'),
+      order(210),
+      active(true)
+   ),
+   Picklistentry xdr__sys(
+      value('XDR'),
+      order(211),
+      active(true)
+   ),
+   Picklistentry xfo__sys(
+      value('XFO'),
+      order(212),
+      active(true)
+   ),
+   Picklistentry xfu__sys(
+      value('XFU'),
+      order(213),
+      active(true)
+   ),
+   Picklistentry xof__sys(
+      value('XOF'),
+      order(214),
+      active(true)
+   ),
+   Picklistentry xpd__sys(
+      value('XPD'),
+      order(215),
+      active(true)
+   ),
+   Picklistentry xpf__sys(
+      value('XPF'),
+      order(216),
+      active(true)
+   ),
+   Picklistentry xpt__sys(
+      value('XPT'),
+      order(217),
+      active(true)
+   ),
+   Picklistentry xsu__sys(
+      value('XSU'),
+      order(218),
+      active(true)
+   ),
+   Picklistentry xts__sys(
+      value('XTS'),
+      order(219),
+      active(true)
+   ),
+   Picklistentry xua__sys(
+      value('XUA'),
+      order(220),
+      active(true)
+   ),
+   Picklistentry xxx__sys(
+      value('XXX'),
+      order(221),
+      active(true)
+   ),
+   Picklistentry yer__sys(
+      value('YER'),
+      order(222),
+      active(true)
+   ),
+   Picklistentry yum__sys(
+      value('YUM'),
+      order(223),
+      active(true)
+   ),
+   Picklistentry zar__sys(
+      value('ZAR'),
+      order(224),
+      active(true)
+   ),
+   Picklistentry zmk__sys(
+      value('ZMK'),
+      order(225),
+      active(true)
+   ),
+   Picklistentry zmw__sys(
+      value('ZMW'),
+      order(226),
+      active(true)
+   ),
+   Picklistentry zwd__sys(
+      value('ZWD'),
+      order(227),
+      active(true)
+   ),
+   Picklistentry zwl__sys(
+      value('ZWL'),
+      order(228),
+      active(true)
+   ),
+   Picklistentry zwn__sys(
+      value('ZWN'),
+      order(229),
+      active(true)
+   ),
+   Picklistentry zwr__sys(
+      value('ZWR'),
+      order(230),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

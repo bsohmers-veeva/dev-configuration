@@ -1,0 +1,51 @@
+RECREATE Picklist remedial_actions__v (
+   label('Remedial Actions'),
+   active(true),
+   Picklistentry recall__v(
+      value('Recall'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry repair__v(
+      value('Repair'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry replace__v(
+      value('Replace'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry relabeling__v(
+      value('Relabeling'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry notification__v(
+      value('Notification'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry inspection__v(
+      value('Inspection'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry patient_monitoring__v(
+      value('Patient Monitoring'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry modificationadjustment__v(
+      value('Modification/Adjustment'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(8),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

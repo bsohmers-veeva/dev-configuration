@@ -1,0 +1,16 @@
+RECREATE Picklist quiz_time_limit_calculation__v (
+   label('Quiz Time Limit Calculation'),
+   active(true),
+   Picklistentry automatic_failure__v(
+      value('Automatic Failure'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry passing_percentage__v(
+      value('Passing Percentage'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

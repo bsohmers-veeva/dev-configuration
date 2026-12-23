@@ -1,0 +1,31 @@
+RECREATE Picklist disposition__v (
+   label('Disposition'),
+   active(true),
+   Picklistentry destroy__v(
+      value('Destroy'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry hold__v(
+      value('Hold'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry quarantine__v(
+      value('Quarantine'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry release__v(
+      value('Release'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry rework__v(
+      value('Rework'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="related_batch__c.quality_related_batch__v.related_batch__v" joinKey="related_batch1__c.quality_related_batch__v___primary_batch__v.id" nameRef="join_ref_1__v" joinType="outer">
+            <vrt:joinRelationships>
+                <vrt:joinRelationship key="related_batch1__c.quality_related_batch__v.related_batch__v" joinKey="related_batch2__c.quality_related_batch__v___primary_batch__v.id" nameRef="join_ref_2__v" joinType="outer" />
+            </vrt:joinRelationships>
+        </vrt:joinRelationship>
+    </vrt:joinRelationships>
+</vrt:reportType>

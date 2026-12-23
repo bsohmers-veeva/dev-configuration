@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_apply_table_structure_job__v (
+   label('VM: Apply Table Structure to Rows'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Apply Table Structure to Rows'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.testscript.ApplyTableStructureJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,16 @@
+RECREATE Vsmpage vault_loader__v (
+   label('Loader'),
+   active(true),
+   description('The Loader tab (Vault Loader): bulk create, update, upsert, delete, or extract object records and documents using CSV files. Send users here to load or export many records at once, e.g. data migrations or mass updates. Extract to CSV first to get the right column headers. IMPORTANT: for one-off edits, use the record or document itself; for read-only reporting, use Reports.'),
+   page(),
+   synonyms('vault loader',
+      'data loader',
+      'bulk upload',
+      'bulk update',
+      'mass update',
+      'bulk delete',
+      'export to csv',
+      'import a csv',
+      'data migration'),
+   tab('Tab.vault_loader__v')
+);

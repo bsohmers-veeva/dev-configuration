@@ -1,0 +1,8 @@
+RECREATE Pagelayout design_requirements_deliverable_detail__v (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Design / Requirements Deliverable Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

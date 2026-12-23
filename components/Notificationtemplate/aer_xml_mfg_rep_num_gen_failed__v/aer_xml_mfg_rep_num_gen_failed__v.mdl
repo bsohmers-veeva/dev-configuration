@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate aer_xml_mfg_rep_num_gen_failed__v (
+   label('AER Mfg Rpt Num Gen Failed For XML'),
+   active(true),
+   description('The notification sent to a user when an adverse event report does not generate an xml document due to failure in mfg rpt number generation job.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.adverse_event_report__v'),
+   subject('Adverse Event Report ${Custom.adverseEventReportName} Failure on the XML document generation'),
+   notification('<p>Please note that an error occurred while generating the XML document from Adverse Event Report eMDR ${Custom.adverseEventReportLink}.</p>'),
+   email_body('<p>Please note that an error occurred while generating the XML document from Adverse Event Report eMDR ${Custom.adverseEventReportLink}.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,137 @@
+RECREATE Objecttype library_question__sys.base__v (
+   label('Base Library Question'),
+   label_plural('Base Library Questions'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield api_name__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield attachment_allowed__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield attachment_required__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield checklist_answer_type__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comment_allowed__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield comment_required__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comment_type__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield decimal_places__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield doc_attachment_allowed__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield doc_attachment_required__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield documents_allowed__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield documents_required__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield locked__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield maximum_answer_value__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield maximum_selectable_answers__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield minimum_answer_value__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield question_help_text__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield question_text__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield reference_media__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_media_unbound__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield required_response__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

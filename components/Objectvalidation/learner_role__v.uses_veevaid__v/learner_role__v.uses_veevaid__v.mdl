@@ -1,0 +1,8 @@
+RECREATE Objectvalidation learner_role__v.uses_veevaid__v (
+   label('Uses VeevaID not allowed on Non-Study LR'),
+   active(true),
+   expression('Not(And(Not(isBlank(uses_veevaid__v)), object_type__vr.api_name__v != "study_learner_role__v"))'),
+   description('This validation rule ensures that Uses VeevaID cannot be populated on Non-Study Learner Role records.'),
+   error_message('Uses VeevaID cannot be populated on Non-Study Learner Role records.'),
+   error_location('uses_veevaid__v')
+);

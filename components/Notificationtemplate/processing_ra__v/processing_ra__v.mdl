@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate processing_ra__v (
+   label('Processing RA'),
+   active(true),
+   description('The notification is sent to a user when Process Reportability starts processing associated Reportability Assessment Effects records.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.reportability_assessment__v'),
+   subject('Started Processing Reportability Assessment ${Custom.AssessmentName}'),
+   notification('<p>Reportability for ${Custom.AssessmentNameUrl} is being processed. You will receive a notification once it is finished.</p>'),
+   email_body('<p>Reportability for ${Custom.AssessmentNameUrl} is being processed. You will receive a notification once it is finished.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,29 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.qms_organization__qdm.health_authority__v">
+    <vault:page label="Details" name="details__c">
+        <vault:section title="Health Authority Details" name="health_authority_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="health_authority_type__v" />
+                <vault:field reference="nca_eudamed_no__v" />
+                <vault:field reference="notified_body_id__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Attachments" name="attachments_page__c">
+        <vault:section title="Attachments" name="attachments__v">
+            <vault:attachments />
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information_page__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="object_type__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="status__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

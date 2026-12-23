@@ -1,0 +1,16 @@
+RECREATE Picklist managed_by_training__v (
+   label('Managed by Training'),
+   active(true),
+   Picklistentry study_training__v(
+      value('Study Training'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry cdms_training__v(
+      value('CDMS Training'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

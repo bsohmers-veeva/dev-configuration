@@ -1,0 +1,34 @@
+RECREATE Messagegroup labelset__sys (
+   label('Label Set Messages'),
+   active(true),
+   Message description__sys(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message labelset__sys(
+      label(),
+      active(true),
+      default_value('Label Set'),
+      system_managed(true)
+   ),
+   Message labelset_help_content__sys(
+      label(),
+      active(true),
+      default_value('Use this page to manage Label Sets'),
+      system_managed(true)
+   ),
+   Message labelset_plural__sys(
+      label(),
+      active(true),
+      default_value('Label Sets'),
+      system_managed(true)
+   ),
+   Message language__sys(
+      label(),
+      active(true),
+      default_value('Language'),
+      system_managed(true)
+   )
+);

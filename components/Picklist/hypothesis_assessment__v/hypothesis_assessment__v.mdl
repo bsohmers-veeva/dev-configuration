@@ -1,0 +1,16 @@
+RECREATE Picklist hypothesis_assessment__v (
+   label('Hypothesis Assessment'),
+   active(true),
+   Picklistentry no_assignable_cause_identified__v(
+      value('No Lab Assignable Cause Identified'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry lab_assignable_cause_identified__v(
+      value('Lab Assignable Cause Identified'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

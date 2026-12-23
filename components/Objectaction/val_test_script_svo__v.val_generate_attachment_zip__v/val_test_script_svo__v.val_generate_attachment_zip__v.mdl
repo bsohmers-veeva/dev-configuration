@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_script_svo__v.val_generate_attachment_zip__v (
+   label('Download Test Script Attachments'),
+   description('Generates a zip file containing Test Script sub-record (test step and/or discrepancy) attachments'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.script.GenerateAttachmentsZipAction'),
+   active(true),
+   available_all_states(false)
+);

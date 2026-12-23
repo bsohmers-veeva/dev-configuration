@@ -1,0 +1,26 @@
+RECREATE Picklist val_acceptance_criteria_setting__v (
+   label('Acceptance Criteria Setting'),
+   active(true),
+   Picklistentry fixed_range__v(
+      value('Fixed Range'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry percentage_range__v(
+      value('Percentage Range'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry upper_limit__v(
+      value('Upper Limit'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry lower_limit__v(
+      value('Lower Limit'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

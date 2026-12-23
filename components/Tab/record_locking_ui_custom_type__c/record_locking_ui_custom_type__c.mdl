@@ -1,0 +1,15 @@
+RECREATE Tab record_locking_ui_custom_type__c (
+   active(false),
+   all_view_label('All Record Locking Custom Type'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Record Locking Custom Type'),
+   modal_create_record(false),
+   my_view_label('My Record Locking Custom Type'),
+   object_type('Objecttype.record_lock_ui__c.custom__c'),
+   order(1900),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Record Locking Custom Type')
+);

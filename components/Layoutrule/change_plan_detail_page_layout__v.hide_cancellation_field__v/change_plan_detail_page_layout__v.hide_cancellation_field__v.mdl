@@ -1,0 +1,15 @@
+RECREATE Layoutrule change_plan_detail_page_layout__v.hide_cancellation_field__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('IsBlank(cancellation_reason_justification__v)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('cancellation_reason_justification__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Cancellation Field'),
+   order(100)
+);

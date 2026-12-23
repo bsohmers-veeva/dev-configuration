@@ -1,0 +1,6 @@
+RECREATE Securityprofile qdocs_external_collaborator_download__v (
+   label('Quality External Collaborator Download'),
+   active(true),
+   description('System provided security profile that is used by Quality Automation to grant the appropriate rights to users automatically created for External Collaboration to download the document they collaborated on.'),
+   permission_sets()
+);

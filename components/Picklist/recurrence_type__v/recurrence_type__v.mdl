@@ -1,0 +1,16 @@
+RECREATE Picklist recurrence_type__v (
+   label('Recurrence Type'),
+   active(true),
+   Picklistentry relative__v(
+      value('Relative (recurrence date can be different for Learners)'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry absolute__v(
+      value('Absolute  (recurrence date is same for Learners)'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

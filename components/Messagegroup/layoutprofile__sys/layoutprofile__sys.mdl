@@ -1,0 +1,52 @@
+RECREATE Messagegroup layoutprofile__sys (
+   label('Layout Profile Messages'),
+   active(true),
+   Message description__sys(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(false)
+   ),
+   Message details__sys(
+      label(),
+      active(true),
+      default_value('Details'),
+      system_managed(false)
+   ),
+   Message details_help_content__sys(
+      label(),
+      active(true),
+      default_value('Use this tab to modify details for the layout profile.'),
+      system_managed(false)
+   ),
+   Message layout_profile__sys(
+      label(),
+      active(true),
+      default_value('Layout Profile'),
+      system_managed(false)
+   ),
+   Message layout_profiles_help_content__sys(
+      label(),
+      active(true),
+      default_value('Use this page to manage layout profiles, which define layouts available to users for viewing object record details.'),
+      system_managed(false)
+   ),
+   Message layout_profiles_plural__sys(
+      label(),
+      active(true),
+      default_value('Layout Profiles'),
+      system_managed(false)
+   ),
+   Message layouts__sys(
+      label(),
+      active(true),
+      default_value('Layouts'),
+      system_managed(false)
+   ),
+   Message users__sys(
+      label(),
+      active(true),
+      default_value('Users'),
+      system_managed(false)
+   )
+);

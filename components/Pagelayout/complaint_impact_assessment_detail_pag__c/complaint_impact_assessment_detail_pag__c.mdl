@@ -1,0 +1,8 @@
+RECREATE Pagelayout complaint_impact_assessment_detail_pag__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Complaint - Impact Assessment Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

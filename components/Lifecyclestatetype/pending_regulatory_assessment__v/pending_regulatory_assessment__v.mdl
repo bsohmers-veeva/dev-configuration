@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype pending_regulatory_assessment__v (
+   label('Pending Regulatory Assessment'),
+   active(true),
+   description('This state type will be assigned to the Impact Assessment record when the proposed change in QMS is ready to be assessed by Regulatory in the RIM Vault. It is leveraged by the Quality to Regulatory Spark Connection.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

@@ -1,0 +1,12 @@
+RECREATE Vsmentity audit_quality_event__v (
+   label('Audit-Quality Event'),
+   active(true),
+   description('Connects the audit record with related quality events, such as deviations, CAPAs or nonconformances. This can link quality events that a result of the audit or a quality event that triggered the audit.'),
+   synonyms('audit quality event',
+      'AQE',
+      'audit finding',
+      'quality event audit',
+      'audit QE'),
+   target('Object.audit_quality_event__v'),
+   target_label('Audit-Quality Event')
+);

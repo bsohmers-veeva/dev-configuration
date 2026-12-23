@@ -1,0 +1,100 @@
+RECREATE Messagegroup application_settings__v (
+   label('Application Settings'),
+   active(true),
+   Message batch_release_admin_section__v(
+      label(),
+      active(true),
+      default_value('Batch Release'),
+      system_managed(true)
+   ),
+   Message complaints_enable_doc_attach_ext_notif__v(
+      label(),
+      active(true),
+      default_value('Enable Document Attachments on External Notifications'),
+      system_managed(true)
+   ),
+   Message emdr_follow_up_show_changes_only__v(
+      label(),
+      active(true),
+      default_value('eMDR Follow Up: Show Changes Only by Default'),
+      system_managed(true)
+   ),
+   Message enable_fca_setting__v(
+      label(),
+      active(true),
+      default_value('Enable Field Corrective Action'),
+      system_managed(true)
+   ),
+   Message enable_scb_edit_setting__v(
+      label(),
+      active(true),
+      default_value('Allow In-Line Edits'),
+      system_managed(true)
+   ),
+   Message enable_smart_contact_blocks_setting__v(
+      label(),
+      active(true),
+      default_value('Enable Smart Contact Blocks'),
+      system_managed(true)
+   ),
+   Message global_decision_trees_admin_setting__v(
+      label(),
+      active(true),
+      default_value('Complaint Reportability: Use Global Decision Trees'),
+      system_managed(true)
+   ),
+   Message learngxp_contentdirect_enabled__v(
+      label(),
+      active(true),
+      default_value('ContentDirect Enabled?'),
+      system_managed(true)
+   ),
+   Message learngxp_contentdirect_enabled_help__v(
+      label(),
+      active(true),
+      default_value('When enabled, LearnGxP ContentDirect can send courses directly to your Vault Library'),
+      system_managed(true)
+   ),
+   Message learngxp_contentdirect_settings__v(
+      label(),
+      active(true),
+      default_value('LearnGxP ContentDirect Settings'),
+      system_managed(true)
+   ),
+   Message learngxp_licenses_available__v(
+      label(),
+      active(true),
+      default_value('Licenses Available'),
+      system_managed(true)
+   ),
+   Message learngxp_licenses_available_help__v(
+      label(),
+      active(true),
+      default_value('Number of LearngGxP licenses available'),
+      system_managed(true)
+   ),
+   Message qms_admin_section__v(
+      label(),
+      active(true),
+      default_value('QMS'),
+      system_managed(true)
+   ),
+   Message record_check_enable_match_on_all_terms__v(
+      label(),
+      active(true),
+      default_value('Enable Match on All Terms in Record Check and Record Suggestions Actions'),
+      system_managed(true)
+   ),
+   Message use_datetime_due_date__v(
+      label(),
+      active(true),
+      default_value('Use Datetime field for Due Date'),
+      system_managed(true)
+   ),
+   Message vps_admin_section__v(
+      label(),
+      active(true),
+      default_value('Product Surveillance'),
+      system_managed(true)
+   )
+);

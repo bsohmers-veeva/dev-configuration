@@ -1,0 +1,12 @@
+RECREATE Jobmetadata migrate_disposition_due_date_job__v (
+   label('Migrate Batch Disposition Due Date'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('A job to migrate the due date for Batch Disposition.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.batchrelease.core.job.MigrateDispositionDueDateJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

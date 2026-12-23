@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype followup_received_state_type__v (
+   label('Follow-Up Received'),
+   active(true),
+   description('This state type is for Complaint Intakes that are re-opened as a result of new follow-up response being received.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.complaint_intake_lifecycle__v'),
+   state_required(true)
+);

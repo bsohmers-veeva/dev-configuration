@@ -1,0 +1,12 @@
+RECREATE Jobmetadata extract_entities_from_attachments__v (
+   label('Extract Entities from Attachments'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Extracts matching entities from attachments on SCN records'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.supplierchangenotification.job.ExtractEntitiesFromAttachmentsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

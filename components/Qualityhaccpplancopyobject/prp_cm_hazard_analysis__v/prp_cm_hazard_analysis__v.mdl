@@ -1,0 +1,12 @@
+RECREATE Qualityhaccpplancopyobject prp_cm_hazard_analysis__v (
+   label('PRP/CM - Hazard Analysis'),
+   active(true),
+   create_order(130),
+   create_stage(130),
+   join_field(),
+   join_reference_object(),
+   object('Object.prp_cm_hazard_analysis__v'),
+   reference_field('Field.process_hazard_analysis__v'),
+   reference_object('Object.process_hazard_analysis__v'),
+   self_reference_field()
+);

@@ -1,0 +1,21 @@
+RECREATE Picklist scope__v (
+   label('Scope'),
+   active(false),
+   Picklistentry clinical__v(
+      value('Clinical'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry global__v(
+      value('Global'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry manufacturing__v(
+      value('Manufacturing'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

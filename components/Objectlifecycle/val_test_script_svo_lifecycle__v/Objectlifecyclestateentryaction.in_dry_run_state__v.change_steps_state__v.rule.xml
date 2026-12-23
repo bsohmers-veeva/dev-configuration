@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.val_test_step_svo__v.test_script__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.val_test_step_svo_lifecycle__v.not_started_state__v</targetLifecycle>
+            <direction>INBOUND</direction>
+        </action>
+    </actions>
+</rule>

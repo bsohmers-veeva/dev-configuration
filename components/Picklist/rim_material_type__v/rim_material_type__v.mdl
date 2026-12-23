@@ -1,0 +1,36 @@
+RECREATE Picklist rim_material_type__v (
+   label('RIM Material Type'),
+   active(true),
+   Picklistentry active_substance__v(
+      value('Active Substance'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry inactive_ingredient__v(
+      value('Inactive Ingredient'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry packaging__v(
+      value('Packaging'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry container__v(
+      value('Container'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry active_substance_alias__v(
+      value('Active Substance Alias'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry inactive_ingredient_alias__v(
+      value('Inactive Ingredient Alias'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,188 @@
+RECREATE Objectlifecycle val_test_script_comment_lifecycle__v (
+   label('Validation Test Script Comment Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.draft_state__v'),
+   description(),
+   Objectlifecyclestate active_state__v(
+      label('Active'),
+      active(false),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate draft_state__v(
+      label('Draft'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('A Test Script Comment in this state has been saved, but has not yet been sent to the Test Script Author(s)'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__v(
+      label('Inactive'),
+      active(false),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate rejected_state__v(
+      label('Rejected'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('A Test Script Comment in this state has been Rejected by the Test Script Author'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate resolved_state__v(
+      label('Resolved'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('A Test Script Comment in this state has been addressed in the Test Script and marked as Resolved by the Author'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate submitted_state__v(
+      label('Submitted'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('A Test Script Comment in this state has been submitted to the Test Script Author(s) and is awaiting resolution'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateuseraction draft_state__v.val_submit_to_author__v(
+      label('Submit to Author'),
+      rule(@Objectlifecyclestateuseraction.draft_state__v.val_submit_to_author__v.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction draft_state__v.val_mark_as_resolved__v(
+      label('Mark as Resolved'),
+      rule(@Objectlifecyclestateuseraction.draft_state__v.val_mark_as_resolved__v.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction draft_state__v.val_mark_as_rejected__v(
+      label('Mark as Rejected'),
+      rule(@Objectlifecyclestateuseraction.draft_state__v.val_mark_as_rejected__v.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction rejected_state__v.val_reopen__v(
+      label('Reopen'),
+      rule(@Objectlifecyclestateuseraction.rejected_state__v.val_reopen__v.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction resolved_state__v.val_reopen__v(
+      label('Reopen'),
+      rule(@Objectlifecyclestateuseraction.resolved_state__v.val_reopen__v.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction submitted_state__v.val_mark_as_resolved__v(
+      label('Mark as Resolved'),
+      rule(@Objectlifecyclestateuseraction.submitted_state__v.val_mark_as_resolved__v.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction submitted_state__v.val_mark_as_rejected__v(
+      label('Mark as Rejected'),
+      rule(@Objectlifecyclestateuseraction.submitted_state__v.val_mark_as_rejected__v.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.active_state__v',
+         'Objectlifecyclestate.draft_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.rejected_state__v',
+         'Objectlifecyclestate.resolved_state__v',
+         'Objectlifecyclestate.submitted_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.active_state__v',
+         'Objectlifecyclestate.draft_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.rejected_state__v',
+         'Objectlifecyclestate.resolved_state__v',
+         'Objectlifecyclestate.submitted_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.active_state__v',
+         'Objectlifecyclestate.draft_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.rejected_state__v',
+         'Objectlifecyclestate.resolved_state__v',
+         'Objectlifecyclestate.submitted_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.active_state__v',
+         'Objectlifecyclestate.draft_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.rejected_state__v',
+         'Objectlifecyclestate.resolved_state__v',
+         'Objectlifecyclestate.submitted_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.active_state__v',
+         'Objectlifecyclestate.draft_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.rejected_state__v',
+         'Objectlifecyclestate.resolved_state__v',
+         'Objectlifecyclestate.submitted_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.active_state__v',
+         'Objectlifecyclestate.draft_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.rejected_state__v',
+         'Objectlifecyclestate.resolved_state__v',
+         'Objectlifecyclestate.submitted_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.active_state__v',
+         'Objectlifecyclestate.draft_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.rejected_state__v',
+         'Objectlifecyclestate.resolved_state__v',
+         'Objectlifecyclestate.submitted_state__v'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

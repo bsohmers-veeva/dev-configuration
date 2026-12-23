@@ -1,0 +1,51 @@
+RECREATE Picklist available_states__c (
+   label('Available States'),
+   active(true),
+   Picklistentry active__c(
+      value('Active'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry archived__c(
+      value('Archived'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry available__c(
+      value('Available'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry cancelled__c(
+      value('Cancelled'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry closing__c(
+      value('Closing'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry created__c(
+      value('Created'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry in_migration__c(
+      value('In Migration'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry not_available__c(
+      value('Not Available'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry planning__c(
+      value('Planning'),
+      order(8),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

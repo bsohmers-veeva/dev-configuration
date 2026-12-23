@@ -1,0 +1,21 @@
+RECREATE Picklist check_status__c (
+   label('Check Status'),
+   active(true),
+   Picklistentry complete__c(
+      value('Complete'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry incomplete__c(
+      value('Incomplete'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry not_applicable__c(
+      value('Not Applicable'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

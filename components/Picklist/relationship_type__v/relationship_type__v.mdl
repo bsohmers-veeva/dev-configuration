@@ -1,0 +1,16 @@
+RECREATE Picklist relationship_type__v (
+   label('Relationship Type'),
+   active(true),
+   Picklistentry substitute__v(
+      value('Substitute'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry prerequisite__v(
+      value('Prerequisite'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

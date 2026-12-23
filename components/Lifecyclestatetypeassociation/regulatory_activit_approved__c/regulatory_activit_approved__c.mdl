@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation regulatory_activit_approved__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.regulatory_activity_item_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.completed_state__v'),
+   state_type('Lifecyclestatetype.approved__v')
+);

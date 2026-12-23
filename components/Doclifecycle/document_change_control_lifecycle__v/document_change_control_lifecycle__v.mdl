@@ -1,0 +1,190 @@
+RECREATE Doclifecycle document_change_control_lifecycle__v (
+   label('Document Change Control Lifecycle'),
+   active(true),
+   description('A system lifecycle with special provisions for routing, approving and executing document change controls.'),
+   state_labels('base:general:planned',
+      'base:general:starting',
+      'base:general:steady',
+      'base:general:obsolete'),
+   labeled_states('Doclifecyclestate.planned__v',
+      'Doclifecyclestate.dcc_initiated__v',
+      'Doclifecyclestate.dcc_approved__v',
+      'Doclifecyclestate.closed__c'),
+   expiration(),
+   signature_pages(),
+   overlays(),
+   Doclifecyclerole approver__c(
+      label('Approver'),
+      active(true),
+      description('System Provided Role'),
+      application_role('approver__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.approver__c.security_options.xml)
+   ),
+   Doclifecyclerole consumer__c(
+      label('Consumer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('consumer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.consumer__c.security_options.xml)
+   ),
+   Doclifecyclerole coordinator__c(
+      label('Coordinator'),
+      active(true),
+      description('System Provided Role'),
+      application_role('coordinator__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.coordinator__c.security_options.xml)
+   ),
+   Doclifecyclerole document_change_control_approver__v(
+      label('Document Change Control Approver'),
+      active(true),
+      description('System Provided Role'),
+      application_role('document_change_control_approver__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.document_change_control_approver__v.security_options.xml)
+   ),
+   Doclifecyclerole document_change_control_reviewer__v(
+      label('Document Change Control Reviewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('document_change_control_reviewer__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.document_change_control_reviewer__v.security_options.xml)
+   ),
+   Doclifecyclerole document_control__c(
+      label('Document Control'),
+      active(true),
+      description('Document Control role'),
+      application_role('document_control__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.document_control__c.security_options.xml)
+   ),
+   Doclifecyclerole editor__c(
+      label('Editor'),
+      active(true),
+      description('System Provided Role'),
+      application_role('editor__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.editor__c.security_options.xml)
+   ),
+   Doclifecyclerole owner__c(
+      label('Owner'),
+      active(true),
+      description('System Provided Role'),
+      application_role('owner__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.owner__c.security_options.xml)
+   ),
+   Doclifecyclerole qa__c(
+      label('QA'),
+      active(true),
+      description('Quality Assurance role'),
+      application_role('qa__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.qa__c.security_options.xml)
+   ),
+   Doclifecyclerole reviewer__c(
+      label('Reviewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('reviewer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.reviewer__c.security_options.xml)
+   ),
+   Doclifecyclerole trainee__c(
+      label('Trainee'),
+      active(true),
+      description('System Provided Role'),
+      application_role('trainee__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.trainee__c.security_options.xml)
+   ),
+   Doclifecyclerole viewer__c(
+      label('Viewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('viewer__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.viewer__c.security_options.xml)
+   ),
+   Doclifecyclestate closed__c(
+      label('Closed'),
+      active(true),
+      description('A system state for indicating that a Document Change Control has been rejected and will not be resubmitted for approval. This is the end of lifecycle state.'),
+      order(8),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings(@Doclifecyclestate.closed__c.security_settings.xml)
+   ),
+   Doclifecyclestate dcc_approved__v(
+      label('Approved'),
+      active(true),
+      description('A system state for indicating that any change events indicated by the associated content have been approved.'),
+      order(6),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(@Doclifecyclestate.dcc_approved__v.entry_action.xml),
+      user_action(),
+      security_settings(@Doclifecyclestate.dcc_approved__v.security_settings.xml)
+   ),
+   Doclifecyclestate dcc_in_approval__v(
+      label('In Approval'),
+      active(true),
+      description('A transitional state for indicating that the content is currently being approved.'),
+      order(2),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(@Doclifecyclestate.dcc_in_approval__v.entry_criteria.xml),
+      entry_action(),
+      user_action(),
+      security_settings(@Doclifecyclestate.dcc_in_approval__v.security_settings.xml)
+   ),
+   Doclifecyclestate dcc_initiated__v(
+      label('Initiated'),
+      active(true),
+      description('Initial state'),
+      order(1),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(@Doclifecyclestate.dcc_initiated__v.user_action.xml),
+      security_settings(@Doclifecyclestate.dcc_initiated__v.security_settings.xml)
+   ),
+   Doclifecyclestate planned__v(
+      label('Planned'),
+      active(false),
+      description(''),
+      order(100),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings()
+   ),
+   Doclifecyclestate rejected__c(
+      label('Rejected'),
+      active(true),
+      description('A system state for indicating that a request has been rejected.'),
+      order(7),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(@Doclifecyclestate.rejected__c.user_action.xml),
+      security_settings(@Doclifecyclestate.rejected__c.security_settings.xml)
+   )
+);

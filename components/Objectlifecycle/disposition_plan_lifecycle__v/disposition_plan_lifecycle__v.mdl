@@ -1,0 +1,187 @@
+RECREATE Objectlifecycle disposition_plan_lifecycle__v (
+   label('Batch Disposition Plan Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.in_design_state__v'),
+   description(),
+   Objectlifecyclestate effective_state__v(
+      label('Effective'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_design_state__v(
+      label('In Design'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_review_state__v(
+      label('In Review'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__v(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate obsolete_state__v(
+      label('Obsolete'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateentryaction effective_state__v.entryaction23__c(
+      rule(@Objectlifecyclestateentryaction.effective_state__v.entryaction23__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction obsolete_state__v.entryaction25__c(
+      rule(@Objectlifecyclestateentryaction.obsolete_state__v.entryaction25__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction effective_state__v.revise_plan_useraction__c(
+      label('Revise Plan'),
+      rule(@Objectlifecyclestateuseraction.effective_state__v.revise_plan_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction effective_state__v.obsolete_plan_useraction__c(
+      label('Obsolete Plan'),
+      rule(@Objectlifecyclestateuseraction.effective_state__v.obsolete_plan_useraction__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction effective_state__v.clone_plan_useraction__c(
+      label('Clone Plan'),
+      rule(@Objectlifecyclestateuseraction.effective_state__v.clone_plan_useraction__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction effective_state__v.validate_useraction__c(
+      label('Validate'),
+      rule(@Objectlifecyclestateuseraction.effective_state__v.validate_useraction__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction in_design_state__v.send_for_review_useraction1__c(
+      label('Send for Review'),
+      rule(@Objectlifecyclestateuseraction.in_design_state__v.send_for_review_useraction1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction in_design_state__v.change_state_to_in_review_useraction3__c(
+      label('Change State to In Review'),
+      rule(@Objectlifecyclestateuseraction.in_design_state__v.change_state_to_in_review_useraction3__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction in_design_state__v.change_state_to_effective_useraction__c(
+      label('Change State to Effective'),
+      rule(@Objectlifecyclestateuseraction.in_design_state__v.change_state_to_effective_useraction__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction in_review_state__v.change_state_to_effective_useraction2__c(
+      label('Change State to Effective'),
+      rule(@Objectlifecyclestateuseraction.in_review_state__v.change_state_to_effective_useraction2__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction in_review_state__v.change_state_to_in_design_useraction2__c(
+      label('Change State to In Design'),
+      rule(@Objectlifecyclestateuseraction.in_review_state__v.change_state_to_in_design_useraction2__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction inactive_state__v.change_state_to_in_design_useraction3__c(
+      label('Change State to In Design'),
+      rule(@Objectlifecyclestateuseraction.inactive_state__v.change_state_to_in_design_useraction3__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction obsolete_state__v.clone_plan_useraction1__c(
+      label('Clone Plan'),
+      rule(@Objectlifecyclestateuseraction.obsolete_state__v.clone_plan_useraction1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclerole approver5__c(
+      active(true),
+      application_role('Applicationrole.approver__c'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.effective_state__v',
+         'Objectlifecyclestate.in_design_state__v',
+         'Objectlifecyclestate.in_review_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.obsolete_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.in_design_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.effective_state__v',
+         'Objectlifecyclestate.in_design_state__v',
+         'Objectlifecyclestate.in_review_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.obsolete_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.in_design_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.effective_state__v',
+         'Objectlifecyclestate.in_design_state__v',
+         'Objectlifecyclestate.in_review_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.obsolete_state__v'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission approver5_read__c(
+      states('Objectlifecyclestate.effective_state__v',
+         'Objectlifecyclestate.in_design_state__v',
+         'Objectlifecyclestate.in_review_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.obsolete_state__v'),
+      role('Objectlifecyclerole.approver5__c'),
+      permission('Read')
+   )
+);

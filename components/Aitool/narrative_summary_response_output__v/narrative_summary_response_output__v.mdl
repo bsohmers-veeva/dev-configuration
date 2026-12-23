@@ -1,0 +1,23 @@
+RECREATE Aitool narrative_summary_response_output__v (
+   label('Narrative Summary Response Output'),
+   active(true),
+   configuration(),
+   description('Formats the final response as a structured output for user presentation. This tool should be used exclusively at the end of all processing to ensure the results are clear, well-structured, and ready for the user.'),
+   input('{
+  "type": "object",
+  "properties": {
+    "self_checking": {
+      "type": "string",
+      "description": "Output the self checking step results in less than 200 words ensuring only allowed objects and fields are present in the narrative.",
+   "maxLength": 2000
+    },
+    "final_narrative": {
+      "type": "string",
+      "description": "This is the final narrative in less than 4700 characters formatted using only <p> and <br> HTML tags. No other tags are allowed",
+      "maxLength": 4700
+    }
+  },
+  "required": ["self_checking", "final_narrative"]
+}'),
+   tool_type('Aitooltype.json_response__sys')
+);

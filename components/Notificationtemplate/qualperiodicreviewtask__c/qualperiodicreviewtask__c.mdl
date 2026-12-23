@@ -1,0 +1,13 @@
+RECREATE Notificationtemplate qualperiodicreviewtask__c (
+   label('QUAL-PeriodicReview-Task'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Periodic review for "${docNameNoLink}" (${docNumber} v${docMajor}.${docMinor}) due in ${daysToExpire} days'),
+   notification('Periodic review for ${docName} (${docNumber} v${docMajor}.${docMinor}) must be complete before ${next_periodic_review_date__c} or it will expire.'),
+   email_body('<p>${notificationMessage}</p>
+<p>You can see all of your Notifications on your Vault home page under <a href="${notificationHome}">Notifications</a>.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

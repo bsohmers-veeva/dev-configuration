@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation related_complaint_intake_initial__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.related_complaint_intake_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.unlocked_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

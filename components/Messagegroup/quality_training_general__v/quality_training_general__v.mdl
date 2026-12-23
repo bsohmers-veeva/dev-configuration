@@ -1,0 +1,1540 @@
+RECREATE Messagegroup quality_training_general__v (
+   label('Quality Training General'),
+   active(true),
+   Message action__v(
+      label(),
+      active(true),
+      default_value('Action'),
+      system_managed(true)
+   ),
+   Message action_add_matrix_association__v(
+      label(),
+      active(true),
+      default_value('Add Matrix Association'),
+      system_managed(true)
+   ),
+   Message action_remove_matrix_association__v(
+      label(),
+      active(true),
+      default_value('Remove Matrix Association'),
+      system_managed(true)
+   ),
+   Message action_retire__v(
+      label(),
+      active(true),
+      default_value('Retire'),
+      system_managed(true)
+   ),
+   Message add_additional_information__v(
+      label(),
+      active(true),
+      default_value('Add additional information to all Training Assignments created.'),
+      system_managed(true)
+   ),
+   Message add_curricula__v(
+      label(),
+      active(true),
+      default_value('Add Curricula'),
+      system_managed(true)
+   ),
+   Message add_learner_role__v(
+      label(),
+      active(true),
+      default_value('Add Learner Role'),
+      system_managed(true)
+   ),
+   Message add_new_target_obj_to_associated_obj__v(
+      label(),
+      active(true),
+      default_value('Add newly requested ${targetObjectLabel} ${targetRecordUrl} to ${associatedObjectLabel} ${associatedRecordUrl}.'),
+      system_managed(true)
+   ),
+   Message add_new_target_to_new_associated_obj__v(
+      label(),
+      active(true),
+      default_value('Add newly requested ${targetObjectLabel} ${targetRecordUrl} to newly requested ${associatedObjectLabel} ${associatedRecordUrl}.'),
+      system_managed(true)
+   ),
+   Message add_target_obj_to_associated_obj__v(
+      label(),
+      active(true),
+      default_value('Add ${targetObjectLabel} ${targetRecordUrl} to ${associatedObjectLabel} ${associatedRecordUrl}.'),
+      system_managed(true)
+   ),
+   Message add_target_obj_to_new_associated_obj__v(
+      label(),
+      active(true),
+      default_value('Add ${targetObjectLabel} ${targetRecordUrl} to newly requested ${associatedObjectLabel} ${associatedRecordUrl}.'),
+      system_managed(true)
+   ),
+   Message add_training_requirement__v(
+      label(),
+      active(true),
+      default_value('Add Training Requirement'),
+      system_managed(true)
+   ),
+   Message additional_info__v(
+      label(),
+      active(true),
+      default_value('Additional Info'),
+      system_managed(true)
+   ),
+   Message additional_information__v(
+      label(),
+      active(true),
+      default_value('Additional Information'),
+      system_managed(true)
+   ),
+   Message after__v(
+      label(),
+      active(true),
+      default_value('after'),
+      system_managed(true)
+   ),
+   Message and_capital__v(
+      label(),
+      active(true),
+      default_value('AND'),
+      system_managed(true)
+   ),
+   Message assignments_complete__v(
+      label(),
+      active(true),
+      default_value('${completedAssignmentCount}/${totalAssignmentCount} Assignment(s) Complete'),
+      system_managed(true)
+   ),
+   Message attachment__v(
+      label(),
+      active(true),
+      default_value('Attachment'),
+      system_managed(true)
+   ),
+   Message attachment_dropzone_text__v(
+      label(),
+      active(true),
+      default_value('Drop file(s) here to upload:'),
+      system_managed(true)
+   ),
+   Message auto_create_tr_elearning_misconfig__v(
+      label(),
+      active(true),
+      default_value('Training Requirement not created. You must configure a default value for E-Learning Training Completion Criteria. Please contact a Training Administrator.'),
+      system_managed(true)
+   ),
+   Message auto_create_tr_unsupported__v(
+      label(),
+      active(true),
+      default_value('Notice: Training Requirement was not created for this document because the file type is not supported.'),
+      system_managed(true)
+   ),
+   Message auto_deleted_group_rule__v(
+      label(),
+      active(true),
+      default_value('Rule ${ruleId}: because the group ${groupId} was invalid.'),
+      system_managed(true)
+   ),
+   Message auto_deleted_groups_fail__v(
+      label(),
+      active(true),
+      default_value('Rule ${ruleId} containing ${groupId} could not be removed.'),
+      system_managed(true)
+   ),
+   Message auto_deleted_groups_info__v(
+      label(),
+      active(true),
+      default_value('A group can become invalid because they are deleted, made inactive, or have a security profile added to them.'),
+      system_managed(true)
+   ),
+   Message auto_deleted_rules__v(
+      label(),
+      active(true),
+      default_value('The following rules were removed:'),
+      system_managed(true)
+   ),
+   Message cancel_exemption_request__v(
+      label(),
+      active(true),
+      default_value('Cancel Exemption Request'),
+      system_managed(true)
+   ),
+   Message cancel_open_assignments__v(
+      label(),
+      active(true),
+      default_value('Cancel open assignments'),
+      system_managed(true)
+   ),
+   Message cancel_request__v(
+      label(),
+      active(true),
+      default_value('Cancel Request'),
+      system_managed(true)
+   ),
+   Message cancel_workflow_error__v(
+      label(),
+      active(true),
+      default_value('Unable to cancel ${workflowName} workflow: ${workflowId}. Error Type: ${errorType}. Reason: ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message cannot_add_more_than_limit_documents__v(
+      label(),
+      active(true),
+      default_value('You cannot add more than ${docLimit} documents to this Training Requirement'),
+      system_managed(true)
+   ),
+   Message cannot_remove_dynamically_enrolled_lrp__v(
+      label(),
+      active(true),
+      default_value('Matrix Change Item ${mciRecord} on Training Change Request ${tcrRecord} is removing a Learner Role-Person record that was created via Dynamic Enrollment.'),
+      system_managed(true)
+   ),
+   Message cannot_update_passed_pre_quiz__v(
+      label(),
+      active(true),
+      default_value('Cannot update Pre-Quiz field if Pre-Quiz is passed'),
+      system_managed(true)
+   ),
+   Message change_due_date__v(
+      label(),
+      active(true),
+      default_value('Change Due Date'),
+      system_managed(true)
+   ),
+   Message change_state_all_caps__v(
+      label(),
+      active(true),
+      default_value('CHANGE STATE'),
+      system_managed(true)
+   ),
+   Message co_creation_rule_add_group_curr__v(
+      label(),
+      active(true),
+      default_value('When a Learner completes the Curriculum ${currName} ${currId} the Learner’s user is added to the Group ${groupName}.'),
+      system_managed(true)
+   ),
+   Message co_creation_rule_add_group_curr_lr__v(
+      label(),
+      active(true),
+      default_value('When a Learner completes the Curriculum ${currName} ${currId} in Learner Role ${lrName} ${lrId} the Learner’s user is added to the Group ${groupName}.'),
+      system_managed(true)
+   ),
+   Message co_creation_rule_ar_curr__v(
+      label(),
+      active(true),
+      default_value('When a Learner completes the Curriculum ${currName} ${currId} the Learner is assigned the Application Role ${arName} ${arId}.'),
+      system_managed(true)
+   ),
+   Message co_creation_rule_ar_curr_lr__v(
+      label(),
+      active(true),
+      default_value('When a Learner completes the Curriculum ${currName} ${currId} in Learner Role ${lrName} ${lrId} the Learner is assigned the Application Role ${arName} ${arId}.'),
+      system_managed(true)
+   ),
+   Message co_creation_rule_lr_curr__v(
+      label(),
+      active(true),
+      default_value('When a Learner completes the Curriculum ${currName} ${currId} the Learner is assigned the Learner Role ${lrToAssignName} ${lrToAssignId}.'),
+      system_managed(true)
+   ),
+   Message co_creation_rule_lr_curr_lr__v(
+      label(),
+      active(true),
+      default_value('When a Learner completes the Curriculum ${currName} ${currId} in Learner Role ${lrName} ${lrId} the Learner is assigned the Learner Role ${lrToAssignName} ${lrToAssignId}.'),
+      system_managed(true)
+   ),
+   Message co_creation_rule_rem_group_curr__v(
+      label(),
+      active(true),
+      default_value('When a Learner completes the Curriculum ${currName} ${currId} the Learner’s user is removed from the Group ${groupName}.'),
+      system_managed(true)
+   ),
+   Message co_creation_rule_rem_group_curr_lr__v(
+      label(),
+      active(true),
+      default_value('When a Learner completes the Curriculum ${currName} ${currId} in Learner Role ${lrName} ${lrId} the Learner’s user is removed from the Group ${groupName}.'),
+      system_managed(true)
+   ),
+   Message co_group_membership_created_lau__v(
+      label(),
+      active(true),
+      default_value('Group membership updated based on Curriculum completion (${currId})'),
+      system_managed(true)
+   ),
+   Message co_group_membership_error_lau__v(
+      label(),
+      active(true),
+      default_value('${jobID} completed with errors encountered. Group membership not updated. Error: ${error}'),
+      system_managed(true)
+   ),
+   Message co_group_membership_exists_lau__v(
+      label(),
+      active(true),
+      default_value('Group membership already exists for this Person <> Group combination'),
+      system_managed(true)
+   ),
+   Message co_invalid_rule_app_role__v(
+      label(),
+      active(true),
+      default_value('Application Role in the Curriculum Training Rule is invalid.'),
+      system_managed(true)
+   ),
+   Message co_invalid_rule_group__v(
+      label(),
+      active(true),
+      default_value('Group in the Curriculum Training Rule is invalid.'),
+      system_managed(true)
+   ),
+   Message co_invalid_rule_lr__v(
+      label(),
+      active(true),
+      default_value('Learner Role to Assign in the Curriculum Training Rule is invalid.'),
+      system_managed(true)
+   ),
+   Message co_learner_role_created_lau__v(
+      label(),
+      active(true),
+      default_value('Learner Role Person record created based on Curriculum completion (${currId})'),
+      system_managed(true)
+   ),
+   Message co_learner_role_error_lau__v(
+      label(),
+      active(true),
+      default_value('${jobID} completed with errors encountered. Learner Role Person Record not created. Error: ${error}'),
+      system_managed(true)
+   ),
+   Message co_learner_role_exists_lau__v(
+      label(),
+      active(true),
+      default_value('Learner Role already exists for this Person <> Learner Role combination'),
+      system_managed(true)
+   ),
+   Message co_person_not_user_group_lau__v(
+      label(),
+      active(true),
+      default_value('Person is not a vault user. User Group membership record cannot be created.'),
+      system_managed(true)
+   ),
+   Message completion_based__v(
+      label(),
+      active(true),
+      default_value('Completion Based'),
+      system_managed(true)
+   ),
+   Message completion_based_prereq__v(
+      label(),
+      active(true),
+      default_value('Completion Based Prerequisite'),
+      system_managed(true)
+   ),
+   Message completion_blocked_exemption__v(
+      label(),
+      active(true),
+      default_value('Completion unavailable while Exemption Request is pending. To make available, cancel Exemption Request'),
+      system_managed(true)
+   ),
+   Message completion_values_message__v(
+      label(),
+      active(true),
+      default_value('Values here correspond to completion of Training Requirements for this curriculum.'),
+      system_managed(true)
+   ),
+   Message condition__v(
+      label(),
+      active(true),
+      default_value('Condition'),
+      system_managed(true)
+   ),
+   Message confirm_cancel_request__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to cancel this exemption request?'),
+      system_managed(true)
+   ),
+   Message confirmation__v(
+      label(),
+      active(true),
+      default_value('Confirmation'),
+      system_managed(true)
+   ),
+   Message continue_to_content__v(
+      label(),
+      active(true),
+      default_value('Continue to Content'),
+      system_managed(true)
+   ),
+   Message cota_cancelled__v(
+      label(),
+      active(true),
+      default_value('${numAssignments} open assignments will be cancelled.'),
+      system_managed(true)
+   ),
+   Message cota_cancelled_after_replacement__v(
+      label(),
+      active(true),
+      default_value('${numAssignments} open assignments will be cancelled. Learners can complete them until Training Materials are replaced by a new Ready for Training version.'),
+      system_managed(true)
+   ),
+   Message cota_remain_open__v(
+      label(),
+      active(true),
+      default_value('${numAssignments} open assignments will remain open. Learners can complete them until Training Materials are replaced by a new Steady state version.'),
+      system_managed(true)
+   ),
+   Message create_curriculum__v(
+      label(),
+      active(true),
+      default_value('Create Curriculum'),
+      system_managed(true)
+   ),
+   Message create_matrix_change_item__v(
+      label(),
+      active(true),
+      default_value('Create Matrix Change Item'),
+      system_managed(true)
+   ),
+   Message create_new_associated_object__v(
+      label(),
+      active(true),
+      default_value('Create new ${associatedObjectLabel}, ${associatedRecordUrl}.'),
+      system_managed(true)
+   ),
+   Message create_new_object__v(
+      label(),
+      active(true),
+      default_value('Create new ${associatedObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message create_record__v(
+      label(),
+      active(true),
+      default_value('Create Record'),
+      system_managed(true)
+   ),
+   Message create_training_requirement__v(
+      label(),
+      active(true),
+      default_value('Create Training Requirement'),
+      system_managed(true)
+   ),
+   Message curr_lr_person_mismatch__v(
+      label(),
+      active(true),
+      default_value('An Individual Curriculum can only be associated to an Individual Learner Role for the same Learner.'),
+      system_managed(true)
+   ),
+   Message curr_outcome_rules_pill_label__v(
+      label(),
+      active(true),
+      default_value('Rules'),
+      system_managed(true)
+   ),
+   Message curr_prereq_rule_type_cannot_modify__v(
+      label(),
+      active(true),
+      default_value('The Curriculum Prerequisite Rule Type cannot be modified once set.'),
+      system_managed(true)
+   ),
+   Message curr_training_rule_set_offset_validation__v(
+      label(),
+      active(true),
+      default_value('Curriculum Training Rule Set with Time Based Rules must have Due Date Timing set to Offset.'),
+      system_managed(true)
+   ),
+   Message curriculum_locked__v(
+      label(),
+      active(true),
+      default_value('Curriculum is Locked'),
+      system_managed(true)
+   ),
+   Message curriculum_not_assigned__v(
+      label(),
+      active(true),
+      default_value('This Curriculum is not assigned via this Learner Role'),
+      system_managed(true)
+   ),
+   Message delete_create_mci_record_warning__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete the record "${recordName}"? This is a "Create" Matrix Change Item. Deleting this record will also delete any other Matrix Change Item referring to this record.'),
+      system_managed(true)
+   ),
+   Message disallow_state_change__v(
+      label(),
+      active(true),
+      default_value('This ${objectLabel} cannot be moved to the ${stateLabel} state due to ${reason}.'),
+      system_managed(true)
+   ),
+   Message discard_unsaved_changes__v(
+      label(),
+      active(true),
+      default_value('Leaving this page will discard all unsaved changes.'),
+      system_managed(true)
+   ),
+   Message doc_and_doc_version_sys_managed__v(
+      label(),
+      active(true),
+      default_value('Documents and Document Versions of this Document Type cannot be created, updated, or deleted.'),
+      system_managed(true)
+   ),
+   Message document_participant_credit_section__v(
+      label(),
+      active(true),
+      default_value('Document Participant Completion Credits'),
+      system_managed(true)
+   ),
+   Message documents_need_to_be_added__v(
+      label(),
+      active(true),
+      default_value('A document needs to be added to this Training Requirement'),
+      system_managed(true)
+   ),
+   Message draft_refed_in_different_tcr__v(
+      label(),
+      active(true),
+      default_value('Matrix Change Item ${mciRecord} from Training Change Request ${tcrRecord} references a record in the ${draftStateName} state from Matrix Change Item ${draftMciRecord} and Training Change Request ${draftTcrRecord}.'),
+      system_managed(true)
+   ),
+   Message drop_file__v(
+      label(),
+      active(true),
+      default_value('Drop file here to upload:'),
+      system_managed(true)
+   ),
+   Message duplicate_mci_across_tcr__v(
+      label(),
+      active(true),
+      default_value('Matrix Change Item ${mciOne} on Training Change Request ${tcrOne} and Matrix Change Item ${mciTwo} on Training Change Request ${tcrTwo} are duplicate actions and cannot be implemented on the same day.'),
+      system_managed(true)
+   ),
+   Message duplicate_mci_records__v(
+      label(),
+      active(true),
+      default_value('Training Change Request ${changeRequest} has multiple Matrix Change Items with the same Action Type ${actionType} and Action Type Detail ${actionTypeDetail} targeting the same records.'),
+      system_managed(true)
+   ),
+   Message elearning_unsupported_tr_type__v(
+      label(),
+      active(true),
+      default_value('Adding E-Learning documents to ${trType} Training Requirements is not supported at this time'),
+      system_managed(true)
+   ),
+   Message exemption_not_allowed__v(
+      label(),
+      active(true),
+      default_value('Learner Exemption Requests are not allowed for Training Assignments that are Pending Substitute Completion or Pending Prerequisite Completion'),
+      system_managed(true)
+   ),
+   Message exemption_request__v(
+      label(),
+      active(true),
+      default_value('Exemption Request'),
+      system_managed(true)
+   ),
+   Message exemption_request_details__v(
+      label(),
+      active(true),
+      default_value('Exemption Request Details'),
+      system_managed(true)
+   ),
+   Message fetching_data__v(
+      label(),
+      active(true),
+      default_value('Fetching data'),
+      system_managed(true)
+   ),
+   Message fix_ta_sharing_settings_inactive_user__v(
+      label(),
+      active(true),
+      default_value('The Fix Training Assignment Sharing Settings action cannot run against a person with an Inactive user. Please update the Person’s User to active and rerun the action.'),
+      system_managed(true)
+   ),
+   Message from__v(
+      label(),
+      active(true),
+      default_value('From'),
+      system_managed(true)
+   ),
+   Message generated_by_sys_for_user__v(
+      label(),
+      active(true),
+      default_value('Generated by System on behalf of ${username}'),
+      system_managed(true)
+   ),
+   Message group_by__v(
+      label(),
+      active(true),
+      default_value('Group By'),
+      system_managed(true)
+   ),
+   Message has_open_training_error__v(
+      label(),
+      active(true),
+      default_value('Person must not have open Training Assignments'),
+      system_managed(true)
+   ),
+   Message here__v(
+      label(),
+      active(true),
+      default_value('here'),
+      system_managed(true)
+   ),
+   Message hi_greeting__v(
+      label(),
+      active(true),
+      default_value('Hi,'),
+      system_managed(true)
+   ),
+   Message impact_alert_app_role_outcomes__v(
+      label(),
+      active(true),
+      default_value('Adding a permission set will result in the deletion of existing Curriculum Outcome rules. ${learnMore}'),
+      system_managed(true)
+   ),
+   Message in_invalid_lifecycle_state__v(
+      label(),
+      active(true),
+      default_value('Record referenced in ${fieldName} must not be in the ${lifecycleState} lifecycle state'),
+      system_managed(true)
+   ),
+   Message incomplete_change_items__v(
+      label(),
+      active(true),
+      default_value('There are incomplete ${mciObjectLabel} associated with this ${tcrObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message incomplete_mci_tooltip__v(
+      label(),
+      active(true),
+      default_value('Metadata for the new ${operatingObjectName} must be populated by a reviewer or training admin.'),
+      system_managed(true)
+   ),
+   Message incomplete_mci_with_reference__v(
+      label(),
+      active(true),
+      default_value('Incomplete Matrix Change Items may not reference any Training records.'),
+      system_managed(true)
+   ),
+   Message individual_curriculum_block_state__v(
+      label(),
+      active(true),
+      default_value('Curriculum of Type: Individual cannot be moved to the Retired/Inactive state.'),
+      system_managed(true)
+   ),
+   Message individual_curriculum_name__v(
+      label(),
+      active(true),
+      default_value('${learnerName} Curriculum'),
+      system_managed(true)
+   ),
+   Message individual_learner_roles__v(
+      label(),
+      active(true),
+      default_value('Individual Learner Roles'),
+      system_managed(true)
+   ),
+   Message insufficient_permissions_view_link__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to view this link. Please contact your Vault Administrator.'),
+      system_managed(true)
+   ),
+   Message invalid_implementation_status__v(
+      label(),
+      active(true),
+      default_value('Only Matrix Change Items of Action Type "${actionType}" can be created with Implementation Status "${implStatus}".'),
+      system_managed(true)
+   ),
+   Message invalid_lifecycle_state__v(
+      label(),
+      active(true),
+      default_value('Record referenced in ${fieldName} must be in the ${lifecycleState} lifecycle state'),
+      system_managed(true)
+   ),
+   Message invalid_state_action_error__v(
+      label(),
+      active(true),
+      default_value('${trainingAssignments} This action cannot be taken on Training Assignments in this state.'),
+      system_managed(true)
+   ),
+   Message job_failed_to_queue__v(
+      label(),
+      active(true),
+      default_value('Job Failed to Queue: ${errorMessage}. Please try again later'),
+      system_managed(true)
+   ),
+   Message legend__v(
+      label(),
+      active(true),
+      default_value('Legend'),
+      system_managed(true)
+   ),
+   Message limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('Limit Exceeded'),
+      system_managed(true)
+   ),
+   Message locked__v(
+      label(),
+      active(true),
+      default_value('Locked'),
+      system_managed(true)
+   ),
+   Message managers__v(
+      label(),
+      active(true),
+      default_value('Managers'),
+      system_managed(true)
+   ),
+   Message manual_creation_disallowed__v(
+      label(),
+      active(true),
+      default_value('${label} cannot be manually created.'),
+      system_managed(true)
+   ),
+   Message max_require_retraining_mci_per_tcr__v(
+      label(),
+      active(true),
+      default_value('Only ${maxMci} ${mciObjectLabelPlural} that require retraining are allowed per ${tcrObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message max_state_change_mci_per_tcr__v(
+      label(),
+      active(true),
+      default_value('Only ${maxMci} ${mciObjectLabelPlural} that trigger lifecycle state changes are allowed per ${tcrObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message mci_add_join_created__v(
+      label(),
+      active(true),
+      default_value('Change Item Implemented: ${operatingObjectName} ${joinRecordId} successfully created.'),
+      system_managed(true)
+   ),
+   Message mci_add_join_exists__v(
+      label(),
+      active(true),
+      default_value('Change Item Skipped: A corresponding ${operatingObjectName} with ID ${joinRecordId} already exists.'),
+      system_managed(true)
+   ),
+   Message mci_already_in_dest_state__v(
+      label(),
+      active(true),
+      default_value('Change Item Skipped: The corresponding ${operatingObjectName} ${recordId} is already in the "${destinationState}" state.'),
+      system_managed(true)
+   ),
+   Message mci_due_date_before_impl_date__v(
+      label(),
+      active(true),
+      default_value('The Due Date on Matrix Change Item ${mciRecord} must be on or after the Implementation Date of Training Change Request ${tcrRecord}.'),
+      system_managed(true)
+   ),
+   Message mci_failed_to_implement__v(
+      label(),
+      active(true),
+      default_value('Failed to implement Change Item due to an error: ${errorMessage}.'),
+      system_managed(true)
+   ),
+   Message mci_metadata_update_applied__v(
+      label(),
+      active(true),
+      default_value('Change Item Implemented: ${operatingObjectName} ${recordId} was updated.'),
+      system_managed(true)
+   ),
+   Message mci_metadata_update_invalid_due_date__v(
+      label(),
+      active(true),
+      default_value('${fieldName} is not a valid Due Date.'),
+      system_managed(true)
+   ),
+   Message mci_metadata_update_skip_already_set__v(
+      label(),
+      active(true),
+      default_value('${operatingObjectName} ${recordId} already has the requested metadata values'),
+      system_managed(true)
+   ),
+   Message mci_metadata_update_skip_terminal_state__v(
+      label(),
+      active(true),
+      default_value('${operatingObjectName} ${recordId} is in terminal lifecycle state "${lifecycleState}"'),
+      system_managed(true)
+   ),
+   Message mci_metadata_update_skipped__v(
+      label(),
+      active(true),
+      default_value('Change Item Skipped: The corresponding ${operatingObjectName} ${recordId} was skipped: ${reasonSkipped}.'),
+      system_managed(true)
+   ),
+   Message mci_remove_join_deleted__v(
+      label(),
+      active(true),
+      default_value('Change Item Implemented: ${operatingObjectName} ${joinRecordId} successfully removed.'),
+      system_managed(true)
+   ),
+   Message mci_remove_join_dne__v(
+      label(),
+      active(true),
+      default_value('Change Item Skipped: The corresponding ${operatingObjectName} does not exist.'),
+      system_managed(true)
+   ),
+   Message mci_require_retraining_confirm_message__v(
+      label(),
+      active(true),
+      default_value('When this Matrix Change Item(s) is implemented the system will attempt to create ${taCount} Training Assignment(s) for ${learnerCount} Learner(s). The system will cancel any open Training Assignments for the selected Learners and Training Requirements.'),
+      system_managed(true)
+   ),
+   Message mci_retraining_job_completed__v(
+      label(),
+      active(true),
+      default_value('Create Retraining Request job ${jobId} completed for ${operatingObjectName} ${recordId}.'),
+      system_managed(true)
+   ),
+   Message mci_retraining_job_completed_skipped__v(
+      label(),
+      active(true),
+      default_value('Create Retraining Request job ${jobId} completed for ${operatingObjectName} ${recordId}. Skipped ${skippedTrainingRequirementsCount} unavailable Training Requirement(s) and ${skippedLearnersCount} ineligible or deleted Learner(s). See the job log for details.'),
+      system_managed(true)
+   ),
+   Message mci_retraining_job_failed__v(
+      label(),
+      active(true),
+      default_value('Create Retraining Request job ${jobId} failed for ${operatingObjectName} ${recordId}. See the job log for details.'),
+      system_managed(true)
+   ),
+   Message mci_retraining_job_skipped_learners__v(
+      label(),
+      active(true),
+      default_value('Skipped ineligible or deleted Learners: ${learners}.'),
+      system_managed(true)
+   ),
+   Message mci_retraining_job_skipped_trs__v(
+      label(),
+      active(true),
+      default_value('Skipped unavailable Training Requirements: ${trainingRequirements}.'),
+      system_managed(true)
+   ),
+   Message mci_retraining_started__v(
+      label(),
+      active(true),
+      default_value('Change Item Implemented: Create Retraining Request job started for ${operatingObjectName} ${recordId}.'),
+      system_managed(true)
+   ),
+   Message mci_state_changed__v(
+      label(),
+      active(true),
+      default_value('Change Item Implemented: ${operatingObjectName} ${recordId} moved to "${destinationState}".'),
+      system_managed(true)
+   ),
+   Message mci_tr_has_no_docs__v(
+      label(),
+      active(true),
+      default_value('The ${trObjectName} ${trId} referenced in the Matrix Change Item ${mciId} must contain at least one document.'),
+      system_managed(true)
+   ),
+   Message missing_field_curr_prereq__v(
+      label(),
+      active(true),
+      default_value('The field ${fieldName} is required for the type of curriculum prerequisite rule configured.'),
+      system_managed(true)
+   ),
+   Message missing_required_fields__v(
+      label(),
+      active(true),
+      default_value('Missing Required Fields'),
+      system_managed(true)
+   ),
+   Message missing_trc_for_curriculum__v(
+      label(),
+      active(true),
+      default_value('Matrix Change Item ${mci} is creating a Curriculum. The Training Change Request must include at least one accompanying Matrix Change Item to add a Training Requirement to it.'),
+      system_managed(true)
+   ),
+   Message multiple_lrp_exist_for_mci__v(
+      label(),
+      active(true),
+      default_value('Matrix Change Item ${mciRecord} on Training Change Request ${tcrRecord} is requesting to remove a Learner Role - Person combination which has duplicate records.'),
+      system_managed(true)
+   ),
+   Message no_learner_roles__v(
+      label(),
+      active(true),
+      default_value('No learner roles.'),
+      system_managed(true)
+   ),
+   Message no_training_requirements__v(
+      label(),
+      active(true),
+      default_value('No training requirements.'),
+      system_managed(true)
+   ),
+   Message object_field__v(
+      label(),
+      active(true),
+      default_value('Object Field'),
+      system_managed(true)
+   ),
+   Message only_one_exemption__v(
+      label(),
+      active(true),
+      default_value('Only one active Learner Exemption Request is allowed for a Training Assignment'),
+      system_managed(true)
+   ),
+   Message opposing_mci_records__v(
+      label(),
+      active(true),
+      default_value('Training Change Request ${changeRequest} has a Matrix Change Item with Action Type ${actionType} and Action Type Detail ${actionTypeDetail} with one or more opposing Matrix Change Items of Action Type ${opposingActionType}.'),
+      system_managed(true)
+   ),
+   Message opposite_mci_across_tcr__v(
+      label(),
+      active(true),
+      default_value('Matrix Change Item ${mciOne} on Training Change Request ${tcrOne} and Matrix Change Item ${mciTwo} on Training Change Request ${tcrTwo} have conflicting actions and cannot be implemented on the same day.'),
+      system_managed(true)
+   ),
+   Message outcomes_required_app_role_field__v(
+      label(),
+      active(true),
+      default_value('The Application Role rule must have at least one value in the Application Role field.'),
+      system_managed(true)
+   ),
+   Message outcomes_required_group_field__v(
+      label(),
+      active(true),
+      default_value('The Group rule must have at least one value in the Group field.'),
+      system_managed(true)
+   ),
+   Message outcomes_required_learner_role_field__v(
+      label(),
+      active(true),
+      default_value('The Learner Role rule must have at least one value in the Learner Role field.'),
+      system_managed(true)
+   ),
+   Message owner__v(
+      label(),
+      active(true),
+      default_value('Owner'),
+      system_managed(true)
+   ),
+   Message parent_tcr_in_state__v(
+      label(),
+      active(true),
+      default_value('The parent Training Change Request ${tcrId} is in the ${lifecycleState} state.'),
+      system_managed(true)
+   ),
+   Message participant_count_limit__v(
+      label(),
+      active(true),
+      default_value('Unable to grant document participant credit to groups larger than ${userCount} users. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message participant_credit_config_invalid_pg__v(
+      label(),
+      active(true),
+      default_value('A valid participant group is required for the Provide Participant Training Completion Credit system action.'),
+      system_managed(true)
+   ),
+   Message participant_credit_invalid_pg__v(
+      label(),
+      active(true),
+      default_value('A valid participant group is required for the Provide Participant Training Completion Credit system action in the ${workflowName} workflow. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message participant_group_sys_action_help_text__v(
+      label(),
+      active(true),
+      default_value('Select the group to receive participant credit for the document.'),
+      system_managed(true)
+   ),
+   Message pending_exemption_approval__v(
+      label(),
+      active(true),
+      default_value('Pending Exemption Approval'),
+      system_managed(true)
+   ),
+   Message person_greeting__v(
+      label(),
+      active(true),
+      default_value('${name},'),
+      system_managed(true)
+   ),
+   Message please_complete__v(
+      label(),
+      active(true),
+      default_value('Please complete ${name}'),
+      system_managed(true)
+   ),
+   Message please_complete_message__v(
+      label(),
+      active(true),
+      default_value('Please complete ${name}.'),
+      system_managed(true)
+   ),
+   Message pre_quiz_checklist_type_validation__v(
+      label(),
+      active(true),
+      default_value('Pre-Quiz must be of object type ${checklistType}. Update Pre-Quiz record to continue.'),
+      system_managed(true)
+   ),
+   Message prevent_add_due_date_on_offset__v(
+      label(),
+      active(true),
+      default_value('Adding a Due Date is not allowed because the Training Assignment has Offset Due Date.'),
+      system_managed(true)
+   ),
+   Message prioritize_doc_revision_due_date_error__v(
+      label(),
+      active(true),
+      default_value('If the Prioritize Document Revision Due Date field is enabled, the Document Revision Due Date must not be empty'),
+      system_managed(true)
+   ),
+   Message proof_of_completion__v(
+      label(),
+      active(true),
+      default_value('Proof of Completion'),
+      system_managed(true)
+   ),
+   Message published_date__v(
+      label(),
+      active(true),
+      default_value('Published: ${publishedDate}'),
+      system_managed(true)
+   ),
+   Message reach_learners_limit__v(
+      label(),
+      active(true),
+      default_value('The limit of ${learnersLimit} Learners has been reached'),
+      system_managed(true)
+   ),
+   Message record_selection_count__v(
+      label(),
+      active(true),
+      default_value('${recordCount} record(s) selected'),
+      system_managed(true)
+   ),
+   Message refresh__v(
+      label(),
+      active(true),
+      default_value('Refresh'),
+      system_managed(true)
+   ),
+   Message refresh_page__v(
+      label(),
+      active(true),
+      default_value('Refresh Page'),
+      system_managed(true)
+   ),
+   Message refresh_page_for_changes__v(
+      label(),
+      active(true),
+      default_value('Refresh the page to view the changes.'),
+      system_managed(true)
+   ),
+   Message reissue_training_all__v(
+      label(),
+      active(true),
+      default_value('${numAssignments} new assignments will be issued to all Learners when Training Materials reach their Ready for Training state.'),
+      system_managed(true)
+   ),
+   Message reissue_training_some__v(
+      label(),
+      active(true),
+      default_value('${numAssignments} new assignments will be issued only to Learners who have not yet completed training on the included materials.'),
+      system_managed(true)
+   ),
+   Message reject_create_mci_confirmation_message__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to reject the record "${recordName}"? This is a "Create" Matrix Change Item. Rejecting this record will delete any other Matrix Change Item referring to this record.'),
+      system_managed(true)
+   ),
+   Message reject_mci_confirmation_message__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to reject the Matrix Change Item "${recordName}"?'),
+      system_managed(true)
+   ),
+   Message remove_curricula__v(
+      label(),
+      active(true),
+      default_value('Remove Curricula'),
+      system_managed(true)
+   ),
+   Message remove_learner_role__v(
+      label(),
+      active(true),
+      default_value('Remove Learner Role'),
+      system_managed(true)
+   ),
+   Message remove_learners__v(
+      label(),
+      active(true),
+      default_value('Remove Learners'),
+      system_managed(true)
+   ),
+   Message remove_target_obj_from_associated_obj__v(
+      label(),
+      active(true),
+      default_value('Remove ${targetObjectLabel} ${targetRecordUrl} from ${associatedObjectLabel} ${associatedRecordUrl}.'),
+      system_managed(true)
+   ),
+   Message remove_training_requirement__v(
+      label(),
+      active(true),
+      default_value('Remove Training Requirement'),
+      system_managed(true)
+   ),
+   Message replace_user__v(
+      label(),
+      active(true),
+      default_value('Replace User'),
+      system_managed(true)
+   ),
+   Message replace_user_initiated__v(
+      label(),
+      active(true),
+      default_value('Replace User Initiated. Job ID: ${jobId}'),
+      system_managed(true)
+   ),
+   Message request_cancelled__v(
+      label(),
+      active(true),
+      default_value('The Exemption Request for ${taName} has been successfully cancelled'),
+      system_managed(true)
+   ),
+   Message request_created_for__v(
+      label(),
+      active(true),
+      default_value('An Exemption Request has been successfully created for ${taName}'),
+      system_managed(true)
+   ),
+   Message request_exemption__v(
+      label(),
+      active(true),
+      default_value('Request Exemption'),
+      system_managed(true)
+   ),
+   Message request_exemption_for_ta__v(
+      label(),
+      active(true),
+      default_value('Request Exemption for ${taName}'),
+      system_managed(true)
+   ),
+   Message require_assignment_completion__v(
+      label(),
+      active(true),
+      default_value('Require assignment completion'),
+      system_managed(true)
+   ),
+   Message require_retraining__v(
+      label(),
+      active(true),
+      default_value('Require Retraining'),
+      system_managed(true)
+   ),
+   Message require_retraining_confirmation_message__v(
+      label(),
+      active(true),
+      default_value('When you save these changes the system will attempt to create ${taCount} Training Assignment(s) for ${learnerCount} Learner(s). The system will cancel any open Training Assignments for the selected Learners and Training Requirements.'),
+      system_managed(true)
+   ),
+   Message require_retraining_summary__v(
+      label(),
+      active(true),
+      default_value('Require Retraining Summary'),
+      system_managed(true)
+   ),
+   Message required_to_populate_field__v(
+      label(),
+      active(true),
+      default_value('Required to populate ${fieldLabel} for this ${objectLabel}'),
+      system_managed(true)
+   ),
+   Message required_updates__v(
+      label(),
+      active(true),
+      default_value('Required Updates'),
+      system_managed(true)
+   ),
+   Message resolved_state_change_error__v(
+      label(),
+      active(true),
+      default_value('This Training Assignment cannot be moved to the Resolved state due to current Lifecycle State or Creation Source.'),
+      system_managed(true)
+   ),
+   Message retire_associated_object__v(
+      label(),
+      active(true),
+      default_value('Retire ${associatedObjectLabel} ${associatedRecordUrl}.'),
+      system_managed(true)
+   ),
+   Message return_to_homepage__v(
+      label(),
+      active(true),
+      default_value('Return to Homepage'),
+      system_managed(true)
+   ),
+   Message rrui_invalid_fulfillment_status__v(
+      label(),
+      active(true),
+      default_value('Record referenced in ${fieldName} must have a Fulfillment Status of ${fulfillmentStatus}.'),
+      system_managed(true)
+   ),
+   Message same_as_existing_username__v(
+      label(),
+      active(true),
+      default_value('User Name entered is the same as existing User Name'),
+      system_managed(true)
+   ),
+   Message same_tcr_or_later_impl__v(
+      label(),
+      active(true),
+      default_value('The two Matrix Change Items must either be part of the same Training Change Request, or Training Change Request ${tcrRecord} must have a later implementation date than the Training Change Request ${draftTcrRecord}.'),
+      system_managed(true)
+   ),
+   Message search__v(
+      label(),
+      active(true),
+      default_value('Search'),
+      system_managed(true)
+   ),
+   Message select_action__v(
+      label(),
+      active(true),
+      default_value('Select Action'),
+      system_managed(true)
+   ),
+   Message select_action_picker_placeholder__v(
+      label(),
+      active(true),
+      default_value('Select action'),
+      system_managed(true)
+   ),
+   Message select_learners__v(
+      label(),
+      active(true),
+      default_value('Select Learners'),
+      system_managed(true)
+   ),
+   Message select_learners_retrain__v(
+      label(),
+      active(true),
+      default_value('Select Learners to retrain.'),
+      system_managed(true)
+   ),
+   Message select_object__v(
+      label(),
+      active(true),
+      default_value('Select object'),
+      system_managed(true)
+   ),
+   Message select_object_type__v(
+      label(),
+      active(true),
+      default_value('Select ${objectLabel} Type'),
+      system_managed(true)
+   ),
+   Message select_object_type_placeholder__v(
+      label(),
+      active(true),
+      default_value('Select object type'),
+      system_managed(true)
+   ),
+   Message select_training_requirements__v(
+      label(),
+      active(true),
+      default_value('Select Training Requirements'),
+      system_managed(true)
+   ),
+   Message select_training_requirements_retrain__v(
+      label(),
+      active(true),
+      default_value('Select Training Requirements a Learner needs to retrain.'),
+      system_managed(true)
+   ),
+   Message select_user__v(
+      label(),
+      active(true),
+      default_value('Select a user'),
+      system_managed(true)
+   ),
+   Message selected_object__v(
+      label(),
+      active(true),
+      default_value('Selected ${objectLabel}'),
+      system_managed(true)
+   ),
+   Message start_workflow_all_caps__v(
+      label(),
+      active(true),
+      default_value('START WORKFLOW'),
+      system_managed(true)
+   ),
+   Message summary__v(
+      label(),
+      active(true),
+      default_value('Summary'),
+      system_managed(true)
+   ),
+   Message ta_completed_by_pre_quiz__v(
+      label(),
+      active(true),
+      default_value('TA was completed due to passed Pre-Quiz'),
+      system_managed(true)
+   ),
+   Message ta_completed_cross_sponsor_transfer__v(
+      label(),
+      active(true),
+      default_value('TA was completed due to cross-sponsor credit transfer'),
+      system_managed(true)
+   ),
+   Message ta_completed_exemption__v(
+      label(),
+      active(true),
+      default_value('TA was completed due to exemption'),
+      system_managed(true)
+   ),
+   Message tcr_must_be_pending_or_completed__v(
+      label(),
+      active(true),
+      default_value('The Training Change Request ${tcrRecord} must either be in the Pending System Implementation or Completed state.'),
+      system_managed(true)
+   ),
+   Message time_based__v(
+      label(),
+      active(true),
+      default_value('Time Based'),
+      system_managed(true)
+   ),
+   Message time_based_curr_unlock_message__v(
+      label(),
+      active(true),
+      default_value('This Curriculum will be made available in ${daysToUnlock} days'),
+      system_managed(true)
+   ),
+   Message time_based_prereq__v(
+      label(),
+      active(true),
+      default_value('Time Based Prerequisite'),
+      system_managed(true)
+   ),
+   Message time_based_prereq_pill_label__v(
+      label(),
+      active(true),
+      default_value('${daysToUnlock} Days after ${unlockStartDateSetting}'),
+      system_managed(true)
+   ),
+   Message time_based_prereq_unlock_date_reached__v(
+      label(),
+      active(true),
+      default_value('Curriculum unlock date reached'),
+      system_managed(true)
+   ),
+   Message time_based_rule_expression__v(
+      label(),
+      active(true),
+      default_value('unlock ${daysToUnlock} days after ${unlockStartDateSetting}'),
+      system_managed(true)
+   ),
+   Message time_based_rule_max_unlock_date__v(
+      label(),
+      active(true),
+      default_value('The unlock duration of a prerequisite rule cannot allow unlock date to exceed 12/31/3999'),
+      system_managed(true)
+   ),
+   Message time_based_rule_only_offset__v(
+      label(),
+      active(true),
+      default_value('Missing value for Due Date Timing Option. Time-based curriculum training rules must use offset due date timing.'),
+      system_managed(true)
+   ),
+   Message time_based_rules_dialog_message__v(
+      label(),
+      active(true),
+      default_value('To unlock this curriculum, the following time-based criteria must be met.'),
+      system_managed(true)
+   ),
+   Message time_based_ta_unlock_message__v(
+      label(),
+      active(true),
+      default_value('This Training Assignment will be made available in ${daysToUnlock} days'),
+      system_managed(true)
+   ),
+   Message to__v(
+      label(),
+      active(true),
+      default_value('To'),
+      system_managed(true)
+   ),
+   Message tr_has_prereq__v(
+      label(),
+      active(true),
+      default_value('This Training Requirement has prerequisite requirements in the same Curriculum. Learners must complete prerequisites prior to any assignments for this dependent requirement.'),
+      system_managed(true)
+   ),
+   Message tr_has_quiz__v(
+      label(),
+      active(true),
+      default_value('There is a quiz associated with this Training Requirement.'),
+      system_managed(true)
+   ),
+   Message tr_has_substitute__v(
+      label(),
+      active(true),
+      default_value('This Training Requirement can be substituted by another Training Requirement. Learners are assigned substitutes according to this requirement''s Substitute Training Rule Set.'),
+      system_managed(true)
+   ),
+   Message tr_is_prereq__v(
+      label(),
+      active(true),
+      default_value('This Training Requirement is a prerequisite for another, dependent Training Requirement in the same Curriculum. Learners are assigned prerequisites according to the dependent requirement''s Prerequisite Training Rule Set.'),
+      system_managed(true)
+   ),
+   Message tr_is_substitute__v(
+      label(),
+      active(true),
+      default_value('This Training Requirement is a substitute for another, primary Training Requirement. Learners are assigned substitutes according to the primary requirement''s Substitute Training Rule Set.'),
+      system_managed(true)
+   ),
+   Message tr_rule_substitution_type_not_match__v(
+      label(),
+      active(true),
+      default_value('The ${trainingRuleSubTypeLabel} of the ${subTrainingRuleLabel} and the selected ${trainingRequirementLabel} do not match. Please update the ${trainingRuleSubTypeLabel} on the ${subTrainingRuleLabel}.'),
+      system_managed(true)
+   ),
+   Message training_completed__v(
+      label(),
+      active(true),
+      default_value('You have completed this Training.'),
+      system_managed(true)
+   ),
+   Message training_materials__v(
+      label(),
+      active(true),
+      default_value('Training Materials'),
+      system_managed(true)
+   ),
+   Message tria_dcc_date__v(
+      label(),
+      active(true),
+      default_value('This is the date when new Training Assignments will be due. This is by default sync''d to the ${dccDate} on the DCC.'),
+      system_managed(true)
+   ),
+   Message tria_dcc_date_mismatch__v(
+      label(),
+      active(true),
+      default_value('Warning: The Doc Revision Due Date on the TRIA is different than how it is populated on a Document Change Control this TRIA is associated to.'),
+      system_managed(true)
+   ),
+   Message tria_different_impact__v(
+      label(),
+      active(true),
+      default_value('The "Training Impact" field on the TRIA is different than how it is populated on a Document this TRIA is associated to.'),
+      system_managed(true)
+   ),
+   Message tria_doc_date_mismatch__v(
+      label(),
+      active(true),
+      default_value('Warning: The Doc Revision Due Date on the TRIA is different than how it is populated on a Document this TRIA is associated to.'),
+      system_managed(true)
+   ),
+   Message tria_document_date__v(
+      label(),
+      active(true),
+      default_value('This is the date when new Training Assignments will be due. This is by default sync''d to the ${docDate} on the Document.'),
+      system_managed(true)
+   ),
+   Message tria_values_not_recommended__v(
+      label(),
+      active(true),
+      default_value('The current combination of values for training issuance and cancellation is not recommended.'),
+      system_managed(true)
+   ),
+   Message unable_to_create_periodic_review__v(
+      label(),
+      active(true),
+      default_value('Unable to create a Periodic Review for this curriculum.'),
+      system_managed(true)
+   ),
+   Message unlock__v(
+      label(),
+      active(true),
+      default_value('Unlock'),
+      system_managed(true)
+   ),
+   Message unmodifiable_field_curr_prereq__v(
+      label(),
+      active(true),
+      default_value('Unable to change the value of ${fieldToChange} for rule ${rule} because the rule is of type ${ruleType} and ${field} is not a supported field'),
+      system_managed(true)
+   ),
+   Message unsaved_matrix_changes_body__v(
+      label(),
+      active(true),
+      default_value('Changes to this tab will clear data in the subsequent tabs for this matrix change item.'),
+      system_managed(true)
+   ),
+   Message unsaved_matrix_changes_title__v(
+      label(),
+      active(true),
+      default_value('Unsaved Matrix Changes'),
+      system_managed(true)
+   ),
+   Message update_due_date_to_past__v(
+      label(),
+      active(true),
+      default_value('An updated Due Date cannot be in the past. Select a current or future date.'),
+      system_managed(true)
+   ),
+   Message update_metadata_associated_object__v(
+      label(),
+      active(true),
+      default_value('Update metadata for ${associatedObjectLabel}, ${associatedRecordUrl}.'),
+      system_managed(true)
+   ),
+   Message update_training_assignment__v(
+      label(),
+      active(true),
+      default_value('Update ${updatedField} for ${trainingAssignmentObjectName} ${trainingAssignmentRecord} for ${learnerField} ${learner} to ${newValue}.'),
+      system_managed(true)
+   ),
+   Message upload_files__v(
+      label(),
+      active(true),
+      default_value('Upload Files'),
+      system_managed(true)
+   ),
+   Message username_already_associated_with_person__v(
+      label(),
+      active(true),
+      default_value('User Name already associated with a Person'),
+      system_managed(true)
+   ),
+   Message username_incorrect_format__v(
+      label(),
+      active(true),
+      default_value('User Name must be in the correct format'),
+      system_managed(true)
+   ),
+   Message value__v(
+      label(),
+      active(true),
+      default_value('Value'),
+      system_managed(true)
+   ),
+   Message veeva_training_not_enabled__v(
+      label(),
+      active(true),
+      default_value('Veeva Training is not enabled on this Vault'),
+      system_managed(true)
+   ),
+   Message view_details__v(
+      label(),
+      active(true),
+      default_value('View Details'),
+      system_managed(true)
+   ),
+   Message workflow_and_state_change__v(
+      label(),
+      active(true),
+      default_value('Workflow and State Change'),
+      system_managed(true)
+   )
+);

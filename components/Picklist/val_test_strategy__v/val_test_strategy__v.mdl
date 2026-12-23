@@ -1,0 +1,26 @@
+RECREATE Picklist val_test_strategy__v (
+   label('Validation Test Strategy'),
+   active(true),
+   Picklistentry scripted__v(
+      value('Scripted'),
+      order(0),
+      active(false)
+   ),
+   Picklistentry tested_by_vendor__v(
+      value('Tested by Vendor'),
+      order(1),
+      active(false)
+   ),
+   Picklistentry testing_not_required__v(
+      value('Testing Not Required'),
+      order(2),
+      active(false)
+   ),
+   Picklistentry unscripted__v(
+      value('Unscripted'),
+      order(3),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

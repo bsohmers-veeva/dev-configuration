@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate vt_notification_quiz_locked__v (
+   label('VT: Notify:TA Quiz locked'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.ta_checklist__sys'),
+   subject('${Object.respondent__sys} failed a quiz for the max attempts ${Object.target_object__v}'),
+   notification('Please take a look at ${Object.respondent__sys}''s assignment ${Object.target_object__v} and unlock the assignment with additional attempts and a new due date.'),
+   email_body('<p>Dear ${recipientName},</p><p>Please take a look at ${Object.respondent__sys}''s assignment ${Object.target_object__v} and unlock the assignment with additional attempts and a new due date.</p><p>Access your vault here: <a href="${uiBaseExtUrl}">${vaultName}</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,32 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.val_extension_request__v.val_periodic_review_extension_request__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="periodic_review__v" />
+            <vault:field reference="title__v" />
+            <vault:field reference="justification__v" />
+            <vault:field reference="current_due_date__v" />
+            <vault:field reference="requested_due_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Details" name="system_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="status__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="Extension Review and Approval" name="era_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="approved_due_date__v" />
+            <vault:field reference="date_closed__v" />
+            <vault:field reference="date_cancelled__v" />
+            <vault:field reference="cancellation_justification__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

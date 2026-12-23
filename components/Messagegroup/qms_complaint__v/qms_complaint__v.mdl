@@ -1,0 +1,544 @@
+RECREATE Messagegroup qms_complaint__v (
+   label('QMS Complaint'),
+   active(true),
+   Message actions__v(
+      label(),
+      active(true),
+      default_value('Actions'),
+      system_managed(true)
+   ),
+   Message all_lifecycle_states_inactive__v(
+      label(),
+      active(true),
+      default_value('Unable to execute Update Associated Records from Profile action. All referenced lifecycle states are inactive.'),
+      system_managed(true)
+   ),
+   Message associate_kc_associate_description__v(
+      label(),
+      active(true),
+      default_value('Link this item to a different known complaint profile.'),
+      system_managed(true)
+   ),
+   Message associate_kc_associate_label__v(
+      label(),
+      active(true),
+      default_value('Associate Known Complaint Profile'),
+      system_managed(true)
+   ),
+   Message associate_kc_dialog_message__v(
+      label(),
+      active(true),
+      default_value('An existing known complaint profile is already associated to this complaint. Select an action to continue:'),
+      system_managed(true)
+   ),
+   Message associate_kc_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Associate Known Complaint Profile'),
+      system_managed(true)
+   ),
+   Message associate_kc_disassociate_description__v(
+      label(),
+      active(true),
+      default_value('Removes the link between this complaint and an existing complaint profile.'),
+      system_managed(true)
+   ),
+   Message associate_kc_disassociate_label__v(
+      label(),
+      active(true),
+      default_value('Disassociate Known Complaint Profile'),
+      system_managed(true)
+   ),
+   Message attachment_column_label__v(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message attachment_delete_success__v(
+      label(),
+      active(true),
+      default_value('Successfully deleted "{0}"'),
+      system_managed(true)
+   ),
+   Message auto_retry_job_failed_next_attempt__v(
+      label(),
+      active(true),
+      default_value('Auto Retry Job failed to create next attempt.'),
+      system_managed(true)
+   ),
+   Message auto_send_ext_email__v(
+      label(),
+      active(true),
+      default_value('Auto-Send External Email'),
+      system_managed(true)
+   ),
+   Message cifu_auto_retry_contact_inactive__v(
+      label(),
+      active(true),
+      default_value('Error encountered sending email: Primary Contact [${contactName}] is inactive.'),
+      system_managed(true)
+   ),
+   Message cifu_auto_retry_contact_invalid__v(
+      label(),
+      active(true),
+      default_value('Error encountered sending email: Primary Contact is invalid or missing.'),
+      system_managed(true)
+   ),
+   Message cifu_auto_retry_contact_no_consent__v(
+      label(),
+      active(true),
+      default_value('Error encountered sending email: Primary Contact [${contactName}] must provide consent to contact.'),
+      system_managed(true)
+   ),
+   Message cifu_auto_retry_contact_no_email__v(
+      label(),
+      active(true),
+      default_value('Error encountered sending email: Primary Contact [${contactName}] does not have an email address.'),
+      system_managed(true)
+   ),
+   Message cifu_auto_retry_invalid_template__v(
+      label(),
+      active(true),
+      default_value('Error encountered sending email: Notification Template is invalid or missing.'),
+      system_managed(true)
+   ),
+   Message cifu_auto_retry_job_error__v(
+      label(),
+      active(true),
+      default_value('Error encountered in Auto Retry job: [${errorMessage}]'),
+      system_managed(true)
+   ),
+   Message cifu_auto_retry_multiple_emails__v(
+      label(),
+      active(true),
+      default_value('Error encountered sending email: More than one email sent on previous attempt.'),
+      system_managed(true)
+   ),
+   Message cifu_auto_retry_prev_attempt_init_state__v(
+      label(),
+      active(true),
+      default_value('The Previous Attempt End State ${stateName} is an Initial state type.'),
+      system_managed(true)
+   ),
+   Message cifu_auto_retry_state_complete_type__v(
+      label(),
+      active(true),
+      default_value('The configured State ${stateName} is a Complete state type.'),
+      system_managed(true)
+   ),
+   Message cifu_column_label__v(
+      label(),
+      active(true),
+      default_value('Complaint Intake Follow-Up Name'),
+      system_managed(true)
+   ),
+   Message cifu_complaint_intake_mismatch_error__v(
+      label(),
+      active(true),
+      default_value('The selected Complaint or Quality Event record is associated with a different Complaint Intake. Please select a record that is associated to the same Complaint Intake'),
+      system_managed(true)
+   ),
+   Message cifu_lifecycle_state_transition_error__v(
+      label(),
+      active(true),
+      default_value('Failed to transition lifecycle state for Complaint Intake Follow-Up record with ID ${recordId}. Ensure that entry criteria and permissions have been met.'),
+      system_managed(true)
+   ),
+   Message cifu_single_complaint_allowed_error__v(
+      label(),
+      active(true),
+      default_value('A Complaint Intake Follow-Up may only be associated to either a Complaint or a Quality Event but not both'),
+      system_managed(true)
+   ),
+   Message cifu_with_id_failed_to_create__v(
+      label(),
+      active(true),
+      default_value('Complaint Intake Follow-Up record with ID ${recordId} failed to create next attempt. Please check logs for more information.'),
+      system_managed(true)
+   ),
+   Message complaint_already_associated__v(
+      label(),
+      active(true),
+      default_value('The Promote to Known Complaint Profile action isn''t supported on Complaints that are already associated to an Associated Known Complaint.'),
+      system_managed(true)
+   ),
+   Message complaint_contact_name_field_required__v(
+      label(),
+      active(true),
+      default_value('First Name or Last Name Field is required.'),
+      system_managed(true)
+   ),
+   Message complaint_is_source__v(
+      label(),
+      active(true),
+      default_value('The Associate Known Complaint Profile action isn''t supported on Complaints that are the source of a Known Complaint Profile record.'),
+      system_managed(true)
+   ),
+   Message contact_delete_disallowed_error__v(
+      label(),
+      active(true),
+      default_value('Deleting the Initial Reporter Complaint Contact record is not allowed.'),
+      system_managed(true)
+   ),
+   Message created_by_column_label__v(
+      label(),
+      active(true),
+      default_value('Created By'),
+      system_managed(true)
+   ),
+   Message created_date_column_label__v(
+      label(),
+      active(true),
+      default_value('Created Date'),
+      system_managed(true)
+   ),
+   Message delete_operation_fail__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action. Delete operation failed on ${object} object due to the following error: ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message event_action_not_supported__v(
+      label(),
+      active(true),
+      default_value('${actionName} is not supported as an event action.'),
+      system_managed(true)
+   ),
+   Message exceed_job_processing_complaint_limit__v(
+      label(),
+      active(true),
+      default_value('The Update Associated Records from Profile action only supports updates of up to ${limit} processing complaints.'),
+      system_managed(true)
+   ),
+   Message exceed_related_record_limit__v(
+      label(),
+      active(true),
+      default_value('${actionName} only supports creating ${limit} related records. Known Complaint ${recordName} exceeds this maximum.'),
+      system_managed(true)
+   ),
+   Message fields_for_processing_inactive__v(
+      label(),
+      active(true),
+      default_value('One or more of the fields used for processing Auto Retry on CIFU is inactive including: ${fieldNames}.'),
+      system_managed(true)
+   ),
+   Message generic_action_error__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action. Please contact your Vault Administrator.'),
+      system_managed(true)
+   ),
+   Message has_more_cifu__v(
+      label(),
+      active(true),
+      default_value('Attachments displayed below are from the 100 most recent ${cifu_object_label} records only. To view attachments for older records, please navigate to the specific ${cifu_object_label} record''s detail page.'),
+      system_managed(true)
+   ),
+   Message inactive_known_complaint__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action. Known Complaint ${recordName} is inactive.'),
+      system_managed(true)
+   ),
+   Message include_ci_lc_states__v(
+      label(),
+      active(true),
+      default_value('Include Complaint Intake Records in these States'),
+      system_managed(true)
+   ),
+   Message include_cifu_lc_states__v(
+      label(),
+      active(true),
+      default_value('Include Complaint Intake Follow-Up Records in these States'),
+      system_managed(true)
+   ),
+   Message included_contact_methods__v(
+      label(),
+      active(true),
+      default_value('Included Contact Methods'),
+      system_managed(true)
+   ),
+   Message initial_reporter_already_exists_error__v(
+      label(),
+      active(true),
+      default_value('Initial Reporter contact already exists. Please select a different contact type.'),
+      system_managed(true)
+   ),
+   Message insufficient_permission__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action. Insufficient permissions'),
+      system_managed(true)
+   ),
+   Message kcp_not_configured_properly__v(
+      label(),
+      active(true),
+      default_value('Known Complaint Profiles Feature is not configured properly and references inactive components.'),
+      system_managed(true)
+   ),
+   Message kcpc_component_label__v(
+      label(),
+      active(true),
+      default_value('QMS Known Complaint Profile Configuration'),
+      system_managed(true)
+   ),
+   Message kcpc_component_plural_label__v(
+      label(),
+      active(true),
+      default_value('QMS Known Complaint Profile Configurations'),
+      system_managed(true)
+   ),
+   Message kcpc_config_inactive_error__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action. (${componentLabel}) is inactive.'),
+      system_managed(true)
+   ),
+   Message kcpc_config_kc_state_inactive_error__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action. Known Complaint is in an inactive lifecycle state that is referenced by the Known Complaint Profile configuration.'),
+      system_managed(true)
+   ),
+   Message kcpc_config_no_active_states_error__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action. The Known Complaint Profile configuration references inactive or invalid lifecycle states.'),
+      system_managed(true)
+   ),
+   Message kcpc_config_not_found_error__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action. No QMS Known Complaint Profile Configuration exists for this object and object type.'),
+      system_managed(true)
+   ),
+   Message kcpc_copy_objects__v(
+      label(),
+      active(true),
+      default_value('Copy ${objectPluralLabel}'),
+      system_managed(true)
+   ),
+   Message kcpc_fields_to_copy__v(
+      label(),
+      active(true),
+      default_value('Fields to Copy'),
+      system_managed(true)
+   ),
+   Message kcpc_fields_to_copy_ap_and_uar__v(
+      label(),
+      active(true),
+      default_value('Fields to Copy: Associate Profile and Update Associated Records'),
+      system_managed(true)
+   ),
+   Message kcpc_fields_to_copy_pp_and_up__v(
+      label(),
+      active(true),
+      default_value('Fields to Copy: Promote to Profile and Update Profile'),
+      system_managed(true)
+   ),
+   Message kcpc_lifecycle_states_of_known_complaint__v(
+      label(),
+      active(true),
+      default_value('Lifecycle States of Known Complaint'),
+      system_managed(true)
+   ),
+   Message kcpc_pclsc_section_help_content__v(
+      label(),
+      active(true),
+      default_value('Complaints will be moved to the Known Complaint Closed state type based on the lifecycle states of the Known Complaint Profile record specified below. Otherwise, Complaints will be moved to the Known Complaint Open state type.'),
+      system_managed(true)
+   ),
+   Message kcpc_process_complaint_lc_state_changes__v(
+      label(),
+      active(true),
+      default_value('Processing Complaint Lifecycle State Changes'),
+      system_managed(true)
+   ),
+   Message kcpc_related_objects_to_copy__v(
+      label(),
+      active(true),
+      default_value('Related Objects to Copy'),
+      system_managed(true)
+   ),
+   Message known_complaint_exist__v(
+      label(),
+      active(true),
+      default_value('Known Complaint ${recordName} already exists for this Source Complaint.'),
+      system_managed(true)
+   ),
+   Message max_lifecycle_states_config__v(
+      label(),
+      active(true),
+      default_value('Up to ${maxStates} lifecycle states can be configured'),
+      system_managed(true)
+   ),
+   Message more_than_one_known_complaint__v(
+      label(),
+      active(true),
+      default_value('More than one Known Complaint record exists for this Complaint ${recordName}.'),
+      system_managed(true)
+   ),
+   Message no_known_complaint__v(
+      label(),
+      active(true),
+      default_value('No Known Complaint records exist for this Complaint ${recordName}.'),
+      system_managed(true)
+   ),
+   Message no_relationship_permission__v(
+      label(),
+      active(true),
+      default_value('User does not have permission to create relationships for the following object ${object} in this lifecycle state.'),
+      system_managed(true)
+   ),
+   Message no_section_view_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permission to view this section.'),
+      system_managed(true)
+   ),
+   Message none_contact_methods_are_valid__v(
+      label(),
+      active(true),
+      default_value('None of the Contact Methods are valid.'),
+      system_managed(true)
+   ),
+   Message none_states_are_valid__v(
+      label(),
+      active(true),
+      default_value('None of the States for ${objectName} are valid.'),
+      system_managed(true)
+   ),
+   Message note__v(
+      label(),
+      active(true),
+      default_value('Note'),
+      system_managed(true)
+   ),
+   Message object_type_not_supported__v(
+      label(),
+      active(true),
+      default_value('${actionName} is not supported on this object type.'),
+      system_managed(true)
+   ),
+   Message one_or_more_contact_methods_invalid__v(
+      label(),
+      active(true),
+      default_value('One or more Contact Methods is invalid: ${contactMethods}.'),
+      system_managed(true)
+   ),
+   Message one_or_more_states_invalid__v(
+      label(),
+      active(true),
+      default_value('One or more ${objectName} States is invalid: ${stateNames}.'),
+      system_managed(true)
+   ),
+   Message prev_attempt_end_state__v(
+      label(),
+      active(true),
+      default_value('Previous Attempt End State'),
+      system_managed(true)
+   ),
+   Message reporter_update_disallowed_error__v(
+      label(),
+      active(true),
+      default_value('You may not modify the Complaint Reporter field. To update the reporter, you must update the related Complaint Contact record.'),
+      system_managed(true)
+   ),
+   Message save_operation_fail__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action. Save operation failed on ${object} object due to the following error: ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message single_initial_reporter_allowed_error__v(
+      label(),
+      active(true),
+      default_value('Only one Initial Reporter complaint contact can be added to a Complaint Intake.'),
+      system_managed(true)
+   ),
+   Message state_change_operation_fail__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action. State change operation failed on ${object} object due to the following error: ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message state_type_not_configured__v(
+      label(),
+      active(true),
+      default_value('Unable to execute action. ${stateType} state type is not configured on ${object} object lifecycle.'),
+      system_managed(true)
+   ),
+   Message unable_to_fetch_image__v(
+      label(),
+      active(true),
+      default_value('Unable to fetch image'),
+      system_managed(true)
+   ),
+   Message unexpected_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error has occurred. Please contact your System Administrator.'),
+      system_managed(true)
+   ),
+   Message update_associated_records_states__v(
+      label(),
+      active(true),
+      default_value('Include Associated Complaints in Following Lifecycle States'),
+      system_managed(true)
+   ),
+   Message use_comm_lang_translate__v(
+      label(),
+      active(true),
+      default_value('Use Selected Communication Language to Translate Email in Subsequent Attempts'),
+      system_managed(true)
+   ),
+   Message version__v(
+      label(),
+      active(true),
+      default_value('Version'),
+      system_managed(true)
+   ),
+   Message view_email__v(
+      label(),
+      active(true),
+      default_value('View Email'),
+      system_managed(true)
+   ),
+   Message without_object_create_permission__v(
+      label(),
+      active(true),
+      default_value('User does not have create permission on ${object} object.'),
+      system_managed(true)
+   ),
+   Message without_object_delete_permission__v(
+      label(),
+      active(true),
+      default_value('User does not have delete permission on ${object} object.'),
+      system_managed(true)
+   ),
+   Message without_object_type_create_permission__v(
+      label(),
+      active(true),
+      default_value('User does not have create permission on the ${objectType} object type of ${object} object.'),
+      system_managed(true)
+   ),
+   Message without_object_type_delete_permission__v(
+      label(),
+      active(true),
+      default_value('User does not have delete permission on the ${objectType} object type of ${object} object.'),
+      system_managed(true)
+   ),
+   Message without_object_type_edit_permission__v(
+      label(),
+      active(true),
+      default_value('User does not have edit permission on the ${objectType} object type of ${object} object.'),
+      system_managed(true)
+   )
+);

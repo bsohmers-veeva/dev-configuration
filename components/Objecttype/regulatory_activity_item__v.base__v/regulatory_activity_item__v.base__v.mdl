@@ -1,0 +1,169 @@
+RECREATE Objecttype regulatory_activity_item__v.base__v (
+   label('Base Regulatory Activity Item'),
+   label_plural('Base Regulatory Activity Items'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield activity_actual_completion_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield activity_lifecycle_state__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield activity_local_disposition__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield activity_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield artwork_impact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorization_effective_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_control__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_control_qe__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cmc_impact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deleted_in_rim__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event_complete_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event_lifecycle_state__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield impacted_market__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_submission_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield local_disposition__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_change_item__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield rim_activity_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield rim_event_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield rim_initial_submission_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield rim_regulatory_objective_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ro_actual_approval_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ro_initial_submission_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ro_lifecycle_state__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ro_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

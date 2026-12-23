@@ -1,0 +1,9 @@
+RECREATE Reporttype person__v (
+   label('Person'),
+   active(true),
+   description('Person'),
+   primary_object('person__sys'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

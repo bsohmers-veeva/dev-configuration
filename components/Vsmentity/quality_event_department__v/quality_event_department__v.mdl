@@ -1,0 +1,37 @@
+RECREATE Vsmentity quality_event_department__v (
+   label('Quality Event-Department'),
+   active(false),
+   description('Represents the association between a Quality Event and a department, capturing which organizational departments are involved in or responsible for a given quality event. This junction object supports multi-department accountability within quality management workflows, allowing quality events to be linked to one or more departments. It is commonly used to filter or report on quality events by department and departmental quality metrics.'),
+   synonyms('QE department',
+      'QE-dept link',
+      'related department'),
+   target('Object.quality_event_department__v'),
+   target_label('Quality Event-Department'),
+   Vsmfield department__v(
+      label('Department'),
+      active(false),
+      description('Reference to the department associated with this quality event. Use this field to identify which unit is linked to or responsible for the quality event, enabling departmental reporting and cross-functional quality tracking.'),
+      example_values(),
+      synonyms('dept',
+         'business unit',
+         'org unit'),
+      target('department__v'),
+      target_label('Department'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield quality_event__v(
+      label('Quality Event'),
+      active(false),
+      description('Reference to the parent quality event record associated with this department linkage. This field establishes the relationship between a quality event and its involved departments, allowing users to query which events involve a specific department or view all departments tied to a given quality event.'),
+      example_values(),
+      synonyms('QE',
+         'event',
+         'quality issue',
+         'linked event'),
+      target('quality_event__v'),
+      target_label('Quality Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

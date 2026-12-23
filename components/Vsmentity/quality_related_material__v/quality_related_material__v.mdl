@@ -1,0 +1,53 @@
+RECREATE Vsmentity quality_related_material__v (
+   label('Related Material'),
+   active(true),
+   description('Supporting or reference materials associated with quality records, such as documents, attachments, or other artifacts linked to quality events or processes. This object serves as a junction or reference entity connecting quality-related content to broader quality management workflows. It is typically used to track and retrieve materials that provide evidence, context, or supporting information for quality activities such as audits, deviations, CAPAs, or complaints.'),
+   synonyms('related materials',
+      'quality materials',
+      'supporting materials',
+      'reference materials'),
+   target('Object.quality_related_material__v'),
+   target_label('Related Material'),
+   Vsmfield material_relationship__v(
+      label('Relationship Type'),
+      active(true),
+      description('Picklist defining the nature of the relationship between the primary material and the related material (e.g., supersedes, references, derived from). Use this field to filter or categorize how two materials are connected within a quality context.'),
+      example_values(),
+      synonyms('relationship type',
+         'link type',
+         'association type',
+         'material link'),
+      target('material_relationship__v'),
+      target_label('Relationship Type'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield primary_material__v(
+      label('Primary Material'),
+      active(true),
+      description('Reference to the main or originating material in the relationship. IMPORTANT: This is the \''from\'' side of the material relationship — use related_material__v to identify the linked counterpart. Use this field to look up all relationships where a specific material is the primary driver. In a Bill of Materials, this is the output material made from the input material referenced in the related material field.'),
+      example_values(),
+      synonyms('parent material',
+         'source material',
+         'base material',
+         'main material'),
+      target('primary_material__v'),
+      target_label('Primary Material'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield related_material__v(
+      label('Related Material'),
+      active(true),
+      description('Reference to the secondary or associated material linked to the primary material. IMPORTANT: This is the \''to\'' side of the relationship — use primary_material__v to identify the originating material. Use this field to find all materials connected to a given primary material. In a bill of materials, this is an input material to the primary material.'),
+      example_values(),
+      synonyms('linked material',
+         'associated material',
+         'secondary material',
+         'connected material'),
+      target('related_material__v'),
+      target_label('Related Material'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

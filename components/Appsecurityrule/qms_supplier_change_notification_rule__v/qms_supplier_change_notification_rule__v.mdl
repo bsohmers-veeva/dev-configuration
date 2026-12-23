@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_supplier_change_notification_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_supplier_change_notification_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.supplier_change_notification__v'),
+      picklist(),
+      type('OBJECT')
+   )
+);

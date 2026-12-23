@@ -1,0 +1,34 @@
+RECREATE Vsmpicklist glossary_event_search_type__v (
+   label('Glossary Event Search Type'),
+   active(true),
+   description('Defines the type or method of search used when looking up glossary events, allowing users to categorize whether glossary-related event searches resulted in definitions from Vault or from an external source.'),
+   synonyms('glossary search type',
+      'event search category',
+      'search method',
+      'glossary lookup type',
+      'event query type'),
+   target('Picklist.glossary_event_search_type__sys'),
+   target_label('Glossary Event Search Type'),
+   Vsmvalue external_search__v(
+      label('External Search'),
+      active(true),
+      description('Applies when a glossary event is resolved by querying an external source or third-party service outside of the internal glossary.'),
+      synonyms('outside search',
+         'third-party lookup',
+         'web search',
+         'external source query'),
+      target('external_search__sys'),
+      target_label('External Search')
+   ),
+   Vsmvalue glossary_lookup__v(
+      label('Glossary Lookup'),
+      active(true),
+      description('Applies when a glossary event results in a term being identified within the internal Vault glossary.'),
+      synonyms('internal glossary search',
+         'term lookup',
+         'glossary reference',
+         'dictionary lookup'),
+      target('glossary_lookup__sys'),
+      target_label('Glossary Lookup')
+   )
+);

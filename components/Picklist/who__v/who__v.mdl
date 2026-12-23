@@ -1,0 +1,6 @@
+RECREATE Picklist who__v (
+   label('Who'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

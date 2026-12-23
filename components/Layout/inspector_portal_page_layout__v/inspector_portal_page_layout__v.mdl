@@ -1,0 +1,10 @@
+RECREATE Layout inspector_portal_page_layout__v (
+   label('Inspector Portal Page Layout'),
+   active(true),
+   description('The layout for the Inspector Portal Page.'),
+   layout_markup(@layout_markup.xml),
+   page('Page.inspector_portal_page__v'),
+   properties(@properties.xml),
+   url_path_name('default'),
+   validator_code()
+);

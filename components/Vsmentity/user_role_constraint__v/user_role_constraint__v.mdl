@@ -1,0 +1,52 @@
+RECREATE Vsmentity user_role_constraint__v (
+   label('User Role Constraint'),
+   active(true),
+   description('Defines constraints or restrictions applied to user role setup assignments within the Vault system. User Role Constraints govern the boundaries of which users can be assigned to particular roles via Dynamic Access Control (DAC) via User Role Setup (URS) records. These constraints are typically used by system administrators to enforce compliance, data segregation, or workflow restrictions tied to specific user roles.'),
+   synonyms('role constraint',
+      'user restriction',
+      'role limitation',
+      'access constraint'),
+   target('Object.user_role_constraint__v'),
+   target_label('User Role Constraint'),
+   Vsmfield name__v(
+      label('Name'),
+      active(true),
+      description('The unique name or identifier for this user role constraint record. Used to distinguish individual constraint configurations when multiple constraints exist for the same user or role.'),
+      example_values(),
+      synonyms('constraint name',
+         'record name',
+         'identifier'),
+      target('name__v'),
+      target_label('Name'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield role__v(
+      label('Role'),
+      active(true),
+      description('The Vault role associated with this constraint, defining what permissions or access level is being restricted or scoped for the user. Use this field to filter constraints by a specific role or to find all users constrained under a particular role.'),
+      example_values(),
+      synonyms('assigned role',
+         'vault role',
+         'permission role',
+         'role assignment'),
+      target('role__v'),
+      target_label('Role'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield user__v(
+      label('User'),
+      active(true),
+      description('The specific Vault user to whom this role constraint applies. Use this field to look up all role constraints for a given individual or to determine which users have restrictions on a particular role.'),
+      example_values(),
+      synonyms('assigned user',
+         'constrained user',
+         'person',
+         'who'),
+      target('user__v'),
+      target_label('User'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

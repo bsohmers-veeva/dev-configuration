@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype rejected_state_type__v (
+   label('Rejected'),
+   active(true),
+   description('Used in reviews of Tests, Samples, Batches within LIMS.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

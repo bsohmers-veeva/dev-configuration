@@ -1,0 +1,8 @@
+RECREATE Pagelayout safety_inbox_item_transaction_detail_pag__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Safety Inbox Item Transaction Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

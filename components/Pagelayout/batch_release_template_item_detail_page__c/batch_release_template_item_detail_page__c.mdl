@@ -1,0 +1,8 @@
+RECREATE Pagelayout batch_release_template_item_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Batch Release Template Item Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

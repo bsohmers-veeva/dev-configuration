@@ -1,0 +1,19 @@
+RECREATE Queue quality_to_medical_pqc_outbound_queue__v (
+   label('Quality to Medical Product Quality Complaint Outbound queue'),
+   active(true),
+   description(),
+   message_delivery_event_handler(),
+   message_delivery_event_handler_user(''),
+   message_processor(),
+   message_processor_user(),
+   rollback_on_error(true),
+   sequential(false),
+   type('outbound'),
+   Queueconnection quality_to_medical_oqc__v(
+      label('Medical Quality Connection'),
+      active(true),
+      connection_name('medical_quality__v'),
+      connection_type('vault_to_vault__sys'),
+      deliver_to_queue('quality_to_medical_pqc_inbound_queue__v')
+   )
+);

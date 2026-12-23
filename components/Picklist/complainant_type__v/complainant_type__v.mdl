@@ -1,0 +1,21 @@
+RECREATE Picklist complainant_type__v (
+   label('Complainant Type'),
+   active(true),
+   Picklistentry consumer__v(
+      value('Consumer'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry health_professional__v(
+      value('Health professional'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

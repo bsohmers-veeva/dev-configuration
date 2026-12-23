@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:upRelationships>
+        <vrt:upRelationship key="training_content_set_doc__v.training_content_set__v" />
+        <vrt:upRelationship key="training_content_set_doc__v.document__v" />
+    </vrt:upRelationships>
+</vrt:reportType>

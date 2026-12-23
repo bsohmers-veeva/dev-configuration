@@ -1,0 +1,14 @@
+RECREATE Page visual_navigation_detail_page__v (
+   label('Visual Navigation Detail Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('visual_navigation_detail_page__v'),
+   description('This page is the detail page of a hierarchy record and will contain metadata about the hierarchy record and any child processes or documents if they exists'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qualitydocs.visuallyguidednavigation.page.controller.VisualNavigationDetailPageController'),
+   url_path_name('visualnav-detail-page')
+);

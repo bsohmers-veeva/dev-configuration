@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.batch_disposition__v.completion_date__v</targetField>
+            <expression>Now()</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.batch_disposition_check_task__v.disposition__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.batch_disposition_check_task_lifecycle__v.closed_state__v</targetLifecycle>
+            <direction>INBOUND</direction>
+        </action>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.batch_disposition_country__v.batch_disposition__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.bd_country_lifecycle__v.locked_state__v</targetLifecycle>
+            <direction>INBOUND</direction>
+        </action>
+    </actions>
+</rule>

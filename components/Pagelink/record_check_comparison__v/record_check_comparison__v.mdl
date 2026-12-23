@@ -1,0 +1,11 @@
+RECREATE Pagelink record_check_comparison__v (
+   label('Record Check Comparison'),
+   description('Redirects Record Check Result record detail pages to the Record Check Comparison page.'),
+   url('https://{{Vault.domain}}/ui/#app/page/{{Page.url_path_name}}?result-id={{Object.id}}'),
+   mode('View'),
+   page_type('Object'),
+   object('Object.record_check_result__v'),
+   active(true),
+   disable_type_select(false),
+   page('Page.record_check_comparison_page__v')
+);

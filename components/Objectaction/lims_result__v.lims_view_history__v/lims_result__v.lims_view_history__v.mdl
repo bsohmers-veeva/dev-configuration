@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_result__v.lims_view_history__v (
+   label('View History'),
+   description('View the change history of a result.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.actions.ViewHistory'),
+   active(true),
+   available_all_states(true)
+);

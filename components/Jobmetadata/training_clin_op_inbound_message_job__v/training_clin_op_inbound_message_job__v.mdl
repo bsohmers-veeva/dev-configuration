@@ -1,0 +1,12 @@
+RECREATE Jobmetadata training_clin_op_inbound_message_job__v (
+   label('Study Training/ClinOps Inbound'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.connections.clinops.job.ClinOpsInboundMessageJob'),
+   queue(),
+   single_instance_states('scheduled'),
+   timeout_duration()
+);

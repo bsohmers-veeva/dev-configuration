@@ -1,0 +1,70 @@
+RECREATE Objectworkflow vt_gcp_certification_complete__v (
+   label('VT: GCP Certification Complete'),
+   active(true),
+   object_lifecycles('Objectlifecycle.training_assignment_lifecycle__v'),
+   document_content_lifecycle(),
+   record_content_lifecycle(),
+   description('Workflow used for Learners to complete Training Requirements where Training Requirement Transfer Type = Site GCP Collection'),
+   auto_start(true),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('One'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep change_state_to_completed__c(
+      label('Change State To Completed'),
+      type('changestate'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_to_completed__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_state_to_in_verification__c(
+      label('Change State To In Verification'),
+      type('changestate'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_to_in_verification__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep complete_external_training_assignment__c(
+      label('Complete External Training Assignment'),
+      type('usertask'),
+      next_steps('Objectworkflowstep.is_verification_required__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.complete_external_training_assignment__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep is_verification_required__c(
+      label('Is Verification Required?'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.is_verification_required__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.complete_external_training_assignment__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   )
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist training_assignments_assigned__v (
+   label('Training Assignments Assigned?'),
+   active(true),
+   Picklistentry training_matrix_assignments_assigned__v(
+      value('Training Matrix Assignments assigned'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry no_training_matrix_assignments_assigned__v(
+      value('No Training Matrix Assignments assigned'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

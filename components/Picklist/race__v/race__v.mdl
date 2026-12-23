@@ -1,0 +1,31 @@
+RECREATE Picklist race__v (
+   label('Race'),
+   active(true),
+   Picklistentry asian__v(
+      value('Asian'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry american_indian_or_alaskan_native__v(
+      value('American Indian or Alaskan Native'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry black_or_african_american__v(
+      value('Black or African American'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry native_hawaiian_or_other_pacific_islande__v(
+      value('Native Hawaiian or Other Pacific Islander'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry white__v(
+      value('White'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

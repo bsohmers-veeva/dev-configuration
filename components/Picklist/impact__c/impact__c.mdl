@@ -1,0 +1,6 @@
+RECREATE Picklist impact__c (
+   label('Impact'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

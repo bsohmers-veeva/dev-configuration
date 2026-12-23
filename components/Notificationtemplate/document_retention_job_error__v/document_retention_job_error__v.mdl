@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate document_retention_job_error__v (
+   label('Document Retention Job Error'),
+   active(true),
+   description('Notification sent to configured recipients when the Document Retention Job completes with errors.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Document Retention Job Completed with Errors'),
+   notification('<p>The Document Retention Job has completed with errors. Please review the job log.</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

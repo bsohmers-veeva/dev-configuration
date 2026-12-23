@@ -1,0 +1,8 @@
+RECREATE Objectaction study__v.matrix_conversion_bulk_action__v (
+   label('Matrix Conversion (Bulk)'),
+   description('Converts Studies from V1 to V2 of the Training Matrix'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.training.beyondquality.studytraining.matrixconversion.actions.MatrixConversionBulkAction'),
+   active(true),
+   available_all_states(true)
+);

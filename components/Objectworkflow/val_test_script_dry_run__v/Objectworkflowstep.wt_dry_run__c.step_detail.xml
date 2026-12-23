@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="task">
+        <vwf:label>Complete Dry Run</vwf:label>
+        <vwf:hideHomePageLink>false</vwf:hideHomePageLink>
+        <vwf:controls>
+            <vwf:control name="review_the_test_script_complete_steps_a__c" label="Review the Test Script, complete steps and add comments to the Test Script or its Steps as appropriate" type="instructions">
+                <vwf:instructions>Review the Test Script, complete steps and add comments to the Test Script or its Steps as appropriate</vwf:instructions>
+            </vwf:control>
+            <vwf:control name="date_dry_run_due_date__v" label="label" type="date">
+                <vwf:datefield type="date" />
+                <vwf:offset>
+                    <vwf:amount>0</vwf:amount>
+                    <vwf:unit>days</vwf:unit>
+                </vwf:offset>
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+    <vwf:assignment participant="part_dry_run_executor__v" excludeowner="false" />
+    <vwf:assignmentType type="every" />
+    <vwf:notifications />
+    <vwf:reminders />
+    <vwf:completeWithoutViewing value="false" />
+    <vwf:taskRequirement requirement="required" />
+</vwf:stepdetails>

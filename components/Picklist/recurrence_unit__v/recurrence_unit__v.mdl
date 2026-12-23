@@ -1,0 +1,21 @@
+RECREATE Picklist recurrence_unit__v (
+   label('Recurrence Unit'),
+   active(true),
+   Picklistentry days__v(
+      value('Days'),
+      order(0),
+      active(false)
+   ),
+   Picklistentry months__v(
+      value('Months'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry years__v(
+      value('Years'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

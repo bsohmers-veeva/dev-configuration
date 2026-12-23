@@ -1,0 +1,81 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.val_test_script_svo__v">
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="title__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="test_type__v" />
+            <vault:field reference="regression_test__v" />
+            <vault:field reference="test_run_number__v" />
+            <vault:spacer />
+            <vault:field reference="validation_inventory_item__v" />
+            <vault:field reference="validation_entity_version__v" />
+            <vault:field reference="is_template__v" />
+            <vault:field reference="name__v" />
+            <vault:control reference="val_app_test_script_user_control__v" name="author__c" label="Author" helpContent="Select the user from the list of available Validation Team members.">
+                <vault:bind property="fieldNameToControl" value="author__v" />
+            </vault:control>
+            <vault:control reference="val_test_co_author_selector_control__v" name="val_test_co_author_selector_control__c" label="Co-Authors" helpContent="Additional users designated as a co-author that can assist with authoring the test script." />
+            <vault:control reference="val_app_test_script_user_control__v" name="lead_executor__c" label="Lead Executor" helpContent="Select the user from the list of available Validation Team members.">
+                <vault:bind property="fieldNameToControl" value="executor__v" />
+            </vault:control>
+            <vault:field reference="source_script__v" />
+            <vault:field reference="test_protocol__v" />
+            <vault:field reference="deliverable__v" />
+            <vault:field reference="test_script_dry_run__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Setup Steps" name="setup_steps__c">
+        <vault:relatedObject relationship="test_steps_svo__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'setup_step__v'" applyOnCreate="true" />
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="step__v" width="200px" />
+            <vault:field reference="step_title__v" width="200px" />
+            <vault:field reference="procedure__v" width="200px" />
+            <vault:field reference="actual_results_setting__v" width="200px" />
+            <vault:field reference="result_label__v" width="200px" />
+            <vault:field reference="comment_allowed__v" width="200px" />
+            <vault:field reference="executor__v" width="200px" />
+            <vault:field reference="state__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Execution Steps" name="execution_steps__c">
+        <vault:relatedObject relationship="test_steps_svo__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'execution_step__v'" applyOnCreate="true" />
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="step__v" width="200px" />
+            <vault:field reference="step_title__v" width="200px" />
+            <vault:field reference="procedure__v" width="200px" />
+            <vault:field reference="expected_results__v" width="200px" />
+            <vault:field reference="attachment_setting__v" width="200px" />
+            <vault:field reference="comment_allowed__v" width="200px" />
+            <vault:field reference="executor__v" width="200px" />
+            <vault:field reference="state__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Test Script Execution Changes" name="test_script_execution_changes__c">
+        <vault:relatedObject relationship="test_script_execution_changes__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="change_action__v" width="200px" />
+            <vault:field reference="change_justification__v" width="200px" />
+            <vault:field reference="new_state__v" width="200px" />
+            <vault:field reference="original_state__v" width="200px" />
+            <vault:field reference="state__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="System Details" name="system_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="test_script_id__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

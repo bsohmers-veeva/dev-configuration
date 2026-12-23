@@ -1,0 +1,42 @@
+RECREATE Appsecurityrule supplier_questionnaire_checklist_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(false),
+   description(),
+   help_content(),
+   Appsecurityassignment audit_checklist_assign__v(
+      label(),
+      active(true),
+      appsecurityfield(),
+      field('Field.checklist_design__sys'),
+      object('Object.audit_checklist__sys'),
+      securityfield('Appsecurityfield.sq_checklist_field_asf__v'),
+      securityrule('Appsecurityrule.supplier_questionnaire_checklist_rule__v')
+   ),
+   Appsecurityassignment organization_checklist_assign__v(
+      label(),
+      active(true),
+      appsecurityfield(),
+      field('Field.checklist_design__sys'),
+      object('Object.qms_organization_checklist__sys'),
+      securityfield('Appsecurityfield.sq_checklist_field_asf__v'),
+      securityrule('Appsecurityrule.supplier_questionnaire_checklist_rule__v')
+   ),
+   Appsecurityassignment qualification_checklist_assign__v(
+      label(),
+      active(true),
+      appsecurityfield(),
+      field('Field.checklist_design__sys'),
+      object('Object.qoq_checklist__sys'),
+      securityfield('Appsecurityfield.sq_checklist_field_asf__v'),
+      securityrule('Appsecurityrule.supplier_questionnaire_checklist_rule__v')
+   ),
+   Appsecurityfield sq_checklist_field_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.checklist_design__sys'),
+      picklist(),
+      type('OBJECT')
+   )
+);

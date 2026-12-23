@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="ObsoleteExistingReadAndUnderstandTasks" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetPropertyToCurrentDate" property="Document.obsolete_date__c" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SendANotification" notificationTemplateName="qualobsoleteapprovalapproved__c" notificationUserIds="System" notificationGroupIds="all_document_control_users__c,all_qa_users__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

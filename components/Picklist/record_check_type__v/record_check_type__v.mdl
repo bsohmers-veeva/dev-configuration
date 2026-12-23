@@ -1,0 +1,21 @@
+RECREATE Picklist record_check_type__v (
+   label('Record Check Type'),
+   active(true),
+   Picklistentry recurrence_check__v(
+      value('Recurrence Check'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry duplicate_check__v(
+      value('Duplicate Check'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry record_suggestions__v(
+      value('Record Suggestions'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

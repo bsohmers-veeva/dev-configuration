@@ -1,0 +1,69 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.study__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="study_name__v" />
+            <vault:field reference="protocol_title__v" />
+            <vault:field reference="template_processing_status__v" />
+            <vault:field reference="system_aided_matrix_management__v" />
+            <vault:field reference="last_training_matrix_published_date__v" />
+            <vault:field reference="clinical_study_link__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Study Markets" name="study_countries__c">
+        <vault:relatedObject relationship="study_countries__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="country__v" width="200px" />
+            <vault:field reference="study__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Study Sites" name="study_sites__c">
+        <vault:relatedObject relationship="study_sites__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="study_country__v" width="200px" />
+            <vault:field reference="study__v" width="200px" />
+            <vault:field reference="organization__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Materials" name="materials__c">
+        <vault:relatedObject relationship="study_material__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="material__vr.name__v" width="200px" />
+            <vault:field reference="material__vr.external_id__v" width="200px" />
+            <vault:field reference="material__vr.short_description__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Deviations" name="quality_event_studies__c">
+        <vault:relatedObject relationship="quality_event_study__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="quality_event__v" width="200px" />
+            <vault:field reference="study__v" width="200px" />
+            <vault:field reference="study_country__v" width="200px" />
+            <vault:field reference="study_site__v" width="200px" />
+            <vault:field reference="quality_event__vr.name__v" width="200px" />
+            <vault:field reference="quality_event__vr.object_type__v" width="200px" />
+            <vault:field reference="quality_event__vr.awareness_date__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.date_closed__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.date_occurred__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.date_of_event__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.due_date__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.impact__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.justification__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.priority__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.response_due_date__qdm" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Batch Dispositions" name="batch_dispositions__c">
+        <vault:relatedObject relationship="study_disposition__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="disposition__vr.name__v" width="200px" />
+            <vault:field reference="disposition__vr.title__v" width="200px" />
+            <vault:field reference="disposition__vr.state__v" width="200px" />
+            <vault:field reference="disposition__vr.batch__v" width="200px" />
+            <vault:field reference="disposition__vr.disposition_plan__v" width="200px" />
+            <vault:field reference="disposition__vr.owner__v" width="200px" />
+            <vault:field reference="disposition__vr.organization__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

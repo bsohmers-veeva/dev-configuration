@@ -1,0 +1,13 @@
+RECREATE Jobmetadata remove_retention_schedule_bulk_job__v (
+   label('Remove Retention Schedule'),
+   active(true),
+   chunk_size(50),
+   continue_on_error(true),
+   description('This job asynchronously runs the Remove Retention Schedule bulk action over the selected documents. This action inactivates the existing Quality Document Retention Schedule records for the selected documents and moves the records into the Cancelled (cancelled__v) State Type.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qualitydocs.documentretentionmanagement.job.RemoveRetentionScheduleBulkJob'),
+   queue(),
+   single_instance_states('queued',
+      'running'),
+   timeout_duration()
+);

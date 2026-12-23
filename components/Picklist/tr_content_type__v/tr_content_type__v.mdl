@@ -1,0 +1,11 @@
+RECREATE Picklist tr_content_type__v (
+   label('Training Requirement Content Type'),
+   active(true),
+   Picklistentry e_learning__v(
+      value('E-Learning'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

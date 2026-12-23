@@ -1,0 +1,12 @@
+RECREATE Jobmetadata clin_to_study_training_user_management__v (
+   label('Clinical to Study Training User Management'),
+   active(true),
+   chunk_size(50),
+   continue_on_error(true),
+   description('Job that manages the creation of Study Training Vault Users based on changes to Clincial Vault Users associated with Study Team roles in studies that are connected to study training.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.connections.clinops.autocreatedomainuser.job.StudyTrainingDomainUserJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

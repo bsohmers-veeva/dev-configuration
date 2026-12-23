@@ -1,0 +1,11 @@
+RECREATE Docrelationshiptype haccp_plan_binder__v (
+   label('HACCP Plan Binder'),
+   active(true),
+   single_use(false),
+   target_doctype('haccp_reports__v.generated_haccp_documents__v.haccp_plan_binders__v'),
+   source_version_specific(false),
+   carry_forward_source_specific(false),
+   target_version_specific(false),
+   carry_forward_target_specific(false),
+   relationship_filter()
+);

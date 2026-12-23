@@ -1,0 +1,94 @@
+RECREATE Messagegroup qms_create_related_record__v (
+   label('QMS Create Related Record'),
+   active(true),
+   Message additional_options_section_title__v(
+      label(),
+      active(true),
+      default_value('Additional Options'),
+      system_managed(true)
+   ),
+   Message create_objects_permission__v(
+      label(),
+      active(true),
+      default_value('Create Related Record Error: You do not have permission to create the ${target_object_name} or ${target_join_name} record.'),
+      system_managed(true)
+   ),
+   Message crete_related_record_dialog_message__v(
+      label(),
+      active(true),
+      default_value('This action will create related records. Do you wish to continue?'),
+      system_managed(true)
+   ),
+   Message crete_related_record_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Create Related Record'),
+      system_managed(true)
+   ),
+   Message reference_record_mapping_section_header__v(
+      label(),
+      active(true),
+      default_value('Include Reference Records'),
+      system_managed(true)
+   ),
+   Message rrm_error__v(
+      label(),
+      active(true),
+      default_value('Each reference record mapping should have a Source-Reference Record and Target-Reference Record selected.'),
+      system_managed(true)
+   ),
+   Message rrm_source_ref_record__v(
+      label(),
+      active(true),
+      default_value('Source-Reference Record'),
+      system_managed(true)
+   ),
+   Message rrm_target_ref_record__v(
+      label(),
+      active(true),
+      default_value('Target-Reference Record'),
+      system_managed(true)
+   ),
+   Message source_reference_inactive__v(
+      label(),
+      active(true),
+      default_value('Create Related Record Error: The Source-Reference object [${source_reference_object}] is inactive.'),
+      system_managed(true)
+   ),
+   Message target_join_required_fields__v(
+      label(),
+      active(true),
+      default_value('Create Related Record Error: The record ${target_reference_object} has required fields without default values.'),
+      system_managed(true)
+   ),
+   Message target_reference_inactive__v(
+      label(),
+      active(true),
+      default_value('Create Related Record Error: The Target-Reference object [${target_reference_object}] is inactive.'),
+      system_managed(true)
+   ),
+   Message target_reference_object_typed__v(
+      label(),
+      active(true),
+      default_value('Create Related Record Error: The related reference record ${target_reference_object} has object types enabled. Please disable object types before running this action.'),
+      system_managed(true)
+   ),
+   Message tooltip_content__v(
+      label(),
+      active(true),
+      default_value('This section allows you to configure the creation of reference records when creating a related record. Please ensure all required, non-system fields on selected Target-Reference Objects have defaults configured so that the Create Related Record action can complete successfully.'),
+      system_managed(true)
+   ),
+   Message view_join_objects_permission__v(
+      label(),
+      active(true),
+      default_value('Create Related Record Error: User lacks permission to view either ${source_reference_object} or ${target_reference_object}.'),
+      system_managed(true)
+   ),
+   Message view_objects_permission__v(
+      label(),
+      active(true),
+      default_value('Create Related Record Error: You do not have permission to view the ${source_join_name} record.'),
+      system_managed(true)
+   )
+);

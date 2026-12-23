@@ -1,0 +1,39 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.val_test_step_additional_prompt__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="test_script__v" />
+            <vault:field reference="test_step__v" />
+            <vault:field reference="prompt_label__v" />
+            <vault:field reference="prompt_order__v" />
+            <vault:field reference="prompt_required__v" />
+            <vault:field reference="validation_inventory_item__v" />
+            <vault:field reference="text_instruction__v" />
+            <vault:field reference="fit_to_width__v" />
+            <vault:field reference="actual_text_response__v" />
+            <vault:field reference="actual_datetime_response__v" />
+            <vault:field reference="actual_number_response__v" />
+            <vault:field reference="unit_of_measure__v" />
+            <vault:field reference="author__v" />
+            <vault:field reference="executor__v" />
+            <vault:field reference="witness__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+            <vault:field reference="document_instruction__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

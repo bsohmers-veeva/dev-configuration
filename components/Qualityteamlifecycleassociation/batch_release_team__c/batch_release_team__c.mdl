@@ -1,0 +1,19 @@
+RECREATE Qualityteamlifecycleassociation batch_release_team__c (
+   label(),
+   active(true),
+   destination_state(),
+   initial_state(),
+   locked_in_states('Objectlifecyclestate.inactive_state__c'),
+   objectlifecycle('Objectlifecycle.lot_disposition_lifecycle__v'),
+   quality_team('Qualityteam.batch_release_team__c'),
+   Qualityteamroleassociation editor__c(
+      label(),
+      active(true),
+      constraining_role('Applicationrole.viewer__v'),
+      linked_application_role('Applicationrole.editor__v'),
+      locked_in_states(),
+      objectlifecycle('Objectlifecycle.lot_disposition_lifecycle__v'),
+      quality_team('Qualityteam.batch_release_team__c'),
+      quality_team_role('Qualityteamrole.editor__c')
+   )
+);

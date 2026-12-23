@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layoutProperties xmlns="https://www.veevavault.com/schema/vault-sdk/view-model" version="3">
+    <sectionDefinition name="resourcesSection" label="Resources Section" required="false">
+        <propertyDefinition name="showResourcesSection" label="Show Resources Section?" description="Whether to show the Resources Section on the Learner Homepage">
+            <dataType type="Boolean" required="true"/>
+            <default value="false"/>
+        </propertyDefinition>
+        <propertyDefinition name="trainingResources" label="Resources Section Label" description="Label for the Resources Section heading on the Learner Homepage">
+            <dataType type="String" required="true">
+                <stringTypeValidator maxLength="50"/>
+            </dataType>
+            <default value="Training Resources"/>
+        </propertyDefinition>
+        <propertyDefinition name="questionsAboutTraining" label="Questions Subsection Label" description="Label for the first subsection in the Resources Section">
+            <dataType type="String" required="true">
+                <stringTypeValidator maxLength="50"/>
+            </dataType>
+            <default value="Questions about Training"/>
+        </propertyDefinition>
+        <propertyDefinition name="questionsAboutTrainingText" label="Questions Subsection Value" description="Enter text up to 1500 characters for the Questions Subsection">
+            <dataType type="String" required="true">
+                <stringTypeValidator maxLength="1500"/>
+            </dataType>
+            <default value="Questions about Training Text"/>
+        </propertyDefinition>
+        <propertyDefinition name="links" label="Links Subsection Label" description="Label for the second subsection in the Resources Section">
+            <dataType type="String" required="false">
+                <stringTypeValidator maxLength="50"/>
+            </dataType>
+        </propertyDefinition>
+        <propertyDefinition name="linkOneLabel" label="Link 1 Label" description="Label for the 1st link">
+            <dataType type="String" required="false">
+                <stringTypeValidator maxLength="50"/>
+            </dataType>
+        </propertyDefinition>
+        <propertyDefinition name="linkOneValue" label="Link 1 Value" description="URL for the 1st link">
+            <dataType type="String" required="false"/>
+            <regExValidator name="linkUrlValidator" expression="^$|^(http|https)://.*|^www\..*" errorMessageKey="quality_common__v.invalid_url_error__v"/>
+        </propertyDefinition>
+        <propertyDefinition name="linkTwoLabel" label="Link 2 Label" description="Label for the 2nd link">
+            <dataType type="String" required="false">
+                <stringTypeValidator maxLength="50"/>
+            </dataType>
+        </propertyDefinition>
+        <propertyDefinition name="linkTwoValue" label="Link 2 Value" description="URL for the 2nd link">
+            <dataType type="String" required="false"/>
+            <regExValidator name="linkUrlValidator" expression="^$|^(http|https)://.*|^www\..*" errorMessageKey="quality_common__v.invalid_url_error__v"/>
+        </propertyDefinition>
+        <propertyDefinition name="linkThreeLabel" label="Link 3 Label" description="Label for the 3rd link">
+            <dataType type="String" required="false">
+                <stringTypeValidator maxLength="50"/>
+            </dataType>
+        </propertyDefinition>
+        <propertyDefinition name="linkThreeValue" label="Link 3 Value" description="URL for the 3rd link">
+            <dataType type="String" required="false"/>
+            <regExValidator name="linkUrlValidator" expression="^$|^(http|https)://.*|^www\..*" errorMessageKey="quality_common__v.invalid_url_error__v"/>
+        </propertyDefinition>
+        <propertyDefinition name="linkFourLabel" label="Link 4 Label" description="Label for the 4th link">
+            <dataType type="String" required="false">
+                <stringTypeValidator maxLength="50"/>
+            </dataType>
+        </propertyDefinition>
+        <propertyDefinition name="linkFourValue" label="Link 4 Value" description="URL for the 4th link">
+            <dataType type="String" required="false"/>
+            <regExValidator name="linkUrlValidator" expression="^$|^(http|https)://.*|^www\..*" errorMessageKey="quality_common__v.invalid_url_error__v"/>
+        </propertyDefinition>
+        <propertyDefinition name="linkFiveLabel" label="Link 5 Label" description="Label for the 5th link">
+            <dataType type="String" required="false">
+                <stringTypeValidator maxLength="50"/>
+            </dataType>
+        </propertyDefinition>
+        <propertyDefinition name="linkFiveValue" label="Link 5 Value" description="URL for the 5th link">
+            <dataType type="String" required="false"/>
+            <regExValidator name="linkUrlValidator" expression="^$|^(http|https)://.*|^www\..*" errorMessageKey="quality_common__v.invalid_url_error__v"/>
+        </propertyDefinition>
+    </sectionDefinition>
+    <sectionDefinition name="filters" label="Filters" required="false">
+        <propertyDefinition name="additionalFilters" label="Additional Filters" description="Object fields associated with Curriculum that users can use to filter the list of Training Assignments">
+            <dataType type="Component" required="false" multiValue="List">
+                <componentType value="Object.Field"/>
+            </dataType>
+            <editor>
+                <control reference="training_related_object_field_control__v">
+                    <property name="objectName" value="curriculum__v"/>
+                </control>
+            </editor>
+        </propertyDefinition>
+    </sectionDefinition>
+</layoutProperties>

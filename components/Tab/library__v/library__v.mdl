@@ -1,0 +1,11 @@
+RECREATE Tab library__v (
+   active(true),
+   all_view_label('All Library'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Library'),
+   my_view_label('My Library'),
+   order(1300),
+   parent(),
+   recent_view_label('Recent Library')
+);

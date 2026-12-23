@@ -1,0 +1,31 @@
+RECREATE Vsmentity dashboard__sys (
+   label('Dashboard'),
+   active(true),
+   description('Represents a single dashboard setup in Vault. Dashboards are utilized to visualize data from Vault Reports.'),
+   synonyms('chart',
+      'visualization'),
+   target('Object.dashboard__sys'),
+   target_label('Dashboard'),
+   Vsmfield description__sys(
+      label('Description'),
+      active(false),
+      description('User defined free text that describes the purpose and intended use of this dashboard.'),
+      example_values(),
+      synonyms('purpose'),
+      target('description__sys'),
+      target_label('Description'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield tags__sys(
+      label('Tags'),
+      active(false),
+      description('Used to categorize and group dashboards together based on their purpose. Leverages the Report Type picklist, which can be customized per Vault.'),
+      example_values(),
+      synonyms('category'),
+      target('tags__sys'),
+      target_label('Tags'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qdocs_nudge_notification__v (
+   label('QDocs Nudge Notification'),
+   active(true),
+   description('This Notification Template is used to send a notification (nudge) to a user from the QualityDocs homepages.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('${Custom.subject}'),
+   notification('<p>${Custom.message}</p><p><br><br></p><p>Access your task(s) from the Homepage here: <a href="${taskHome}">${taskHome}</a></p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

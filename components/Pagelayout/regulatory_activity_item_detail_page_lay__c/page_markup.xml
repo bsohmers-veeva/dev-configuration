@@ -1,0 +1,43 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.regulatory_activity_item__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="impacted_market__v" />
+            <vault:field reference="authorization_effective_date__v" />
+            <vault:field reference="regulatory_change_item__v" />
+            <vault:field reference="change_control_qe__v" />
+            <vault:field reference="local_disposition__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Details" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="deleted_in_rim__v" />
+            <vault:field reference="rim_event_id__v" />
+            <vault:field reference="activity_name__v" />
+            <vault:field reference="event_name__v" />
+            <vault:field reference="rim_activity_id__v" />
+            <vault:field reference="rim_regulatory_objective_id__v" />
+            <vault:field reference="ro_initial_submission_date__v" />
+            <vault:field reference="initial_submission_name__v" />
+            <vault:field reference="rim_initial_submission_id__v" />
+            <vault:field reference="ro_name__v" />
+            <vault:field reference="ro_actual_approval_date__v" />
+            <vault:field reference="ro_lifecycle_state__v" />
+            <vault:field reference="event_lifecycle_state__v" />
+            <vault:field reference="event_complete_date__v" />
+            <vault:field reference="activity_lifecycle_state__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Batch Disposition Items" name="batch_disposition_items__c">
+        <vault:relatedObject relationship="batch_disposition_item__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="check__v" width="200px" />
+            <vault:field reference="document__v" width="200px" />
+            <vault:field reference="check_task__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

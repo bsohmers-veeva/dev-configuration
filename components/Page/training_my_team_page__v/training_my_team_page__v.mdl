@@ -1,0 +1,14 @@
+RECREATE Page training_my_team_page__v (
+   label('Veeva Training: My Team Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('training_my_team_page__v'),
+   description('The My Team Page is a one-stop place for Managers to track and manage their direct team’s training.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.myteampage.page.MyTeamPageController'),
+   url_path_name('my-team')
+);

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation quality_batch_rejected__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.quality_batch_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.rejected_state__c'),
+   state_type('Lifecyclestatetype.rejected_state_type__v')
+);

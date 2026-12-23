@@ -1,0 +1,21 @@
+RECREATE Tabcollection qms__v (
+   label('QMS'),
+   active(false),
+   help_content(),
+   Tabcollectionitem inspections_tab__v(
+      label(),
+      active(false),
+      tabs(),
+      order(0),
+      tab('Tab.inspections_tab__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem inspector_portal_tab__v(
+      label(),
+      active(false),
+      tabs(),
+      order(1),
+      tab('Tab.inspector_portal_tab__v'),
+      type('Tab')
+   )
+);

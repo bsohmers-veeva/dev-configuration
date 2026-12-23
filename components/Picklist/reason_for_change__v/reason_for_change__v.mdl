@@ -1,0 +1,16 @@
+RECREATE Picklist reason_for_change__v (
+   label('Reason for Change'),
+   active(true),
+   Picklistentry input_error__v(
+      value('Input Error'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry other_jusitification_req__v(
+      value('Other, Justification Required'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

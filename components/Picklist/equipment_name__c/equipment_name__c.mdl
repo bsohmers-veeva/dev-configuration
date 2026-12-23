@@ -1,0 +1,16 @@
+RECREATE Picklist equipment_name__c (
+   label('Equipment Name'),
+   active(false),
+   Picklistentry equipment_a__c(
+      value('Equipment A'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry equipment_b__c(
+      value('Equipment B'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

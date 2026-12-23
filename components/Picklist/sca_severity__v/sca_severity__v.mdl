@@ -1,0 +1,21 @@
+RECREATE Picklist sca_severity__v (
+   label('SCA Severity'),
+   active(true),
+   Picklistentry mild__v(
+      value('Mild'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry moderate__v(
+      value('Moderate'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry severe__v(
+      value('Severe'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

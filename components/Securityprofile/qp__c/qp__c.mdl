@@ -1,0 +1,6 @@
+RECREATE Securityprofile qp__c (
+   label('QP'),
+   active(true),
+   description(),
+   permission_sets('copy_of_batch_release_batch_disposition__c')
+);

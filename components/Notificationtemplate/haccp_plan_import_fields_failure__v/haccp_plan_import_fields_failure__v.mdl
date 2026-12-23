@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate haccp_plan_import_fields_failure__v (
+   label('Import Translatable Fields Failure'),
+   active(true),
+   description('Notification template notifying user that the Import Translatable Fields Job of the HACCP Plan failed.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Error importing ${Custom.haccpPlanObjectLabel} translatable fields'),
+   notification('Vault encountered an error when importing translatable fields for ${Custom.haccpPlanObjectLabel} record <a href="${Custom.recordUrl}">${Custom.recordName}</a>. Contact a System Administrator to check the job logs for more details.'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

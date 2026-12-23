@@ -1,0 +1,16 @@
+RECREATE Picklist vps_type_of_report__v (
+   label('Type of Report'),
+   active(true),
+   Picklistentry individual__v(
+      value('Individual'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry summary__v(
+      value('Summary'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

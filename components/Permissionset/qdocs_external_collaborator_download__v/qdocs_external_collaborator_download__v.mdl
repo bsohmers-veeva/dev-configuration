@@ -1,0 +1,8 @@
+RECREATE Permissionset qdocs_external_collaborator_download__v (
+   label('QDocs: External Collaborator Download'),
+   active(true),
+   description('This permission set is used by Quality Automation to grant the appropriate rights to users automatically created for QualityDocs External Collaboration to download the document they collaborated on.'),
+   page.qdocs_ext_collab_doc_download_page__v.page_actions('view'),
+   vault_actions.api('access_api'),
+   vault_actions.document('download_rendition')
+);

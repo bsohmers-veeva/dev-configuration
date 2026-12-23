@@ -1,0 +1,12 @@
+RECREATE Jobmetadata migrate_checklist_response_field_values__sys (
+   label('Migrate Checklist Response Field Values'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job migrates checklist response field values'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.system.job.MigrateChecklistResponseFieldValuesJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

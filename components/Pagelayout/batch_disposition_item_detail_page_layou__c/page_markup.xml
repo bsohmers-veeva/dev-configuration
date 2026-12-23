@@ -1,0 +1,30 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.batch_disposition_item__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="title__v" />
+            <vault:field reference="document__v" />
+            <vault:field reference="quality_event__v" />
+            <vault:field reference="deviation__v" />
+            <vault:field reference="change_control__v" />
+            <vault:field reference="complaint__v" />
+            <vault:field reference="check__v" />
+            <vault:field reference="checked__v" />
+            <vault:field reference="completion_date__v" />
+            <vault:field reference="lab_investigation__v" />
+            <vault:field reference="input_batch_disposition__v" />
+            <vault:field reference="input_batch__v" />
+            <vault:field reference="document_specific_version__v" />
+            <vault:field reference="check_task__v" />
+            <vault:field reference="item_material__v" />
+            <vault:field reference="qualification__v" />
+            <vault:field reference="regulatory_activity_item__v" />
+            <vault:field reference="dependent_disposition_plan_id__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Sytstem Info" name="system_info__c">
+        <vault:detailform type="One-Column" />
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

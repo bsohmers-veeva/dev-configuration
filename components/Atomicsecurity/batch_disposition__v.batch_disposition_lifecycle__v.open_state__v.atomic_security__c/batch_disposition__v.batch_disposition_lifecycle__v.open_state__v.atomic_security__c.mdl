@@ -1,0 +1,15 @@
+RECREATE Atomicsecurity batch_disposition__v.batch_disposition_lifecycle__v.open_state__v.atomic_security__c (
+   label('Batch Disposition-Batch Disposition -Open'),
+   active(true),
+   object('Object.batch_disposition__v'),
+   object_lifecycle('Objectlifecycle.batch_disposition_lifecycle__v'),
+   state('Objectlifecyclestate.open_state__v'),
+   Actionsecurity DEFAULT.hide__v.action_security__c(
+      label('DEFAULT-Hide'),
+      active(true),
+      role('Objectlifecyclerole.DEFAULT'),
+      type('hide__v'),
+      object_actions(),
+      lifecycle_actions('Objectlifecyclestateuseraction.open_state__v.change_state_to_in_review_useraction1__c')
+   )
+);

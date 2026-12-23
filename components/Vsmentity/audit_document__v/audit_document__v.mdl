@@ -1,0 +1,11 @@
+RECREATE Vsmentity audit_document__v (
+   label('Audit-Document'),
+   active(true),
+   description('Represents the association between an audit and a document. This object links audit records to relevant supporting documents, such as evidence, reports, or reference materials tied to a specific audit. It is commonly used to track which documents were reviewed, generated, or referenced during an audit event.'),
+   synonyms('audit doc',
+      'audit record',
+      'audit file',
+      'inspection document'),
+   target('Object.audit_document__v'),
+   target_label('Audit-Document')
+);

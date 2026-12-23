@@ -1,0 +1,129 @@
+RECREATE Objecttype field_corrective_action__v.field_action__v (
+   label('Field Action'),
+   label_plural('Field Actions'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield cancellation_justification__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield closure_summary__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_closed__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield date_initiated__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield date_issue_identified__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield department__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield due_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield field_action_recommended_yn__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield field_action_request_reason__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield field_actions_picklist__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield issue_description__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield issue_source__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield recommended_field_actions__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield title__v(
+      source('custom'),
+      required(false)
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Permissionset batchrelease_share_disposition__v (
+   label('Batch Release: Batch Disposition Share'),
+   active(true),
+   description('This permission set will be given to Share Users so they can view all shared Dispositions.'),
+   object.batch_disposition__v.batch__v.field_actions('read'),
+   object.batch_disposition__v.gmp_disposition__v.object_actions('read'),
+   object.batch_disposition__v.market_ship_decision__v.object_actions('read'),
+   object.batch_disposition__v.title__v.field_actions('read'),
+   page.share_disposition_page__v.page_actions('view'),
+   vault_actions.document('download_document',
+      'download_rendition')
+);

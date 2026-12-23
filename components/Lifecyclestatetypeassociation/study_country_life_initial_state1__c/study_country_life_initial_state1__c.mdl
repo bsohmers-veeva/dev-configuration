@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation study_country_life_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.study_country_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.candidate_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

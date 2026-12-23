@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation role_qual_criteria_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.role_qual_criteria_status_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.planned_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

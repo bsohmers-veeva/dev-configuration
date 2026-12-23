@@ -1,0 +1,16 @@
+RECREATE Picklist val_actual_results_setting__v (
+   label('Actual Results Setting'),
+   active(true),
+   Picklistentry actual_results_required__v(
+      value('Actual Results Required'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry actual_results_disabled__v(
+      value('Actual Results Disabled'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

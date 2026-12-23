@@ -1,0 +1,11 @@
+RECREATE Vsmentity assessment_product__v (
+   label('Assessment - Product'),
+   active(true),
+   description('Represents the association between an assessment and a specific product, capturing product-level evaluation data within the context of a broader assessment process. This object is used in life sciences and regulatory workflows to track which products are subject to a given assessment, such as safety reviews, quality evaluations, or compliance checks. It serves as a junction or detail record linking assessments to their relevant product scope, enabling users to query which products are under review or have been evaluated.'),
+   synonyms('product assessment',
+      'product evaluation',
+      'product review',
+      'assessment product link'),
+   target('Object.assessment_product__v'),
+   target_label('Assessment - Product')
+);

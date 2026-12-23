@@ -1,0 +1,16 @@
+RECREATE Picklist ae_code_relation__v (
+   label('Code Relation'),
+   active(true),
+   Picklistentry suspect_of__v(
+      value('Suspect Of'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry fear_of__v(
+      value('Fear Of'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

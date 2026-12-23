@@ -1,0 +1,8 @@
+RECREATE Pagelayout material_sample_definition_method_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Material Sample Definition Method Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

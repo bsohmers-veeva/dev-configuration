@@ -1,0 +1,12 @@
+RECREATE Jobmetadata vps_process_reportability_assessment_job__v (
+   label('VPS: Process Reportability Assessment'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Processes the Reportability Assessment for all eligible countries'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.surveillance.assessment.jobs.ProcessReportabilityAssessmentJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,22 @@
+RECREATE Notificationtemplate val_unlink_entity_from_family_success__v (
+   label('Val Remove Entity from Family Success'),
+   active(true),
+   description('The notification sent to a user after successfully removing a Validation Entity from an Entity Family.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_inventory_item__v'),
+   subject('Successfully synchronized Validation Entity with Entity Family'),
+   notification('
+<p>The job to remove entity ${Custom.inventoryItemLink} from entity family ${Custom.previousEntityFamilyLink} has completed.<br/>
+<br/>
+${Custom.numReqEntVerRecordsDeleted} requirement entity version records were deleted.
+<br/>
+${Custom.numReqEntVerRecordsInUse} requirement entity version records could not be deleted because they are linked to a test step. <a href="${Custom.jobLogLink}">Download</a> the log file.</p>'),
+   email_body('
+<p>The job to remove entity ${Custom.inventoryItemLink} from entity family ${Custom.previousEntityFamilyLink} has completed.<br/>
+<br/>
+${Custom.numReqEntVerRecordsDeleted} requirement entity version records were deleted.
+<br/>
+${Custom.numReqEntVerRecordsInUse} requirement entity version records could not be deleted because they are linked to a test step. <a href="${Custom.jobLogLink}">Download</a> the log file.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,27 @@
+RECREATE Job vps_trans_msg_reconciliation_job__v (
+   active(false),
+   active_after_clone(false),
+   auto_complete_workflow_step(false),
+   day_of_month(0),
+   hourly_interval(),
+   label('VPS: Transmission Message Reconciliation'),
+   month_repeat_type(),
+   owner('group:Group.system_administrators__v'),
+   priority('normal'),
+   repeat_on_days(),
+   schedule('daily'),
+   Sdkbatchjobaction vps_trans_msg_reconciliation_job__v(
+      job_metadata('Jobmetadata.vps_trans_msg_reconciliation_job__v'),
+      label('VPS: Transmission Message Reconciliation'),
+      parameters(),
+      primary_action(true)
+   ),
+   time('2:00'),
+   timezone('GMT'),
+   trigger_date(),
+   type('Jobtype.sdk_batch_job__v'),
+   usages(),
+   use_vault_time(false),
+   week_day(),
+   week_number(0)
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata create_default_batch_dispositions_job__v (
+   label('Create Default Batch Disposition Checks Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job is responsible for creating the default batch dispositions checks for a disposition'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.batchrelease.core.job.CreateDefaultBatchDispositionsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

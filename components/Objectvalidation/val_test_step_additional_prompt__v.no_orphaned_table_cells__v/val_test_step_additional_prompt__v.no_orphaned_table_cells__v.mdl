@@ -1,0 +1,11 @@
+RECREATE Objectvalidation val_test_step_additional_prompt__v.no_orphaned_table_cells__v (
+   label('No Orphaned Table Cells'),
+   active(true),
+   expression('Or(
+        isBlank(test_step__v),
+        isBlank(test_step__vr.test_step_table__v),
+        Not(isBlank(table_column_definition__v)))'),
+   description('This validation rule ensures that Column Definition is populated if Test Step is part of Test Step Table.'),
+   error_message('Additional Prompts cannot be added directly to a row. Please define the prompt in the parent Test Step Table first.'),
+   error_location('test_step__v')
+);

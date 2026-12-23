@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate urgent_inspection_request__v (
+   label('URGENT – High Priority Request'),
+   active(true),
+   description('Notification utilized in the Audit Room.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.audit__qdm'),
+   subject('URGENT – High Priority Request'),
+   notification('<p> You have been assigned a high-priority inspection request related to <a href=${Custom.auditRecordUrl}>${Custom.auditRecordName}</a>. This request requires your immediate attention to ensure timely and accurate fulfillment in support of the ongoing inspection. </p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

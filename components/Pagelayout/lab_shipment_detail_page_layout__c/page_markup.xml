@@ -1,0 +1,20 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.lims_lab_shipment__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="courier__v" />
+            <vault:field reference="date_sent__v" />
+            <vault:field reference="destination__v" />
+            <vault:field reference="tracking_id__v" />
+            <vault:field reference="tracking_url__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+</vault:page>

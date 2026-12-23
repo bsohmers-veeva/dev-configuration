@@ -1,0 +1,8 @@
+RECREATE Pagelayout dev355279a_detail_page_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('DEV-355279a Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

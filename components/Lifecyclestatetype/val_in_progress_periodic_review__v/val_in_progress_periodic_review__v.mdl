@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype val_in_progress_periodic_review__v (
+   label('In Progress Periodic Review'),
+   active(true),
+   description('This state type identifies the state of periodic reviews which are in progress and is used by the standard job which automatically transitions periodic reviews from upcoming to in progress states.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.val_periodic_review_lifecycle__v'),
+   state_required(true)
+);

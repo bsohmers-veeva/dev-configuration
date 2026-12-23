@@ -1,0 +1,134 @@
+RECREATE Objectworkflow curriculum_periodic_review__v (
+   label('Curriculum Periodic Review'),
+   active(true),
+   object_lifecycles('Objectlifecycle.envelope_lifecycle__sys'),
+   document_content_lifecycle(),
+   record_content_lifecycle('Objectlifecycle.curriculum_periodic_review_lifecycle__v'),
+   description('Workflow for reviewing curricula that have reached their periodic review date.'),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('OneOrMany'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep evaluate_resolution_verdicts__c(
+      label('Action: Evaluate Resolution Verdicts'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.decision_resolve_verdicts__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.evaluate_resolution_verdicts__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep evaluate_verdicts__c(
+      label('Action: Evaluate Verdicts'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.decision_verdicts__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.evaluate_verdicts__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_state_completed__c(
+      label('CS: Completed'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_completed__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_state_in_review__c(
+      label('CS: In Periodic Review'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.review__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_in_review__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_state_in_admin_review__c(
+      label('CS: In Training Administrator Review'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.training_admin_review__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_in_admin_review__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_state_reviewer_complete__c(
+      label('CS: Reviewer Review Complete'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.change_state_in_admin_review__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_reviewer_complete__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep decision_admin_verdict__c(
+      label('Decision: Admin Verdict'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.decision_admin_verdict__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep decision_resolve_verdicts__c(
+      label('Decision: Resolve Verdicts'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.decision_resolve_verdicts__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep decision_verdicts__c(
+      label('Decision: Verdicts'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.decision_verdicts__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.change_state_in_review__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep resolve_verdicts__c(
+      label('Task: Resolve Verdicts'),
+      type('contenttask'),
+      next_steps('Objectworkflowstep.evaluate_resolution_verdicts__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.resolve_verdicts__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep review__c(
+      label('Task: Review Curriculum'),
+      type('contenttask'),
+      next_steps('Objectworkflowstep.evaluate_verdicts__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.review__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep training_admin_review__c(
+      label('Task: Training Administrator Review'),
+      type('contenttask'),
+      next_steps('Objectworkflowstep.decision_admin_verdict__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.training_admin_review__c.step_detail.xml),
+      description()
+   )
+);

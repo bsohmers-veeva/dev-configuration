@@ -1,0 +1,8 @@
+RECREATE Objectaction inspection_request_lab_investigation__v.secure_audit_trail__sys (
+   label('Audit Trail'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.SecureAuditTrail'),
+   active(true),
+   available_all_states(true)
+);

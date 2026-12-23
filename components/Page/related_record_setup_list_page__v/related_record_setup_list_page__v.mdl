@@ -1,0 +1,14 @@
+RECREATE Page related_record_setup_list_page__v (
+   label('All Related Record Setups'),
+   active(true),
+   client_distribution(),
+   default_client_code('related_record_setup_list_page__v'),
+   description('This page lists the existing Related Record Setup Configurations.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qms.createrelatedrecord.page.controller.RelatedRecordSetupPageController'),
+   url_path_name('related-record-setup-list')
+);

@@ -1,0 +1,261 @@
+RECREATE Picklist body_part_affected__v (
+   label('Body Part Affected'),
+   active(true),
+   Picklistentry abdomen__v(
+      value('Abdomen'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry ankle_right__v(
+      value('Ankle (Right)'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry ankle_left__v(
+      value('Ankle (Left)'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry arm_right__v(
+      value('Arm (Right)'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry arm_left__v(
+      value('Arm (Left)'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry back__v(
+      value('Back'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry brain__v(
+      value('Brain'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry ear_right__v(
+      value('Ear (Right)'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry ear_left__v(
+      value('Ear (Left)'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry elbow_right__v(
+      value('Elbow (Right)'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry elbow_left__v(
+      value('Elbow (Left)'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry eye_right__v(
+      value('Eye (Right)'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry eye_left__v(
+      value('Eye (Left)'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry face__v(
+      value('Face'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry finger_right__v(
+      value('Finger (Right)'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry finger_left__v(
+      value('Finger (Left)'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry foot_right__v(
+      value('Foot (Right)'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry foot_left__v(
+      value('Foot (Left)'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry hand_right__v(
+      value('Hand (Right)'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry hand_left__v(
+      value('Hand (Left)'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry head__v(
+      value('Head'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry hip_right__v(
+      value('Hip (Right)'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry hip_left__v(
+      value('Hip (Left)'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry jaw__v(
+      value('Jaw'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry knee_right__v(
+      value('Knee (Right)'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry knee_left__v(
+      value('Knee (Left)'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry leg_right__v(
+      value('Leg (Right)'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry leg_left__v(
+      value('Leg (Left)'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry mouth__v(
+      value('Mouth'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry neck__v(
+      value('Neck'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry nose__v(
+      value('Nose'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry scalp__v(
+      value('Scalp'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry shoulder_right__v(
+      value('Shoulder (Right)'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry shoulder_left__v(
+      value('Shoulder (Left)'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry skin__v(
+      value('Skin'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry skull__v(
+      value('Skull'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry teeth__v(
+      value('Teeth'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry thigh_right__v(
+      value('Thigh (Right)'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry thigh_left__v(
+      value('Thigh (Left)'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry toe_right__v(
+      value('Toe (Right)'),
+      order(39),
+      active(true)
+   ),
+   Picklistentry toe_left__v(
+      value('Toe (Left)'),
+      order(40),
+      active(true)
+   ),
+   Picklistentry trunk__v(
+      value('Trunk'),
+      order(41),
+      active(true)
+   ),
+   Picklistentry wrist_right__v(
+      value('Wrist (Right)'),
+      order(42),
+      active(true)
+   ),
+   Picklistentry wrist_left__v(
+      value('Wrist (Left)'),
+      order(43),
+      active(true)
+   ),
+   Picklistentry circulatory_system__v(
+      value('Circulatory System'),
+      order(44),
+      active(true)
+   ),
+   Picklistentry digestive_system__v(
+      value('Digestive System'),
+      order(45),
+      active(true)
+   ),
+   Picklistentry excretory_system__v(
+      value('Excretory System'),
+      order(46),
+      active(true)
+   ),
+   Picklistentry musculo_skeletal_system__v(
+      value('Musculo - Skeletal System'),
+      order(47),
+      active(true)
+   ),
+   Picklistentry nervous_system__v(
+      value('Nervous System'),
+      order(48),
+      active(true)
+   ),
+   Picklistentry respiratory_system__v(
+      value('Respiratory System'),
+      order(49),
+      active(true)
+   ),
+   Picklistentry reproductive_system__v(
+      value('Reproductive System'),
+      order(50),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

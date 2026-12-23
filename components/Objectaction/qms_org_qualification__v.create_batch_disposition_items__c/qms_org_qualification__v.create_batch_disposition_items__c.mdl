@@ -1,0 +1,8 @@
+RECREATE Objectaction qms_org_qualification__v.create_batch_disposition_items__c (
+   label('Create Batch Disposition Items'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.batchrelease.core.action.createitems.CreateQualificationItemsAction'),
+   active(true),
+   available_all_states(false)
+);

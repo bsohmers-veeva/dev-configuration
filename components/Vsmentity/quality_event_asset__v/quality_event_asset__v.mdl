@@ -1,0 +1,40 @@
+RECREATE Vsmentity quality_event_asset__v (
+   label('Quality Event-Asset'),
+   active(false),
+   description('A junction object that links quality events to the specific assets involved in or affected by those events. This relationship object enables traceability between quality events and the physical or logical assets (such as equipment, instruments, machines) associated with them. It is commonly used in quality management workflows to track which assets are implicated in a quality event, supporting investigations, impact assessments, and corrective action processes.'),
+   synonyms('QE asset',
+      'quality event asset link',
+      'event-asset relationship',
+      'impacted asset',
+      'related asset'),
+   target('Object.quality_event_asset__v'),
+   target_label('Quality Event-Asset'),
+   Vsmfield asset__v(
+      label('Asset'),
+      active(false),
+      description('Reference to the asset (e.g., equipment, instrument, or device) associated with this quality event. Use this field to identify which physical or tracked asset is linked to a quality event.'),
+      example_values(),
+      synonyms('equipment',
+         'device',
+         'instrument',
+         'affected asset'),
+      target('asset__v'),
+      target_label('Asset'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield quality_event__v(
+      label('Quality Event'),
+      active(false),
+      description('Reference to the parent quality event record that this asset is associated with. Use this field to trace which quality event involves the related asset.'),
+      example_values(),
+      synonyms('QE',
+         'quality issue',
+         'event',
+         'linked event'),
+      target('quality_event__v'),
+      target_label('Quality Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

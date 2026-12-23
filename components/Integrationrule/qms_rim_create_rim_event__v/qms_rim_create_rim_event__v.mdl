@@ -1,0 +1,37 @@
+RECREATE Integrationrule qms_rim_create_rim_event__v (
+   label('QMS RIM: Create RIM Event'),
+   active(true),
+   connection('qms_to_rim__v'),
+   integration_point('regulatory_event_created__v'),
+   primary_query_object(),
+   Fieldrule impact_assessment_rim_event_id__v(
+      label('RIM Event ID on Impact Assessment'),
+      active(true),
+      query_object('event__rim'),
+      query_field('id'),
+      target_object('Object.change_control_impact_assessment__v'),
+      target_object_field('Field.rim_event_guid__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type(),
+      target_field_lookup()
+   ),
+   Fieldrule quality_event_rim_event_id__v(
+      label('RIM Event ID on Quality Event'),
+      active(true),
+      query_object('event__rim'),
+      query_field('id'),
+      target_object('Object.quality_event__qdm'),
+      target_object_field('Field.rim_event_guid__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type(),
+      target_field_lookup()
+   )
+);

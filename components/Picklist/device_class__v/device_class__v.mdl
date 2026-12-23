@@ -1,0 +1,96 @@
+RECREATE Picklist device_class__v (
+   label('Device Class'),
+   active(true),
+   Picklistentry mddaimdd__v(
+      value('MDD/AIMDD'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry ivdd__v(
+      value('IVDD'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry mdr__v(
+      value('MDR'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry ivdr__v(
+      value('IVDR'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry i__v(
+      value('I'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry ii__v(
+      value('II'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry iii__v(
+      value('III'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry iv__v(
+      value('IV'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry old__v(
+      value('Old'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry controlled_class4__v(
+      value('Highly controlled medical device (Class IV)'),
+      order(9),
+      active(false)
+   ),
+   Picklistentry controlled_class3__v(
+      value('Highly controlled medical device (Class III)'),
+      order(10),
+      active(false)
+   ),
+   Picklistentry controlled_device__v(
+      value('Controlled medical device'),
+      order(11),
+      active(false)
+   ),
+   Picklistentry general_medical_device__v(
+      value('General medical device'),
+      order(12),
+      active(false)
+   ),
+   Picklistentry combination_device__v(
+      value('Combination product (drug)'),
+      order(13),
+      active(false)
+   ),
+   Picklistentry standalone_class4__v(
+      value('Stand-alone program (Class IV)'),
+      order(14),
+      active(false)
+   ),
+   Picklistentry standalone_class3__v(
+      value('Stand-alone program (Class III)'),
+      order(15),
+      active(false)
+   ),
+   Picklistentry standalone_class2__v(
+      value('Stand-alone program (Class II)'),
+      order(16),
+      active(false)
+   ),
+   Picklistentry unknown__v(
+      value('Unknown'),
+      order(17),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

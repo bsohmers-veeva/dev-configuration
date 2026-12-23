@@ -1,0 +1,8 @@
+RECREATE Objectvalidation training_assignment__v.no_auto_unlock_on_direct_assignment__v (
+   label('No Auto Unlock On Direct Assignment'),
+   active(true),
+   expression('Not(And(picklistEquals(creation_source__v, Picklist.creation_source__v.direct_assignment__v), auto_unlock__v))'),
+   description('This validation rule ensures that ‘Auto Unlock?‘ is not able to be set to ‘Yes’ for Direct Assignment.'),
+   error_message('Auto Unlock is not applicable on Direct Assignment.'),
+   error_location('auto_unlock__v')
+);

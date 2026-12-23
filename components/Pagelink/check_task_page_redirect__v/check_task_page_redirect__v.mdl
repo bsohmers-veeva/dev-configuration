@@ -1,0 +1,11 @@
+RECREATE Pagelink check_task_page_redirect__v (
+   label('Check Task Page Redirect'),
+   description('Redirects check task records to the Batch Release Page of their disposition'),
+   url('https://{{Vault.domain}}/ui/#app/page/{{Page.url_path_name}}?check_id={{Object.id}}'),
+   mode('View'),
+   page_type('Object'),
+   object('Object.batch_disposition_check_task__v'),
+   active(true),
+   disable_type_select(false),
+   page('Page.batch_release_page__v')
+);

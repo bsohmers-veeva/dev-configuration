@@ -1,0 +1,166 @@
+RECREATE Messagegroup qms_language_translations__v (
+   label('QMS Automated Language Translation'),
+   active(true),
+   Message action_complete_with_skipped_fields__v(
+      label(),
+      active(true),
+      default_value('Translate Record Action Completed - Some Fields Not Translated.'),
+      system_managed(true)
+   ),
+   Message description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message field_inactive__v(
+      label(),
+      active(true),
+      default_value('field inactive'),
+      system_managed(true)
+   ),
+   Message fields_not_transl_due_to_richtext_msg__v(
+      label(),
+      active(true),
+      default_value('Translation of field(s) ${fieldsNotTranslatedDueToRichText} failed because rich text fields require either the source or target language to be English.'),
+      system_managed(true)
+   ),
+   Message fields_not_transl_due_to_source_msg__v(
+      label(),
+      active(true),
+      default_value('Text in "${fieldsNotTranslatedDueToSourceField}" exceeds maximum text length supported for translation. Please shorten and retry.'),
+      system_managed(true)
+   ),
+   Message fields_not_transl_due_to_target_msg__v(
+      label(),
+      active(true),
+      default_value('Translated text exceeds field length of "${fieldsNotTranslatedDueToTargetField}". Please contact your Vault Administrator.'),
+      system_managed(true)
+   ),
+   Message inactive_source_target_field__v(
+      label(),
+      active(true),
+      default_value('Errors encountered on Translate Record configuration. Please contact your Vault Administrator.'),
+      system_managed(true)
+   ),
+   Message invalid_custom_terminology__v(
+      label(),
+      active(true),
+      default_value('The Custom Terminologies list is invalid. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message invalid_source_target_lang__v(
+      label(),
+      active(true),
+      default_value('The record’s Source and Target Languages are the same. Translation will not be performed.'),
+      system_managed(true)
+   ),
+   Message lang_translation_config__v(
+      label(),
+      active(true),
+      default_value('Language Translation Configuration'),
+      system_managed(true)
+   ),
+   Message lang_translation_config_not_found__v(
+      label(),
+      active(true),
+      default_value('The Translate Record action is missing a valid Automated Language Translation Configuration. Please contact your Vault Administrator.'),
+      system_managed(true)
+   ),
+   Message lang_translation_fields__v(
+      label(),
+      active(true),
+      default_value('Field Mappings'),
+      system_managed(true)
+   ),
+   Message language_translations_dialog_message__v(
+      label(),
+      active(true),
+      default_value('Translated text values already exist. Click ‘Continue’ to replace all values or ‘Cancel’ to retain existing values.'),
+      system_managed(true)
+   ),
+   Message language_translations_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Translate Record'),
+      system_managed(true)
+   ),
+   Message machine_translate_service_err_message__v(
+      label(),
+      active(true),
+      default_value('Translation action encountered an error. Please contact your Administrator.'),
+      system_managed(true)
+   ),
+   Message notification_recipient_field_label__v(
+      label(),
+      active(true),
+      default_value('Action Completion Notification Recipients'),
+      system_managed(true)
+   ),
+   Message qlt_label__v(
+      label(),
+      active(true),
+      default_value('Quality Language Translation'),
+      system_managed(true)
+   ),
+   Message qlt_plural_label__v(
+      label(),
+      active(true),
+      default_value('Quality Language Translations'),
+      system_managed(true)
+   ),
+   Message service_timeout__v(
+      label(),
+      active(true),
+      default_value('Your request timed out. Please retry later.'),
+      system_managed(true)
+   ),
+   Message source_fields__v(
+      label(),
+      active(true),
+      default_value('Source Fields'),
+      system_managed(true)
+   ),
+   Message source_object__v(
+      label(),
+      active(true),
+      default_value('Source Object'),
+      system_managed(true)
+   ),
+   Message source_object_type__v(
+      label(),
+      active(true),
+      default_value('Source Object Type'),
+      system_managed(true)
+   ),
+   Message target_fields__v(
+      label(),
+      active(true),
+      default_value('Target Fields'),
+      system_managed(true)
+   ),
+   Message too_many_requests__v(
+      label(),
+      active(true),
+      default_value('Too many requests at this time. Please retry later.'),
+      system_managed(true)
+   ),
+   Message translation_low_confidence__v(
+      label(),
+      active(true),
+      default_value('The detected Source Language may not be accurate. If needed, correct the Source Language and retry.'),
+      system_managed(true)
+   ),
+   Message unsupported_display_language__v(
+      label(),
+      active(true),
+      default_value('The selected Target Language is not supported. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message unsupported_language_pair__v(
+      label(),
+      active(true),
+      default_value('The selected combination of Source and Target Languages are not supported. Please contact your administrator.'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,15 @@
+RECREATE Vsmpage library__v (
+   label('Library'),
+   active(true),
+   description('The Library tab, the main document workspace. Send users here to do things in the UI: browse documents with filters and saved views, upload or create a document, drag files into the Document Inbox, or select many documents for bulk actions. IMPORTANT: to find, list, or count specific documents (including recent, favorite, or content matches), query documents directly instead. Custom document tabs show one document type; to export to CSV, use Loader; for a user\''s task inbox, use Tasks.'),
+   page(),
+   synonyms('library',
+      'library tab',
+      'document library',
+      'doc library',
+      'document inbox',
+      'upload a document',
+      'browse documents',
+      'documents'),
+   tab('Tab.library__v')
+);

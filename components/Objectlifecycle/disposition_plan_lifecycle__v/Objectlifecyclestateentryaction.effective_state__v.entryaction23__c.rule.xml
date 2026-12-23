@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Recordaction.com.veeva.vault.app.quality.batchrelease.core.action.ActivatePlanAction" />
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.batch_disposition_plan_check_req__v.check_requirement__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.bd_check_req_lifecycle__v.effective_state__v</targetLifecycle>
+            <direction>JOIN</direction>
+        </action>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.batch_disposition_plan_check_req__v.disposition_plan__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.bd_plan_check_req_lifecycle__v.locked_state__v</targetLifecycle>
+            <direction>INBOUND</direction>
+        </action>
+    </actions>
+</rule>

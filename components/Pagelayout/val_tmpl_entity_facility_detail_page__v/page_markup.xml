@@ -1,0 +1,42 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.val_entity__v.facility__v">
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="entity_description__v" />
+            <vault:field reference="validation_inventory_item__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Template Requirements" name="template_requirement_entity_versions__c" helpContent="The list of template requirements which are part of this entity version." reference="val_requirement_entity_versions__v" />
+    <vault:section title="Template Test Protocols" name="template_test_protocols__c" helpContent="The list of template test protocols which are part of this entity version.">
+        <vault:relatedObject relationship="test_protocols__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="title__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="author__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Template Test Scripts" name="template_test_scripts__c" helpContent="The list of template test scripts which are part of this entity version.">
+        <vault:relatedObject relationship="test_scripts__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="title__v" width="200px" />
+            <vault:field reference="test_type__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="author__v" width="200px" />
+            <vault:field reference="state__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="System Details" name="system_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

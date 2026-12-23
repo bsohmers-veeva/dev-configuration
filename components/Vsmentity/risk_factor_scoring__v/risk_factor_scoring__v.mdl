@@ -1,0 +1,11 @@
+RECREATE Vsmentity risk_factor_scoring__v (
+   label('Risk Factor Scoring'),
+   active(true),
+   description('Captures the scoring and weighting of individual risk factors used in risk assessment and evaluation processes. Risk Factor Scoring records quantify how much each identified risk factor contributes to an overall risk profile, enabling structured and consistent risk analysis. This object is typically used in Risk ranking and filtering (RRF) workflows where risk-based decision making requires auditable, factor-level scoring data.'),
+   synonyms('risk scoring',
+      'factor scoring',
+      'risk evaluation',
+      'RRF'),
+   target('Object.risk_factor_scoring__v'),
+   target_label('Risk Factor Scoring')
+);

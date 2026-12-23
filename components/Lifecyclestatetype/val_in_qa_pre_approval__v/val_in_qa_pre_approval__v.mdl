@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype val_in_qa_pre_approval__v (
+   label('In QA Pre-Approval'),
+   active(true),
+   description('This state type is used by Review Authored Test UI and Test Protocol Review UI and shall be utilized to define the state when the test protocol or test script is in QA pre-approval.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(false)
+);

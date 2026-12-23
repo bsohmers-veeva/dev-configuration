@@ -1,0 +1,16 @@
+RECREATE Picklist lims_retest_type__v (
+   label('Retest Type'),
+   active(true),
+   Picklistentry reject_and_replace__v(
+      value('Reject & Replace'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry include_with_replicates__v(
+      value('Include with Replicates'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

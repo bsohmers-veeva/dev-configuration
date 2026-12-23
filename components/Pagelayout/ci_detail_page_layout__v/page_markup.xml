@@ -1,0 +1,129 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.continuous_improvement__v.continuous_improvement__v">
+    <vault:page label="Responsible People and Tasks" name="responsible_people_tasks_page__c">
+        <vault:section title="Help Section" name="help_content_section_control__c" reference="help_content_section_control__sys">
+            <vault:bind property="content" value="&lt;p&gt;&lt;span data-sheets-root=&quot;1&quot; data-sheets-value='{&quot;1&quot;:2,&quot;2&quot;:&quot;Users that will participate in the Continuous Improvement process and timeline of their tasks performed to date&quot;}' data-sheets-userformat='{&quot;2&quot;:769,&quot;3&quot;:{&quot;1&quot;:0},&quot;11&quot;:4,&quot;12&quot;:0}'&gt;&lt;span style=&quot;font-size: 10pt; font-family: Arial;&quot;&gt;Users that will participate in the Continuous Improvement process and timeline of their tasks performed to date&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;" />
+            <vault:bind property="displayOnCreate" value="false" />
+        </vault:section>
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+        <vault:section title="Quality Team" name="quality_team__c">
+            <vault:uiwidget name="quality_team_widget__v" />
+        </vault:section>
+        <vault:section title="Continuous Improvement Owner" name="details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="owner__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Continuous Improvement Details" name="ci_details_page__c">
+        <vault:section title="Continuous Improvement Details" name="ci_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="title__v" />
+                <vault:field reference="description__v" />
+                <vault:field reference="justification__v" />
+                <vault:field reference="ci_type__v" />
+                <vault:field reference="source__v" />
+                <vault:field reference="owning_facility__v" />
+                <vault:field reference="department__v" />
+                <vault:field reference="due_date__v" />
+                <vault:field reference="comments__v" />
+                <vault:field reference="cancellation_reason_justification__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Scope" name="scope_page__c">
+        <vault:section title="Help" name="help_content_section_control1__c" reference="help_content_section_control__sys">
+            <vault:bind property="content" value="&lt;p&gt;Organizations and/or components that are impacted by the Continuous Improvement&lt;/p&gt;" />
+            <vault:bind property="displayOnCreate" value="false" />
+        </vault:section>
+        <vault:section title="Products" name="products__c">
+            <vault:relatedObject relationship="product_continuous_improvements__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="product__v" width="200px" />
+                <vault:field reference="product_variant__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Materials" name="materials__c">
+            <vault:relatedObject relationship="continuous_improvement_materials__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="material__vr.name__v" width="200px" />
+                <vault:field reference="material__vr.object_type__v" width="200px" />
+                <vault:field reference="material__vr.description__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Assets" name="assets__c">
+            <vault:relatedObject relationship="continuous_improvement_assets__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="asset__vr.name__v" width="200px" />
+                <vault:field reference="asset__vr.asset_family__v" width="200px" />
+                <vault:field reference="asset__vr.description__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Parts" name="parts__c">
+            <vault:relatedObject relationship="continuous_improvement_parts__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="part__vr.name__v" width="200px" />
+                <vault:field reference="part__vr.part_type__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Related Organizations" name="organizations__c">
+            <vault:relatedObject relationship="continuous_improvement_organizations__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="organization__vr.name__v" width="200px" />
+                <vault:field reference="organization__vr.object_type__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Plan &amp; Summary" name="plan_summary_page__c">
+        <vault:section title="Plan Summary" name="plan_summary__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="plan_summary__v" />
+                <vault:field reference="require_effectiveness_check__v" />
+                <vault:field reference="effectiveness_check_plan__v" />
+                <vault:field reference="implementation_summary__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="CAPA Actions" name="capa_actions__c">
+            <vault:relatedObject relationship="capa_actions__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="due_date__qdm" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Effectiveness Checks" name="effectiveness_checks__c">
+            <vault:relatedObject relationship="effectiveness_checks__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="outcome__qdm" width="200px" />
+                <vault:field reference="due_date__qdm" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Events" name="related_events_standard_ci_page__c">
+        <vault:section title="Related Events" name="re_app_section_cont_improv__c" reference="re_app_section_continuous_improvement__v" />
+    </vault:page>
+    <vault:page label="Related Processes" name="related_processes_page__c">
+        <vault:section title="Extension Requests" name="extension_requests__c">
+            <vault:relatedObject relationship="extension_requests__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'extension_request_cont_impr__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="date_requested__qdm" width="200px" />
+                <vault:field reference="date_granted__qdm" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Attachments &amp; References" name="attachments_references_page__c">
+        <vault:section title="Attachments" name="attachments__v">
+            <vault:attachments />
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information_page__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="date_closed__v" />
+                <vault:field reference="amendment_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

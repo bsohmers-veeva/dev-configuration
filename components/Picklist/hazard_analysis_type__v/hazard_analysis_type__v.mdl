@@ -1,0 +1,16 @@
+RECREATE Picklist hazard_analysis_type__v (
+   label('Hazard Analysis Type'),
+   active(true),
+   Picklistentry process_hazard_analysis__v(
+      value('Process Hazard Analysis'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry material_hazard_analysis__v(
+      value('Material Hazard Analysis'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectvalidation training_completion_criteria__v.field_values_must_match__v (
+   label('Use As Default matches Object Type'),
+   active(true),
+   expression('IsBlank(use_as_default_for__v) || use_as_default_for__v = object_type__vr.api_name__v'),
+   description('This validation rule ensures that the ‘Use As Default For’ value matches the Object Type'),
+   error_message('Object type value and "Use As Default For" field value must match.'),
+   error_location('use_as_default_for__v')
+);

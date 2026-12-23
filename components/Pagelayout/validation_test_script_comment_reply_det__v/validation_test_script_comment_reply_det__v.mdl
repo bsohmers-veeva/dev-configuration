@@ -1,0 +1,8 @@
+RECREATE Pagelayout validation_test_script_comment_reply_det__v (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Validation Test Script Comment Reply Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

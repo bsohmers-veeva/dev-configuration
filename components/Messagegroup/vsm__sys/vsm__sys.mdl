@@ -1,0 +1,166 @@
+RECREATE Messagegroup vsm__sys (
+   label('Semantic Metadata Messages'),
+   active(true),
+   Message cardinality__sys(
+      label(),
+      active(true),
+      default_value('Cardinality'),
+      system_managed(true)
+   ),
+   Message description__sys(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message entities__sys(
+      label(),
+      active(true),
+      default_value('Entities'),
+      system_managed(true)
+   ),
+   Message entity__sys(
+      label(),
+      active(true),
+      default_value('Entity'),
+      system_managed(true)
+   ),
+   Message entity_help_content__sys(
+      label(),
+      active(true),
+      default_value('Use this page to manage Entity configurations.'),
+      system_managed(true)
+   ),
+   Message example_values__sys(
+      label(),
+      active(true),
+      default_value('Example Values'),
+      system_managed(true)
+   ),
+   Message field__sys(
+      label(),
+      active(true),
+      default_value('Field'),
+      system_managed(true)
+   ),
+   Message fields__sys(
+      label(),
+      active(true),
+      default_value('Fields'),
+      system_managed(true)
+   ),
+   Message instructions__sys(
+      label(),
+      active(true),
+      default_value('Instructions'),
+      system_managed(true)
+   ),
+   Message join_object__sys(
+      label(),
+      active(true),
+      default_value('Join Object'),
+      system_managed(true)
+   ),
+   Message metric__sys(
+      label(),
+      active(true),
+      default_value('Metric'),
+      system_managed(true)
+   ),
+   Message metrics__sys(
+      label(),
+      active(true),
+      default_value('Metrics'),
+      system_managed(true)
+   ),
+   Message picklist__sys(
+      label(),
+      active(true),
+      default_value('Picklist'),
+      system_managed(true)
+   ),
+   Message picklist_help_content__sys(
+      label(),
+      active(true),
+      default_value('Use this page to manage Picklist configurations.'),
+      system_managed(true)
+   ),
+   Message picklist_override_section_helptext__sys(
+      label(),
+      active(true),
+      default_value('Override the picklist description for this field. Only available when the field type is picklist and a target picklist has already been defined.'),
+      system_managed(true)
+   ),
+   Message picklist_values__sys(
+      label(),
+      active(true),
+      default_value('Picklist Values'),
+      system_managed(true)
+   ),
+   Message picklists__sys(
+      label(),
+      active(true),
+      default_value('Picklists'),
+      system_managed(true)
+   ),
+   Message relationship__sys(
+      label(),
+      active(true),
+      default_value('Relationship'),
+      system_managed(true)
+   ),
+   Message relationship_section_helptext__sys(
+      label(),
+      active(true),
+      default_value('Relationships are only supported for Object-type Entities.'),
+      system_managed(true)
+   ),
+   Message relationships__sys(
+      label(),
+      active(true),
+      default_value('Relationships'),
+      system_managed(true)
+   ),
+   Message synonyms__sys(
+      label(),
+      active(true),
+      default_value('Synonyms'),
+      system_managed(true)
+   ),
+   Message target__sys(
+      label(),
+      active(true),
+      default_value('Target'),
+      system_managed(true)
+   ),
+   Message target_entity__sys(
+      label(),
+      active(true),
+      default_value('Target Entity'),
+      system_managed(true)
+   ),
+   Message target_fields__sys(
+      label(),
+      active(true),
+      default_value('Target Fields'),
+      system_managed(true)
+   ),
+   Message target_label__sys(
+      label(),
+      active(true),
+      default_value('Target Label'),
+      system_managed(true)
+   ),
+   Message target_object__sys(
+      label(),
+      active(true),
+      default_value('Target Object'),
+      system_managed(true)
+   ),
+   Message value__sys(
+      label(),
+      active(true),
+      default_value('Value'),
+      system_managed(true)
+   )
+);

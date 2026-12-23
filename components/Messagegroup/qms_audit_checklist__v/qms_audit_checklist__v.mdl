@@ -1,0 +1,40 @@
+RECREATE Messagegroup qms_audit_checklist__v (
+   label('QMS Audit Checklist'),
+   active(true),
+   Message create_finding__v(
+      label(),
+      active(true),
+      default_value('Create {0}'),
+      system_managed(true)
+   ),
+   Message delete_finding_error__v(
+      label(),
+      active(true),
+      default_value('You cannot delete the "{0}" record for the following reasons:'),
+      system_managed(true)
+   ),
+   Message no_findings__v(
+      label(),
+      active(true),
+      default_value('No ${findingObjectPluralLabel}'),
+      system_managed(true)
+   ),
+   Message uneditable_fields_on_create__v(
+      label(),
+      active(true),
+      default_value('Fields [${fieldLabels}] can only be set when created from an ${auditChecklistObjectName}'),
+      system_managed(true)
+   ),
+   Message uneditable_fields_on_edit__v(
+      label(),
+      active(true),
+      default_value('Fields [${fieldLabels}] are system-managed and can only be modified by the system'),
+      system_managed(true)
+   ),
+   Message unsupported_checklist_type__v(
+      label(),
+      active(true),
+      default_value('The ${auditChecklistWithFindingsPicklistValue} checklist type is only supported for the ${auditObject} object.'),
+      system_managed(true)
+   )
+);

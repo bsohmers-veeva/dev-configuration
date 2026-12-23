@@ -1,0 +1,21 @@
+RECREATE Notificationtemplate qms_fca_processing_success__v (
+   label('QMS FCA Processing Success'),
+   active(true),
+   description('Notification sent to the executing user of the Create Product Tracking Records action once processing is complete.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.field_corrective_action__v'),
+   subject('Field Corrective Action Processing Complete'),
+   notification('
+        <p>Creation of ${Custom.containmentLabel}/${Custom.productActionLabel} records for ${Custom.fcaLink} was successful!</p>
+        <p>Details:
+            <ul>
+                <li>Number of ${Custom.lotPluralLabel} processed successfully: ${Custom.successCount}</li>
+                <li>Number of ${Custom.lotPluralLabel} failed to process: ${Custom.failedCount}</li>
+                <li>Number of ${Custom.lotPluralLabel} skipped: ${Custom.skippedCount}</li>
+            </ul>
+        </p>
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

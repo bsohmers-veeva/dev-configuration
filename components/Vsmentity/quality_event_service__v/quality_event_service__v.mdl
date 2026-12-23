@@ -1,0 +1,36 @@
+RECREATE Vsmentity quality_event_service__v (
+   label('Quality Event-Service'),
+   active(false),
+   description('Junction object that associates Quality Events with Services, capturing the relationship between a quality issue or incident and the specific service(s) involved or affected. This object is used in quality management workflows to track which services provided by a vendor/supplier are implicated in a quality event, enabling traceability and impact assessment. It supports use cases such as identifying all services affected by a given quality event or finding all quality events associated with a particular service.'),
+   synonyms('related service',
+      'impacted service'),
+   target('Object.quality_event_service__v'),
+   target_label('Quality Event-Service'),
+   Vsmfield quality_event__v(
+      label('Quality Event'),
+      active(false),
+      description('Reference to the parent Quality Event associated with this record. Use this field to identify which quality event is linked to the service, enabling traceability between quality events and the services involved.'),
+      example_values(),
+      synonyms('QE',
+         'quality issue',
+         'event',
+         'linked event'),
+      target('quality_event__v'),
+      target_label('Quality Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield service__v(
+      label('Service'),
+      active(false),
+      description('Reference to the Service record associated with this Quality Event. Use this field to identify which service is connected to a quality event, supporting impact analysis and quality oversight across service activities.'),
+      example_values(),
+      synonyms('linked service',
+         'related service',
+         'service record'),
+      target('service__v'),
+      target_label('Service'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation mt_capa_effectiven_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.mt_capa_effectiveness_check_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.unlocked_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

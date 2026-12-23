@@ -1,0 +1,6 @@
+RECREATE Picklist within_warranty__v (
+   label('Within Warranty'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

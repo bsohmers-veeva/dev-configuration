@@ -1,0 +1,16 @@
+RECREATE Picklist cdn_distribution_status__v (
+   label('CDN Distribution Status'),
+   active(true),
+   Picklistentry distributed__v(
+      value('Distributed'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry withdrawn__v(
+      value('Withdrawn'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

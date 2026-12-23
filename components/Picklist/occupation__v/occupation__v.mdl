@@ -1,0 +1,66 @@
+RECREATE Picklist occupation__v (
+   label('Occupation'),
+   active(true),
+   Picklistentry administrator_supervisor__v(
+      value('Administrator / Supervisor'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry biomedical_engineer__v(
+      value('Biomedical Engineer'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry dentist__v(
+      value('Dentist'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry nurse__v(
+      value('Nurse'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry nurse_practitioner__v(
+      value('Nurse Practitioner'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry nonhealthcare_professional__v(
+      value('Non-Healthcare Professional'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry other_healthcare_professional__v(
+      value('Other Healthcare Professional'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry pharmacist__v(
+      value('Pharmacist'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry physician__v(
+      value('Physician'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry physician_assistant__v(
+      value('Physician Assistant'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry third_party_servicer__v(
+      value('Third Party Servicer'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry risk_manager__v(
+      value('Risk Manager'),
+      order(11),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

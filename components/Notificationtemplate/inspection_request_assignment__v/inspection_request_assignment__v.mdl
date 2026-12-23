@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate inspection_request_assignment__v (
+   label('Inspection Request Assignment'),
+   active(true),
+   description('Notification utilized in the Audit Room.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.audit__qdm'),
+   subject('Inspection Request Assignment'),
+   notification('<p> You have been assigned Inspection Request(s) related to <a href=${Custom.auditRecordUrl}>${Custom.auditRecordName}</a>. Please enter the Audit Room to review your assigned Inspection Request(s).</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

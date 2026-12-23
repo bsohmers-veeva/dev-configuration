@@ -1,0 +1,336 @@
+RECREATE Picklist language_cda__v (
+   label('Language'),
+   active(true),
+   Picklistentry sq__v(
+      value('Albanian'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry am__v(
+      value('Amharic'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry ar__v(
+      value('Arabic'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry hy__v(
+      value('Armenian'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry az__v(
+      value('Azerbaijani'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry be__v(
+      value('Belarusian'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry bn__v(
+      value('Bengali'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry bs__v(
+      value('Bosnian'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry bg__v(
+      value('Bulgarian'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry my__v(
+      value('Burmese'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry ca__v(
+      value('Catalan'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry zh__v(
+      value('Chinese'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry hr__v(
+      value('Croatian'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry cs__v(
+      value('Czech'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry da__v(
+      value('Danish'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry nl__v(
+      value('Dutch'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry en__v(
+      value('English'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry et__v(
+      value('Estonian'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry fi__v(
+      value('Finnish'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry fr__v(
+      value('French'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry ka__v(
+      value('Georgian'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry de__v(
+      value('German'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry el__v(
+      value('Greek'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry he__v(
+      value('Hebrew'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry hi__v(
+      value('Hindi'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry hu__v(
+      value('Hungarian'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry is__v(
+      value('Icelandic'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry ga__v(
+      value('Irish'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry id__v(
+      value('Indonesian'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry it__v(
+      value('Italian'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry ja__v(
+      value('Japanese'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry kn__v(
+      value('Kannada'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry kk__v(
+      value('Kazakh'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry ko__v(
+      value('Korean'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry lv__v(
+      value('Latvian'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry ky__v(
+      value('Kyrgyz'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry lt__v(
+      value('Lithuanian'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry mk__v(
+      value('Macedonian'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry ms__v(
+      value('Malay'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry ml__v(
+      value('Malayalam'),
+      order(39),
+      active(true)
+   ),
+   Picklistentry mn__v(
+      value('Mongolian'),
+      order(40),
+      active(true)
+   ),
+   Picklistentry ne__v(
+      value('Nepali'),
+      order(41),
+      active(true)
+   ),
+   Picklistentry no__v(
+      value('Norwegian'),
+      order(42),
+      active(true)
+   ),
+   Picklistentry om__v(
+      value('Oromo'),
+      order(43),
+      active(true)
+   ),
+   Picklistentry ps__v(
+      value('Pashto'),
+      order(44),
+      active(true)
+   ),
+   Picklistentry fa__v(
+      value('Persian'),
+      order(45),
+      active(true)
+   ),
+   Picklistentry pl__v(
+      value('Polish'),
+      order(46),
+      active(true)
+   ),
+   Picklistentry pt__v(
+      value('Portuguese'),
+      order(47),
+      active(true)
+   ),
+   Picklistentry pa__v(
+      value('Punjabi'),
+      order(48),
+      active(true)
+   ),
+   Picklistentry ro__v(
+      value('Romanian'),
+      order(49),
+      active(true)
+   ),
+   Picklistentry ru__v(
+      value('Russian'),
+      order(50),
+      active(true)
+   ),
+   Picklistentry sr__v(
+      value('Serbian'),
+      order(51),
+      active(true)
+   ),
+   Picklistentry sk__v(
+      value('Slovak'),
+      order(52),
+      active(true)
+   ),
+   Picklistentry sl__v(
+      value('Slovenian'),
+      order(53),
+      active(true)
+   ),
+   Picklistentry es__v(
+      value('Spanish'),
+      order(54),
+      active(true)
+   ),
+   Picklistentry sw__v(
+      value('Swahili'),
+      order(55),
+      active(true)
+   ),
+   Picklistentry sv__v(
+      value('Swedish'),
+      order(56),
+      active(true)
+   ),
+   Picklistentry tl__v(
+      value('Tagalog'),
+      order(57),
+      active(true)
+   ),
+   Picklistentry ta__v(
+      value('Tamil'),
+      order(58),
+      active(true)
+   ),
+   Picklistentry th__v(
+      value('Thai'),
+      order(59),
+      active(true)
+   ),
+   Picklistentry tr__v(
+      value('Turkish'),
+      order(60),
+      active(true)
+   ),
+   Picklistentry uk__v(
+      value('Ukrainian'),
+      order(61),
+      active(true)
+   ),
+   Picklistentry ur__v(
+      value('Urdu'),
+      order(62),
+      active(true)
+   ),
+   Picklistentry uz__v(
+      value('Uzbek'),
+      order(63),
+      active(true)
+   ),
+   Picklistentry vi__v(
+      value('Vietnamese'),
+      order(64),
+      active(true)
+   ),
+   Picklistentry yo__v(
+      value('Yoruba'),
+      order(65),
+      active(true)
+   ),
+   system_managed(true),
+   order_type('order_asc__sys')
+);

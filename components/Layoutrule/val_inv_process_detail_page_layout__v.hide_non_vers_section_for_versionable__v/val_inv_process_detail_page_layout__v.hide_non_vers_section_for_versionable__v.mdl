@@ -1,0 +1,16 @@
+RECREATE Layoutrule val_inv_process_detail_page_layout__v.hide_non_vers_section_for_versionable__v (
+   active(true),
+   description('Hides the Entity Requirements app section and Activity section for versionable Entities'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('Or(isBlank(versionable__v), versionable__v=true)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('process_requirements__c',
+      'validation_activities_non_vers__c'),
+   hide_layout(false),
+   label('Hide Sections for Versionable Ent'),
+   order(300)
+);

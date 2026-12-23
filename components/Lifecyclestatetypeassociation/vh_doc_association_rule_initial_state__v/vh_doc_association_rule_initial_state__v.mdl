@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation vh_doc_association_rule_initial_state__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.hierarchy_doc_association_rule_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.active_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

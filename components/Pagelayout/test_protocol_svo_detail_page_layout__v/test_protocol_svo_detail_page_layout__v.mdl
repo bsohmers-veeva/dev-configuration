@@ -1,0 +1,8 @@
+RECREATE Pagelayout test_protocol_svo_detail_page_layout__v (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Test Protocol Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

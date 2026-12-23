@@ -1,0 +1,12 @@
+RECREATE Jobmetadata bulk_training_completions_job__v (
+   label('Bulk Training Completions'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.bulktrainingcompletions.job.BulkTrainingCompletionsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

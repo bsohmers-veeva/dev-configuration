@@ -1,0 +1,14 @@
+RECREATE Jobmetadata quality_rim_change_control_inbound_job__v (
+   label('Quality-RIM Change Control Inbound Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job processes inbound Change Control data from the connected Regulatory Vault to this Vault.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.rimintegration.job.changecontroljob.QMSRIMChangeControlInboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

@@ -1,0 +1,6 @@
+RECREATE Picklist haccp_system_standard__v (
+   label('HACCP System Standard'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate insights_app_page_job_failure__v (
+   label('Gather Insights Error'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.record_check_result__v'),
+   subject('Record Check Gather Insights job has encountered errors'),
+   notification('Gather Insights for ${Custom.rcrNameLink} cannot be completed. View the log file: ${Custom.jobLogLink}'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

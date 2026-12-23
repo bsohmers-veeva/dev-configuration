@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_ts_id_name_migration_failure__v (
+   label('Val: Test Scripts Migration Failure'),
+   active(true),
+   description('The notification is sent to a user after a failure of migration of Test Script ID (test_script_id__v) and Name (name__v) of Test Scripts.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_test_script_svo__v'),
+   subject('Failure Notification: ${Custom.idLabel} and ${Custom.nameLabel} for ${Custom.objectLabel} have NOT been migrated.'),
+   notification('Failure: ${Custom.idLabel} and ${Custom.nameLabel} for ${Custom.objectLabel} have NOT been migrated.'),
+   email_body('<p>Dear ${recipientName},</p><p>${Custom.idLabel} and ${Custom.nameLabel} for ${Custom.objectLabel} have NOT been migrated.</p><p>For detailed information, please check the job log for the below job ID.<br>Job ID: ${Custom.ValJobID}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

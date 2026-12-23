@@ -1,0 +1,21 @@
+RECREATE Picklist val_com_num_prompt_field__v (
+   label('Validation Comment Numeric Prompt Field'),
+   active(true),
+   Picklistentry expected_result__v(
+      value('Expected Result'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry actual_result__v(
+      value('Actual Result'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry uom__v(
+      value('Unit of Measurement'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

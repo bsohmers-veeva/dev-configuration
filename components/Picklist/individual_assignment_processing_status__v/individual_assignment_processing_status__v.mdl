@@ -1,0 +1,16 @@
+RECREATE Picklist individual_assignment_processing_status__v (
+   label('Individual Assignment Processing Status'),
+   active(true),
+   Picklistentry needs_processing__v(
+      value('Needs Processing'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry processed__v(
+      value('Processed'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

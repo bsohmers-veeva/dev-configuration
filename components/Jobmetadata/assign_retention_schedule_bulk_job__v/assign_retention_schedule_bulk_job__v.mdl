@@ -1,0 +1,13 @@
+RECREATE Jobmetadata assign_retention_schedule_bulk_job__v (
+   label('Assign Retention Schedule'),
+   active(true),
+   chunk_size(50),
+   continue_on_error(true),
+   description('This job asynchronously runs the Assign Retention Schedule bulk action over the selected documents. This action creates a new Quality Document Retention Schedule which references the specified Quality Retention Schedule for the selected documents. Documents that are "Ready for Archival" (i.e. ready_for_archival__v is "yes") cannot be edited via this bulk action.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qualitydocs.documentretentionmanagement.job.AssignRetentionScheduleBulkJob'),
+   queue(),
+   single_instance_states('queued',
+      'running'),
+   timeout_duration()
+);

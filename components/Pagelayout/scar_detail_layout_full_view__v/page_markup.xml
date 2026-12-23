@@ -1,0 +1,95 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.qms_scar__v">
+    <vault:page label="Responsible People and Tasks" name="responsible_people_tasks_page__c">
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+        <vault:section title="Quality Team" name="quality_team__c">
+            <vault:uiwidget name="quality_team_widget__v" />
+        </vault:section>
+        <vault:section title="SCAR Owner" name="scar_owner__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="owner__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="SCAR Details" name="scar_details_page__c">
+        <vault:section title="SCAR Details" name="scar_details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="title__v" />
+                <vault:field reference="description__v" />
+                <vault:field reference="supplier__v" />
+                <vault:field reference="supplier_contact__v" />
+                <vault:field reference="due_date__v" />
+                <vault:field reference="collaborate_externally__v" />
+                <vault:field reference="external_collaborator__v" />
+                <vault:field reference="cancellation_reasonjustification__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Scope" name="scope_page__c">
+        <vault:section title="Impacted Materials" name="impacted_materials__c">
+            <vault:relatedObject relationship="scarmaterial__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="material__vr.name__v" width="200px" />
+                <vault:field reference="material__vr.description__v" width="200px" />
+                <vault:field reference="material__vr.object_type__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Impacted Assets" name="impacted_assets__c">
+            <vault:relatedObject relationship="scarasset__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="asset__vr.name__v" width="200px" />
+                <vault:field reference="asset__vr.asset_family__v" width="200px" />
+                <vault:field reference="asset__vr.manufacturer__v" width="200px" />
+                <vault:field reference="asset__vr.description__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Impacted Products" name="impacted_products__c">
+            <vault:relatedObject relationship="scar_products__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="product__vr.name__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Supplier Response" name="supplier_response_page__c">
+        <vault:section title="Response Details" name="supplier_response__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="immediate_actions_taken__v" />
+                <vault:field reference="action_plan_summary__v" />
+                <vault:field reference="planned_implementation_date__v" />
+                <vault:field reference="deviation_required__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Deviation Details" name="deviation_details_page__c">
+        <vault:section title="Deviation Details" name="deviation_details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="deviation_title__v" />
+                <vault:field reference="deviation_type__v" />
+                <vault:field reference="deviation_internalexternal__v" />
+                <vault:field reference="deviation_awareness_date__v" />
+                <vault:field reference="deviation_date_occurred__v" />
+                <vault:field reference="deviation_owning_department__v" />
+                <vault:field reference="deviation_owning_facility__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Generated Deviations" name="generated_deviations__c">
+            <vault:relatedObject relationship="deviations__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="title__v" width="200px" />
+                <vault:field reference="impact__v" width="200px" />
+                <vault:field reference="capa_required__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+                <vault:field reference="date_closed__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information_page__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="date_closed__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

@@ -1,0 +1,305 @@
+RECREATE Objectlifecycle regulatory_activity_item_lifecycle__v (
+   label('Regulatory Activity Item Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.planned_state__v'),
+   description(),
+   Objectlifecyclestate approved_ready_for_implementation_state__v(
+      label('Approved'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the proposed regulatory activity item has been approved by the local health authority or can immediately be implemented due to the nature of the change'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate completed_state__v(
+      label('Completed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the regulatory activity item has been completed.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate impact_identified_state__v(
+      label('Impact Identified'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_assessment_state__v(
+      label('In Assessment'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the regulatory activity item is being assessed for impact in the country or region indicated.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_progress_state__v(
+      label('In Progress'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Actions required to get this regulatory activity item approved in the referenced market have begun.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__v(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description('Inactive; not used'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate not_applicable__v(
+      label('Not Applicable'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('This regulatory activity item is not relevant to the referenced market.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate not_approved_state__v(
+      label('Not Approved'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('This regulatory activity item has not been approved by the local health authority and cannot be implemented.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate partially_approved_state__v(
+      label('Partially Approved'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates full scope of this regulatory activity item has not been approved by the local health authority. Additional data may be needed to progress this regulatory activity item.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate planned_state__v(
+      label('Planned'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the regulatory activity item is planned but not yet started.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate reference_country_submitted_approved_sta__v(
+      label('Reference Country Submitted/Approved'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate waiting_for_reference_country_state__v(
+      label('Waiting for Reference Country'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateuseraction approved_ready_for_implementation_state__v.change_state_to_planned_useraction1__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.approved_ready_for_implementation_state__v.change_state_to_planned_useraction1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction approved_ready_for_implementation_state__v.change_state_to_in_progress_useraction1__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.approved_ready_for_implementation_state__v.change_state_to_in_progress_useraction1__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction approved_ready_for_implementation_state__v.change_state_to_partially_approved_user3__c(
+      label('Change State to Partially Approved'),
+      rule(@Objectlifecyclestateuseraction.approved_ready_for_implementation_state__v.change_state_to_partially_approved_user3__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction approved_ready_for_implementation_state__v.change_state_to_not_approved_useraction4__c(
+      label('Change State to Not Approved'),
+      rule(@Objectlifecyclestateuseraction.approved_ready_for_implementation_state__v.change_state_to_not_approved_useraction4__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction completed_state__v.change_state_to_planned_useraction2__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.completed_state__v.change_state_to_planned_useraction2__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction completed_state__v.change_state_to_in_assessment_useractio1__c(
+      label('Change State to In Assessment'),
+      rule(@Objectlifecyclestateuseraction.completed_state__v.change_state_to_in_assessment_useractio1__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction in_assessment_state__v.change_state_to_approved_ready_for_impl3__c(
+      label('Change State to Approved, Ready for Implementation'),
+      rule(@Objectlifecyclestateuseraction.in_assessment_state__v.change_state_to_approved_ready_for_impl3__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction in_assessment_state__v.change_state_to_not_approved_useraction3__c(
+      label('Change State to Not Approved'),
+      rule(@Objectlifecyclestateuseraction.in_assessment_state__v.change_state_to_not_approved_useraction3__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction in_assessment_state__v.change_state_to_partially_approved_user1__c(
+      label('Change State to Partially Approved'),
+      rule(@Objectlifecyclestateuseraction.in_assessment_state__v.change_state_to_partially_approved_user1__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction not_approved_state__v.change_state_to_useraction__c(
+      label('Change State to '),
+      rule(@Objectlifecyclestateuseraction.not_approved_state__v.change_state_to_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction not_approved_state__v.change_state_to_partially_approved_user2__c(
+      label('Change State to Partially Approved'),
+      rule(@Objectlifecyclestateuseraction.not_approved_state__v.change_state_to_partially_approved_user2__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction not_approved_state__v.change_state_to_in_progress_useraction__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.not_approved_state__v.change_state_to_in_progress_useraction__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction not_approved_state__v.change_state_to_planned_useraction__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.not_approved_state__v.change_state_to_planned_useraction__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction planned_state__v.change_state_to_approved_ready_for_impl1__c(
+      label('In Assessment'),
+      rule(@Objectlifecyclestateuseraction.planned_state__v.change_state_to_approved_ready_for_impl1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction planned_state__v.change_state_to_completed_useraction1__c(
+      label('Completed'),
+      rule(@Objectlifecyclestateuseraction.planned_state__v.change_state_to_completed_useraction1__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction waiting_for_reference_country_state__v.change_state_to_approved_ready_for_impl2__c(
+      label('Change State to Approved, Ready for Implementation'),
+      rule(@Objectlifecyclestateuseraction.waiting_for_reference_country_state__v.change_state_to_approved_ready_for_impl2__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction waiting_for_reference_country_state__v.change_state_to_not_approved_useraction2__c(
+      label('Change State to Not Approved'),
+      rule(@Objectlifecyclestateuseraction.waiting_for_reference_country_state__v.change_state_to_not_approved_useraction2__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction waiting_for_reference_country_state__v.change_state_to_completed_useraction__c(
+      label('Change State to Completed'),
+      rule(@Objectlifecyclestateuseraction.waiting_for_reference_country_state__v.change_state_to_completed_useraction__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__v(
+      states('Objectlifecyclestate.approved_ready_for_implementation_state__v',
+         'Objectlifecyclestate.completed_state__v',
+         'Objectlifecyclestate.impact_identified_state__v',
+         'Objectlifecyclestate.in_assessment_state__v',
+         'Objectlifecyclestate.in_progress_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.not_applicable__v',
+         'Objectlifecyclestate.not_approved_state__v',
+         'Objectlifecyclestate.partially_approved_state__v',
+         'Objectlifecyclestate.planned_state__v',
+         'Objectlifecyclestate.reference_country_submitted_approved_sta__v',
+         'Objectlifecyclestate.waiting_for_reference_country_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__v(
+      states('Objectlifecyclestate.in_progress_state__v',
+         'Objectlifecyclestate.inactive_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__v(
+      states('Objectlifecyclestate.in_progress_state__v',
+         'Objectlifecyclestate.inactive_state__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__v(
+      states('Objectlifecyclestate.approved_ready_for_implementation_state__v',
+         'Objectlifecyclestate.completed_state__v',
+         'Objectlifecyclestate.impact_identified_state__v',
+         'Objectlifecyclestate.in_assessment_state__v',
+         'Objectlifecyclestate.in_progress_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.not_applicable__v',
+         'Objectlifecyclestate.not_approved_state__v',
+         'Objectlifecyclestate.partially_approved_state__v',
+         'Objectlifecyclestate.planned_state__v',
+         'Objectlifecyclestate.reference_country_submitted_approved_sta__v',
+         'Objectlifecyclestate.waiting_for_reference_country_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__v(
+      states('Objectlifecyclestate.in_progress_state__v',
+         'Objectlifecyclestate.inactive_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__v(
+      states('Objectlifecyclestate.in_progress_state__v',
+         'Objectlifecyclestate.inactive_state__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__v(
+      states('Objectlifecyclestate.approved_ready_for_implementation_state__v',
+         'Objectlifecyclestate.completed_state__v',
+         'Objectlifecyclestate.impact_identified_state__v',
+         'Objectlifecyclestate.in_assessment_state__v',
+         'Objectlifecyclestate.in_progress_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.not_applicable__v',
+         'Objectlifecyclestate.not_approved_state__v',
+         'Objectlifecyclestate.partially_approved_state__v',
+         'Objectlifecyclestate.planned_state__v',
+         'Objectlifecyclestate.reference_country_submitted_approved_sta__v',
+         'Objectlifecyclestate.waiting_for_reference_country_state__v'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

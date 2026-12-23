@@ -1,0 +1,19 @@
+RECREATE Qualityhaccpplancopyobject haccp_plan_process_step_connection__v (
+   label('HACCP Plan Process Step Connection'),
+   active(true),
+   create_order(70),
+   create_stage(70),
+   join_field(),
+   join_reference_object(),
+   object('Object.haccp_plan_process_step_connection__v'),
+   reference_field('Field.input_step__v'),
+   reference_object('Object.haccp_plan_process_step__v'),
+   self_reference_field(),
+   Qualityhaccpplancopyobjectfield output_step__v(
+      label('Output Step'),
+      active(true),
+      copy_behaviour('SWAP_VALUE'),
+      field('output_step__v'),
+      reference_object('Object.haccp_plan_process_step__v')
+   )
+);

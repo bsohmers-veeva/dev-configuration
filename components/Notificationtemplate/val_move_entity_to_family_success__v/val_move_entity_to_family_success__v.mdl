@@ -1,0 +1,24 @@
+RECREATE Notificationtemplate val_move_entity_to_family_success__v (
+   label('Val Move Entity to Family Success'),
+   active(true),
+   description('The notification sent to a user after successfully moving a Validation Entity to a different Entity Family.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_inventory_item__v'),
+   subject('Successfully synchronized Validation Entity with Entity Family'),
+   notification('
+<p>The job to move entity ${Custom.inventoryItemLink} from entity family ${Custom.previousEntityFamilyLink} to entity family ${Custom.newEntityFamilyLink} has completed.<br/>
+<br/>
+${Custom.numReqEntVerRecordsDeleted} requirement entity version records for entity family ${Custom.previousEntityFamilyLink} were deleted.<br/>
+${Custom.numReqEntVerRecordsInUse} requirement entity version records for entity family ${Custom.previousEntityFamilyLink} could not be deleted because they are linked to a test step.<br/>
+${Custom.numReqEntVerRecordsSaved} requirement entity version records for entity family ${Custom.newEntityFamilyLink} were created. <a href="${Custom.jobLogLink}">Download</a> the log file.
+</p>'),
+   email_body('
+<p>The job to move entity ${Custom.inventoryItemLink} from entity family ${Custom.previousEntityFamilyLink} to entity family ${Custom.newEntityFamilyLink} has completed.<br/>
+<br/>
+${Custom.numReqEntVerRecordsDeleted} requirement entity version records for entity family ${Custom.previousEntityFamilyLink} were deleted.<br/>
+${Custom.numReqEntVerRecordsInUse} requirement entity version records for entity family ${Custom.previousEntityFamilyLink} could not be deleted because they are linked to a test step.<br/>
+${Custom.numReqEntVerRecordsSaved} requirement entity version records for entity family ${Custom.newEntityFamilyLink} were created. <a href="${Custom.jobLogLink}">Download</a> the log file.
+</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

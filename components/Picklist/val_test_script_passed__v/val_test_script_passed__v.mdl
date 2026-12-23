@@ -1,0 +1,16 @@
+RECREATE Picklist val_test_script_passed__v (
+   label('Test Script Passed?'),
+   active(true),
+   Picklistentry pass__v(
+      value('Pass'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry fail__v(
+      value('Fail'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

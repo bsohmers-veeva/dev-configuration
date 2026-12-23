@@ -1,0 +1,10 @@
+RECREATE Tab study_training_my_study_team_tab__v (
+   active(true),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('My Study Team'),
+   order(2600),
+   page('Page.study_training_my_study_team_page__v'),
+   parent(),
+   url('https://${Vault.domain}/ui/#app/page/${Page.url_path_name}')
+);

@@ -1,0 +1,15 @@
+RECREATE Layoutrule val_periodic_review_team_detail_page__v.hide_team_member_field__v (
+   active(true),
+   description('Hides the team member field as the input to team member is done through an application control included in the layout.'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('true'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('team_member__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Team Member Field'),
+   order(1)
+);

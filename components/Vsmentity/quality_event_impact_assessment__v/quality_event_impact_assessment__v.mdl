@@ -1,0 +1,39 @@
+RECREATE Vsmentity quality_event_impact_assessment__v (
+   label('Quality Event-Impact Assessment'),
+   active(false),
+   description('Captures the assessed impact of a quality event on products, processes, patients, or business operations. This object serves as a structured evaluation linking a quality event to its potential or confirmed consequences, supporting risk-based decision-making during quality investigations. It is typically used by quality assurance teams to document severity, scope, and affected areas as part of the quality event management workflow.'),
+   synonyms('impact assessment',
+      'QE impact assessment',
+      'Quality Event Impact Assessment',
+      'Related Impact Assessment'),
+   target('Object.quality_event_impact_assessment__v'),
+   target_label('Quality Event-Impact Assessment'),
+   Vsmfield impact_assessment__v(
+      label('Impact Assessment'),
+      active(false),
+      description('Reference to the associated Impact Assessment record that evaluates the scope and severity of potential effects. Use this field to link a quality event to its formal impact evaluation or to query which assessments are tied to specific quality events.'),
+      example_values(),
+      synonyms('impact eval',
+         'assessment',
+         'IA',
+         'impact review'),
+      target('impact_assessment__v'),
+      target_label('Impact Assessment'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield quality_event__v(
+      label('Quality Event'),
+      active(false),
+      description('Reference to the parent Quality Event record that this impact assessment relationship is associated with. Use this field to identify which quality event triggered the assessment or to retrieve all impact assessments linked to a specific quality event.'),
+      example_values(),
+      synonyms('QE',
+         'quality issue',
+         'event',
+         'quality incident'),
+      target('quality_event__v'),
+      target_label('Quality Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

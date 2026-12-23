@@ -1,0 +1,9 @@
+RECREATE Reporttype batch_with_disposition__c (
+   label('Batch with Disposition'),
+   active(true),
+   description('Batch with Dispositions'),
+   primary_object('quality_batch__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

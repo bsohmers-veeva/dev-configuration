@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate lab_sample_initiated_no_tests_created__v (
+   label('Lab Sample Initiated With No Tests'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_sample_svo__v'),
+   subject('Lab Sample Initiated. Sample Definition does not include any Lab Test records.'),
+   notification('${Custom.sampleRecordLink} successfully initiated (Sample Definition does not include any Lab Test records).'),
+   email_body('${Custom.sampleRecordLink} successfully initiated (Sample Definition does not include any Lab Test records).'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

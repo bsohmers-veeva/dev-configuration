@@ -1,0 +1,22 @@
+RECREATE Notificationtemplate complete_related_tas_failure__v (
+   label('VT: Complete Related TAs Failure'),
+   active(true),
+   description('This notification is sent when a Complete Related Training Assignments job has failed.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Complete Related Training Assignments job has encountered errors'),
+   notification('
+        <p>A job initiated by the System on your behalf has returned an error.</p>
+        <p>Details:
+            <ul>
+                <li>Errors were encountered during the "Complete Related Training Assignments" job.</li>
+                <li>The job was launched because ${Custom.numOfTrainingAssignments} Training Assignment(s) were completed for Person ${Custom.personId}.</li>
+                <li>They will be marked for retry.</li>
+                <li>For more information, see the log available <a href=${Custom.jobHistoryLink}>here</a>.</li>
+            </ul>
+        </p>
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

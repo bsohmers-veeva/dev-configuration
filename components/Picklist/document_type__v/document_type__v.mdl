@@ -1,0 +1,11 @@
+RECREATE Picklist document_type__v (
+   label('Document Type'),
+   active(true),
+   Picklistentry executed_records__c(
+      value('Executed Records'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

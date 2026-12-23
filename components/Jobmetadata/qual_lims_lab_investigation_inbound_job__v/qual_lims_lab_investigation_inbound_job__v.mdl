@@ -1,0 +1,14 @@
+RECREATE Jobmetadata qual_lims_lab_investigation_inbound_job__v (
+   label('Quality - LIMS Lab Investigation Inbound Job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Processes updating Quality Lab Investigation record from LIMS'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.connections.limsintegration.jobs.LabInvestigationInboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

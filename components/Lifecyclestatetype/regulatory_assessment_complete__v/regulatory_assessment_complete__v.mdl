@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype regulatory_assessment_complete__v (
+   label('Regulatory Assessment Complete'),
+   active(true),
+   description('This state type will be assigned to the Impact Assessment record when the proposed change has been assessed by all impacted countries in RIM and has been completed. It is leveraged by the Quality to Regulatory Spark Connection.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

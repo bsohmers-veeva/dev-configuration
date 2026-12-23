@@ -1,0 +1,12 @@
+RECREATE Jobmetadata curriculum_outcome_fulfillment__v (
+   label('Curriculum Outcome Fulfillment'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Job that will evaluate any completed curricula to fulfill configured Curriculum Outcome Rules.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.curriculumoutcomes.job.CurriculumOutcomeFulfillmentAsyncJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

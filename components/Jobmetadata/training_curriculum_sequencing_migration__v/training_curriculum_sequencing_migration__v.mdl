@@ -1,0 +1,12 @@
+RECREATE Jobmetadata training_curriculum_sequencing_migration__v (
+   label('Curriculum Sequencing Migration'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.curriculumsequencing.job.CurriculumSequencingMigrationJob'),
+   queue(),
+   single_instance_states('running'),
+   timeout_duration()
+);

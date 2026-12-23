@@ -1,0 +1,86 @@
+RECREATE Objectworkflow batch_dispo_open_to_closed__c (
+   label('Batch Dispo: Open to Closed'),
+   active(true),
+   object_lifecycles('Objectlifecycle.batch_disposition_lifecycle__v'),
+   document_content_lifecycle(),
+   record_content_lifecycle(),
+   description(),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('One'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep change_state_closed__c(
+      label('Change State: Closed'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_closed__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_state_in_review__c(
+      label('Change State: In Review'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.task_review__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_in_review__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_state_open__c(
+      label('Change State: Open'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_open__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep decision_review_task__c(
+      label('Decision: Review Task'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.decision_review_task__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.update_roles_approver__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep task_review__c(
+      label('Task: Review'),
+      type('usertask'),
+      next_steps('Objectworkflowstep.decision_review_task__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.task_review__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep update_roles_approver__c(
+      label('Update Roles: Approver'),
+      type('updatesharingsettings'),
+      next_steps('Objectworkflowstep.change_state_in_review__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.update_roles_approver__c.step_detail.xml),
+      description()
+   )
+);

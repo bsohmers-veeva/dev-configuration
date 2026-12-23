@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="wad" name="start__v">
+        <vwf:label>Start</vwf:label>
+        <vwf:controls>
+            <vwf:control name="part_periodic_review_owner_reassigners__v" label="Periodic Review Owner Reassigners" type="participant">
+                <vwf:strategy source="workflow_owner__v" />
+                <vwf:defaultusers enabled="false" />
+            </vwf:control>
+            <vwf:control name="part_new_owner__v" label="New Owner" type="participant">
+                <vwf:strategy source="task_owner__v" />
+                <vwf:defaultusers enabled="false" />
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+</vwf:stepdetails>

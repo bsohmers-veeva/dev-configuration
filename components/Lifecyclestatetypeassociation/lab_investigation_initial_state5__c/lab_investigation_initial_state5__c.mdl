@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation lab_investigation_initial_state5__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.lab_investigation_asset_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.unlocked_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

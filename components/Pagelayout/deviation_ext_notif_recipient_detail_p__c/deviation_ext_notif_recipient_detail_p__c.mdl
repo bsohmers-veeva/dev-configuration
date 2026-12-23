@@ -1,0 +1,8 @@
+RECREATE Pagelayout deviation_ext_notif_recipient_detail_p__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Deviation - Ext Notif Recipient Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

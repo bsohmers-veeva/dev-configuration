@@ -1,0 +1,8 @@
+RECREATE Pagelayout reference_model_join_detail_page_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Reference Model Join Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

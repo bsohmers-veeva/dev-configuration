@@ -1,0 +1,35 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.record_lock_ui__c.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="local_currency__sys" />
+            <vault:field reference="currency__c" />
+            <vault:field reference="date__c" />
+            <vault:field reference="datetime__c" />
+            <vault:field reference="number__c" />
+            <vault:field reference="picklist__c" />
+            <vault:field reference="refobj__c" />
+            <vault:field reference="text__c" />
+            <vault:field reference="yesno__c" />
+            <vault:field reference="lookup__c" />
+            <vault:field reference="formula__c" />
+            <vault:field reference="refobjdateformula__c" />
+            <vault:field reference="product__c" />
+            <vault:field reference="required__c" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+</vault:page>

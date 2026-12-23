@@ -1,0 +1,182 @@
+RECREATE Objecttype lims_test__v.base__v (
+   label('Base Lab Test'),
+   label_plural('Base Lab Tests'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield approved_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complete__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield invalid__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield label_definition__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield label_quantity__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield locked__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manually_added__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield recalculation_required__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield reopen_end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reopen_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield retest_parent__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield retest_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield retested__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sample__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spec_data__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spec_data_sample_action__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spec_execution__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield test_definition__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield test_end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_instructions__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_instructions_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_set__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction lims_begin_test__v(
+      action('lims_test__v.lims_begin_test__v')
+   ),
+   Typeaction lims_manually_complete_lab_test__v(
+      action('lims_test__v.lims_manually_complete_lab_test__v')
+   ),
+   Typeaction lims_print_test_labels__v(
+      action('lims_test__v.lims_print_test_labels__v')
+   ),
+   Typeaction lims_reopen_test__v(
+      action('lims_test__v.lims_reopen_test__v')
+   ),
+   Typeaction lims_resume_test__v(
+      action('lims_test__v.lims_resume_test__v')
+   ),
+   Typeaction lims_retest_test__v(
+      action('lims_test__v.lims_retest_test__v')
+   ),
+   Typeaction lims_review_lab_tests__v(
+      action('lims_test__v.lims_review_lab_tests__v')
+   )
+);

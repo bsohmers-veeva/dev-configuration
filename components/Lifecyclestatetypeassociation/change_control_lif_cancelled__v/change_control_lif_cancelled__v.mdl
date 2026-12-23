@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation change_control_lif_cancelled__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.change_control_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.cancelled_state__v'),
+   state_type('Lifecyclestatetype.cancelled__v')
+);

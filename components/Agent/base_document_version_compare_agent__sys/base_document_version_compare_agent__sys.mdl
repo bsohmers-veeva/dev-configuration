@@ -1,0 +1,41 @@
+RECREATE Agent base_document_version_compare_agent__sys (
+   label('Document Version Compare Agent'),
+   active(true),
+   agent_user('[agent]base_document_version_compare_agent__sys'),
+   class('Agentclass.com.veeva.vault.system.agent.BaseDocumentAgent'),
+   description('Compares the document version the user is viewing against another version and generates a summary or insights of key functional or business-critical changes such as changes to process steps, deadlines, thresholds, measurements or major structural changes.'),
+   document_type('Doctype.base_document__v'),
+   model_level('ADVANCED'),
+   object(),
+   object_type(),
+   objective(),
+   supplemental_objective(),
+   Agentaction compare_to_previous_major_version__sys(
+      label('Compare to Previous Major Version'),
+      active(true),
+      api_access(false),
+      description('This action compares changes between 2 versions of a document and generates a quick summary of key business-critical and functionally relevant changes. Currently, this action only supports comparison between the Current Version and an Older Version which must be the Previous Major Version. The changes are described from the perspective of the user who is reading the Current Version.'),
+      hide_in_chat(),
+      instructions(),
+      supplemental_instructions(),
+      support_chat(true),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   ),
+   Agentcontext current_version__sys(
+      label('Current Version'),
+      active(true),
+      always_include(true),
+      context_configuration(@Agentcontext.current_version__sys.context_configuration.xml),
+      context_type('Aicontexttype.document_data_content__sys'),
+      description('This is the Current Version - the version the user is looking at. This is baseline. It is considered the modified version. Changes must be described from this version''s perspective. Changes detected MUST be changes on this version NOT the Previous Major Version. Provided as extracted text with document metadata (name, version, page count).')
+   ),
+   Agentcontext previous_major_version__sys(
+      label('Previous Major Version'),
+      active(true),
+      always_include(true),
+      context_configuration(@Agentcontext.previous_major_version__sys.context_configuration.xml),
+      context_type('Aicontexttype.document_data_content__sys'),
+      description('This is the Previous Major Version. Provided as extracted text along with document metadata (name, version, page count).')
+   )
+);

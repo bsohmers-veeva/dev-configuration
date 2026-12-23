@@ -1,0 +1,1836 @@
+RECREATE Picklist language__v (
+   label('Language'),
+   active(true),
+   Picklistentry ar(
+      value('Arabic'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry bg(
+      value('Bulgarian'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry zh_CN(
+      value('Chinese (Simplified)'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry zh_TW(
+      value('Chinese (Traditional)'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry cs(
+      value('Czech'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry da(
+      value('Danish'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry nl_NL(
+      value('Dutch'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry en_US(
+      value('English'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry fi(
+      value('Finnish'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry fl(
+      value('Flemish'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry fr(
+      value('French'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry de(
+      value('German'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry el(
+      value('Greek'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry hu(
+      value('Hungarian'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry is(
+      value('Icelandic'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry id(
+      value('Indonesian'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry it(
+      value('Italian'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry ja(
+      value('Japanese'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry ko(
+      value('Korean'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry no(
+      value('Norwegian'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry pl(
+      value('Polish'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry pt_BR(
+      value('Portuguese (Brazil)'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry pt_PT(
+      value('Portuguese (Portugal)'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry ru(
+      value('Russian'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry sk(
+      value('Slovak'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry es(
+      value('Spanish'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry es_MX(
+      value('Spanish (Mexico)'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry sv(
+      value('Swedish'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry th(
+      value('Thai'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry tr(
+      value('Turkish'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry vi(
+      value('Vietnamese'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry sq(
+      value('Albanian'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry bs(
+      value('Bosnian'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry hr(
+      value('Croatian'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry et(
+      value('Estonian'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry lv(
+      value('Latvian'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry lt(
+      value('Lithuanian'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry mk(
+      value('Macedonian'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry mo(
+      value('Montenegrin'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry ro(
+      value('Romanian'),
+      order(39),
+      active(true)
+   ),
+   Picklistentry sr(
+      value('Serbian'),
+      order(40),
+      active(true)
+   ),
+   Picklistentry sl(
+      value('Slovene'),
+      order(41),
+      active(true)
+   ),
+   Picklistentry uk(
+      value('Ukrainian'),
+      order(42),
+      active(true)
+   ),
+   Picklistentry af(
+      value('Afrikaans'),
+      order(43),
+      active(true)
+   ),
+   Picklistentry be(
+      value('Belarusian'),
+      order(44),
+      active(true)
+   ),
+   Picklistentry bn(
+      value('Bengali'),
+      order(45),
+      active(true)
+   ),
+   Picklistentry ceb(
+      value('Cebuano'),
+      order(46),
+      active(true)
+   ),
+   Picklistentry ka(
+      value('Georgian'),
+      order(47),
+      active(true)
+   ),
+   Picklistentry gu(
+      value('Gujarati'),
+      order(48),
+      active(true)
+   ),
+   Picklistentry he(
+      value('Hebrew'),
+      order(49),
+      active(true)
+   ),
+   Picklistentry hi(
+      value('Hindi'),
+      order(50),
+      active(true)
+   ),
+   Picklistentry ilo(
+      value('Ilocano'),
+      order(51),
+      active(true)
+   ),
+   Picklistentry hil(
+      value('Ilonggo'),
+      order(52),
+      active(true)
+   ),
+   Picklistentry ga(
+      value('Irish'),
+      order(53),
+      active(true)
+   ),
+   Picklistentry kn(
+      value('Kannada'),
+      order(54),
+      active(true)
+   ),
+   Picklistentry lg(
+      value('Lugandan'),
+      order(55),
+      active(true)
+   ),
+   Picklistentry lb(
+      value('Luxembourgish'),
+      order(56),
+      active(true)
+   ),
+   Picklistentry ms(
+      value('Malay'),
+      order(57),
+      active(true)
+   ),
+   Picklistentry ml(
+      value('Malayalam'),
+      order(58),
+      active(true)
+   ),
+   Picklistentry mt(
+      value('Maltese'),
+      order(59),
+      active(true)
+   ),
+   Picklistentry mr(
+      value('Marathi'),
+      order(60),
+      active(true)
+   ),
+   Picklistentry mol(
+      value('Moldovan'),
+      order(61),
+      active(true)
+   ),
+   Picklistentry mn(
+      value('Mongolian'),
+      order(62),
+      active(true)
+   ),
+   Picklistentry pa(
+      value('Punjabi'),
+      order(63),
+      active(true)
+   ),
+   Picklistentry nso(
+      value('Sepedi'),
+      order(64),
+      active(true)
+   ),
+   Picklistentry ts(
+      value('Shangaan'),
+      order(65),
+      active(true)
+   ),
+   Picklistentry tl(
+      value('Tagalog'),
+      order(66),
+      active(true)
+   ),
+   Picklistentry ta(
+      value('Tamil'),
+      order(67),
+      active(true)
+   ),
+   Picklistentry te(
+      value('Telugu'),
+      order(68),
+      active(true)
+   ),
+   Picklistentry ur(
+      value('Urdu'),
+      order(69),
+      active(true)
+   ),
+   Picklistentry xh(
+      value('Xhosa'),
+      order(70),
+      active(true)
+   ),
+   Picklistentry zu(
+      value('Zulu'),
+      order(71),
+      active(true)
+   ),
+   Picklistentry jv(
+      value('Javanese'),
+      order(72),
+      active(true)
+   ),
+   Picklistentry ht(
+      value('Haitian'),
+      order(73),
+      active(true)
+   ),
+   Picklistentry ks(
+      value('Kashmiri'),
+      order(74),
+      active(true)
+   ),
+   Picklistentry or(
+      value('Oriya'),
+      order(75),
+      active(true)
+   ),
+   Picklistentry fa(
+      value('Farsi'),
+      order(76),
+      active(true)
+   ),
+   Picklistentry hy(
+      value('Armenian'),
+      order(77),
+      active(true)
+   ),
+   Picklistentry as(
+      value('Assamese'),
+      order(78),
+      active(true)
+   ),
+   Picklistentry az(
+      value('Azerbaijani'),
+      order(79),
+      active(true)
+   ),
+   Picklistentry ne(
+      value('Nepali'),
+      order(80),
+      active(true)
+   ),
+   Picklistentry si(
+      value('Sinhalese'),
+      order(81),
+      active(true)
+   ),
+   Picklistentry kk(
+      value('Kazakh'),
+      order(82),
+      active(true)
+   ),
+   Picklistentry qu(
+      value('Quechua'),
+      order(83),
+      active(true)
+   ),
+   Picklistentry cy(
+      value('Welsh'),
+      order(84),
+      active(true)
+   ),
+   Picklistentry st(
+      value('Sesotho'),
+      order(85),
+      active(true)
+   ),
+   Picklistentry ca(
+      value('Catalan'),
+      order(86),
+      active(true)
+   ),
+   Picklistentry sw(
+      value('Swahili'),
+      order(87),
+      active(true)
+   ),
+   Picklistentry eu(
+      value('Basque'),
+      order(88),
+      active(true)
+   ),
+   Picklistentry crp(
+      value('Creole'),
+      order(89),
+      active(true)
+   ),
+   Picklistentry yi(
+      value('Yiddish'),
+      order(90),
+      active(true)
+   ),
+   Picklistentry ton(
+      value('Tongan'),
+      order(91),
+      active(true)
+   ),
+   Picklistentry tn(
+      value('Tswana'),
+      order(92),
+      active(true)
+   ),
+   Picklistentry rw(
+      value('Kinyarwanda'),
+      order(93),
+      active(true)
+   ),
+   Picklistentry other(
+      value('Other'),
+      order(94),
+      active(true)
+   ),
+   Picklistentry cd(
+      value('Chechen'),
+      order(95),
+      active(true)
+   ),
+   Picklistentry cv(
+      value('Chuvash'),
+      order(96),
+      active(true)
+   ),
+   Picklistentry co(
+      value('Corsican'),
+      order(97),
+      active(true)
+   ),
+   Picklistentry hz(
+      value('Herero'),
+      order(98),
+      active(true)
+   ),
+   Picklistentry kl(
+      value('Kalaallisut-Greenlandic'),
+      order(99),
+      active(true)
+   ),
+   Picklistentry ky(
+      value('Kirghiz-Kyrgyz'),
+      order(100),
+      active(true)
+   ),
+   Picklistentry cmn(
+      value('Mandarin'),
+      order(101),
+      active(true)
+   ),
+   Picklistentry rm(
+      value('Romansh'),
+      order(102),
+      active(true)
+   ),
+   Picklistentry sm(
+      value('Samoan'),
+      order(103),
+      active(true)
+   ),
+   Picklistentry tk(
+      value('Turkmen'),
+      order(104),
+      active(true)
+   ),
+   Picklistentry amh(
+      value('Amharic'),
+      order(105),
+      active(true)
+   ),
+   Picklistentry dz(
+      value('Dzongkha'),
+      order(106),
+      active(true)
+   ),
+   Picklistentry fil(
+      value('Filipino'),
+      order(107),
+      active(true)
+   ),
+   Picklistentry gl(
+      value('Galician'),
+      order(108),
+      active(true)
+   ),
+   Picklistentry gyn(
+      value('Guyanese Creole'),
+      order(109),
+      active(true)
+   ),
+   Picklistentry luo(
+      value('Luo'),
+      order(110),
+      active(true)
+   ),
+   Picklistentry mh(
+      value('Marshallese'),
+      order(111),
+      active(true)
+   ),
+   Picklistentry myn(
+      value('Mayan'),
+      order(112),
+      active(true)
+   ),
+   Picklistentry som(
+      value('Somali'),
+      order(113),
+      active(true)
+   ),
+   Picklistentry abk(
+      value('Abkhazian'),
+      order(114),
+      active(true)
+   ),
+   Picklistentry ace(
+      value('Achinese'),
+      order(115),
+      active(true)
+   ),
+   Picklistentry ach(
+      value('Acoli'),
+      order(116),
+      active(true)
+   ),
+   Picklistentry ada(
+      value('Adangme'),
+      order(117),
+      active(true)
+   ),
+   Picklistentry adh(
+      value('Adhola'),
+      order(118),
+      active(true)
+   ),
+   Picklistentry aar(
+      value('Afar'),
+      order(119),
+      active(true)
+   ),
+   Picklistentry afh(
+      value('Afrihili'),
+      order(120),
+      active(true)
+   ),
+   Picklistentry ain(
+      value('Ainu'),
+      order(121),
+      active(true)
+   ),
+   Picklistentry aka(
+      value('Akan'),
+      order(122),
+      active(true)
+   ),
+   Picklistentry akk(
+      value('Akkadian'),
+      order(123),
+      active(true)
+   ),
+   Picklistentry ale(
+      value('Aleut'),
+      order(124),
+      active(true)
+   ),
+   Picklistentry anp(
+      value('Angika'),
+      order(125),
+      active(true)
+   ),
+   Picklistentry arg(
+      value('Aragonese'),
+      order(126),
+      active(true)
+   ),
+   Picklistentry arp(
+      value('Arapaho'),
+      order(127),
+      active(true)
+   ),
+   Picklistentry arw(
+      value('Arawak'),
+      order(128),
+      active(true)
+   ),
+   Picklistentry teo(
+      value('Ateso'),
+      order(129),
+      active(true)
+   ),
+   Picklistentry ava(
+      value('Avaric'),
+      order(130),
+      active(true)
+   ),
+   Picklistentry ave(
+      value('Avestan'),
+      order(131),
+      active(true)
+   ),
+   Picklistentry awa(
+      value('Awadhi'),
+      order(132),
+      active(true)
+   ),
+   Picklistentry aym(
+      value('Aymara'),
+      order(133),
+      active(true)
+   ),
+   Picklistentry ban(
+      value('Balinese'),
+      order(134),
+      active(true)
+   ),
+   Picklistentry bal(
+      value('Baluchi'),
+      order(135),
+      active(true)
+   ),
+   Picklistentry bam(
+      value('Bambara'),
+      order(136),
+      active(true)
+   ),
+   Picklistentry bas(
+      value('Basa'),
+      order(137),
+      active(true)
+   ),
+   Picklistentry bak(
+      value('Bashkir'),
+      order(138),
+      active(true)
+   ),
+   Picklistentry bem(
+      value('Bemba'),
+      order(139),
+      active(true)
+   ),
+   Picklistentry bho(
+      value('Bhojpuri'),
+      order(140),
+      active(true)
+   ),
+   Picklistentry bik(
+      value('Bikol'),
+      order(141),
+      active(true)
+   ),
+   Picklistentry bis(
+      value('Bislama'),
+      order(142),
+      active(true)
+   ),
+   Picklistentry bra(
+      value('Braj'),
+      order(143),
+      active(true)
+   ),
+   Picklistentry bre(
+      value('Breton'),
+      order(144),
+      active(true)
+   ),
+   Picklistentry bug(
+      value('Buginese'),
+      order(145),
+      active(true)
+   ),
+   Picklistentry bua(
+      value('Buriat'),
+      order(146),
+      active(true)
+   ),
+   Picklistentry cad(
+      value('Caddo'),
+      order(147),
+      active(true)
+   ),
+   Picklistentry khm(
+      value('Central Khmer'),
+      order(148),
+      active(true)
+   ),
+   Picklistentry chg(
+      value('Chagatai'),
+      order(149),
+      active(true)
+   ),
+   Picklistentry cha(
+      value('Chamorro'),
+      order(150),
+      active(true)
+   ),
+   Picklistentry chr(
+      value('Cherokee'),
+      order(151),
+      active(true)
+   ),
+   Picklistentry nya(
+      value('Chewa'),
+      order(152),
+      active(true)
+   ),
+   Picklistentry chy(
+      value('Cheyenne'),
+      order(153),
+      active(true)
+   ),
+   Picklistentry chb(
+      value('Chibcha'),
+      order(154),
+      active(true)
+   ),
+   Picklistentry cho(
+      value('Choctaw'),
+      order(155),
+      active(true)
+   ),
+   Picklistentry chk(
+      value('Chuukese'),
+      order(156),
+      active(true)
+   ),
+   Picklistentry cop(
+      value('Coptic'),
+      order(157),
+      active(true)
+   ),
+   Picklistentry cor(
+      value('Cornish'),
+      order(158),
+      active(true)
+   ),
+   Picklistentry cre(
+      value('Cree'),
+      order(159),
+      active(true)
+   ),
+   Picklistentry mus(
+      value('Creek'),
+      order(160),
+      active(true)
+   ),
+   Picklistentry dak(
+      value('Dakota'),
+      order(161),
+      active(true)
+   ),
+   Picklistentry dar(
+      value('Dargwa'),
+      order(162),
+      active(true)
+   ),
+   Picklistentry del(
+      value('Delaware'),
+      order(163),
+      active(true)
+   ),
+   Picklistentry din(
+      value('Dinka'),
+      order(164),
+      active(true)
+   ),
+   Picklistentry doi(
+      value('Dogri'),
+      order(165),
+      active(true)
+   ),
+   Picklistentry dgr(
+      value('Dogrib'),
+      order(166),
+      active(true)
+   ),
+   Picklistentry dua(
+      value('Duala'),
+      order(167),
+      active(true)
+   ),
+   Picklistentry dyu(
+      value('Dyula'),
+      order(168),
+      active(true)
+   ),
+   Picklistentry frs(
+      value('Eastern Frisian'),
+      order(169),
+      active(true)
+   ),
+   Picklistentry efi(
+      value('Efik'),
+      order(170),
+      active(true)
+   ),
+   Picklistentry eka(
+      value('Ekajuk'),
+      order(171),
+      active(true)
+   ),
+   Picklistentry elx(
+      value('Elamite'),
+      order(172),
+      active(true)
+   ),
+   Picklistentry myv(
+      value('Erzya'),
+      order(173),
+      active(true)
+   ),
+   Picklistentry epo(
+      value('Esperanto'),
+      order(174),
+      active(true)
+   ),
+   Picklistentry ewe(
+      value('Ewe'),
+      order(175),
+      active(true)
+   ),
+   Picklistentry ewo(
+      value('Ewondo'),
+      order(176),
+      active(true)
+   ),
+   Picklistentry fan(
+      value('Fang'),
+      order(177),
+      active(true)
+   ),
+   Picklistentry fat(
+      value('Fanti'),
+      order(178),
+      active(true)
+   ),
+   Picklistentry fao(
+      value('Faroese'),
+      order(179),
+      active(true)
+   ),
+   Picklistentry fij(
+      value('Fijian'),
+      order(180),
+      active(true)
+   ),
+   Picklistentry fon(
+      value('Fon'),
+      order(181),
+      active(true)
+   ),
+   Picklistentry gur(
+      value('Frafra'),
+      order(182),
+      active(true)
+   ),
+   Picklistentry fur(
+      value('Friulian'),
+      order(183),
+      active(true)
+   ),
+   Picklistentry ful(
+      value('Fulah'),
+      order(184),
+      active(true)
+   ),
+   Picklistentry gaa(
+      value('Ga'),
+      order(185),
+      active(true)
+   ),
+   Picklistentry gay(
+      value('Gayo'),
+      order(186),
+      active(true)
+   ),
+   Picklistentry gba(
+      value('Gbaya'),
+      order(187),
+      active(true)
+   ),
+   Picklistentry gez(
+      value('Geez'),
+      order(188),
+      active(true)
+   ),
+   Picklistentry gil(
+      value('Gilbertese'),
+      order(189),
+      active(true)
+   ),
+   Picklistentry gon(
+      value('Gondi'),
+      order(190),
+      active(true)
+   ),
+   Picklistentry gor(
+      value('Gorontalo'),
+      order(191),
+      active(true)
+   ),
+   Picklistentry got(
+      value('Gothic'),
+      order(192),
+      active(true)
+   ),
+   Picklistentry grb(
+      value('Grebo'),
+      order(193),
+      active(true)
+   ),
+   Picklistentry grn(
+      value('Guarani'),
+      order(194),
+      active(true)
+   ),
+   Picklistentry hai(
+      value('Haida'),
+      order(195),
+      active(true)
+   ),
+   Picklistentry hau(
+      value('Hausa'),
+      order(196),
+      active(true)
+   ),
+   Picklistentry hmo(
+      value('Hiri Motu'),
+      order(197),
+      active(true)
+   ),
+   Picklistentry hit(
+      value('Hittite'),
+      order(198),
+      active(true)
+   ),
+   Picklistentry hup(
+      value('Hupa'),
+      order(199),
+      active(true)
+   ),
+   Picklistentry iba(
+      value('Iban'),
+      order(200),
+      active(true)
+   ),
+   Picklistentry ido(
+      value('Ido'),
+      order(201),
+      active(true)
+   ),
+   Picklistentry ibo(
+      value('Igbo'),
+      order(202),
+      active(true)
+   ),
+   Picklistentry smn(
+      value('Inari Sami'),
+      order(203),
+      active(true)
+   ),
+   Picklistentry inh(
+      value('Ingush'),
+      order(204),
+      active(true)
+   ),
+   Picklistentry iku(
+      value('Inuktitut'),
+      order(205),
+      active(true)
+   ),
+   Picklistentry ipk(
+      value('Inupiaq'),
+      order(206),
+      active(true)
+   ),
+   Picklistentry jrb(
+      value('Judeo-Arabic'),
+      order(207),
+      active(true)
+   ),
+   Picklistentry jpr(
+      value('Judeo-Persian'),
+      order(208),
+      active(true)
+   ),
+   Picklistentry kbd(
+      value('Kabardian'),
+      order(209),
+      active(true)
+   ),
+   Picklistentry kab(
+      value('Kabyle'),
+      order(210),
+      active(true)
+   ),
+   Picklistentry kam(
+      value('Kamba'),
+      order(211),
+      active(true)
+   ),
+   Picklistentry kau(
+      value('Kanuri'),
+      order(212),
+      active(true)
+   ),
+   Picklistentry kaa(
+      value('Kara-Kalpak'),
+      order(213),
+      active(true)
+   ),
+   Picklistentry krc(
+      value('Karachay-Balkar'),
+      order(214),
+      active(true)
+   ),
+   Picklistentry krl(
+      value('Karelian'),
+      order(215),
+      active(true)
+   ),
+   Picklistentry xsm(
+      value('Kasem'),
+      order(216),
+      active(true)
+   ),
+   Picklistentry csb(
+      value('Kashubian'),
+      order(217),
+      active(true)
+   ),
+   Picklistentry kaw(
+      value('Kawi'),
+      order(218),
+      active(true)
+   ),
+   Picklistentry ken(
+      value('Kenyang'),
+      order(219),
+      active(true)
+   ),
+   Picklistentry kha(
+      value('Khasi'),
+      order(220),
+      active(true)
+   ),
+   Picklistentry kmb(
+      value('Kimbundu'),
+      order(221),
+      active(true)
+   ),
+   Picklistentry kom(
+      value('Komi'),
+      order(222),
+      active(true)
+   ),
+   Picklistentry kon(
+      value('Kongo'),
+      order(223),
+      active(true)
+   ),
+   Picklistentry kok(
+      value('Konkani'),
+      order(224),
+      active(true)
+   ),
+   Picklistentry kos(
+      value('Kosraean'),
+      order(225),
+      active(true)
+   ),
+   Picklistentry kpe(
+      value('Kpelle'),
+      order(226),
+      active(true)
+   ),
+   Picklistentry kum(
+      value('Kumyk'),
+      order(227),
+      active(true)
+   ),
+   Picklistentry kur(
+      value('Kurdish'),
+      order(228),
+      active(true)
+   ),
+   Picklistentry kru(
+      value('Kurukh'),
+      order(229),
+      active(true)
+   ),
+   Picklistentry kut(
+      value('Kutenai'),
+      order(230),
+      active(true)
+   ),
+   Picklistentry lad(
+      value('Ladino'),
+      order(231),
+      active(true)
+   ),
+   Picklistentry lah(
+      value('Lahnda'),
+      order(232),
+      active(true)
+   ),
+   Picklistentry lam(
+      value('Lamba'),
+      order(233),
+      active(true)
+   ),
+   Picklistentry lao(
+      value('Lao'),
+      order(234),
+      active(true)
+   ),
+   Picklistentry lat(
+      value('Latin'),
+      order(235),
+      active(true)
+   ),
+   Picklistentry lez(
+      value('Lezghian'),
+      order(236),
+      active(true)
+   ),
+   Picklistentry lin(
+      value('Lingala'),
+      order(237),
+      active(true)
+   ),
+   Picklistentry jbo(
+      value('Lojban'),
+      order(238),
+      active(true)
+   ),
+   Picklistentry loz(
+      value('Lozi'),
+      order(239),
+      active(true)
+   ),
+   Picklistentry lui(
+      value('Luiseno'),
+      order(240),
+      active(true)
+   ),
+   Picklistentry smj(
+      value('Lule Sami'),
+      order(241),
+      active(true)
+   ),
+   Picklistentry lun(
+      value('Lunda'),
+      order(242),
+      active(true)
+   ),
+   Picklistentry lus(
+      value('Lushai'),
+      order(243),
+      active(true)
+   ),
+   Picklistentry mad(
+      value('Madurese'),
+      order(244),
+      active(true)
+   ),
+   Picklistentry mag(
+      value('Magahi'),
+      order(245),
+      active(true)
+   ),
+   Picklistentry mai(
+      value('Maithili'),
+      order(246),
+      active(true)
+   ),
+   Picklistentry mak(
+      value('Makasar'),
+      order(247),
+      active(true)
+   ),
+   Picklistentry mlg(
+      value('Malagasy'),
+      order(248),
+      active(true)
+   ),
+   Picklistentry mnc(
+      value('Manchu'),
+      order(249),
+      active(true)
+   ),
+   Picklistentry mdr(
+      value('Mandar'),
+      order(250),
+      active(true)
+   ),
+   Picklistentry man(
+      value('Mandingo'),
+      order(251),
+      active(true)
+   ),
+   Picklistentry mni(
+      value('Manipuri'),
+      order(252),
+      active(true)
+   ),
+   Picklistentry glv(
+      value('Manx'),
+      order(253),
+      active(true)
+   ),
+   Picklistentry chm(
+      value('Mari'),
+      order(254),
+      active(true)
+   ),
+   Picklistentry mwr(
+      value('Marwari'),
+      order(255),
+      active(true)
+   ),
+   Picklistentry mas(
+      value('Masai'),
+      order(256),
+      active(true)
+   ),
+   Picklistentry men(
+      value('Mende'),
+      order(257),
+      active(true)
+   ),
+   Picklistentry min(
+      value('Minangkabau'),
+      order(258),
+      active(true)
+   ),
+   Picklistentry mwl(
+      value('Mirandese'),
+      order(259),
+      active(true)
+   ),
+   Picklistentry moh(
+      value('Mohawk'),
+      order(260),
+      active(true)
+   ),
+   Picklistentry mdf(
+      value('Moksha'),
+      order(261),
+      active(true)
+   ),
+   Picklistentry lol(
+      value('Mongo'),
+      order(262),
+      active(true)
+   ),
+   Picklistentry mos(
+      value('Mossi'),
+      order(263),
+      active(true)
+   ),
+   Picklistentry nau(
+      value('Nauru'),
+      order(264),
+      active(true)
+   ),
+   Picklistentry ndo(
+      value('Ndonga'),
+      order(265),
+      active(true)
+   ),
+   Picklistentry nap(
+      value('Neapolitan'),
+      order(266),
+      active(true)
+   ),
+   Picklistentry nia(
+      value('Nias'),
+      order(267),
+      active(true)
+   ),
+   Picklistentry niu(
+      value('Niuean'),
+      order(268),
+      active(true)
+   ),
+   Picklistentry nog(
+      value('Nogai'),
+      order(269),
+      active(true)
+   ),
+   Picklistentry frr(
+      value('Northern Frisian'),
+      order(270),
+      active(true)
+   ),
+   Picklistentry sme(
+      value('Northern Sami'),
+      order(271),
+      active(true)
+   ),
+   Picklistentry nym(
+      value('Nyamwezi'),
+      order(272),
+      active(true)
+   ),
+   Picklistentry nyn(
+      value('Nyankole'),
+      order(273),
+      active(true)
+   ),
+   Picklistentry nyo(
+      value('Nyoro'),
+      order(274),
+      active(true)
+   ),
+   Picklistentry nzi(
+      value('Nzima'),
+      order(275),
+      active(true)
+   ),
+   Picklistentry oji(
+      value('Ojibwa'),
+      order(276),
+      active(true)
+   ),
+   Picklistentry orm(
+      value('Oromo'),
+      order(277),
+      active(true)
+   ),
+   Picklistentry osa(
+      value('Osage'),
+      order(278),
+      active(true)
+   ),
+   Picklistentry pal(
+      value('Pahlavi'),
+      order(279),
+      active(true)
+   ),
+   Picklistentry pau(
+      value('Palauan'),
+      order(280),
+      active(true)
+   ),
+   Picklistentry pli(
+      value('Pali'),
+      order(281),
+      active(true)
+   ),
+   Picklistentry pag(
+      value('Pangasinan'),
+      order(282),
+      active(true)
+   ),
+   Picklistentry pap(
+      value('Papiamento'),
+      order(283),
+      active(true)
+   ),
+   Picklistentry phn(
+      value('Phoenician'),
+      order(284),
+      active(true)
+   ),
+   Picklistentry pon(
+      value('Pohnpeian'),
+      order(285),
+      active(true)
+   ),
+   Picklistentry raj(
+      value('Rajasthani'),
+      order(286),
+      active(true)
+   ),
+   Picklistentry rap(
+      value('Rapanui'),
+      order(287),
+      active(true)
+   ),
+   Picklistentry rom(
+      value('Romany'),
+      order(288),
+      active(true)
+   ),
+   Picklistentry run(
+      value('Rundi'),
+      order(289),
+      active(true)
+   ),
+   Picklistentry sad(
+      value('Sandawe'),
+      order(290),
+      active(true)
+   ),
+   Picklistentry sag(
+      value('Sango'),
+      order(291),
+      active(true)
+   ),
+   Picklistentry san(
+      value('Sanskrit'),
+      order(292),
+      active(true)
+   ),
+   Picklistentry sat(
+      value('Santali'),
+      order(293),
+      active(true)
+   ),
+   Picklistentry srd(
+      value('Sardinian'),
+      order(294),
+      active(true)
+   ),
+   Picklistentry sas(
+      value('Sasak'),
+      order(295),
+      active(true)
+   ),
+   Picklistentry sco(
+      value('Scots'),
+      order(296),
+      active(true)
+   ),
+   Picklistentry sel(
+      value('Selkup'),
+      order(297),
+      active(true)
+   ),
+   Picklistentry srr(
+      value('Serer'),
+      order(298),
+      active(true)
+   ),
+   Picklistentry shn(
+      value('Shan'),
+      order(299),
+      active(true)
+   ),
+   Picklistentry sna(
+      value('Shona'),
+      order(300),
+      active(true)
+   ),
+   Picklistentry scn(
+      value('Sicilian'),
+      order(301),
+      active(true)
+   ),
+   Picklistentry sid(
+      value('Sidamo'),
+      order(302),
+      active(true)
+   ),
+   Picklistentry bla(
+      value('Siksika'),
+      order(303),
+      active(true)
+   ),
+   Picklistentry snd(
+      value('Sindhi'),
+      order(304),
+      active(true)
+   ),
+   Picklistentry sms(
+      value('Skolt Sami'),
+      order(305),
+      active(true)
+   ),
+   Picklistentry sog(
+      value('Sogdian'),
+      order(306),
+      active(true)
+   ),
+   Picklistentry snk(
+      value('Soninke'),
+      order(307),
+      active(true)
+   ),
+   Picklistentry alt(
+      value('Southern Altai'),
+      order(308),
+      active(true)
+   ),
+   Picklistentry sma(
+      value('Southern Sami'),
+      order(309),
+      active(true)
+   ),
+   Picklistentry srn(
+      value('Sranan Tongo'),
+      order(310),
+      active(true)
+   ),
+   Picklistentry suk(
+      value('Sukuma'),
+      order(311),
+      active(true)
+   ),
+   Picklistentry sux(
+      value('Sumerian'),
+      order(312),
+      active(true)
+   ),
+   Picklistentry sun(
+      value('Sundanese'),
+      order(313),
+      active(true)
+   ),
+   Picklistentry sus(
+      value('Susu'),
+      order(314),
+      active(true)
+   ),
+   Picklistentry ssw(
+      value('Swati'),
+      order(315),
+      active(true)
+   ),
+   Picklistentry syr(
+      value('Syriac'),
+      order(316),
+      active(true)
+   ),
+   Picklistentry tah(
+      value('Tahitian'),
+      order(317),
+      active(true)
+   ),
+   Picklistentry tgk(
+      value('Tajik'),
+      order(318),
+      active(true)
+   ),
+   Picklistentry tmh(
+      value('Tamashek'),
+      order(319),
+      active(true)
+   ),
+   Picklistentry tat(
+      value('Tatar'),
+      order(320),
+      active(true)
+   ),
+   Picklistentry ter(
+      value('Tereno'),
+      order(321),
+      active(true)
+   ),
+   Picklistentry tet(
+      value('Tetum'),
+      order(322),
+      active(true)
+   ),
+   Picklistentry tig(
+      value('Tigre'),
+      order(323),
+      active(true)
+   ),
+   Picklistentry tir(
+      value('Tigrinya'),
+      order(324),
+      active(true)
+   ),
+   Picklistentry tem(
+      value('Timne'),
+      order(325),
+      active(true)
+   ),
+   Picklistentry tiv(
+      value('Tiv'),
+      order(326),
+      active(true)
+   ),
+   Picklistentry tli(
+      value('Tlingit'),
+      order(327),
+      active(true)
+   ),
+   Picklistentry tpi(
+      value('Tok Pisin'),
+      order(328),
+      active(true)
+   ),
+   Picklistentry tkl(
+      value('Tokelau'),
+      order(329),
+      active(true)
+   ),
+   Picklistentry tsi(
+      value('Tsimshian'),
+      order(330),
+      active(true)
+   ),
+   Picklistentry tum(
+      value('Tumbuka'),
+      order(331),
+      active(true)
+   ),
+   Picklistentry tvl(
+      value('Tuvalu'),
+      order(332),
+      active(true)
+   ),
+   Picklistentry tyv(
+      value('Tuvinian'),
+      order(333),
+      active(true)
+   ),
+   Picklistentry twi(
+      value('Twi'),
+      order(334),
+      active(true)
+   ),
+   Picklistentry udm(
+      value('Udmurt'),
+      order(335),
+      active(true)
+   ),
+   Picklistentry uga(
+      value('Ugaritic'),
+      order(336),
+      active(true)
+   ),
+   Picklistentry umb(
+      value('Umbundu'),
+      order(337),
+      active(true)
+   ),
+   Picklistentry hsb(
+      value('Upper Sorbian'),
+      order(338),
+      active(true)
+   ),
+   Picklistentry uzb(
+      value('Uzbek'),
+      order(339),
+      active(true)
+   ),
+   Picklistentry vai(
+      value('Vai'),
+      order(340),
+      active(true)
+   ),
+   Picklistentry ven(
+      value('Venda'),
+      order(341),
+      active(true)
+   ),
+   Picklistentry vol(
+      value('Volapük'),
+      order(342),
+      active(true)
+   ),
+   Picklistentry vot(
+      value('Votic'),
+      order(343),
+      active(true)
+   ),
+   Picklistentry wln(
+      value('Walloon'),
+      order(344),
+      active(true)
+   ),
+   Picklistentry war(
+      value('Waray'),
+      order(345),
+      active(true)
+   ),
+   Picklistentry was(
+      value('Washo'),
+      order(346),
+      active(true)
+   ),
+   Picklistentry fry(
+      value('Western Frisian'),
+      order(347),
+      active(true)
+   ),
+   Picklistentry wol(
+      value('Wolof'),
+      order(348),
+      active(true)
+   ),
+   Picklistentry sah(
+      value('Yakut'),
+      order(349),
+      active(true)
+   ),
+   Picklistentry yao(
+      value('Yao'),
+      order(350),
+      active(true)
+   ),
+   Picklistentry yap(
+      value('Yapese'),
+      order(351),
+      active(true)
+   ),
+   Picklistentry yor(
+      value('Yoruba'),
+      order(352),
+      active(true)
+   ),
+   Picklistentry zap(
+      value('Zapotec'),
+      order(353),
+      active(true)
+   ),
+   Picklistentry zen(
+      value('Zenaga'),
+      order(354),
+      active(true)
+   ),
+   Picklistentry zun(
+      value('Zuni'),
+      order(355),
+      active(true)
+   ),
+   Picklistentry tso(
+      value('Tsonga'),
+      order(356),
+      active(true)
+   ),
+   Picklistentry mri(
+      value('Maori'),
+      order(357),
+      active(true)
+   ),
+   Picklistentry cak(
+      value('Kaqchikel'),
+      order(358),
+      active(true)
+   ),
+   Picklistentry quc(
+      value('K’iche’'),
+      order(359),
+      active(true)
+   ),
+   Picklistentry mam(
+      value('Mam'),
+      order(360),
+      active(true)
+   ),
+   Picklistentry knj(
+      value('Q’anjob’al'),
+      order(361),
+      active(true)
+   ),
+   Picklistentry kek(
+      value('Q’eqchi’'),
+      order(362),
+      active(true)
+   ),
+   Picklistentry tzh(
+      value('Tzeltal'),
+      order(363),
+      active(true)
+   ),
+   Picklistentry tzo(
+      value('Tzotzil'),
+      order(364),
+      active(true)
+   ),
+   Picklistentry yua(
+      value('Yucatec Maya'),
+      order(365),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

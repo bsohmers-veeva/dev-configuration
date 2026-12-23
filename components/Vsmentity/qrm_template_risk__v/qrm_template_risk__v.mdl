@@ -1,0 +1,11 @@
+RECREATE Vsmentity qrm_template_risk__v (
+   label('Template Risk'),
+   active(true),
+   description('Predefined risk entries associated with quality risk management (QRM) templates. Template risks represent standardized or reusable risk scenarios that can be applied when instantiating a risk assessment from a template, ensuring consistency across risk management activities. They are typically used by quality teams to pre-populate risk assessments with known hazards, failure modes, or risk factors relevant to a specific process or product type.'),
+   synonyms('template risk',
+      'risk template',
+      'QRM template risk',
+      'risk item template'),
+   target('Object.qrm_template_risk__v'),
+   target_label('Template Risk')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_protocol_svo__v.val_deep_copy_test_protocol__v (
+   label('Deep Copy Test Protocol'),
+   description('Deep Copy of test protocol with test scripts.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.testprotocol.DeepCopyTestProtocolAction'),
+   active(true),
+   available_all_states(false)
+);

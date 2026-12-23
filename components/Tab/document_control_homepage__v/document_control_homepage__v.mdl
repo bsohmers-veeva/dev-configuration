@@ -1,0 +1,10 @@
+RECREATE Tab document_control_homepage__v (
+   active(false),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Document Control Homepage'),
+   order(200),
+   page('Page.qualitydocs_document_control_homepage__v'),
+   parent(),
+   url('https://${Vault.domain}/ui/#app/page/${Page.url_path_name}')
+);

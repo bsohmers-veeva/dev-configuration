@@ -1,0 +1,8 @@
+RECREATE Pagelayout ta_responseordanswer_detail_page_layou__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('TA Response-Ord-Answer Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

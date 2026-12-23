@@ -1,0 +1,8 @@
+RECREATE Pagelayout lims_change_analysis_item_detail_page_la__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('LIMS Change Analysis Item Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,23 @@
+RECREATE Notificationtemplate bulk_training_completions_job_error__v (
+   label('VT: Notify: Bulk Training Completions'),
+   active(true),
+   description('This notification is sent when the Bulk Training Completions Job has completed with errors.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Bulk Training Completions job has encountered errors'),
+   notification('
+        <p>A job initiated by the System on your behalf has returned an error.</p>
+        <p>Details:
+            <ul>
+                <li>Errors were encountered during the "Bulk Training Completions" job.</li>
+                <li>The following Learners could not be processed:
+                    ${Custom.learnerErrors}
+                </li>
+                <li>For more information, see the log available <a href=${Custom.jobHistoryLink}>here</a>.</li>
+            </ul>
+        </p>
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

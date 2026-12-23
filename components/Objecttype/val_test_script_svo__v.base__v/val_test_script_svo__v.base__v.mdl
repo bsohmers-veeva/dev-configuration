@@ -1,0 +1,234 @@
+RECREATE Objecttype val_test_script_svo__v.base__v (
+   label('Base Test Script'),
+   label_plural('Base Test Scripts'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield author__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cancellation_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cancellation_justification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield copied_from_script__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_authoring_started__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_execution_started__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_postapproved__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_preapproved__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deliverable__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dry_run_required__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield executor__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield is_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield legacy_test_script_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield pass_fail__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regression_test__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_script__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_test_script_dry_run__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield test_protocol__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_run_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_script_dry_run__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_script_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_script_paused__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield uniqueness_key__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield validation_entity_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield validation_inventory_item__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction val_apply_table_structure_to_rows__v(
+      action('val_test_script_svo__v.val_apply_table_structure_to_rows__v')
+   ),
+   Typeaction val_author_test_script__v(
+      action('val_test_script_svo__v.val_author_test_script__v')
+   ),
+   Typeaction val_calculate_test_step_numbers__v(
+      action('val_test_script_svo__v.val_calculate_test_step_numbers__v')
+   ),
+   Typeaction val_create_dry_run__v(
+      action('val_test_script_svo__v.val_create_dry_run__v')
+   ),
+   Typeaction val_deep_copy_test_script__v(
+      action('val_test_script_svo__v.val_deep_copy_test_script__v')
+   ),
+   Typeaction val_delete_dry_run_results_comments__v(
+      action('val_test_script_svo__v.val_delete_dry_run_results_comments__v')
+   ),
+   Typeaction val_delete_post_app_comments__v(
+      action('val_test_script_svo__v.val_delete_post_app_comments__v')
+   ),
+   Typeaction val_execute_test_script__v(
+      action('val_test_script_svo__v.val_execute_test_script__v')
+   ),
+   Typeaction val_generate_attachment_zip__v(
+      action('val_test_script_svo__v.val_generate_attachment_zip__v')
+   ),
+   Typeaction val_pause_test_script_execution__v(
+      action('val_test_script_svo__v.val_pause_test_script_execution__v')
+   ),
+   Typeaction val_print_view_test_script__v(
+      action('val_test_script_svo__v.val_print_view_test_script__v')
+   ),
+   Typeaction val_resume_test_script_execution__v(
+      action('val_test_script_svo__v.val_resume_test_script_execution__v')
+   ),
+   Typeaction val_review_authored_test__v(
+      action('val_test_script_svo__v.val_review_authored_test__v')
+   ),
+   Typeaction val_review_test_script__v(
+      action('val_test_script_svo__v.val_review_test_script__v')
+   ),
+   Typeaction val_terminate_test_script_execution__v(
+      action('val_test_script_svo__v.val_terminate_test_script_execution__v')
+   )
+);

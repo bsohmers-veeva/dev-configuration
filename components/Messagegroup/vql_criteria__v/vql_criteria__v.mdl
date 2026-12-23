@@ -1,0 +1,16 @@
+RECREATE Messagegroup vql_criteria__v (
+   label('VQL Criteria Message'),
+   active(true),
+   Message inaccessible_vql_criteria__v(
+      label(),
+      active(true),
+      default_value('VQL Criteria configured on this object is either invalid or you have insufficient privileges. Please contact your System Administrator.'),
+      system_managed(true)
+   ),
+   Message invalid_vql_criteria__v(
+      label(),
+      active(true),
+      default_value('VQL Criteria configured on this object is invalid. Please contact your System Administrator.'),
+      system_managed(true)
+   )
+);

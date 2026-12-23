@@ -1,0 +1,8 @@
+RECREATE Pagelayout validation_requirement_suffix_detail_pag__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Validation Requirement Suffix Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

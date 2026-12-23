@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate create_batch_disposition_failure__v (
+   label('Create Batch Disposition Failure'),
+   active(true),
+   description('Notification sent to the disposition plan owner when batch disposition creation failed.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.batch_disposition__v'),
+   subject('Creating Batch Disposition(s) Failed'),
+   notification('There was an error while creating a Batch Disposition from Plan(s) ${Custom.planNames} for <a href = "${Custom.batchLink}">${Custom.batchName}</a>.'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

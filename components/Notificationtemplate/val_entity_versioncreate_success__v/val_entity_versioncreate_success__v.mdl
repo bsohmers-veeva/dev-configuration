@@ -1,0 +1,19 @@
+RECREATE Notificationtemplate val_entity_versioncreate_success__v (
+   label('Val Entity Version Creation Success'),
+   active(true),
+   description('The notification sent to a user after a successful creation of an entity version.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_entity__v'),
+   subject('Val Entity Version creation for ${Custom.ValTriggeringEntityName} is complete.'),
+   notification('<p>A new entity version ${Custom.ValNewEntityVersionNameLink} has been completed as a new version from ${Custom.ValTriggeringEntityName} </p>'),
+   email_body('<p>A new entity version ${Custom.ValNewEntityVersionNameLink} has been completed as a new version from ${Custom.ValTriggeringEntityName}</p>
+   <p>
+        <ul>
+            <li>${Custom.ValNewReqEntVerRecordCount} ${Custom.ValReqEntVerObjectLabel} records created</li>
+            <li>${Custom.ValNewRTMRecordCount} ${Custom.ValRTMObjectLabel} records created</li>
+        </ul>
+   </p>
+   '),
+   entity_type('object'),
+   notification_category('none__sys')
+);

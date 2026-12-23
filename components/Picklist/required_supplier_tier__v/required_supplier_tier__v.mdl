@@ -1,0 +1,6 @@
+RECREATE Picklist required_supplier_tier__v (
+   label('Required Supplier Tier'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

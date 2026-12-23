@@ -1,0 +1,16 @@
+RECREATE Picklist check_job_status__v (
+   label('Check Job Status'),
+   active(true),
+   Picklistentry done__v(
+      value('Done'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry bulk_completion_in_progress__v(
+      value('Bulk Completion In Progress'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,40 @@
+RECREATE Vsmentity quality_event_risk__v (
+   label('Quality Event-Risk'),
+   active(false),
+   description('Junction object that represents the association between a Quality Event and a Risk record. This relationship enables organizations to track which risks are identified, triggered, or impacted by specific quality events such as deviations, complaints, or audit findings. Quality and compliance teams use this linkage to perform risk assessments in the context of quality events and to ensure that risk mitigation activities are properly connected to their originating quality issues.'),
+   synonyms('QE risk',
+      'quality risk',
+      'event risk',
+      'quality event risk link',
+      'impacted risks',
+      'related risks'),
+   target('Object.quality_event_risk__v'),
+   target_label('Quality Event-Risk'),
+   Vsmfield quality_event__v(
+      label('Quality Event'),
+      active(false),
+      description('Reference to the Quality Event associated with this risk linkage. Use this field to identify which quality event is connected to a given risk, or to find all risks tied to a specific quality event.'),
+      example_values(),
+      synonyms('QE',
+         'quality event',
+         'linked event',
+         'associated event'),
+      target('quality_event__v'),
+      target_label('Quality Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield risk__v(
+      label('Risk'),
+      active(false),
+      description('Reference to the Risk record associated with this quality event. Use this field to identify which risk is linked to a quality event, supporting risk assessment and traceability across quality processes.'),
+      example_values(),
+      synonyms('linked risk',
+         'associated risk',
+         'risk record'),
+      target('risk__v'),
+      target_label('Risk'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

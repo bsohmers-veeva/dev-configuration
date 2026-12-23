@@ -1,0 +1,26 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.lims_sample_plan_sample_definition__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="trace_id__v" />
+            <vault:field reference="sample_collection_amount__v" />
+            <vault:field reference="sample_collection_count__v" />
+            <vault:field reference="sample_plan__v" />
+            <vault:field reference="sample_purpose__v" />
+            <vault:field reference="sampling_instructions__v" />
+            <vault:field reference="sampling_point__v" />
+            <vault:field reference="storage_orientation__v" />
+            <vault:field reference="unit_of_measure__v" />
+            <vault:field reference="prior_version__v" />
+            <vault:field reference="include_in_reduced_testing__v" />
+            <vault:field reference="prior_version_parent__v" />
+            <vault:field reference="label_definition__v" />
+            <vault:field reference="label_quantity__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

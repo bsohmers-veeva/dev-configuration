@@ -1,0 +1,41 @@
+RECREATE Picklist code_type__v (
+   label('Code Type'),
+   active(true),
+   Picklistentry health_effect_clinical__v(
+      value('Health Effect - Clinical'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry health_effect_impact__v(
+      value('Health Effect - Impact'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry medical_device_problem__v(
+      value('Medical Device Problem'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry component__v(
+      value('Component'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry type_of_investigation__v(
+      value('Type of Investigation'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry investigation_finding__v(
+      value('Investigation Finding'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry investigation_conclusion__v(
+      value('Investigation Conclusion'),
+      order(6),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

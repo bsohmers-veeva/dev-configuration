@@ -1,0 +1,6 @@
+RECREATE Picklist capa_type__c (
+   label('CAPA Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

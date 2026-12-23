@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate gen_spec_ex_unexpected_error__v (
+   label('Generate SpecExec:Not generated'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_spec_execution__v'),
+   subject('${Custom.specExecLabel} not generated'),
+   notification('${Custom.specExecLabel} record was not successfully generated.'),
+   email_body('${Custom.specExecLabel} record was not successfully generated.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,333 @@
+RECREATE Objecttype ehs_event__v.base__v (
+   label('Base EHS Event'),
+   label_plural('Base EHS Events'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield activity_before_event_occurred__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield area_affected__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield area_affected_uom__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield body_part_affected__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield business_function__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield case_classification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_hired__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_of_birth__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield datetime_employee_began_work__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield death_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description_translated__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield driving_speed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield driving_speed_uom__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield employee_address_city__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield employee_address_country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield employee_address_stateprovince__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield employee_address_street__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield employee_address_zippostal__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield environmental_damage_description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield environmental_incident_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event_category__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield facility__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield gender__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hospitalized_overnight__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield immediate_actions_taken__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield injuryillness_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield intake_pal_context__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield job_title__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield location_within_facility__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_substance_harmed_person__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield occurrence_date__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield odometer_reading_uom__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield person_involved__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield person_involved_contact_info__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield person_involved_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield physician_health_professional__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ppe_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ppe_worn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield privacy_case__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield property_damage_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quantity_released__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quantity_released_uom__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_for_change_capture__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield recordablereportable_incident__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reported_date__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield source_language__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield substance_released__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield substance_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield supervisor__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield target_language__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield title_translated__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield total_lost_days__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield total_restricted_days__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield translate_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield treatment_in_emergency_room__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield vehicle_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield vehicle_make__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield vehicle_model__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield vehicle_odometer_reading__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield vehicle_ownership__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield vehicle_year_of_make__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield witness__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield witness_contact_info__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield witness_type__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,20 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.haccp_plan_process_step_group__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="code__v" />
+            <vault:field reference="comparison_id__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="group_name__v" />
+            <vault:field reference="haccp_plan__v" />
+            <vault:field reference="hazard_analysis_complete__v" />
+            <vault:field reference="hazard_analysis_complete_reason__v" />
+            <vault:field reference="display_label__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

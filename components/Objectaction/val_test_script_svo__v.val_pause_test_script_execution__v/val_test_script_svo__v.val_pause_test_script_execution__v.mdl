@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_script_svo__v.val_pause_test_script_execution__v (
+   label('Pause Test Execution'),
+   description('Pause execution of a test script.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.script.PauseTestScriptExecutionAction'),
+   active(true),
+   available_all_states(false)
+);

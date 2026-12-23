@@ -1,0 +1,146 @@
+RECREATE Objectlifecycle training_change_request_lifecycle__v (
+   label('Training Change Request Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.initiated__v'),
+   description(),
+   Objectlifecyclestate cancelled__v(
+      label('Cancelled'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate complete__v(
+      label('Complete'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_review__v(
+      label('In Review'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_training_admin_review__v(
+      label('In Training Admin Review'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive__v(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate initiated__v(
+      label('Initiated'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate pending_system_implementation__v(
+      label('Pending System Implementation'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.cancelled__v',
+         'Objectlifecyclestate.complete__v',
+         'Objectlifecyclestate.in_review__v',
+         'Objectlifecyclestate.in_training_admin_review__v',
+         'Objectlifecyclestate.inactive__v',
+         'Objectlifecyclestate.initiated__v',
+         'Objectlifecyclestate.pending_system_implementation__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.inactive__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.inactive__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.cancelled__v',
+         'Objectlifecyclestate.complete__v',
+         'Objectlifecyclestate.in_review__v',
+         'Objectlifecyclestate.in_training_admin_review__v',
+         'Objectlifecyclestate.inactive__v',
+         'Objectlifecyclestate.initiated__v',
+         'Objectlifecyclestate.pending_system_implementation__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.inactive__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.inactive__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.cancelled__v',
+         'Objectlifecyclestate.complete__v',
+         'Objectlifecyclestate.in_review__v',
+         'Objectlifecyclestate.in_training_admin_review__v',
+         'Objectlifecyclestate.inactive__v',
+         'Objectlifecyclestate.initiated__v',
+         'Objectlifecyclestate.pending_system_implementation__v'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_requirement_id_migration_job__v (
+   label('VAL: Requirement ID Migration'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Migrates Validation Requirement records to use the new naming scheme.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.requirement.RequirementIdMigrationJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

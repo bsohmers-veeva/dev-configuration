@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation material_market_pending_state__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.material_market_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.pending_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

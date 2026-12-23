@@ -1,0 +1,21 @@
+RECREATE Picklist complaint_intake_followup_retry_rule__v (
+   label('Complaint Intake Follow-Up Retry Rule'),
+   active(true),
+   Picklistentry manual__v(
+      value('Manual'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry auto__v(
+      value('Auto'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry none__v(
+      value('None'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

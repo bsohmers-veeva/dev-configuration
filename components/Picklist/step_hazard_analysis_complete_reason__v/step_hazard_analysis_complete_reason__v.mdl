@@ -1,0 +1,6 @@
+RECREATE Picklist step_hazard_analysis_complete_reason__v (
+   label('Step Hazard Analysis Complete Reason'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

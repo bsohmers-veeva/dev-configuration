@@ -1,0 +1,41 @@
+RECREATE Picklist checkout_types__sys (
+   label('Check Out Types'),
+   active(true),
+   Picklistentry basic__sys(
+      value('Basic'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry java_applet__sys(
+      value('Java Applet'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry office_online__sys(
+      value('Office Online'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry vfm__sys(
+      value('Vault File Manager'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry office365__sys(
+      value('Office 365'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry custom__sys(
+      value('Custom'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry google_drive__sys(
+      value('Google Drive'),
+      order(6),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

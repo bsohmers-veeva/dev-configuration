@@ -1,0 +1,54 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.finding__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="amendment_date__v" />
+            <vault:field reference="audit__v" />
+            <vault:field reference="cancellation_reason_justification__v" />
+            <vault:field reference="capa_due_date__v" />
+            <vault:field reference="capa_recommendations__v" />
+            <vault:field reference="capa_required__v" />
+            <vault:field reference="category__v" />
+            <vault:field reference="collaborate_externally__v" />
+            <vault:field reference="comments__v" />
+            <vault:field reference="due_date__v" />
+            <vault:field reference="date_closed__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="effectiveness_check_plan__v" />
+            <vault:field reference="external_collaborator__v" />
+            <vault:field reference="finding_type__v" />
+            <vault:field reference="impact__v" />
+            <vault:field reference="original_due_date__v" />
+            <vault:field reference="owner__v" />
+            <vault:field reference="department__v" />
+            <vault:field reference="record_check_result__v" />
+            <vault:field reference="related_issue_escalation__v" />
+            <vault:field reference="require_effectiveness_check__v" />
+            <vault:field reference="response_due_date__v" />
+            <vault:field reference="response_summary__v" />
+            <vault:field reference="study__v" />
+            <vault:field reference="study_country__v" />
+            <vault:field reference="study_site__v" />
+            <vault:field reference="supplier__v" />
+            <vault:field reference="supplier_capa_description__v" />
+            <vault:field reference="title__v" />
+            <vault:field reference="record_check_result_state__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+</vault:page>

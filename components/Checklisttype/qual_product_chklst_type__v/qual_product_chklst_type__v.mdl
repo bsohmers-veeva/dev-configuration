@@ -1,0 +1,7 @@
+RECREATE Checklisttype qual_product_chklst_type__v (
+   label('Product Checklist Type'),
+   active(true),
+   target_object('Object.qms_org_qualification__v'),
+   target_object_type('Objecttype.qms_org_qualification__v.product__v'),
+   version_controlled(false)
+);

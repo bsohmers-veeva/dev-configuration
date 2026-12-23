@@ -1,0 +1,12 @@
+RECREATE Jobmetadata curriculum_due_date__v (
+   label('VT: Curriculum Due Dates'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Job that will copy Curriculum due dates down to related Training Requirements.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.curriculumduedate.job.CurriculumDueDatesAsyncJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

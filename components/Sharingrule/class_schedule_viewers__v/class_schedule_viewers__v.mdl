@@ -1,0 +1,11 @@
+RECREATE Sharingrule class_schedule_viewers__v (
+   label('Class Schedule Viewers'),
+   active(true),
+   description(),
+   object('class_schedule__v'),
+   criteria(),
+   Sharingrole viewer__v(
+      members('Group.all_internal_users__v',
+         'Group.read_only_users__v')
+   )
+);

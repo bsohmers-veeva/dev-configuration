@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="training_content_set_doc__v___training_content_set__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="training_content_set_doc__v___training_content_set__v.related_training_requirement__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="training_content_set_doc__v___training_content_set__v.in_use_by_rel_training_requirement__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="training_content_set_doc__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="training_content_set_doc__v___document__v.name__v" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="training_content_set_doc__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

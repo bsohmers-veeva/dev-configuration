@@ -1,0 +1,26 @@
+RECREATE Picklist followup_type__v (
+   label('Follow-up Type'),
+   active(true),
+   Picklistentry correction__v(
+      value('Correction'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry additional_information__v(
+      value('Additional Information'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry response_to_fda_request__v(
+      value('Response to FDA Request'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry device_evaluation__v(
+      value('Device Evaluation'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

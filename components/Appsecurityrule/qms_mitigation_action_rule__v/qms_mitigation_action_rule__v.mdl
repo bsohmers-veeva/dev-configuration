@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_mitigation_action_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_mitigation_action_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.mitigation_action__v'),
+      picklist(),
+      type('OBJECT')
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qdocs_mdcc_auto_close_failure__v (
+   label('QDocs Check and Close MDCC Failure'),
+   active(true),
+   description('This notification is sent to Vault Owners when the \''Check and Close MDCC\'' entry action fails.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('${Custom.jobTitle} did not finish successfully'),
+   notification('As an Owner of this job, this notification is to inform you that the job was unable to complete its execution (ID: ${Custom.jobInstanceId}), and ended with a status of: <a href="${Custom.jobHistoryLink}">${Custom.jobStatus}</a>.'),
+   email_body('<p>${notificationMessage}</p><br><br>Job Details:<br>${Custom.failuresList}<br><br>The full execution log is available here: <a href="${Custom.jobHistoryLink}">View History</a><p>If you require additional information, please contact Vault Support.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,14 @@
+RECREATE Page qualitydocs_document_control_homepage__v (
+   label('QualityDocs Document Control Homepage'),
+   active(true),
+   client_distribution(),
+   default_client_code('qualitydocs_document_control_homepage__v'),
+   description('The Document Control Homepage is a one-stop place for Document Control users to get visibility into key open document control processes and take certain key actions that facilitate the timely completion of these processes.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qualitydocs.documentcontrolhomepage.page.DocumentControlHomepageController'),
+   url_path_name('document-control-homepage')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout related_supplier_change_notification_det__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Related Supplier Change Notification Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

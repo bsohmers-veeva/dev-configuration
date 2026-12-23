@@ -1,0 +1,12 @@
+RECREATE Jobmetadata organization_view_nudge_worker_job__v (
+   label('Organization View Nudge Worker Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.myteampage.organizationview.job.NudgeWorkerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

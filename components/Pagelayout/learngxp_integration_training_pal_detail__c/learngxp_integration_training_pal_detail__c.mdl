@@ -1,0 +1,8 @@
+RECREATE Pagelayout learngxp_integration_training_pal_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('LearnGxP Integration Training PAL Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

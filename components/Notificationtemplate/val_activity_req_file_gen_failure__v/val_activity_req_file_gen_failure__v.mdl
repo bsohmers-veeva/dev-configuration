@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_activity_req_file_gen_failure__v (
+   label('Val: Activity Req File Gen Failure'),
+   active(true),
+   description('A notification is sent to a user when the file containing activity requirements was not generated successfully.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.val_activity__v'),
+   subject('Notification: The file containing requirements for ${Object.name__v} could not be generated successfully'),
+   notification('The file containing requirements for ${Object.name__v} could not be generated successfully. If the issue persists, please contact your Veeva Administrator and provide the Job ID: <a href="${Custom.linkUrl}">${Custom.jobId}</a>.'),
+   email_body('<p>Dear ${recipientName},</p><p> The file containing requirements for ${Object.name__v} could not be generated successfully.</p> <p>If the issue persists, please contact your Veeva Administrator and provide the Job ID: <a href="${Custom.linkUrl}">${Custom.jobId}</a>.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

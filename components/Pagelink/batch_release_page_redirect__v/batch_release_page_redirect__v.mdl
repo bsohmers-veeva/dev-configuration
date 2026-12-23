@@ -1,0 +1,11 @@
+RECREATE Pagelink batch_release_page_redirect__v (
+   label('Batch Release Page Redirect'),
+   description('Redirects Batch Disposition record to the Batch Release Page'),
+   url('https://{{Vault.domain}}/ui/#app/page/{{Page.url_path_name}}?id={{Object.id}}'),
+   mode('View'),
+   page_type('Object'),
+   object('Object.batch_disposition__v'),
+   active(true),
+   disable_type_select(false),
+   page('Page.batch_release_page__v')
+);

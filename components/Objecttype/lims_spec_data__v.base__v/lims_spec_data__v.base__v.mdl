@@ -1,0 +1,115 @@
+RECREATE Objecttype lims_spec_data__v.base__v (
+   label('Base Spec Data'),
+   label_plural('Base Spec Data'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield approved_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cancelled__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield effective_end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield effective_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield locked__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield prior_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reduced_testing_frequency__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reduced_testing_interval__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sample_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield trace_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction lims_create_design_data_copy__v(
+      action('lims_spec_data__v.lims_create_design_data_copy__v')
+   ),
+   Typeaction lims_create_new_version__v(
+      action('lims_spec_data__v.lims_create_new_version__v')
+   )
+);

@@ -1,0 +1,19 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.root_cause__qdm">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="category__qdm" />
+            <vault:field reference="cause_detail__qdm" />
+            <vault:field reference="quality_event__qdm" />
+            <vault:field reference="root_cause_type__qdm" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+</vault:page>

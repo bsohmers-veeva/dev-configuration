@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype cancelled__v (
+   label('Cancelled'),
+   active(true),
+   description('This state type should be assigned to the object record when it is cancelled.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

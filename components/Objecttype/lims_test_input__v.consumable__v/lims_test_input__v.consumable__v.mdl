@@ -1,0 +1,89 @@
+RECREATE Objecttype lims_test_input__v.consumable__v (
+   label('Consumable'),
+   label_plural('Consumables'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield amount__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complete__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield consumable__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield consumable_family_object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield invalid__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield test__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield test_definition__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_definition_input__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_step__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout haccp_plan_process_step_detail_page_layo__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('HACCP Plan Process Step Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout lims_change_analysis_blocking_item_detai__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('LIMS Change Analysis Blocking Item Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

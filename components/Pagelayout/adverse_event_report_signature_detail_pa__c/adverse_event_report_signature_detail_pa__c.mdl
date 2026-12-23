@@ -1,0 +1,8 @@
+RECREATE Pagelayout adverse_event_report_signature_detail_pa__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Adverse Event Report Signature Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

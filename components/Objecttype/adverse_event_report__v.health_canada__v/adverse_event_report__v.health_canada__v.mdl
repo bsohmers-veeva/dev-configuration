@@ -1,0 +1,339 @@
+RECREATE Objecttype adverse_event_report__v.health_canada__v (
+   label('Health Canada'),
+   label_plural('Health Canada'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield ae_severity__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield age_of_device__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield awareness_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield brand_name__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield ca_file_no__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield classification_radiation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield classification_report__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield classification_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complainant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complainant_contact_information__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complainant_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complaint__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield confirmed_lot__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield control_number__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield country_of_incident__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_of_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_of_next_report__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_of_previous_report__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_available_evaluation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_catalog__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield device_class__v(
+      source('standard'),
+      required(false),
+      pickentries('Picklist.device_class__v.i__v',
+         'Picklist.device_class__v.ii__v',
+         'Picklist.device_class__v.iii__v',
+         'Picklist.device_class__v.iv__v')
+   ),
+   Typefield device_identification_number__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield device_license_no__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield device_model__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield device_not_available_evaluation_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_risk_classification__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield device_serial__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_sterile__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield device_use_age__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield doc_package_ext_notif__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield expiration_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield first_report__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield from__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield further_investigations__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield healthcare_facility_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield importer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield importer_contact_information__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield importer_prod_org__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield importer_reported_to_manufacturer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield importer_submitting_for_manufacturer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_reporter__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield manufacturer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield mfg__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield mfg_capa__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield mfg_contact_details__v(
+      source('standard'),
+      required(false),
+      relationship_criteria([organization__v = {{this.mfg__v}} AND person__v = null])
+   ),
+   Typefield mfg_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield patient_consequences__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pdf_doc_submission__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pdf_document_for_submission_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield previous_report__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_for_change_capture__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regional_product_brand_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reply_to__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield report_country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield report_submitter__v(
+      source('standard'),
+      required(false),
+      pickentries('Picklist.report_submitter__v.manufacturer__v',
+         'Picklist.report_submitter__v.importer__v')
+   ),
+   Typefield reporter_contact_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reporter_file_no__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield root_cause__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield software_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sys_aer_display_mode__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield type_of_report_urgency__v(
+      source('standard'),
+      required(false),
+      pickentries('Picklist.type_of_report_urgency__v.final__v',
+         'Picklist.type_of_report_urgency__v.preliminary__v',
+         'Picklist.type_of_report_urgency__v.update__v',
+         'Picklist.type_of_report_urgency__v.preliminary_final__v')
+   ),
+   Typefield udi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield vps_complaint__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction delete_record_and_related_signatures__sys(
+      action('adverse_event_report__v.delete_record_and_related_signatures__sys')
+   )
+);

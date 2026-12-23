@@ -1,0 +1,12 @@
+RECREATE Jobmetadata create_class_roster__v (
+   label('VT: Create Class Rosters'),
+   active(true),
+   chunk_size(20),
+   continue_on_error(true),
+   description('Job that will create Class Roster records asynchronously.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.increasemaxlearners.job.CreateClassRosterAsyncJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

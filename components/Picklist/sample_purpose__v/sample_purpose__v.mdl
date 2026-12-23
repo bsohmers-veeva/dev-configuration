@@ -1,0 +1,6 @@
+RECREATE Picklist sample_purpose__v (
+   label('Sample Purpose'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

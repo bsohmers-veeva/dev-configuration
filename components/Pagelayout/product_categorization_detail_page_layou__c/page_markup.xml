@@ -1,0 +1,15 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.product_categorization__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="categorization_code__v" />
+            <vault:field reference="categorization_system__v" />
+            <vault:field reference="product__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate aer_xml_gen_error_attach__v (
+   label('AER XML Generation Error'),
+   active(true),
+   description('The notification sent to a user after a Adverse Event Report generates an xml file with validation errors and the attachment was not successfully created'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.adverse_event_report__v'),
+   subject('Adverse Event Report ${Custom.AdverseEventReportName} Generated XML File with Validation Errors'),
+   notification('<p>Please note that Validation has been completed with validation errors for ${Custom.documentLink} file for Adverse Event Report ${Custom.AdverseEventReportType} ${Custom.AdverseEventReportLink}. To see error details, please review the following errors: <br>${Custom.AdverseEventReportErrors}.</p>'),
+   email_body('<p>Please note that Validation has been completed with validation errors for ${Custom.documentLink} file for Adverse Event Report ${Custom.AdverseEventReportType} ${Custom.AdverseEventReportLink}. To see error details, please review the following errors: <br>${Custom.AdverseEventReportErrors}.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

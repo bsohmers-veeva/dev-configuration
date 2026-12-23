@@ -1,0 +1,16 @@
+RECREATE Ainotebook medical__v (
+   label('Medical'),
+   active(false),
+   allow_connections(true),
+   description('Use when the question is about Medical Affairs strategy, scientific exchange, externally-driven evidence generation, or the dissemination of scientific data to healthcare professionals, payers, and the scientific community Covers: Medical Affairs planning and medical strategy, launch and pre-launch medical readiness, Medical Science Liaison activities, congress readiness, Medical inquiry handling, off-label information requests, medical review for scientific accuracy and substantiation; Investigator-Initiated Studies, Investigator Sponsored Research, external research proposals, grants, funding review and approval, external investigator and researcher selection, and sponsor oversight of externally-conducted research; Phase IIIb/IV and post-approval company-sponsored studies, interventional and non-interventional studies, Real World Evidence; Publication Planning and Management, publication steering committees, authorship criteria, Good Publication Practice, journal author instructions.'),
+   notebook_type('LOCAL'),
+   runtime_code('Ainotebookmembershipeventhandler.com.veeva.vault.app.quality.ai.processnavigator.notebookingestion.notebook.ProcessHierarchyManagedNotebookRuntime'),
+   source_connection(),
+   source_notebook(),
+   system_managed(false),
+   Notebookfield doc_type__v(
+      label('Document Type'),
+      active(true),
+      docfield('Docfield.type__v')
+   )
+);

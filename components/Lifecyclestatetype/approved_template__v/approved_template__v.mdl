@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype approved_template__v (
+   label('Approved Template'),
+   active(true),
+   description(),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.change_action_template_lifecycle__v'),
+   state_required(true)
+);

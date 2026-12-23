@@ -1,0 +1,8 @@
+RECREATE Pagelayout lims_lab_result_evaluation_svo_detail_pa__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Material Lab Result Evaluation Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

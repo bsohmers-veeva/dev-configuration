@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate doc_owner_change_request_notification__v (
+   label('Doc Owner Change Request Notification'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.document_change_request__v'),
+   subject('Document Change Request notification for ${Object.target_document__v}'),
+   notification('A Document Change Request - ${Object.name__v} has been created for document ${Object.target_document__v}'),
+   email_body('<p>${recipientName},</p> <p><b>${notificationMessage}</b></p> <p>Access your Vault here: <a href="${uiBaseExtUrl}">${vaultName}</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

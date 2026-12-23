@@ -1,0 +1,37 @@
+RECREATE Vsmentity qe_effectiveness_check__v (
+   label('Quality Event-Effectiveness Check'),
+   active(false),
+   description('Represents a formal effectiveness check associated with a Quality Event (QE), used to verify that corrective and preventive actions (CAPAs) or other quality interventions have successfully resolved the underlying issue. Effectiveness checks are a critical step in the quality management lifecycle, typically conducted after a defined period following the closure of a quality event to confirm that the root cause has been eliminated and the problem has not recurred. Quality assurance teams and compliance personnel use this object to track the status, criteria, and outcomes of effectiveness evaluations. Common use cases include monitoring overdue effectiveness checks, reporting on CAPA closure rates, and demonstrating regulatory compliance.'),
+   synonyms('effectiveness check',
+      'QE effectiveness'),
+   target('Object.qe_effectiveness_check__v'),
+   target_label('Quality Event-Effectiveness Check'),
+   Vsmfield effectiveness_check__v(
+      label('Effectiveness Check'),
+      active(false),
+      description('Reference to the associated Effectiveness Check record linked to this quality event. Use this field to identify which effectiveness check is being performed to verify that a corrective or preventive action has successfully resolved the underlying quality issue.'),
+      example_values(),
+      synonyms('EC',
+         'effectiveness assessment',
+         'check',
+         'effectiveness review'),
+      target('effectiveness_check__v'),
+      target_label('Effectiveness Check'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield quality_event__v(
+      label('Quality Event'),
+      active(false),
+      description('Reference to the parent Quality Event record that this effectiveness check is evaluating. Use this field to trace which quality event is being assessed for resolution effectiveness, or to retrieve all effectiveness checks associated with a specific quality event.'),
+      example_values(),
+      synonyms('QE',
+         'quality issue',
+         'event',
+         'related quality event'),
+      target('quality_event__v'),
+      target_label('Quality Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

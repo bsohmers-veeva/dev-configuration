@@ -1,0 +1,29 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.lims_spec_data_criteria__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="country__v" />
+            <vault:field reference="criteria_formula__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="trace_id__v" />
+            <vault:field reference="indication__v" />
+            <vault:field reference="notation__v" />
+            <vault:field reference="precision_number__v" />
+            <vault:field reference="precision_type__v" />
+            <vault:field reference="purpose__v" />
+            <vault:field reference="result_to_evaluate__v" />
+            <vault:field reference="rounding_rule__v" />
+            <vault:field reference="spec_data__v" />
+            <vault:field reference="test_to_evaluate__v" />
+            <vault:field reference="prior_version_parent__v" />
+            <vault:field reference="test_definition__v" />
+            <vault:field reference="result_object_type__v" />
+            <vault:field reference="prior_version__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

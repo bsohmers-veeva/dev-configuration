@@ -1,0 +1,21 @@
+RECREATE Picklist code_eligibility__v (
+   label('Code Eligibility'),
+   active(true),
+   Picklistentry any__v(
+      value('Any'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry all__v(
+      value('All'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry none__v(
+      value('None'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

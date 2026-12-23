@@ -1,0 +1,1748 @@
+RECREATE Messagegroup quality_common__v (
+   label('Quality Common'),
+   active(true),
+   Message accept__v(
+      label(),
+      active(true),
+      default_value('Accept'),
+      system_managed(true)
+   ),
+   Message accepted__v(
+      label(),
+      active(true),
+      default_value('Accepted'),
+      system_managed(true)
+   ),
+   Message action_cannot_be_undone__v(
+      label(),
+      active(true),
+      default_value('This action cannot be undone.'),
+      system_managed(true)
+   ),
+   Message action_menu_edit_columns__v(
+      label(),
+      active(true),
+      default_value('Edit Columns'),
+      system_managed(true)
+   ),
+   Message action_menu_view_section__v(
+      label(),
+      active(true),
+      default_value('View'),
+      system_managed(true)
+   ),
+   Message active__v(
+      label(),
+      active(true),
+      default_value('Active'),
+      system_managed(true)
+   ),
+   Message add_component_button__v(
+      label(),
+      active(true),
+      default_value('Add ${componentLabel}'),
+      system_managed(true)
+   ),
+   Message add_item_name__v(
+      label(),
+      active(true),
+      default_value('Add ${itemName}'),
+      system_managed(true)
+   ),
+   Message add_or_remove_item__v(
+      label(),
+      active(true),
+      default_value('Add/Remove ${itemName}'),
+      system_managed(true)
+   ),
+   Message add_row__v(
+      label(),
+      active(true),
+      default_value('Add Row'),
+      system_managed(true)
+   ),
+   Message additional_options__v(
+      label(),
+      active(true),
+      default_value('Additional Options'),
+      system_managed(true)
+   ),
+   Message all__v(
+      label(),
+      active(true),
+      default_value('All'),
+      system_managed(true)
+   ),
+   Message all_operator__v(
+      label(),
+      active(true),
+      default_value('Is all of the following'),
+      system_managed(true)
+   ),
+   Message and_x_more__v(
+      label(),
+      active(true),
+      default_value('and ${number} more'),
+      system_managed(true)
+   ),
+   Message any_operator__v(
+      label(),
+      active(true),
+      default_value('Is any of the following'),
+      system_managed(true)
+   ),
+   Message app_page_no_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permission to view the ${pageName}.'),
+      system_managed(true)
+   ),
+   Message assign__v(
+      label(),
+      active(true),
+      default_value('Assign'),
+      system_managed(true)
+   ),
+   Message at_least_one_child_record__v(
+      label(),
+      active(true),
+      default_value('There must be at least one ${childObject} associated with this ${parentObject}.'),
+      system_managed(true)
+   ),
+   Message attachments__v(
+      label(),
+      active(true),
+      default_value('Attachments'),
+      system_managed(true)
+   ),
+   Message available_columns__v(
+      label(),
+      active(true),
+      default_value('Available Columns'),
+      system_managed(true)
+   ),
+   Message available_fields__v(
+      label(),
+      active(true),
+      default_value('Available Fields'),
+      system_managed(true)
+   ),
+   Message button_accept__v(
+      label(),
+      active(true),
+      default_value('Accept'),
+      system_managed(true)
+   ),
+   Message button_action_dropdown__v(
+      label(),
+      active(true),
+      default_value('Action Dropdown Button'),
+      system_managed(true)
+   ),
+   Message button_add__v(
+      label(),
+      active(true),
+      default_value('Add'),
+      system_managed(true)
+   ),
+   Message button_apply__v(
+      label(),
+      active(true),
+      default_value('Apply'),
+      system_managed(true)
+   ),
+   Message button_back__v(
+      label(),
+      active(true),
+      default_value('Back'),
+      system_managed(true)
+   ),
+   Message button_cancel__v(
+      label(),
+      active(true),
+      default_value('Cancel'),
+      system_managed(true)
+   ),
+   Message button_clear__v(
+      label(),
+      active(true),
+      default_value('Clear'),
+      system_managed(true)
+   ),
+   Message button_close__v(
+      label(),
+      active(true),
+      default_value('Close'),
+      system_managed(true)
+   ),
+   Message button_commit__v(
+      label(),
+      active(true),
+      default_value('Commit'),
+      system_managed(true)
+   ),
+   Message button_compare__v(
+      label(),
+      active(true),
+      default_value('Compare'),
+      system_managed(true)
+   ),
+   Message button_complete__v(
+      label(),
+      active(true),
+      default_value('Complete'),
+      system_managed(true)
+   ),
+   Message button_confirm__v(
+      label(),
+      active(true),
+      default_value('Confirm'),
+      system_managed(true)
+   ),
+   Message button_continue__v(
+      label(),
+      active(true),
+      default_value('Continue'),
+      system_managed(true)
+   ),
+   Message button_copy__v(
+      label(),
+      active(true),
+      default_value('Copy
+'),
+      system_managed(true)
+   ),
+   Message button_create__v(
+      label(),
+      active(true),
+      default_value('Create'),
+      system_managed(true)
+   ),
+   Message button_delete__v(
+      label(),
+      active(true),
+      default_value('Delete'),
+      system_managed(true)
+   ),
+   Message button_discard__v(
+      label(),
+      active(true),
+      default_value('Discard'),
+      system_managed(true)
+   ),
+   Message button_download__v(
+      label(),
+      active(true),
+      default_value('Download'),
+      system_managed(true)
+   ),
+   Message button_edit__v(
+      label(),
+      active(true),
+      default_value('Edit'),
+      system_managed(true)
+   ),
+   Message button_evaluate__v(
+      label(),
+      active(true),
+      default_value('Evaluate'),
+      system_managed(true)
+   ),
+   Message button_exit__v(
+      label(),
+      active(true),
+      default_value('Exit'),
+      system_managed(true)
+   ),
+   Message button_next__v(
+      label(),
+      active(true),
+      default_value('Next'),
+      system_managed(true)
+   ),
+   Message button_ok__v(
+      label(),
+      active(true),
+      default_value('Ok'),
+      system_managed(true)
+   ),
+   Message button_ok_capital__v(
+      label(),
+      active(true),
+      default_value('OK'),
+      system_managed(true)
+   ),
+   Message button_previous__v(
+      label(),
+      active(true),
+      default_value('Previous'),
+      system_managed(true)
+   ),
+   Message button_remove__v(
+      label(),
+      active(true),
+      default_value('Remove'),
+      system_managed(true)
+   ),
+   Message button_reset__v(
+      label(),
+      active(true),
+      default_value('Reset'),
+      system_managed(true)
+   ),
+   Message button_review__v(
+      label(),
+      active(true),
+      default_value('Review'),
+      system_managed(true)
+   ),
+   Message button_save__v(
+      label(),
+      active(true),
+      default_value('Save'),
+      system_managed(true)
+   ),
+   Message button_send__v(
+      label(),
+      active(true),
+      default_value('Send'),
+      system_managed(true)
+   ),
+   Message button_upload__v(
+      label(),
+      active(true),
+      default_value('Upload'),
+      system_managed(true)
+   ),
+   Message button_view__v(
+      label(),
+      active(true),
+      default_value('View'),
+      system_managed(true)
+   ),
+   Message cancel__v(
+      label(),
+      active(true),
+      default_value('CANCEL
+'),
+      system_managed(true)
+   ),
+   Message cancel_registration__v(
+      label(),
+      active(true),
+      default_value('Cancel Registration'),
+      system_managed(true)
+   ),
+   Message cancel_workflow__v(
+      label(),
+      active(true),
+      default_value('Cancel workflow
+'),
+      system_managed(true)
+   ),
+   Message cannot_delete_application_role__v(
+      label(),
+      active(true),
+      default_value('You cannot delete this role because it is in use'),
+      system_managed(true)
+   ),
+   Message cannot_inactivate_application_role__v(
+      label(),
+      active(true),
+      default_value('You cannot inactivate this role because it is in use'),
+      system_managed(true)
+   ),
+   Message cannot_inactivate_role__v(
+      label(),
+      active(true),
+      default_value('You cannot inactivate this role.'),
+      system_managed(true)
+   ),
+   Message cannot_manually_delete_record__v(
+      label(),
+      active(true),
+      default_value('Manual deletion of ${objectName} is not supported. They are deleted automatically by the system.'),
+      system_managed(true)
+   ),
+   Message clear_all_filters__v(
+      label(),
+      active(true),
+      default_value('Clear All Filters'),
+      system_managed(true)
+   ),
+   Message collapse__v(
+      label(),
+      active(true),
+      default_value('Collapse'),
+      system_managed(true)
+   ),
+   Message column_editor_title__v(
+      label(),
+      active(true),
+      default_value('Select Columns to Display'),
+      system_managed(true)
+   ),
+   Message complete__v(
+      label(),
+      active(true),
+      default_value('COMPLETE'),
+      system_managed(true)
+   ),
+   Message completed__v(
+      label(),
+      active(true),
+      default_value('Completed'),
+      system_managed(true)
+   ),
+   Message confirm_delete_attachment__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete this attachment?
+'),
+      system_managed(true)
+   ),
+   Message confirm_deletion__v(
+      label(),
+      active(true),
+      default_value('Confirm Deletion
+'),
+      system_managed(true)
+   ),
+   Message confirm_remove_relationship__v(
+      label(),
+      active(true),
+      default_value('Confirm Remove Relationship'),
+      system_managed(true)
+   ),
+   Message continue__v(
+      label(),
+      active(true),
+      default_value('CONTINUE'),
+      system_managed(true)
+   ),
+   Message continue_body__v(
+      label(),
+      active(true),
+      default_value('Do you wish to continue?
+'),
+      system_managed(true)
+   ),
+   Message continue_confirmation__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to continue?'),
+      system_managed(true)
+   ),
+   Message copy_item_name__v(
+      label(),
+      active(true),
+      default_value('Copy ${itemName}'),
+      system_managed(true)
+   ),
+   Message create_item_name__v(
+      label(),
+      active(true),
+      default_value('Create ${itemName}'),
+      system_managed(true)
+   ),
+   Message create_new__v(
+      label(),
+      active(true),
+      default_value('Create New ${label}'),
+      system_managed(true)
+   ),
+   Message create_or_update_not_allowed__v(
+      label(),
+      active(true),
+      default_value('Users are not allowed to create or modify records in this object.'),
+      system_managed(true)
+   ),
+   Message created_date__v(
+      label(),
+      active(true),
+      default_value('Created Date'),
+      system_managed(true)
+   ),
+   Message date_cannot_be_before_today__v(
+      label(),
+      active(true),
+      default_value('${fieldName} cannot be before today.'),
+      system_managed(true)
+   ),
+   Message delete__v(
+      label(),
+      active(true),
+      default_value('DELETE
+'),
+      system_managed(true)
+   ),
+   Message delete_body__v(
+      label(),
+      active(true),
+      default_value('Are you sure you wish to delete "{0}"?'),
+      system_managed(true)
+   ),
+   Message delete_header__v(
+      label(),
+      active(true),
+      default_value('Deleting "{0}"'),
+      system_managed(true)
+   ),
+   Message delete_item_name__v(
+      label(),
+      active(true),
+      default_value('Delete ${itemName}'),
+      system_managed(true)
+   ),
+   Message delete_record__v(
+      label(),
+      active(true),
+      default_value('Delete Record'),
+      system_managed(true)
+   ),
+   Message delete_record_warning__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete the record "${recordName}"?'),
+      system_managed(true)
+   ),
+   Message deletion_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to delete this record at the moment. Contact your system administrator for more information.'),
+      system_managed(true)
+   ),
+   Message delimiter_of__v(
+      label(),
+      active(true),
+      default_value('of'),
+      system_managed(true)
+   ),
+   Message details__v(
+      label(),
+      active(true),
+      default_value('Details'),
+      system_managed(true)
+   ),
+   Message different_value_type_picklists__v(
+      label(),
+      active(true),
+      default_value('Source picklist [${sourceFieldName}] is a multi value picklist while the target picklist [${targetFieldName}] is a single value picklist.'),
+      system_managed(false)
+   ),
+   Message document_label__v(
+      label(),
+      active(true),
+      default_value('Document'),
+      system_managed(true)
+   ),
+   Message document_title__v(
+      label(),
+      active(true),
+      default_value('Document Title'),
+      system_managed(true)
+   ),
+   Message document_unavailable__v(
+      label(),
+      active(true),
+      default_value('Document unavailable'),
+      system_managed(true)
+   ),
+   Message documents__v(
+      label(),
+      active(true),
+      default_value('Documents'),
+      system_managed(true)
+   ),
+   Message done__v(
+      label(),
+      active(true),
+      default_value('Done'),
+      system_managed(true)
+   ),
+   Message equals_operator__v(
+      label(),
+      active(true),
+      default_value('equals'),
+      system_managed(true)
+   ),
+   Message error__v(
+      label(),
+      active(true),
+      default_value('Error'),
+      system_managed(true)
+   ),
+   Message error_encountered__v(
+      label(),
+      active(true),
+      default_value('Error Encountered'),
+      system_managed(true)
+   ),
+   Message exceeds_max_length__v(
+      label(),
+      active(true),
+      default_value('Value exceeds maximum supported length.'),
+      system_managed(true)
+   ),
+   Message expand__v(
+      label(),
+      active(true),
+      default_value('Expand'),
+      system_managed(true)
+   ),
+   Message facility__v(
+      label(),
+      active(true),
+      default_value('Facility'),
+      system_managed(true)
+   ),
+   Message favorites__v(
+      label(),
+      active(true),
+      default_value('Favorites'),
+      system_managed(true)
+   ),
+   Message field__v(
+      label(),
+      active(true),
+      default_value('Field'),
+      system_managed(true)
+   ),
+   Message field_not_populated__v(
+      label(),
+      active(true),
+      default_value('${fieldName} must be populated.'),
+      system_managed(true)
+   ),
+   Message fields_to_display_in_documents_overview__v(
+      label(),
+      active(true),
+      default_value('Fields To Display in Documents Section'),
+      system_managed(true)
+   ),
+   Message fields_to_display_overview__v(
+      label(),
+      active(true),
+      default_value('Fields To Display in Overview Section'),
+      system_managed(true)
+   ),
+   Message filter__v(
+      label(),
+      active(true),
+      default_value('Filter'),
+      system_managed(true)
+   ),
+   Message filter_item_name__v(
+      label(),
+      active(true),
+      default_value('Filter ${itemName}'),
+      system_managed(true)
+   ),
+   Message filter_operator_between__v(
+      label(),
+      active(true),
+      default_value('is in the range'),
+      system_managed(true)
+   ),
+   Message filter_operator_gt__v(
+      label(),
+      active(true),
+      default_value('is after'),
+      system_managed(true)
+   ),
+   Message filter_operator_lt__v(
+      label(),
+      active(true),
+      default_value('is before'),
+      system_managed(true)
+   ),
+   Message filters__v(
+      label(),
+      active(true),
+      default_value('Filters'),
+      system_managed(true)
+   ),
+   Message finalize__v(
+      label(),
+      active(true),
+      default_value('Finalize'),
+      system_managed(true)
+   ),
+   Message go_home__v(
+      label(),
+      active(true),
+      default_value('GO HOME'),
+      system_managed(true)
+   ),
+   Message help_content__v(
+      label(),
+      active(true),
+      default_value('Help Content'),
+      system_managed(true)
+   ),
+   Message hidden_field__v(
+      label(),
+      active(true),
+      default_value('This field content is hidden and not editable'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_misconfigured__v(
+      label(),
+      active(true),
+      default_value('There is a misconfiguration. Please contact your System Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message in_last_operator__v(
+      label(),
+      active(true),
+      default_value('is in the last'),
+      system_managed(true)
+   ),
+   Message in_operator__v(
+      label(),
+      active(true),
+      default_value('in'),
+      system_managed(true)
+   ),
+   Message inactive__v(
+      label(),
+      active(true),
+      default_value('Inactive'),
+      system_managed(true)
+   ),
+   Message inbound_email_address__v(
+      label(),
+      active(true),
+      default_value('Inbound Email Address'),
+      system_managed(true)
+   ),
+   Message includes_operator__v(
+      label(),
+      active(true),
+      default_value('includes'),
+      system_managed(true)
+   ),
+   Message input_number_prompt__v(
+      label(),
+      active(true),
+      default_value('Enter a number here'),
+      system_managed(true)
+   ),
+   Message input_options_prompt__v(
+      label(),
+      active(true),
+      default_value('Start typing to see options...'),
+      system_managed(true)
+   ),
+   Message instructions__v(
+      label(),
+      active(true),
+      default_value('Instructions'),
+      system_managed(true)
+   ),
+   Message integer_required__v(
+      label(),
+      active(true),
+      default_value('This field requires an integer value.'),
+      system_managed(true)
+   ),
+   Message invalid_date_in_past__v(
+      label(),
+      active(true),
+      default_value('You cannot select a date in the past.'),
+      system_managed(true)
+   ),
+   Message invalid_field_copy_config__v(
+      label(),
+      active(true),
+      default_value('Must provide at least one of the following specifications in a RecordFieldCopyConfiguration: a field mapping, all standard, or all custom.'),
+      system_managed(true)
+   ),
+   Message invalid_field_length__v(
+      label(),
+      active(true),
+      default_value('Source text field max length exceeds target text field max length.'),
+      system_managed(true)
+   ),
+   Message invalid_field_subtypes_with_field_name__v(
+      label(),
+      active(true),
+      default_value('Source [${sourceFieldName}] and target [${targetFieldName}] field sub-types do not match'),
+      system_managed(true)
+   ),
+   Message invalid_field_types__v(
+      label(),
+      active(true),
+      default_value('Source and target field types do not match.'),
+      system_managed(true)
+   ),
+   Message invalid_field_types_with_field_name__v(
+      label(),
+      active(true),
+      default_value('Source [${sourceFieldName}] and target [${targetFieldName}] field types do not match.'),
+      system_managed(true)
+   ),
+   Message invalid_field_value__v(
+      label(),
+      active(true),
+      default_value('Invalid value provided for ${fieldName}.'),
+      system_managed(true)
+   ),
+   Message invalid_lifecycle_state__v(
+      label(),
+      active(true),
+      default_value('${record} is not in the ${state} state'),
+      system_managed(true)
+   ),
+   Message invalid_obj_ref_field__v(
+      label(),
+      active(true),
+      default_value('Object reference fields on Source [${sourceFieldName}] and target [${targetFieldName}] reference different objects.'),
+      system_managed(true)
+   ),
+   Message invalid_referenced_object__v(
+      label(),
+      active(true),
+      default_value('Referenced object on source and target fields do not match.'),
+      system_managed(true)
+   ),
+   Message invalid_referenced_picklist__v(
+      label(),
+      active(true),
+      default_value('Source and target picklist fields do not reference the same picklist.'),
+      system_managed(true)
+   ),
+   Message invalid_url_error__v(
+      label(),
+      active(true),
+      default_value('URL must start with http://, https://, or www.'),
+      system_managed(true)
+   ),
+   Message invalid_user_defined_field_map__v(
+      label(),
+      active(true),
+      default_value('Invalid source or target field provided.'),
+      system_managed(true)
+   ),
+   Message is_a_count_label__v(
+      label(),
+      active(true),
+      default_value('Count'),
+      system_managed(true)
+   ),
+   Message is_blank_operator__v(
+      label(),
+      active(true),
+      default_value('is blank'),
+      system_managed(true)
+   ),
+   Message is_greater_than_operator__v(
+      label(),
+      active(true),
+      default_value('is greater than'),
+      system_managed(true)
+   ),
+   Message is_greater_than_or_equal_to_operator__v(
+      label(),
+      active(true),
+      default_value('is greater than or equal to'),
+      system_managed(true)
+   ),
+   Message is_less_than_operator__v(
+      label(),
+      active(true),
+      default_value('is less than'),
+      system_managed(true)
+   ),
+   Message is_less_than_or_equal_to_operator__v(
+      label(),
+      active(true),
+      default_value('is less than or equal to'),
+      system_managed(true)
+   ),
+   Message is_next_operator__v(
+      label(),
+      active(true),
+      default_value('is in the next'),
+      system_managed(true)
+   ),
+   Message is_not_blank_operator__v(
+      label(),
+      active(true),
+      default_value('is not blank'),
+      system_managed(true)
+   ),
+   Message is_not_equal_to_operator__v(
+      label(),
+      active(true),
+      default_value('is not equal to'),
+      system_managed(true)
+   ),
+   Message is_on_operator__v(
+      label(),
+      active(true),
+      default_value('is on'),
+      system_managed(true)
+   ),
+   Message is_open_label__v(
+      label(),
+      active(true),
+      default_value('Open'),
+      system_managed(true)
+   ),
+   Message items__v(
+      label(),
+      active(true),
+      default_value('items'),
+      system_managed(true)
+   ),
+   Message items_label__v(
+      label(),
+      active(true),
+      default_value('items'),
+      system_managed(true)
+   ),
+   Message learn_more__v(
+      label(),
+      active(true),
+      default_value('Learn More'),
+      system_managed(true)
+   ),
+   Message left__v(
+      label(),
+      active(true),
+      default_value('left'),
+      system_managed(true)
+   ),
+   Message lifecycle_role__v(
+      label(),
+      active(true),
+      default_value('Lifecycle Role'),
+      system_managed(true)
+   ),
+   Message loading__v(
+      label(),
+      active(true),
+      default_value('Loading'),
+      system_managed(true)
+   ),
+   Message log_created_between__v(
+      label(),
+      active(true),
+      default_value('SUCCESS: Created ${targetObjectLabel} [${targetObjectId}] between ${leftJoinLabel} [${leftJoinId}] and ${rightJoinLabel} [${rightJoinId}]'),
+      system_managed(true)
+   ),
+   Message log_created_from__v(
+      label(),
+      active(true),
+      default_value('SUCCESS: Created ${targetObjectLabel} [${targetObjectId}] from ${sourceObjectLabel} [${sourceObjectId}]'),
+      system_managed(true)
+   ),
+   Message log_created_in__v(
+      label(),
+      active(true),
+      default_value('SUCCESS: Created ${targetObjectLabel} [${targetObjectId}] in ${parentObject} [${parentObjectId}] from ${sourceObjectLabel} [${sourceObjectId}]'),
+      system_managed(true)
+   ),
+   Message log_deleted_between__v(
+      label(),
+      active(true),
+      default_value('SUCCESS: Deleted ${targetObjectLabel} [${targetObjectId}] between ${leftJoinLabel} [${leftJoinId}] and ${rightJoinLabel} [${rightJoinId}]'),
+      system_managed(true)
+   ),
+   Message log_failure_creating_between__v(
+      label(),
+      active(true),
+      default_value('ERROR: Creating ${targetObjectLabel} between ${leftJoinLabel} [${leftJoinId}] and ${rightJoinLabel} [${rightJoinId}] failed ${errorType} - ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message log_failure_creating_from__v(
+      label(),
+      active(true),
+      default_value('ERROR: Creating ${targetObjectLabel} from ${sourceObjectLabel} [${sourceObjectId}] failed ${errorType} - ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message log_failure_creating_in__v(
+      label(),
+      active(true),
+      default_value('ERROR: Creating ${targetObjectLabel} in ${parentObject} [${parentObjectId}] from ${sourceObjectLabel} [${sourceObjectId}] failed ${errorType} - ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message log_failure_deleting_between__v(
+      label(),
+      active(true),
+      default_value('ERROR: Deleting ${targetObjectLabel} [${targetObjectId}] between ${leftJoinLabel} [${leftJoinId}] and ${rightJoinLabel} [${rightJoinId}] failed ${errorType} - ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message log_failure_updating_in__v(
+      label(),
+      active(true),
+      default_value('ERROR: Updating ${targetObjectLabel} [${targetObjectId}] in ${parentObject} [${parentObjectId}] from ${sourceObjectLabel} [${sourceObjectId}] failed ${errorType} - ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message log_num_records_create_failures__v(
+      label(),
+      active(true),
+      default_value('Number of ${objectLabel} records create failures: ${numRecords}'),
+      system_managed(true)
+   ),
+   Message log_num_records_created__v(
+      label(),
+      active(true),
+      default_value('Number of ${objectLabel} records created: ${numRecords}'),
+      system_managed(true)
+   ),
+   Message log_num_records_delete_failures__v(
+      label(),
+      active(true),
+      default_value('Number of ${objectLabel} records delete failures: ${numRecords}'),
+      system_managed(true)
+   ),
+   Message log_num_records_deleted__v(
+      label(),
+      active(true),
+      default_value('Number of ${objectLabel} records deleted: ${numRecords}'),
+      system_managed(true)
+   ),
+   Message log_num_records_update_failures__v(
+      label(),
+      active(true),
+      default_value('Number of ${objectLabel} records update failures: ${numRecords}'),
+      system_managed(true)
+   ),
+   Message log_num_records_updated__v(
+      label(),
+      active(true),
+      default_value('Number of ${objectLabel} records updated: ${numRecords}'),
+      system_managed(true)
+   ),
+   Message log_out__v(
+      label(),
+      active(true),
+      default_value('LOG OUT'),
+      system_managed(true)
+   ),
+   Message log_processing_object__v(
+      label(),
+      active(true),
+      default_value('Processing ${objectLabel} [${objectId}]'),
+      system_managed(true)
+   ),
+   Message log_updated_in__v(
+      label(),
+      active(true),
+      default_value('SUCCESS: Updated ${targetObjectLabel} [${targetObjectId}] in ${parentObject} [${parentObjectId}] from ${sourceObjectLabel} [${sourceObjectId}]'),
+      system_managed(true)
+   ),
+   Message logout_confirmation__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to log out?'),
+      system_managed(true)
+   ),
+   Message manage__v(
+      label(),
+      active(true),
+      default_value('Manage'),
+      system_managed(true)
+   ),
+   Message max_attachments_warning__v(
+      label(),
+      active(true),
+      default_value('The following files could not be attached because the maximum number of attachments (${maxNumAttachments}) has been exceeded: ${unattachedFiles} You can delete existing attachments and add up to ${maxNumAttachments} attachments manually by navigating to the Attachments section of ${scnRecordNameLink}.'),
+      system_managed(true)
+   ),
+   Message max_children_per_parent__v(
+      label(),
+      active(true),
+      default_value('Only ${maxCount} ${children} are allowed per ${parent}.'),
+      system_managed(true)
+   ),
+   Message maximum_characters_reached__v(
+      label(),
+      active(true),
+      default_value('You reached the maximum number of characters.'),
+      system_managed(true)
+   ),
+   Message missing_permission_contact_admin__v(
+      label(),
+      active(true),
+      default_value('You do not have the proper permissions to view this page. Contact your Vault administrator to obtain the correct permissions.'),
+      system_managed(true)
+   ),
+   Message missing_required_fields__v(
+      label(),
+      active(true),
+      default_value('The following fields are required: ${fieldLabels}.'),
+      system_managed(true)
+   ),
+   Message missing_section_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have the proper permissions to view this section. Contact your Vault administrator to obtain the correct permissions.'),
+      system_managed(true)
+   ),
+   Message mobile_to_desktop_page_warning__v(
+      label(),
+      active(true),
+      default_value('The ${pageName} page is best viewed on a desktop browser.'),
+      system_managed(true)
+   ),
+   Message move_item_name__v(
+      label(),
+      active(true),
+      default_value('Move ${itemName}'),
+      system_managed(true)
+   ),
+   Message name__v(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message next__v(
+      label(),
+      active(true),
+      default_value('NEXT'),
+      system_managed(true)
+   ),
+   Message no__v(
+      label(),
+      active(true),
+      default_value('No'),
+      system_managed(true)
+   ),
+   Message no_action_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to complete this action
+'),
+      system_managed(true)
+   ),
+   Message no_items_found__v(
+      label(),
+      active(true),
+      default_value('No items found'),
+      system_managed(true)
+   ),
+   Message no_matches_found__v(
+      label(),
+      active(true),
+      default_value('No matches found'),
+      system_managed(true)
+   ),
+   Message no_records_found__v(
+      label(),
+      active(true),
+      default_value('No records found'),
+      system_managed(true)
+   ),
+   Message no_results_found__v(
+      label(),
+      active(true),
+      default_value('No Results Found'),
+      system_managed(true)
+   ),
+   Message no_view_document_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to view this document.'),
+      system_managed(true)
+   ),
+   Message none_operator__v(
+      label(),
+      active(true),
+      default_value('Is none of the following'),
+      system_managed(true)
+   ),
+   Message not_applicable__v(
+      label(),
+      active(true),
+      default_value('Not Applicable'),
+      system_managed(true)
+   ),
+   Message not_available__v(
+      label(),
+      active(true),
+      default_value('N/A'),
+      system_managed(true)
+   ),
+   Message notification_template__v(
+      label(),
+      active(true),
+      default_value('Notification Template'),
+      system_managed(true)
+   ),
+   Message number_exceeds_limit__v(
+      label(),
+      active(true),
+      default_value('Number of ${item} exceeds the maximum limit of ${limit}'),
+      system_managed(true)
+   ),
+   Message number_over_max__v(
+      label(),
+      active(true),
+      default_value('The value of this field cannot exceed ${maximumValue}.'),
+      system_managed(true)
+   ),
+   Message number_under_min__v(
+      label(),
+      active(true),
+      default_value('The value of this field cannot be less than ${minimumValue}.'),
+      system_managed(true)
+   ),
+   Message object__v(
+      label(),
+      active(true),
+      default_value('Object'),
+      system_managed(true)
+   ),
+   Message object_message__v(
+      label(),
+      active(true),
+      default_value('Object Message'),
+      system_managed(true)
+   ),
+   Message object_type__v(
+      label(),
+      active(true),
+      default_value('Object Type'),
+      system_managed(true)
+   ),
+   Message object_types__v(
+      label(),
+      active(true),
+      default_value('Object Types'),
+      system_managed(true)
+   ),
+   Message objecttype_records_not_supported__v(
+      label(),
+      active(true),
+      default_value('${objectType} ${object} records are not supported'),
+      system_managed(true)
+   ),
+   Message ok__v(
+      label(),
+      active(true),
+      default_value('OK'),
+      system_managed(true)
+   ),
+   Message only_first_count_item_displayed__v(
+      label(),
+      active(true),
+      default_value('Only the first ${itemCount} ${item} will be displayed.'),
+      system_managed(true)
+   ),
+   Message overview__v(
+      label(),
+      active(true),
+      default_value('Overview'),
+      system_managed(true)
+   ),
+   Message overwrite__v(
+      label(),
+      active(true),
+      default_value('Overwrite'),
+      system_managed(true)
+   ),
+   Message pages__v(
+      label(),
+      active(true),
+      default_value('Pages'),
+      system_managed(true)
+   ),
+   Message partial_value_of_total_value__v(
+      label(),
+      active(true),
+      default_value('${partialValue} of ${totalValue}'),
+      system_managed(true)
+   ),
+   Message pdf_label__v(
+      label(),
+      active(true),
+      default_value('PDF'),
+      system_managed(true)
+   ),
+   Message periodic_review_prevent_change_control__v(
+      label(),
+      active(true),
+      default_value('Periodic Review record cannot be disassociated from an inactive Document Change Control'),
+      system_managed(true)
+   ),
+   Message periodic_review_workflow_canceled__v(
+      label(),
+      active(true),
+      default_value('Periodic review workflow manually canceled by user'),
+      system_managed(true)
+   ),
+   Message please_enter_date__v(
+      label(),
+      active(true),
+      default_value('Please enter a date'),
+      system_managed(true)
+   ),
+   Message please_select_item__v(
+      label(),
+      active(true),
+      default_value('Please select an item'),
+      system_managed(true)
+   ),
+   Message prevent_state_change__v(
+      label(),
+      active(true),
+      default_value('Manual state change of ${objectName} is not supported. It is managed automatically by the system.'),
+      system_managed(true)
+   ),
+   Message publish__v(
+      label(),
+      active(true),
+      default_value('Publish'),
+      system_managed(true)
+   ),
+   Message quick_views__v(
+      label(),
+      active(true),
+      default_value('Quick Views'),
+      system_managed(true)
+   ),
+   Message recommended_options__v(
+      label(),
+      active(true),
+      default_value('Recommended Options'),
+      system_managed(true)
+   ),
+   Message record_count__v(
+      label(),
+      active(true),
+      default_value('${numRecords} Records'),
+      system_managed(true)
+   ),
+   Message record_successfully_created__v(
+      label(),
+      active(true),
+      default_value('${recordName} has been successfully created.'),
+      system_managed(true)
+   ),
+   Message records__v(
+      label(),
+      active(true),
+      default_value('${label} Records'),
+      system_managed(true)
+   ),
+   Message referenced_picklist_invalid__v(
+      label(),
+      active(true),
+      default_value('Picklist fields on Source [${sourceFieldName}] and target [${targetFieldName}] reference different picklist.'),
+      system_managed(true)
+   ),
+   Message register__v(
+      label(),
+      active(true),
+      default_value('Register'),
+      system_managed(true)
+   ),
+   Message reject__v(
+      label(),
+      active(true),
+      default_value('Reject'),
+      system_managed(true)
+   ),
+   Message rejected__v(
+      label(),
+      active(true),
+      default_value('Rejected'),
+      system_managed(true)
+   ),
+   Message remove_item_name__v(
+      label(),
+      active(true),
+      default_value('Remove ${itemName}'),
+      system_managed(true)
+   ),
+   Message remove_row__v(
+      label(),
+      active(true),
+      default_value('Remove Row'),
+      system_managed(true)
+   ),
+   Message rename__v(
+      label(),
+      active(true),
+      default_value('Rename'),
+      system_managed(true)
+   ),
+   Message rename_record__v(
+      label(),
+      active(true),
+      default_value('Rename Record'),
+      system_managed(true)
+   ),
+   Message required__v(
+      label(),
+      active(true),
+      default_value('This field is required.'),
+      system_managed(true)
+   ),
+   Message restore_default__v(
+      label(),
+      active(true),
+      default_value('Restore Default'),
+      system_managed(true)
+   ),
+   Message restore_defaults__v(
+      label(),
+      active(true),
+      default_value('Restore defaults'),
+      system_managed(true)
+   ),
+   Message save_and_create__v(
+      label(),
+      active(true),
+      default_value('Save + Create'),
+      system_managed(true)
+   ),
+   Message saved__v(
+      label(),
+      active(true),
+      default_value('Saved'),
+      system_managed(true)
+   ),
+   Message saving__v(
+      label(),
+      active(true),
+      default_value('Saving'),
+      system_managed(true)
+   ),
+   Message scroll_to_load_more__v(
+      label(),
+      active(true),
+      default_value('Scroll to load more'),
+      system_managed(true)
+   ),
+   Message scroll_to_load_next_of__v(
+      label(),
+      active(true),
+      default_value('Scroll to load next ${numItems} of ${totalItems}'),
+      system_managed(true)
+   ),
+   Message search_ellipses__v(
+      label(),
+      active(true),
+      default_value('Search...'),
+      system_managed(true)
+   ),
+   Message search_phrase_exceeds_max_length__v(
+      label(),
+      active(true),
+      default_value('The search phrase must be less than [${limit}] characters long.'),
+      system_managed(true)
+   ),
+   Message search_phrase_exceeds_max_terms__v(
+      label(),
+      active(true),
+      default_value('The search phrase must have less than [${limit}] terms.'),
+      system_managed(true)
+   ),
+   Message search_term_exceeds_max_length__v(
+      label(),
+      active(true),
+      default_value('The search exceeds the maximum term length allowed [${limit}]'),
+      system_managed(true)
+   ),
+   Message search_term_max_length__v(
+      label(),
+      active(true),
+      default_value('Each search term in the search phrase must be less than [${limit}] characters long.'),
+      system_managed(true)
+   ),
+   Message select__v(
+      label(),
+      active(true),
+      default_value('Select'),
+      system_managed(true)
+   ),
+   Message select_all__v(
+      label(),
+      active(true),
+      default_value('Select All'),
+      system_managed(true)
+   ),
+   Message select_columns_to_display__v(
+      label(),
+      active(true),
+      default_value('Select Columns to Display'),
+      system_managed(true)
+   ),
+   Message select_document_classification__v(
+      label(),
+      active(true),
+      default_value('Select Classification'),
+      system_managed(true)
+   ),
+   Message select_document_sub_type__v(
+      label(),
+      active(true),
+      default_value('Select Document Sub Type'),
+      system_managed(true)
+   ),
+   Message select_document_type__v(
+      label(),
+      active(true),
+      default_value('Select Document Type'),
+      system_managed(true)
+   ),
+   Message select_max_object_limit__v(
+      label(),
+      active(true),
+      default_value('Please select up to ${limit} ${objectLabel}'),
+      system_managed(true)
+   ),
+   Message select_object__v(
+      label(),
+      active(true),
+      default_value('Select ${objectLabel}'),
+      system_managed(true)
+   ),
+   Message select_object_records__v(
+      label(),
+      active(true),
+      default_value('Select ${objectLabel} records'),
+      system_managed(true)
+   ),
+   Message selected_columns__v(
+      label(),
+      active(true),
+      default_value('Selected Columns'),
+      system_managed(true)
+   ),
+   Message selected_fields__v(
+      label(),
+      active(true),
+      default_value('Selected Fields'),
+      system_managed(true)
+   ),
+   Message share__v(
+      label(),
+      active(true),
+      default_value('Share'),
+      system_managed(true)
+   ),
+   Message show_all__v(
+      label(),
+      active(true),
+      default_value('Show all'),
+      system_managed(true)
+   ),
+   Message show_incomplete__v(
+      label(),
+      active(true),
+      default_value('Show incomplete only'),
+      system_managed(true)
+   ),
+   Message show_less__v(
+      label(),
+      active(true),
+      default_value('Show Less'),
+      system_managed(true)
+   ),
+   Message show_more__v(
+      label(),
+      active(true),
+      default_value('Show More'),
+      system_managed(true)
+   ),
+   Message source__v(
+      label(),
+      active(true),
+      default_value('Source'),
+      system_managed(true)
+   ),
+   Message source_field_max_exceeds_target__v(
+      label(),
+      active(true),
+      default_value('Source number field [${sourceFieldName}] max value exceeds target number field [${targetFieldName}] max value.'),
+      system_managed(true)
+   ),
+   Message source_field_min_lower_than_target__v(
+      label(),
+      active(true),
+      default_value('Source number field [${sourceFieldName}] min value is lower than the target number field''s [${targetFieldName}] min value.'),
+      system_managed(true)
+   ),
+   Message source_field_scale_exceeds_target__v(
+      label(),
+      active(true),
+      default_value('Source number field [${sourceFieldName}] Decimal places exceeds target number field [${targetFieldName}] Decimal places.'),
+      system_managed(true)
+   ),
+   Message specify_item_name__v(
+      label(),
+      active(true),
+      default_value('Specify ${itemName}'),
+      system_managed(true)
+   ),
+   Message starts_with_operator__v(
+      label(),
+      active(true),
+      default_value('starts with'),
+      system_managed(true)
+   ),
+   Message status__v(
+      label(),
+      active(true),
+      default_value('Status'),
+      system_managed(true)
+   ),
+   Message success__v(
+      label(),
+      active(true),
+      default_value('Success'),
+      system_managed(true)
+   ),
+   Message system__v(
+      label(),
+      active(true),
+      default_value('System'),
+      system_managed(true)
+   ),
+   Message target__v(
+      label(),
+      active(true),
+      default_value('Target'),
+      system_managed(true)
+   ),
+   Message text_field_length_invalid__v(
+      label(),
+      active(true),
+      default_value('Source text field [${sourceFieldName}] max length exceeds target text field [${targetFieldName}] max length.'),
+      system_managed(true)
+   ),
+   Message total__v(
+      label(),
+      active(true),
+      default_value('Total'),
+      system_managed(true)
+   ),
+   Message total_record_count__v(
+      label(),
+      active(true),
+      default_value('${numRecords} Total Records'),
+      system_managed(true)
+   ),
+   Message total_results__v(
+      label(),
+      active(true),
+      default_value('Total Results'),
+      system_managed(true)
+   ),
+   Message type__v(
+      label(),
+      active(true),
+      default_value('Type'),
+      system_managed(true)
+   ),
+   Message unassigned__v(
+      label(),
+      active(true),
+      default_value('Unassigned'),
+      system_managed(true)
+   ),
+   Message unexpected_error__v(
+      label(),
+      active(true),
+      default_value('Unexpected Error'),
+      system_managed(true)
+   ),
+   Message unsaved_changes_body__v(
+      label(),
+      active(true),
+      default_value('Your changes will be lost if you do not save them.
+'),
+      system_managed(true)
+   ),
+   Message unsaved_changes_title__v(
+      label(),
+      active(true),
+      default_value('Unsaved Changes
+'),
+      system_managed(true)
+   ),
+   Message unsupported_field_value__v(
+      label(),
+      active(true),
+      default_value('Field ${fieldName} with value ${fieldValue} is not supported at this time.'),
+      system_managed(true)
+   ),
+   Message unsupported_file_type_error__v(
+      label(),
+      active(true),
+      default_value('This file could not be uploaded because it is not a supported file type.'),
+      system_managed(true)
+   ),
+   Message update__v(
+      label(),
+      active(true),
+      default_value('Update'),
+      system_managed(true)
+   ),
+   Message user_modification_not_allowed__v(
+      label(),
+      active(true),
+      default_value('Users are not allowed to create, modify, or delete records in this object.'),
+      system_managed(true)
+   ),
+   Message values_inactive_error__v(
+      label(),
+      active(true),
+      default_value('Values [${inactiveFields}] are Inactive.'),
+      system_managed(true)
+   ),
+   Message video_label__v(
+      label(),
+      active(true),
+      default_value('Video'),
+      system_managed(true)
+   ),
+   Message view_all__v(
+      label(),
+      active(true),
+      default_value('View all'),
+      system_managed(true)
+   ),
+   Message view_more__v(
+      label(),
+      active(true),
+      default_value('View More'),
+      system_managed(true)
+   ),
+   Message view_more_details__v(
+      label(),
+      active(true),
+      default_value('View More Details'),
+      system_managed(true)
+   ),
+   Message view_more_fields__v(
+      label(),
+      active(true),
+      default_value('View more fields'),
+      system_managed(true)
+   ),
+   Message warning__v(
+      label(),
+      active(true),
+      default_value('Warning'),
+      system_managed(true)
+   ),
+   Message workflow__v(
+      label(),
+      active(true),
+      default_value('Workflow'),
+      system_managed(true)
+   ),
+   Message yes__v(
+      label(),
+      active(true),
+      default_value('Yes'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate quality_team_update_operation_complete__v (
+   label('Quality Teams Update Operation Complete'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Quality Teams Update Operation Completed'),
+   notification('<p>Your Quality Teams Update Operation has completed</p><p>Details:</p><ul><li>Success: ${Custom.numSuccess}</li><li>Failed: ${Custom.numFailure}</li><li>Results: <a href=${Custom.jobResultLink}>${Custom.jobResultName}</a></li></ul>'),
+   email_body('<p>Your Quality Teams Update Operation has completed</p><p>Results are available here: <a href=${Custom.jobResultLink}>${Custom.jobResultName}</a></p></p><p>Details:</p><ul><li>Success: ${Custom.numSuccess}</li><li>Failed: ${Custom.numFailure}</li></ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

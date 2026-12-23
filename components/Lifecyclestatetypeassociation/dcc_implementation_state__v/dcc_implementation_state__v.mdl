@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation dcc_implementation_state__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.document_change_control_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.approved__v'),
+   state_type('Lifecyclestatetype.implementation_state__v')
+);

@@ -1,0 +1,31 @@
+RECREATE Picklist val_requirement_category__v (
+   label('Requirement Category'),
+   active(true),
+   Picklistentry business__v(
+      value('Business'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry environmental__v(
+      value('Environmental'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry health_safety__v(
+      value('Health & Safety'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry product__v(
+      value('Product'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry quality__v(
+      value('Quality'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

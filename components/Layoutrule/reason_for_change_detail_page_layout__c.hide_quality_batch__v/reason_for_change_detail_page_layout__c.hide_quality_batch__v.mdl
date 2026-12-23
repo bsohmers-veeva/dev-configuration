@@ -1,0 +1,19 @@
+RECREATE Layoutrule reason_for_change_detail_page_layout__c.hide_quality_batch__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('IsBlank(quality_batch__v)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('complaint_batch__v',
+      'quality_batch__v',
+      'quality_event_batches__v',
+      'lab_investigation_batch__v',
+      'deviation_batch__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Batch'),
+   order(200)
+);

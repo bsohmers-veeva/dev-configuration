@@ -1,0 +1,502 @@
+RECREATE Messagegroup qms_audit_room__v (
+   label('QMS Audit Room'),
+   active(true),
+   Message assign_request__v(
+      label(),
+      active(true),
+      default_value('Assign Request'),
+      system_managed(true)
+   ),
+   Message assignee__v(
+      label(),
+      active(true),
+      default_value('Assignee'),
+      system_managed(true)
+   ),
+   Message assignment_category_not_unique__v(
+      label(),
+      active(true),
+      default_value('Category must be unique across sibling Inspection Request Auto Assignment records.'),
+      system_managed(true)
+   ),
+   Message audit_doc_scribe_notes_limit_error__v(
+      label(),
+      active(true),
+      default_value('Maximum limit reached: ${limit} Scribe Notes documents per record. Please review or remove existing documents before adding more'),
+      system_managed(true)
+   ),
+   Message audit_lifecycle_not_configured__v(
+      label(),
+      active(true),
+      default_value('This page is not available because [audit_qdm] does not have a Lifecycle.'),
+      system_managed(true)
+   ),
+   Message audit_object_dac_error__v(
+      label(),
+      active(true),
+      default_value('Neither custom nor matching sharing rules are enabled on the audit__qdm object. To use the Audit Room feature, custom or matching sharing rules must be enabled on the audit__qdm object.'),
+      system_managed(true)
+   ),
+   Message audit_room__v(
+      label(),
+      active(true),
+      default_value('Audit Room'),
+      system_managed(true)
+   ),
+   Message audit_room_category_required__v(
+      label(),
+      active(true),
+      default_value('Category must be selected as a Field to Display in the Audit Room.'),
+      system_managed(true)
+   ),
+   Message audit_room_configure_fields_to_display__v(
+      label(),
+      active(true),
+      default_value('Configure Fields to Display'),
+      system_managed(true)
+   ),
+   Message audit_room_configure_state_lanes__v(
+      label(),
+      active(true),
+      default_value('Configure State Lanes'),
+      system_managed(true)
+   ),
+   Message audit_room_insufficient_perms_error__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to view this page. You need the following permissions to view this page:'),
+      system_managed(true)
+   ),
+   Message audit_room_owner_actions__v(
+      label(),
+      active(true),
+      default_value('Audit Room Owner Actions'),
+      system_managed(true)
+   ),
+   Message auto_assignment_invalid_role__v(
+      label(),
+      active(true),
+      default_value('"Generate Inspection Request Assignments" action cannot be executed because the configured role(s) is inactive or deleted'),
+      system_managed(true)
+   ),
+   Message available_fields__v(
+      label(),
+      active(true),
+      default_value('Available Fields'),
+      system_managed(true)
+   ),
+   Message available_states__v(
+      label(),
+      active(true),
+      default_value('Available States'),
+      system_managed(true)
+   ),
+   Message change_assignee__v(
+      label(),
+      active(true),
+      default_value('Change Assignee'),
+      system_managed(true)
+   ),
+   Message collapse_state_lane__v(
+      label(),
+      active(true),
+      default_value('Collapse ${stateLane}'),
+      system_managed(true)
+   ),
+   Message configure_fields_header__v(
+      label(),
+      active(true),
+      default_value('Fields to Display'),
+      system_managed(true)
+   ),
+   Message confirm_overwrite__v(
+      label(),
+      active(true),
+      default_value('Confirm Overwrite'),
+      system_managed(true)
+   ),
+   Message create_inspection_request__v(
+      label(),
+      active(true),
+      default_value('Create Inspection Request'),
+      system_managed(true)
+   ),
+   Message created_by__v(
+      label(),
+      active(true),
+      default_value('Created By'),
+      system_managed(true)
+   ),
+   Message document_name__v(
+      label(),
+      active(true),
+      default_value('Document Name'),
+      system_managed(true)
+   ),
+   Message enter__v(
+      label(),
+      active(true),
+      default_value('Enter'),
+      system_managed(true)
+   ),
+   Message expand_state_lane__v(
+      label(),
+      active(true),
+      default_value('Expand ${stateLane}'),
+      system_managed(true)
+   ),
+   Message hide_all_fields__v(
+      label(),
+      active(true),
+      default_value('Hide All Fields'),
+      system_managed(true)
+   ),
+   Message hide_fields__v(
+      label(),
+      active(true),
+      default_value('Hide fields'),
+      system_managed(true)
+   ),
+   Message hide_filters__v(
+      label(),
+      active(true),
+      default_value('Hide Filters'),
+      system_managed(true)
+   ),
+   Message included_roles__v(
+      label(),
+      active(true),
+      default_value('Included Roles'),
+      system_managed(true)
+   ),
+   Message inspection_request__v(
+      label(),
+      active(true),
+      default_value('Inspection Request'),
+      system_managed(true)
+   ),
+   Message inspection_request_perms_header__v(
+      label(),
+      active(true),
+      default_value('Inspection Request Record Field Permissions:'),
+      system_managed(true)
+   ),
+   Message inspections__v(
+      label(),
+      active(true),
+      default_value('Inspections'),
+      system_managed(true)
+   ),
+   Message inspector_role_not_on_document__v(
+      label(),
+      active(true),
+      default_value('Inspector cannot be updated on document with id [${documentId}]. Please configure Inspector role on the document lifecycle.'),
+      system_managed(true)
+   ),
+   Message inspector_security_profile_label__v(
+      label(),
+      active(true),
+      default_value('Inspector Security Profile'),
+      system_managed(true)
+   ),
+   Message invalid_security_profile__v(
+      label(),
+      active(true),
+      default_value('The configured Security Profile for the Invite Inspectors to VeevaId user action is inactive or cannot be found.'),
+      system_managed(true)
+   ),
+   Message invalid_state_publish_error__v(
+      label(),
+      active(true),
+      default_value('Requests must be in the fulfilled state in order to move the request to published. Please move the request to fulfilled before publishing.'),
+      system_managed(true)
+   ),
+   Message irq_field_retrieval_error__v(
+      label(),
+      active(true),
+      default_value('Some IRQs failed to load all fields. Try again or refresh the page'),
+      system_managed(true)
+   ),
+   Message isd_read_error__v(
+      label(),
+      active(true),
+      default_value('You do not have read permission on the Inspection Supporting Data object.'),
+      system_managed(true)
+   ),
+   Message last_created_date__v(
+      label(),
+      active(true),
+      default_value('Last Created Date'),
+      system_managed(true)
+   ),
+   Message list_transfer_header__v(
+      label(),
+      active(true),
+      default_value('State Lanes'),
+      system_managed(true)
+   ),
+   Message max_states_error_msg__v(
+      label(),
+      active(true),
+      default_value('Audit Room is limited to 10 lifecycle states.'),
+      system_managed(true)
+   ),
+   Message message__v(
+      label(),
+      active(true),
+      default_value('Message'),
+      system_managed(true)
+   ),
+   Message no_assignees__v(
+      label(),
+      active(true),
+      default_value('No available assignees'),
+      system_managed(true)
+   ),
+   Message no_assignees_to_nudge__v(
+      label(),
+      active(true),
+      default_value('There are no assignees that match these filters.'),
+      system_managed(true)
+   ),
+   Message no_priority__v(
+      label(),
+      active(true),
+      default_value('No Priority'),
+      system_managed(true)
+   ),
+   Message notification_template_help_text__v(
+      label(),
+      active(true),
+      default_value('Selecting a notification template will populate a default Subject and Message'),
+      system_managed(true)
+   ),
+   Message notification_template_unsaved_changes__v(
+      label(),
+      active(true),
+      default_value('Selecting a new notification template will discard all unsaved changes.'),
+      system_managed(true)
+   ),
+   Message nudge_assignee__v(
+      label(),
+      active(true),
+      default_value('Nudge Assignee'),
+      system_managed(true)
+   ),
+   Message nudge_assignee_for__v(
+      label(),
+      active(true),
+      default_value('Nudge Assignee for'),
+      system_managed(true)
+   ),
+   Message nudge_assignees__v(
+      label(),
+      active(true),
+      default_value('Nudge Assignee(s)'),
+      system_managed(true)
+   ),
+   Message nudge_filters_required__v(
+      label(),
+      active(true),
+      default_value('Filters cannot be blank.'),
+      system_managed(true)
+   ),
+   Message nudge_group__v(
+      label(),
+      active(true),
+      default_value('Nudge Group'),
+      system_managed(true)
+   ),
+   Message nudge_group_for__v(
+      label(),
+      active(true),
+      default_value('Nudge Group for'),
+      system_managed(true)
+   ),
+   Message nudge_user_limit_error__v(
+      label(),
+      active(true),
+      default_value('A maximum of ${limit} users can be selected. Please adjust your selection to proceed.'),
+      system_managed(true)
+   ),
+   Message object_read_perms_header__v(
+      label(),
+      active(true),
+      default_value('Object Read Permissions:'),
+      system_managed(true)
+   ),
+   Message open_scribe_notes__v(
+      label(),
+      active(true),
+      default_value('Open Scribe Notes'),
+      system_managed(true)
+   ),
+   Message pending_overwrite_warning__v(
+      label(),
+      active(true),
+      default_value('Another user has updated this Inspection Request since your last refresh of the Audit Room. Field [${fieldLabel}] has been updated to [${currentFieldValueLabel}]. Do you want to overwrite [${currentFieldValueLabel}] with [${proposedFieldValueLabel}]?'),
+      system_managed(true)
+   ),
+   Message publish_request_perm_error__v(
+      label(),
+      active(true),
+      default_value('User must be in the Front Office role to publish record to inspector.'),
+      system_managed(true)
+   ),
+   Message publish_to_inspector__v(
+      label(),
+      active(true),
+      default_value('Publish to Inspector'),
+      system_managed(true)
+   ),
+   Message publish_to_inspector_warning__v(
+      label(),
+      active(true),
+      default_value('Moving an Inspection Request to the [${publishedStateLabel}] state will publish the request and all associated documents and attachments to the Inspector for viewing. Would you like to proceed?'),
+      system_managed(true)
+   ),
+   Message published_request_document_update_err__v(
+      label(),
+      active(true),
+      default_value('Inspection Request - Document records cannot be created or deleted for Published Inspection Requests.'),
+      system_managed(true)
+   ),
+   Message published_request_join_update_err__v(
+      label(),
+      active(true),
+      default_value('${joinObjectLabel} records cannot be created or deleted for Published Inspection Requests.'),
+      system_managed(true)
+   ),
+   Message record_type__v(
+      label(),
+      active(true),
+      default_value('Record Type'),
+      system_managed(true)
+   ),
+   Message refresh_inspection_requests__v(
+      label(),
+      active(true),
+      default_value('Refresh Inspection Requests'),
+      system_managed(true)
+   ),
+   Message related_objects_dac_error__v(
+      label(),
+      active(true),
+      default_value('Neither custom nor matching sharing rules are enabled on the [${objectNames}] object(s). To manage Inspector access on supporting records for Inspection Requests, custom or matching sharing rules must be enabled on the object(s).'),
+      system_managed(true)
+   ),
+   Message required_states_error_msg__v(
+      label(),
+      active(true),
+      default_value('{0} and {1} states have functionality and are required to be displayed.'),
+      system_managed(true)
+   ),
+   Message restore_default_unsaved_changes__v(
+      label(),
+      active(true),
+      default_value('Restoring defaults for the notification template will discard all unsaved changes.'),
+      system_managed(true)
+   ),
+   Message scribe_notes__v(
+      label(),
+      active(true),
+      default_value('Scribe Notes'),
+      system_managed(true)
+   ),
+   Message search__v(
+      label(),
+      active(true),
+      default_value('Search'),
+      system_managed(true)
+   ),
+   Message selected_fields__v(
+      label(),
+      active(true),
+      default_value('Selected Fields'),
+      system_managed(true)
+   ),
+   Message selected_states__v(
+      label(),
+      active(true),
+      default_value('Selected States'),
+      system_managed(true)
+   ),
+   Message send_nudge_no_assignee_error__v(
+      label(),
+      active(true),
+      default_value('The Send Nudge Notification action requires the Assignee field to be populated'),
+      system_managed(true)
+   ),
+   Message send_nudge_permission_error__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to execute the Send Nudge Notification action'),
+      system_managed(true)
+   ),
+   Message send_nudge_success__v(
+      label(),
+      active(true),
+      default_value('Successfully sent nudge'),
+      system_managed(true)
+   ),
+   Message show_all_fields__v(
+      label(),
+      active(true),
+      default_value('Show All Fields'),
+      system_managed(true)
+   ),
+   Message show_fields__v(
+      label(),
+      active(true),
+      default_value('Show fields'),
+      system_managed(true)
+   ),
+   Message show_filters__v(
+      label(),
+      active(true),
+      default_value('Show Filters'),
+      system_managed(true)
+   ),
+   Message state_transition_failure__v(
+      label(),
+      active(true),
+      default_value('Failed to transition lifecycle state for record [${recordName}] from [${currentLifecycleState}] to [${targetLifecycleState}]. Ensure that entry criteria and permissions have been met.'),
+      system_managed(true)
+   ),
+   Message subject__v(
+      label(),
+      active(true),
+      default_value('Subject'),
+      system_managed(true)
+   ),
+   Message supporting_records_role_error__v(
+      label(),
+      active(true),
+      default_value('Updating Inspector on [${objectName}] object record(s) failed with the following error(s):'),
+      system_managed(true)
+   ),
+   Message uncategorized__v(
+      label(),
+      active(true),
+      default_value('Uncategorized'),
+      system_managed(true)
+   ),
+   Message user_lifecycle_state_transition_error__v(
+      label(),
+      active(true),
+      default_value('Failed to transition lifecycle state for User [${userId}]. Ensure that entry criteria and permissions have been met.'),
+      system_managed(true)
+   ),
+   Message users__v(
+      label(),
+      active(true),
+      default_value('Users'),
+      system_managed(true)
+   ),
+   Message version__v(
+      label(),
+      active(true),
+      default_value('Version'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,39 @@
+RECREATE Vsmentity change_control_change_action__v (
+   label('Change Control - Change Action'),
+   active(true),
+   description('Represents the direct operational breakdown of a macro change strategy into granular, enforceable GxP execution tasks (such as updating an SOP or re-calibrating equipment) assigned to specific owners. In the semantic layer, this one-to-many relationship allows VQL queries to roll up implementation progress, isolate outstanding implementation blockers, or audit specific execution evidence against the parent Change Control.'),
+   synonyms('change action',
+      'CAPA action',
+      'corrective action',
+      'change task',
+      'CC action'),
+   target('Object.change_control_change_action__v'),
+   target_label('Change Control - Change Action'),
+   Vsmfield change_action__v(
+      label('Change Action'),
+      active(true),
+      description('Reference to the specific Change Action record linked to this Change Control - Change Action relationship. Use this field to identify or filter which action items are associated with a given change control process.'),
+      example_values(),
+      synonyms('change action item',
+         'action item',
+         'remediation action'),
+      target('change_action__v'),
+      target_label('Change Action'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield change_control__v(
+      label('Change Control'),
+      active(true),
+      description('Reference to the parent Change Control record that governs this change action. Use this field to trace which change control process owns or initiated the associated action item.'),
+      example_values(),
+      synonyms('change control',
+         'CC',
+         'change request',
+         'parent change control'),
+      target('change_control__v'),
+      target_label('Change Control'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

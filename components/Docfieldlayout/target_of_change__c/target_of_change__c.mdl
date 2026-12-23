@@ -1,0 +1,8 @@
+RECREATE Docfieldlayout target_of_change__c (
+   label('Target of Change'),
+   active(true),
+   icon('UNDEFINED'),
+   order(21),
+   fields(),
+   panel('Documentpanel.doc_info_information__sys')
+);

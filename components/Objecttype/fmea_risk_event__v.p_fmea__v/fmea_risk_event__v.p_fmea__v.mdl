@@ -1,0 +1,228 @@
+RECREATE Objecttype fmea_risk_event__v.p_fmea__v (
+   label('pFMEA'),
+   label_plural('pFMEA'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield assessment_risk_flag__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield assessment_risk_order__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield failure_cause__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield failure_controls__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield failure_effect__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield failure_mode__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield final_detectability__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield final_occurrence__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield final_risk_score__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield final_rpn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield final_rpn_qual__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield final_rpn_quan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield final_severity__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_criticality_level__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_criticality_score__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_detectability__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_occurrence__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_risk_score__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_rpn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_rpn_qual__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_rpn_quan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_severity__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield is_ccp__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield mitigation_action_set__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield original_fmea_risk_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield parent_assessment__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield process_step__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield process_step_order__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield residual_criticality_level__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield residual_criticality_score__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_matrix__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield risk_response__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_assessment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_risk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_template_risk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction delete_record_and_related_signatures__sys(
+      action('fmea_risk_event__v.delete_record_and_related_signatures__sys')
+   )
+);

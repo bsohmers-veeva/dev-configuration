@@ -1,0 +1,46 @@
+RECREATE Picklist change_control_type__v (
+   label('Change Control Type'),
+   active(true),
+   Picklistentry equipment__v(
+      value('Equipment'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry facility__v(
+      value('Facility'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry label__v(
+      value('Label'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry material__v(
+      value('Material'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry processprocedure__v(
+      value('Process/Procedure'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry product__v(
+      value('Product'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry specification__v(
+      value('Specification'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry system__v(
+      value('System'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

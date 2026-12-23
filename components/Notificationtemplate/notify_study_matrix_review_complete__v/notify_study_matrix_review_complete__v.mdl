@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate notify_study_matrix_review_complete__v (
+   label('Notify Owner of Matrix Review Completion'),
+   active(true),
+   description('For the Training Matrix Update Review process, this template notifies the review initiator that review is complete and allows them to view reviewer comments.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.training_matrix_update__v'),
+   subject('${Object.study__v} Training Matrix Review Complete'),
+   notification('The Training Matrix Review for ${Object.study__v} has been moved to the ${Object.state__v} state. ${taskComments}'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

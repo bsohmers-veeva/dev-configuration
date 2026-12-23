@@ -1,0 +1,496 @@
+RECREATE Picklist jpy_product_terminology_code__v (
+   label('JPY Product Terminology Code'),
+   active(true),
+   Picklistentry a01__v(
+      value('A01'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry b01__v(
+      value('B01'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry b02__v(
+      value('B02'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry b03__v(
+      value('B03'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry d01__v(
+      value('D01'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry d02__v(
+      value('D02'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry d03__v(
+      value('D03'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry d04__v(
+      value('D04'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry d05__v(
+      value('D05'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry d06__v(
+      value('D06'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry d07__v(
+      value('D07'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry d08__v(
+      value('D08'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry d09__v(
+      value('D09'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry d10__v(
+      value('D10'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry d11__v(
+      value('D11'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry d12__v(
+      value('D12'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry e01__v(
+      value('E01'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry e02__v(
+      value('E02'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry e03__v(
+      value('E03'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry e04__v(
+      value('E04'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry e05__v(
+      value('E05'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry e06__v(
+      value('E06'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry e07__v(
+      value('E07'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry e08__v(
+      value('E08'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry e09__v(
+      value('E09'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry e10__v(
+      value('E10'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry e11__v(
+      value('E11'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry e12__v(
+      value('E12'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry e13__v(
+      value('E13'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry e14__v(
+      value('E14'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry e15__v(
+      value('E15'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry e16__v(
+      value('E16'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry e17__v(
+      value('E17'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry e18__v(
+      value('E18'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry e19__v(
+      value('E19'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry e20__v(
+      value('E20'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry e21__v(
+      value('E21'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry e22__v(
+      value('E22'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry e23__v(
+      value('E23'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry e24__v(
+      value('E24'),
+      order(39),
+      active(true)
+   ),
+   Picklistentry e25__v(
+      value('E25'),
+      order(40),
+      active(true)
+   ),
+   Picklistentry e26__v(
+      value('E26'),
+      order(41),
+      active(true)
+   ),
+   Picklistentry e27__v(
+      value('E27'),
+      order(42),
+      active(true)
+   ),
+   Picklistentry e28__v(
+      value('E28'),
+      order(43),
+      active(true)
+   ),
+   Picklistentry e29__v(
+      value('E29'),
+      order(44),
+      active(true)
+   ),
+   Picklistentry e30__v(
+      value('E30'),
+      order(45),
+      active(true)
+   ),
+   Picklistentry e31__v(
+      value('E31'),
+      order(46),
+      active(true)
+   ),
+   Picklistentry e32__v(
+      value('E32'),
+      order(47),
+      active(true)
+   ),
+   Picklistentry e33__v(
+      value('E33'),
+      order(48),
+      active(true)
+   ),
+   Picklistentry e34__v(
+      value('E34'),
+      order(49),
+      active(true)
+   ),
+   Picklistentry e35__v(
+      value('E35'),
+      order(50),
+      active(true)
+   ),
+   Picklistentry e36__v(
+      value('E36'),
+      order(51),
+      active(true)
+   ),
+   Picklistentry e37__v(
+      value('E37'),
+      order(52),
+      active(true)
+   ),
+   Picklistentry e38__v(
+      value('E38'),
+      order(53),
+      active(true)
+   ),
+   Picklistentry e39__v(
+      value('E39'),
+      order(54),
+      active(true)
+   ),
+   Picklistentry e40__v(
+      value('E40'),
+      order(55),
+      active(true)
+   ),
+   Picklistentry e41__v(
+      value('E41'),
+      order(56),
+      active(true)
+   ),
+   Picklistentry e42__v(
+      value('E42'),
+      order(57),
+      active(true)
+   ),
+   Picklistentry e43__v(
+      value('E43'),
+      order(58),
+      active(true)
+   ),
+   Picklistentry e44__v(
+      value('E44'),
+      order(59),
+      active(true)
+   ),
+   Picklistentry e45__v(
+      value('E45'),
+      order(60),
+      active(true)
+   ),
+   Picklistentry e46__v(
+      value('E46'),
+      order(61),
+      active(true)
+   ),
+   Picklistentry e47__v(
+      value('E47'),
+      order(62),
+      active(true)
+   ),
+   Picklistentry e48__v(
+      value('E48'),
+      order(63),
+      active(true)
+   ),
+   Picklistentry e49__v(
+      value('E49'),
+      order(64),
+      active(true)
+   ),
+   Picklistentry e50__v(
+      value('E50'),
+      order(65),
+      active(true)
+   ),
+   Picklistentry e51__v(
+      value('E51'),
+      order(66),
+      active(true)
+   ),
+   Picklistentry g01__v(
+      value('G01'),
+      order(67),
+      active(true)
+   ),
+   Picklistentry g02__v(
+      value('G02'),
+      order(68),
+      active(true)
+   ),
+   Picklistentry g03__v(
+      value('G03'),
+      order(69),
+      active(true)
+   ),
+   Picklistentry g04__v(
+      value('G04'),
+      order(70),
+      active(true)
+   ),
+   Picklistentry g05__v(
+      value('G05'),
+      order(71),
+      active(true)
+   ),
+   Picklistentry g06__v(
+      value('G06'),
+      order(72),
+      active(true)
+   ),
+   Picklistentry g07__v(
+      value('G07'),
+      order(73),
+      active(true)
+   ),
+   Picklistentry g08__v(
+      value('G08'),
+      order(74),
+      active(true)
+   ),
+   Picklistentry g09__v(
+      value('G09'),
+      order(75),
+      active(true)
+   ),
+   Picklistentry g10__v(
+      value('G10'),
+      order(76),
+      active(true)
+   ),
+   Picklistentry g11__v(
+      value('G11'),
+      order(77),
+      active(true)
+   ),
+   Picklistentry g12__v(
+      value('G12'),
+      order(78),
+      active(true)
+   ),
+   Picklistentry g13__v(
+      value('G13'),
+      order(79),
+      active(true)
+   ),
+   Picklistentry g14__v(
+      value('G14'),
+      order(80),
+      active(true)
+   ),
+   Picklistentry g15__v(
+      value('G15'),
+      order(81),
+      active(true)
+   ),
+   Picklistentry h01__v(
+      value('H01'),
+      order(82),
+      active(true)
+   ),
+   Picklistentry h02__v(
+      value('H02'),
+      order(83),
+      active(true)
+   ),
+   Picklistentry h03__v(
+      value('H03'),
+      order(84),
+      active(true)
+   ),
+   Picklistentry h04__v(
+      value('H04'),
+      order(85),
+      active(true)
+   ),
+   Picklistentry i01__v(
+      value('I01'),
+      order(86),
+      active(true)
+   ),
+   Picklistentry j01__v(
+      value('J01'),
+      order(87),
+      active(true)
+   ),
+   Picklistentry k01__v(
+      value('K01'),
+      order(88),
+      active(true)
+   ),
+   Picklistentry k02__v(
+      value('K02'),
+      order(89),
+      active(true)
+   ),
+   Picklistentry l01__v(
+      value('L01'),
+      order(90),
+      active(true)
+   ),
+   Picklistentry l02__v(
+      value('L02'),
+      order(91),
+      active(true)
+   ),
+   Picklistentry m01__v(
+      value('M01'),
+      order(92),
+      active(true)
+   ),
+   Picklistentry n01__v(
+      value('N01'),
+      order(93),
+      active(true)
+   ),
+   Picklistentry o01__v(
+      value('O01'),
+      order(94),
+      active(true)
+   ),
+   Picklistentry o02__v(
+      value('O02'),
+      order(95),
+      active(true)
+   ),
+   Picklistentry p01__v(
+      value('P01'),
+      order(96),
+      active(true)
+   ),
+   Picklistentry z01__v(
+      value('Z01'),
+      order(97),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

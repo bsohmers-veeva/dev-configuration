@@ -1,0 +1,14 @@
+RECREATE Jobmetadata genealogy_fields_migration_job__v (
+   label('Migrate Batch and Material Genealogies'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('A job to migrate batch and material genealogy records to the immediate output batch and material structure.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.batchrelease.core.job.GenealogyFieldsMigrationJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

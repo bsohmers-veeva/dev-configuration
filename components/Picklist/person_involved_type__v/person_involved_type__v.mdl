@@ -1,0 +1,21 @@
+RECREATE Picklist person_involved_type__v (
+   label('Person Involved Type'),
+   active(true),
+   Picklistentry employee__v(
+      value('Employee'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry contractor__v(
+      value('Contractor'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry member_public__v(
+      value('Member of the Public'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

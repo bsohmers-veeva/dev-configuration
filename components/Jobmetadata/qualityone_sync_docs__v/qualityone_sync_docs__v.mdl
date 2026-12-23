@@ -1,0 +1,12 @@
+RECREATE Jobmetadata qualityone_sync_docs__v (
+   label('QualityOne-Training: Sync Documents'),
+   active(true),
+   chunk_size(25),
+   continue_on_error(true),
+   description('A job to sync QualityOne documents.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.connections.qualityone.job.QualityOneSyncNonZipDocsJob'),
+   queue(),
+   single_instance_states('scheduled'),
+   timeout_duration()
+);

@@ -1,0 +1,112 @@
+RECREATE Messagegroup qms_batch_section__v (
+   label('QMS Batch App Section'),
+   active(true),
+   Message add_batch__v(
+      label(),
+      active(true),
+      default_value('Add Batch'),
+      system_managed(true)
+   ),
+   Message and_other_records__v(
+      label(),
+      active(true),
+      default_value(' (and ${recordCount} other record(s))'),
+      system_managed(true)
+   ),
+   Message default_filters__v(
+      label(),
+      active(true),
+      default_value('Default Filters Selector'),
+      system_managed(true)
+   ),
+   Message field__v(
+      label(),
+      active(true),
+      default_value('Field'),
+      system_managed(true)
+   ),
+   Message field_inactive__v(
+      label(),
+      active(true),
+      default_value('Field ${fieldName} is inactive'),
+      system_managed(true)
+   ),
+   Message filter_missing__v(
+      label(),
+      active(true),
+      default_value('All filter fields must have an operator'),
+      system_managed(true)
+   ),
+   Message join_object__v(
+      label(),
+      active(true),
+      default_value('Join Object'),
+      system_managed(true)
+   ),
+   Message join_record_failure__v(
+      label(),
+      active(true),
+      default_value('Failed to find join records for all selected batches.'),
+      system_managed(true)
+   ),
+   Message object_inactive__v(
+      label(),
+      active(true),
+      default_value('Object must be active'),
+      system_managed(true)
+   ),
+   Message operator__v(
+      label(),
+      active(true),
+      default_value('Operator'),
+      system_managed(true)
+   ),
+   Message other_errors__v(
+      label(),
+      active(true),
+      default_value('${numErrors} other error(s) across ${numRecords} failed record(s)'),
+      system_managed(true)
+   ),
+   Message parent_field_not_found__v(
+      label(),
+      active(true),
+      default_value('Parent field not found for object ${objectName}.'),
+      system_managed(true)
+   ),
+   Message primary_record__v(
+      label(),
+      active(true),
+      default_value('Primary Record'),
+      system_managed(true)
+   ),
+   Message print_too_many_records__v(
+      label(),
+      active(true),
+      default_value('${recordsShown} records shown out of ${recordsTotal} total records.'),
+      system_managed(true)
+   ),
+   Message related_batches__v(
+      label(),
+      active(true),
+      default_value('Related Batches'),
+      system_managed(true)
+   ),
+   Message remove__v(
+      label(),
+      active(true),
+      default_value('Remove'),
+      system_managed(true)
+   ),
+   Message remove_batch__v(
+      label(),
+      active(true),
+      default_value('Remove Batch'),
+      system_managed(true)
+   ),
+   Message unable_to_associate__v(
+      label(),
+      active(true),
+      default_value('Unable to associate all ${batchObjectLabel} records to ${currentObjectLabel}'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,137 @@
+RECREATE Objecttype complaint_intake_followup_email__v.base__v (
+   label('Base Complaint Intake Follow-Up Email'),
+   label_plural('Base Complaint Intake Follow-Up Emails'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield cc_contacts__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complaint_intake_followup__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield direction__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield document_package__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield email__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield email_body__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield email_body_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield email_reply_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield error_message__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield internal_recipients__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield internal_recipients_send_as__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield original_sender_email__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield received_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield replied_to_email__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield role_recipients__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield role_recipients_send_as__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sent_by_user__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sent_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield subject__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield to__v(
+      source('standard'),
+      required(false)
+   )
+);

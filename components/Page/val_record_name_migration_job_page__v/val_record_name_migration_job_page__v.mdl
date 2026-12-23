@@ -1,0 +1,14 @@
+RECREATE Page val_record_name_migration_job_page__v (
+   label('Validation Naming Scheme Migration'),
+   active(true),
+   client_distribution(),
+   default_client_code('val_record_name_migration_job_page__v'),
+   description('Use this page to migrate ID values for Validation Requirements, Test Protocols, and Test Scripts and generate new names.'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.val.ui.controller.RecordNameSchemeMigrationPageController'),
+   url_path_name('val-record-naming-migration')
+);

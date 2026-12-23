@@ -1,0 +1,61 @@
+RECREATE Picklist gender__v (
+   label('Gender'),
+   active(true),
+   Picklistentry male__v(
+      value('Male'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry female__v(
+      value('Female'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry transgender__v(
+      value('Transgender (FDA)'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry intersex__v(
+      value('Intersex (FDA)'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry prefer_not_to_disclose__v(
+      value('Prefer Not to Disclose (FDA)'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry unknown__v(
+      value('Unknown (EU)'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry not_applicable__v(
+      value('Not applicable (EU)'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry ftm__v(
+      value('Transgender man/trans man/female-to-male (FTM)'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry mtf__v(
+      value('Transgender woman/trans woman/male-to-female (MTF)'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other gender category'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry decline_to_answer__v(
+      value('Decline to answer'),
+      order(10),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

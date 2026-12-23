@@ -1,0 +1,13 @@
+RECREATE Docfielddependency trainingimpactc_false__c (
+   doctype('Doctype.quality__c.system_master_documents__c'),
+   docfield('Docfield.training_impact__c'),
+   docfield_multi_value('false'),
+   docfield_value(),
+   deprule_docfield('Docfield.departments_to_be_trained__c'),
+   deprule_docfield_action('isHidden'),
+   deprule_docfield_multi_values(),
+   deprule_docfield_values(),
+   lifecycle(),
+   state(),
+   role()
+);

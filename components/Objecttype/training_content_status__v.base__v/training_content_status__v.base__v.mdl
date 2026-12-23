@@ -1,0 +1,113 @@
+RECREATE Objecttype training_content_status__v.base__v (
+   label('Base Training Content Status'),
+   label_plural('Base Training Content Status'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield content__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield content_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield duration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield e_learning_quiz_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learner__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield number_of_quiz_attempts__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield score__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield training_assignment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_completion_criteria__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_content_set__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_content_set_document__v(
+      source('standard'),
+      required(false)
+   )
+);

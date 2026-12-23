@@ -1,0 +1,42 @@
+RECREATE Vsmentity quality_event_material__v (
+   label('Quality Event - Material'),
+   active(false),
+   description('Represents the association between a quality event and a specific material or substance involved in or affected by that event. This object captures which materials are implicated in quality events, enabling traceability between quality issues and their related materials. It is used by quality assurance teams to track material impact and ensure affected materials are identified and managed appropriately within quality workflows.'),
+   synonyms('QE material',
+      'quality event material',
+      'affected material',
+      'related material',
+      'impacted material'),
+   target('Object.quality_event_material__v'),
+   target_label('Quality Event - Material'),
+   Vsmfield material__v(
+      label('Material'),
+      active(false),
+      description('Reference to the material (substance, api, finished good, raw material, excipient, etc) associated with this quality event. Use this field to identify which materials are linked to a specific quality issue or to find all quality events involving a particular material.'),
+      example_values(),
+      synonyms('material',
+         'affected material',
+         'related material',
+         'substance',
+         'item'),
+      target('material__v'),
+      target_label('Material'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield quality_event__v(
+      label('Quality Event'),
+      active(false),
+      description('Reference to the parent quality event that this material record is associated with. Use this field to navigate from a material-level record back to the overarching quality event, or to find all materials involved in a specific quality event.'),
+      example_values(),
+      synonyms('QE',
+         'quality event',
+         'related QE',
+         'parent event',
+         'linked event'),
+      target('quality_event__v'),
+      target_label('Quality Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

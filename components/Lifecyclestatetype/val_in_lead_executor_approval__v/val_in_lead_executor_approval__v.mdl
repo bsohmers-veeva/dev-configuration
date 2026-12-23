@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype val_in_lead_executor_approval__v (
+   label('In Lead Executor Approval'),
+   active(true),
+   description('This state type is used by Review Executed Test UI and Test Protocol Review UI and shall be utilized to define the state when the test protocol or test script is in lead executor approval.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(false)
+);

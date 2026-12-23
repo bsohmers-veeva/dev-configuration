@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype committed_state_type__v (
+   label('Committed'),
+   active(true),
+   description(),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

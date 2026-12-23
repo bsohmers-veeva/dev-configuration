@@ -1,0 +1,16 @@
+RECREATE Picklist periodic_review_frequency_unit__v (
+   label('Periodic Review Frequency Unit'),
+   active(true),
+   Picklistentry months__v(
+      value('Months'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry years__v(
+      value('Years'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

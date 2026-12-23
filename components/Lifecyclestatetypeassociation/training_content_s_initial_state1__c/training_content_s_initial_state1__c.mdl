@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation training_content_s_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.training_content_status_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.not_started_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

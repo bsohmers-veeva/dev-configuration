@@ -1,0 +1,41 @@
+RECREATE Picklist complaint_intake_contact_method__v (
+   label('Complaint Intake Contact Method'),
+   active(true),
+   Picklistentry email__v(
+      value('Email'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry phone__v(
+      value('Phone'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry fax__v(
+      value('Fax'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry mail__v(
+      value('Mail'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry in_person__v(
+      value('In Person'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry internal__v(
+      value('Internal'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(6),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

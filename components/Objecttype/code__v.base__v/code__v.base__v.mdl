@@ -1,0 +1,121 @@
+RECREATE Objecttype code__v.base__v (
+   label('Base Code'),
+   label_plural('Base Codes'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield code_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield custom_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield definition__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield fda_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield idmrf_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield imdrf_reference_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield is_terminal_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield jmdn_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield jpy_product_terminology_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield ncit_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield parent_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield preferred_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pronunciation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regional_definition__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield term1__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield term2__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield term3__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate val_periodic_review_job_failure__v (
+   label('Val: Periodic Review Job Failure'),
+   active(true),
+   description('This notification is sent to the periodic review owners for a periodic review if it fails to be transitioned from the upcoming to in progress state by the job.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_periodic_review__v'),
+   subject('Notification - Periodic Review Job Failure: ${Custom.recordName} failed to update to the ${Custom.recordState} state.'),
+   notification('<p>Please note that an error has occurred when attempting to move ${Custom.objectLabel} ${Custom.recordName} from the upcoming to in progress state:<br/> ${Custom.platformError}</p>
+                 <p>Please address the issues identified and the job will re-attempt to update the ${Custom.objectLabel} on its next run.</p>'),
+   email_body('<p>Please note that an error has occurred when attempting to move ${Custom.objectLabel} ${Custom.recordName} from the upcoming to in progress state:<br/> ${Custom.platformError}.</p>
+   <p>Please address the issues identified and the job will re-attempt to update the ${Custom.objectLabel} on its next run.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,46 @@
+RECREATE Picklist device_class_ivdr_type__v (
+   label('Device Class - IVDR Type'),
+   active(true),
+   Picklistentry selftesting__v(
+      value('self-testing'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry nearpatienttesting__v(
+      value('near-patient testing'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry professional_testing__v(
+      value('professional testing'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry companion_diagnostic__v(
+      value('companion diagnostic'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry reagent__v(
+      value('reagent'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry software__v(
+      value('software'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry instrument__v(
+      value('instrument'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry sterile_conditions__v(
+      value('sterile conditions'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

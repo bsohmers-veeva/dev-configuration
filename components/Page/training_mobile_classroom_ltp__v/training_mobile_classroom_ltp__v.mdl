@@ -1,0 +1,14 @@
+RECREATE Page training_mobile_classroom_ltp__v (
+   label('Veeva Training Mobile: Classroom Learner Task Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('training_mobile_classroom_ltp__v'),
+   description(),
+   disable_chrome(true),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.classroom.page.MobileClassroomLearnerTaskPageController'),
+   url_path_name('classroom-learner-task-page-old')
+);

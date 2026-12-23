@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_calculate_test_step_numbers_job__v (
+   label('VAL: Calculate test step numbers'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Renumber all steps associated to the test script, populating their step__v fields with the appropriate ordinal value'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.CalculateTestStepNumbersJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

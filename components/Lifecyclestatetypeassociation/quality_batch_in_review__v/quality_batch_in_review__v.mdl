@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation quality_batch_in_review__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.quality_batch_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.in_review_state__c'),
+   state_type('Lifecyclestatetype.in_review_state_type__v')
+);

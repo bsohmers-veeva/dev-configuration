@@ -1,0 +1,11 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.ext_collab_reassign_tasks_user_input__v">
+    <vault:section title="Reassign External Collaborators" name="reassign_external_collaborators__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="status__v" />
+            <vault:field reference="current_external_collaborators__v" />
+            <vault:field reference="new_external_collaborators__v" />
+            <vault:control reference="current_external_collaborators_control__v" name="current_external_collaborators_control__v" />
+            <vault:control reference="reassign_new_collaborators_control__v" name="reassign_new_collaborators_control__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

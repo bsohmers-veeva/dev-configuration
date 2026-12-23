@@ -1,0 +1,7 @@
+RECREATE Accountmessage sandboxexpirationdelete__sys (
+   label('Sandbox Expiration Delete'),
+   active(true),
+   default_lang('en'),
+   email_body('<p>Your ${sandboxSize} Sandbox ${sandboxName} was deleted based on inactivity.</p></br><p>To learn more about ${sandboxSize} Sandbox lifecycle and policies, please visit our documentation guide, available <a href=${sandboxExpirationHelpLink}><b>here.</b></a></p>'),
+   subject('Notification: Sandbox Deleted')
+);

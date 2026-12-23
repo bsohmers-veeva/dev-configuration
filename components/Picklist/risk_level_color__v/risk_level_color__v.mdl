@@ -1,0 +1,46 @@
+RECREATE Picklist risk_level_color__v (
+   label('Risk Level Color'),
+   active(true),
+   Picklistentry dark_green__v(
+      value('Dark Green'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry green__v(
+      value('Green'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry yellow__v(
+      value('Yellow'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry dark_yellow__v(
+      value('Dark Yellow'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry orange__v(
+      value('Orange'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry dark_orange__v(
+      value('Dark Orange'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry red__v(
+      value('Red'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry dark_red__v(
+      value('Dark Red'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

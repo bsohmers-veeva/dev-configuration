@@ -1,0 +1,64 @@
+RECREATE Messagegroup quality_training_veevaid__v (
+   label('Quality Training Veeva Id'),
+   active(true),
+   Message cdms_training_body__v(
+      label(),
+      active(true),
+      default_value('You have been selected to receive role-based training via the ${vault_name}. ${vault_name} will guide you to the Training Assignments you must complete before you will be granted access to your Study in CDMS.'),
+      system_managed(true)
+   ),
+   Message cdms_training_home_page_link__v(
+      label(),
+      active(true),
+      default_value('Once you have registered, you can access ${vault_name} from your ${veeva_id_homepage}.'),
+      system_managed(true)
+   ),
+   Message cdms_training_subject__v(
+      label(),
+      active(true),
+      default_value('You are invited to complete your registration to access CDMS Training'),
+      system_managed(true)
+   ),
+   Message cdms_training_support_contact__v(
+      label(),
+      active(true),
+      default_value('If you have technical issues or questions or feel that you are not the intended recipient of this email, please contact'),
+      system_managed(true)
+   ),
+   Message cdms_training_vid_body__v(
+      label(),
+      active(true),
+      default_value('You have been selected to receive role-based training via ${vault_name}. ${vault_name} will guide you to the Training Assignments you must complete before you will be granted access to your Study in CDMS.'),
+      system_managed(true)
+   ),
+   Message cdms_training_vid_support__v(
+      label(),
+      active(true),
+      default_value('If you have technical issues or questions, or feel that you are not the intended recipient of this email, please contact ${support_email}.'),
+      system_managed(true)
+   ),
+   Message cdms_training_vid_temp_body__v(
+      label(),
+      active(true),
+      default_value('You have been enrolled in role-based training in accordance with your CDMS study. <b>In order to access your training, you must have a VeevaID</b>. Please use the button below to complete your VeevaID registration, or to connect your existing VeevaID if you have already created one.'),
+      system_managed(true)
+   ),
+   Message cdms_training_vid_temp_body_hp__v(
+      label(),
+      active(true),
+      default_value('You can return to ${vault_name} from your ${veeva_id_homepage}.'),
+      system_managed(true)
+   ),
+   Message cdms_training_vid_temp_body_two__v(
+      label(),
+      active(true),
+      default_value('After creating or connecting your VeevaID, ${vault_name} will guide you to the Training Assignments that must be complete before you can access your study in CDMS.'),
+      system_managed(true)
+   ),
+   Message cdms_training_vid_temp_subject__v(
+      label(),
+      active(true),
+      default_value('Welcome to ${vault_name}'),
+      system_managed(true)
+   )
+);

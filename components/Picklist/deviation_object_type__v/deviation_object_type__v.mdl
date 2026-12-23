@@ -1,0 +1,26 @@
+RECREATE Picklist deviation_object_type__v (
+   label('Deviation Object Type'),
+   active(true),
+   Picklistentry gmp_deviation__v(
+      value('GMP Deviation'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry gcp_deviation__v(
+      value('GCP Deviation'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry glp_deviation__v(
+      value('GLP Deviation'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry it_deviation__v(
+      value('IT Deviation'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

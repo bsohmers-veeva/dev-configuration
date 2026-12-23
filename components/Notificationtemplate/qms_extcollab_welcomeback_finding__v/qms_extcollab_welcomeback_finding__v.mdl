@@ -1,0 +1,28 @@
+RECREATE Notificationtemplate qms_extcollab_welcomeback_finding__v (
+   label('QMS Ext. Collab Welcome Back - Finding'),
+   active(true),
+   description('The email sent to a 3rd party collaborator when they are being activated, but already existed as a user.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.finding__v'),
+   subject('Welcome back to Veeva Vault: Invitation to Collaborate'),
+   notification('Welcome to Veeva Vault!  You’ve been invited to participate as a collaborating partner for Findings.'),
+   email_body('${notificationMessage}
+
+You can learn more about this email and collaboration with us by clicking <a href="example.com">here.</a>
+
+<p>
+User Name: <b>${userName}</b><br>
+Your password is unchanged from when you set it last, but if you’ve forgotten it, you can reset it on the Vault Login page.
+</p>
+
+<#setting url_escaping_charset=''utf-8''>
+<a href="${authServiceExtUrl}/login">Click here to log in to Veeva Vault</a>
+<p>If you experience problems with the above link, please contact your administrator for assistance, or the team member listed above.
+
+<p>Note that logging in to Vault constitutes agreement to our Supplier engagement terms & agreements, and indicates your acceptance of the terms of use of our Vault.
+
+Once again, welcome to Veeva Vault!
+'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

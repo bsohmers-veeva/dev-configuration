@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype qdocs_rejected_state__v (
+   label('Rejected State'),
+   active(true),
+   description('This state type will be assigned to the object record when it is rejected.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

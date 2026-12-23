@@ -1,0 +1,121 @@
+RECREATE Objectlifecycle document_change_request_lifecycle__v (
+   label('Document Change Request'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.open__v'),
+   description('Directs the flow of a Document Change Request and governed content through lifecycles'),
+   Objectlifecyclestate accepted__v(
+      label('Accepted'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('An accepted Change Request, pending implementation'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate completed__v(
+      label('Completed'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description('A Change Request which has been implemented as part of a Change Control'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate open__v(
+      label('Open'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('An Open Request - not yet governed by a Change Control'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclerole target_document_owner__v(
+      active(true),
+      application_role('Applicationrole.target_document_owner__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.accepted__v',
+         'Objectlifecyclestate.completed__v',
+         'Objectlifecyclestate.open__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.accepted__v',
+         'Objectlifecyclestate.completed__v',
+         'Objectlifecyclestate.open__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.accepted__v',
+         'Objectlifecyclestate.completed__v',
+         'Objectlifecyclestate.open__v'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.accepted__v',
+         'Objectlifecyclestate.completed__v',
+         'Objectlifecyclestate.open__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.accepted__v',
+         'Objectlifecyclestate.completed__v',
+         'Objectlifecyclestate.open__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.accepted__v',
+         'Objectlifecyclestate.completed__v',
+         'Objectlifecyclestate.open__v'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.accepted__v',
+         'Objectlifecyclestate.completed__v',
+         'Objectlifecyclestate.open__v'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission dcr_target_document_owner_read__c(
+      states('Objectlifecyclestate.accepted__v',
+         'Objectlifecyclestate.completed__v',
+         'Objectlifecyclestate.open__v'),
+      role('Objectlifecyclerole.target_document_owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission dcr_target_document_owner_edit__c(
+      states('Objectlifecyclestate.accepted__v',
+         'Objectlifecyclestate.completed__v',
+         'Objectlifecyclestate.open__v'),
+      role('Objectlifecyclerole.target_document_owner__v'),
+      permission('Edit')
+   )
+);

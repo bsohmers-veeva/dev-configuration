@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate generate_doc_word_fo_failure__v (
+   label('Generate Doc from Word FO Failed'),
+   active(true),
+   description('The notification sent to a user after the Generate Document from Formatted Output action with a Word input fails to generate a document'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Generate Document From Formatted Output failure for ${Custom.recordName}'),
+   notification('The Generate Document from Formatted Output action for <a href=${Custom.recordUrl}>${Custom.recordName}</a> failed with the following error: ${Custom.errorMessage}'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

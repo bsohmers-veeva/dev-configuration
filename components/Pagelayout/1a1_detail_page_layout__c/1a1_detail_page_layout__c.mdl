@@ -1,0 +1,8 @@
+RECREATE Pagelayout 1a1_detail_page_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('1a1 Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

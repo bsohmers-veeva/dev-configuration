@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_change_analysis__v.lims_cancel_change_analysis__v (
+   label('Cancel Change Analysis'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.versioning.changeanalysis.actions.CancelChangeAnalysis'),
+   active(true),
+   available_all_states(false)
+);

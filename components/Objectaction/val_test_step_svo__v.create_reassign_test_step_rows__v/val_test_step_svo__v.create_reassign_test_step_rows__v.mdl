@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_step_svo__v.create_reassign_test_step_rows__v (
+   label('Reassign Incomplete Rows'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.teststep.ReassignIncompleteTableStepRowsAction'),
+   active(true),
+   available_all_states(false)
+);

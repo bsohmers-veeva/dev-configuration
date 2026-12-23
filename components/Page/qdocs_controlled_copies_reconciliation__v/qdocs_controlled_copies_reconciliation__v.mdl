@@ -1,0 +1,14 @@
+RECREATE Page qdocs_controlled_copies_reconciliation__v (
+   label('QualityDocs Controlled Copies for Reconciliation'),
+   active(true),
+   client_distribution(),
+   default_client_code('qdocs_controlled_copies_reconciliation__v'),
+   description('The QualityDocs Controlled Copies for Reconciliation page enables users to reconcile active controlled copies in a streamlined manner using barcodes or QR codes.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qualitydocs.controlledcopy.page.ControlledCopiesReconciliationPageController'),
+   url_path_name('controlled-copies-reconciliation')
+);

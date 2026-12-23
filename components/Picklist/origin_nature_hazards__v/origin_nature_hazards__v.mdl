@@ -1,0 +1,6 @@
+RECREATE Picklist origin_nature_hazards__v (
+   label('Origin & Nature of the hazards'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

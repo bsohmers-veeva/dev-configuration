@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_test_script_svo_steprenumber_fail__v (
+   label('Val Test Script Step Renumbering Failure'),
+   active(true),
+   description('The notification sent to a user after an unsuccessful renumbering of test steps.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_test_script_svo__v'),
+   subject('${Custom.ValTestScriptObjectLabel} ${Custom.ValTriggeringScriptName} step renumbering was unsuccessful.'),
+   notification('<p>Unable to renumber test steps.</p> <p>Script ${Custom.ValTriggeringScriptLink} has duplicate step numbers: ${Custom.ValStepRenumberErrorCsvLink}</p>'),
+   email_body('<p>Unable to renumber test steps.</p> <p>Script ${Custom.ValTriggeringScriptLink} has duplicate step numbers: ${Custom.ValStepRenumberErrorCsvLink}</p> <p>Please ensure all steps have unique step numbers and try again.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

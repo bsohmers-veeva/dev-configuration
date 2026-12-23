@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layoutProperties xmlns="https://www.veevavault.com/schema/vault-sdk/view-model" version="3">
+    <sectionDefinition name="sectionDesign" label="Section Design" required="true">
+        <propertyDefinition name="optionalFields" label="Optional Fields" description="Optional fields that can be configured to be visible in the Visual Checklist Designer for this Checklist Type.">
+            <dataType type="String" required="false" multiValue="List"/>
+            <editor>
+                <control reference="object_field_list_control__sys">
+                    <property name="objectName" value="Object.section_design__sys"/>
+                </control>
+            </editor>
+        </propertyDefinition>
+    </sectionDefinition>
+    <sectionDefinition name="questionDesign" label="Question Design" required="true">
+        <propertyDefinition name="optionalFields" label="Optional Fields" description="Optional fields that can be configured to be visible in the Visual Checklist Designer for this Checklist Type.">
+            <dataType type="String" required="false" multiValue="List"/>
+            <editor>
+                <control reference="object_field_list_control__sys">
+                    <property name="objectName" value="Object.question_design__sys"/>
+                </control>
+            </editor>
+        </propertyDefinition>
+    </sectionDefinition>
+    <sectionDefinition name="availableAnswerDesign" label="Available Answer Design" required="true">
+        <propertyDefinition name="optionalFields" label="Optional Fields" description="Optional fields that can be configured to be visible in the Visual Checklist Designer for this Checklist Type.">
+            <dataType type="String" required="false" multiValue="List"/>
+            <editor>
+                <control reference="object_field_list_control__sys">
+                    <property name="objectName" value="Object.available_answer_design__sys"/>
+                </control>
+            </editor>
+        </propertyDefinition>
+    </sectionDefinition>
+</layoutProperties>

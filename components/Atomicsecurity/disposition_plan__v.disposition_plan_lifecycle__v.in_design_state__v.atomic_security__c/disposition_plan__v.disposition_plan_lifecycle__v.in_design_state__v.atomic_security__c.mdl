@@ -1,0 +1,16 @@
+RECREATE Atomicsecurity disposition_plan__v.disposition_plan_lifecycle__v.in_design_state__v.atomic_security__c (
+   label('Batch Disposition -Batch Disposition -In Design'),
+   active(true),
+   object('Object.disposition_plan__v'),
+   object_lifecycle('Objectlifecycle.disposition_plan_lifecycle__v'),
+   state('Objectlifecyclestate.in_design_state__v'),
+   Actionsecurity DEFAULT.hide__v.action_security__c(
+      label('DEFAULT-Hide'),
+      active(true),
+      role('Objectlifecyclerole.DEFAULT'),
+      type('hide__v'),
+      object_actions(),
+      lifecycle_actions('Objectlifecyclestateuseraction.in_design_state__v.change_state_to_effective_useraction__c',
+         'Objectlifecyclestateuseraction.in_design_state__v.change_state_to_in_review_useraction3__c')
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate vps_aer_email_processing_failed__v (
+   label('AER Email Processing: Failed'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.adverse_event_report__v'),
+   subject('Email Processing Failed'),
+   notification('<p>Unable to link Email Record <a href="${Custom.email_record_link}">${Custom.email_record_name}</a> to correct ${Custom.aer} Record.</p> <p>To reprocess the email, please navigate to <a href="${Custom.email_record_link}">${Custom.email_record_name}</a> and execute the action to reprocess.</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

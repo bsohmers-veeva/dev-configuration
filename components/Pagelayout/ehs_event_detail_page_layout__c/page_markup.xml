@@ -1,0 +1,82 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.ehs_event__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="title__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="event_category__v" />
+            <vault:field reference="occurrence_date__v" />
+            <vault:field reference="facility__v" />
+            <vault:field reference="location_within_facility__v" />
+            <vault:field reference="person_involved_type__v" />
+            <vault:field reference="person_involved__v" />
+            <vault:field reference="supervisor__v" />
+            <vault:field reference="person_involved_contact_info__v" />
+            <vault:field reference="witness_type__v" />
+            <vault:field reference="witness__v" />
+            <vault:field reference="witness_contact_info__v" />
+            <vault:field reference="activity_before_event_occurred__v" />
+            <vault:field reference="immediate_actions_taken__v" />
+            <vault:field reference="object_substance_harmed_person__v" />
+            <vault:field reference="injuryillness_type__v" />
+            <vault:field reference="physician_health_professional__v" />
+            <vault:field reference="treatment_in_emergency_room__v" />
+            <vault:field reference="hospitalized_overnight__v" />
+            <vault:field reference="case_classification__v" />
+            <vault:field reference="death_date__v" />
+            <vault:field reference="date_hired__v" />
+            <vault:field reference="date_of_birth__v" />
+            <vault:field reference="gender__v" />
+            <vault:field reference="job_title__v" />
+            <vault:field reference="privacy_case__v" />
+            <vault:field reference="employee_address_street__v" />
+            <vault:field reference="employee_address_city__v" />
+            <vault:field reference="employee_address_stateprovince__v" />
+            <vault:field reference="employee_address_zippostal__v" />
+            <vault:field reference="employee_address_country__v" />
+            <vault:field reference="recordablereportable_incident__v" />
+            <vault:field reference="substance_released__v" />
+            <vault:field reference="substance_type__v" />
+            <vault:field reference="quantity_released__v" />
+            <vault:field reference="quantity_released_uom__v" />
+            <vault:field reference="area_affected__v" />
+            <vault:field reference="area_affected_uom__v" />
+            <vault:field reference="environmental_damage_description__v" />
+            <vault:field reference="environmental_incident_type__v" />
+            <vault:field reference="property_damage_type__v" />
+            <vault:field reference="driving_speed__v" />
+            <vault:field reference="driving_speed_uom__v" />
+            <vault:field reference="vehicle_id__v" />
+            <vault:field reference="vehicle_make__v" />
+            <vault:field reference="vehicle_model__v" />
+            <vault:field reference="vehicle_year_of_make__v" />
+            <vault:field reference="vehicle_ownership__v" />
+            <vault:field reference="vehicle_odometer_reading__v" />
+            <vault:field reference="odometer_reading_uom__v" />
+            <vault:field reference="ppe_worn__v" />
+            <vault:field reference="ppe_type__v" />
+            <vault:field reference="reported_date__v" />
+            <vault:field reference="business_function__v" />
+            <vault:field reference="datetime_employee_began_work__v" />
+            <vault:field reference="body_part_affected__v" />
+            <vault:field reference="total_restricted_days__v" />
+            <vault:field reference="total_lost_days__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

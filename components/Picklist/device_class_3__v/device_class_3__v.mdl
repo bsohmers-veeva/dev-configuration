@@ -1,0 +1,101 @@
+RECREATE Picklist device_class_3__v (
+   label('Device Class - Level 3'),
+   active(true),
+   Picklistentry implantable__v(
+      value('implantable'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry active_device__v(
+      value('active device'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry intended_to_administer_andor_remove_a_m__v(
+      value('intended to administer and/or remove a medicinal product'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry sterile_conditions__v(
+      value('sterile conditions'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry measuring_function__v(
+      value('measuring function'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry reusable_surgical_instruments__v(
+      value('reusable surgical instruments'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry software__v(
+      value('software'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry systems__v(
+      value('systems'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry procedure_packs__v(
+      value('procedure packs'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry custommade__v(
+      value('custom-made'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry nonmedical_purpose__v(
+      value('non-medical purpose'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry selftesting__v(
+      value('self-testing'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry nearpatient_testing__v(
+      value('near-patient testing'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry professional_testing__v(
+      value('professional testing'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry companion_diagnostic__v(
+      value('companion diagnostic'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry reagent__v(
+      value('reagent'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry instrument__v(
+      value('instrument'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry single_use_device__v(
+      value('Single-use medical devices'),
+      order(17),
+      active(false)
+   ),
+   Picklistentry repeated_use_device__v(
+      value('Repeated use medical devices'),
+      order(18),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

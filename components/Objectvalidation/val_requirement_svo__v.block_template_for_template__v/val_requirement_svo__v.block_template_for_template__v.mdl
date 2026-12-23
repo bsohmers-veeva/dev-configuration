@@ -1,0 +1,8 @@
+RECREATE Objectvalidation val_requirement_svo__v.block_template_for_template__v (
+   label('Block Template for Template'),
+   active(true),
+   expression('Or(And(is_template__v,IsBlank(val_template_requirement__v)),is_template__v!=true)'),
+   description(),
+   error_message('You cannot instantiate a template requirement from a template requirement.'),
+   error_location('val_template_requirement__v')
+);

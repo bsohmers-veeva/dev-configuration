@@ -1,0 +1,10 @@
+RECREATE Tab vault_ai__v (
+   active(true),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('AI'),
+   order(0),
+   page('Page.vault_ai__sys'),
+   parent(),
+   url('https://${Vault.domain}/ui/#sys/page/${Page.url_path_name}')
+);

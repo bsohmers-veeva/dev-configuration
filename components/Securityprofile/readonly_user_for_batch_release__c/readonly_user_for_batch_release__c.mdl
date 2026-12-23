@@ -1,0 +1,6 @@
+RECREATE Securityprofile readonly_user_for_batch_release__c (
+   label('Read-only User for Batch Release'),
+   active(true),
+   description('System provided security profile for Read-only Users. Users with this profile have read only access to the Vault.'),
+   permission_sets('copy_of_readonly_user_actions1__c')
+);

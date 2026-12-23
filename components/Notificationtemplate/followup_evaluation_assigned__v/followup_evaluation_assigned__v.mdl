@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate followup_evaluation_assigned__v (
+   label('Followup Evaluation Assigned'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('${Metadata.label} Assigned'),
+   notification('You have been assigned the following ${Metadata.label}: ${Object.name__v}'),
+   email_body('You have been assigned the following ${Metadata.label}: ${Object.name__v}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

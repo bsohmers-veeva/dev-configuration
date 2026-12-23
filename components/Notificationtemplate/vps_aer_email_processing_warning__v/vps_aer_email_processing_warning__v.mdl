@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate vps_aer_email_processing_warning__v (
+   label('AER Email Processing: Warning'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.adverse_event_report__v'),
+   subject('Email Processing Success with warning'),
+   notification('<p>The ${Custom.email_processor} Email Processor successfully processed Email Record <a href="${Custom.email_record_link}">${Custom.email_record_name}</a> regarding ${Custom.warning_object_type} Record <a href="${Custom.object_record_link}">${Custom.object_record_name}</a> but completed with warnings:</p><p>${Custom.warning_message}</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

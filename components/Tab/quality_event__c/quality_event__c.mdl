@@ -1,0 +1,40 @@
+RECREATE Tab quality_event__c (
+   active(true),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Quality Event'),
+   modal_create_record(false),
+   order(900),
+   parent(),
+   prevent_create(false),
+   Subtab quality_events__c(
+      active(true),
+      all_view_label('All Quality Events'),
+      enable_global_search(false),
+      filter_criteria('[]'),
+      global_search_placeholder(''),
+      label('Quality Events'),
+      modal_create_record(false),
+      my_view_label('My Quality Events'),
+      object('quality_event__qdm'),
+      order(0),
+      parent('quality_event__c'),
+      prevent_create(false),
+      recent_view_label('Recent Quality Events')
+   ),
+   Subtab regulatory__c(
+      active(true),
+      all_view_label('All Regulatory'),
+      enable_global_search(false),
+      filter_criteria('[]'),
+      global_search_placeholder(''),
+      label('Regulatory'),
+      modal_create_record(true),
+      my_view_label('My Regulatory'),
+      object('regulatory_change_item__v'),
+      order(100),
+      parent('quality_event__c'),
+      prevent_create(false),
+      recent_view_label('Recent Regulatory')
+   )
+);

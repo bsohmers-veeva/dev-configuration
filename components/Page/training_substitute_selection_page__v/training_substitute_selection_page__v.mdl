@@ -1,0 +1,14 @@
+RECREATE Page training_substitute_selection_page__v (
+   label('Veeva Training Substitute: Training Selection Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('training_substitute_selection_page__v'),
+   description(),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.learnerchoice.page.SubstituteSelectionPageController'),
+   url_path_name('training-substitute-selection-page')
+);

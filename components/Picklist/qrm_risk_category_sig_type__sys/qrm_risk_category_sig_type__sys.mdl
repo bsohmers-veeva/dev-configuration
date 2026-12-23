@@ -1,0 +1,6 @@
+RECREATE Picklist qrm_risk_category_sig_type__sys (
+   label('QRM Risk Category Signature Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

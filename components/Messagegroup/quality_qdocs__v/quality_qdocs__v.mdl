@@ -1,0 +1,1654 @@
+RECREATE Messagegroup quality_qdocs__v (
+   label('Quality QDocs'),
+   active(true),
+   Message action_executed_success__v(
+      label(),
+      active(true),
+      default_value('${actionName} action has completed successfully'),
+      system_managed(true)
+   ),
+   Message active_controlled_copy_record_exists__v(
+      label(),
+      active(true),
+      default_value('This document (${document}) cannot be deleted because there is at least 1 active Controlled Copy record associated to this document. Please contact your System Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message add_child_process__v(
+      label(),
+      active(true),
+      default_value('Add Child Process'),
+      system_managed(true)
+   ),
+   Message add_process_hover_text__v(
+      label(),
+      active(true),
+      default_value('The ''Create Processes'' User Action can be used to create root parent processes. Please note that a maximum of 10 root parent processes may be created.'),
+      system_managed(true)
+   ),
+   Message all_invalid_rules__v(
+      label(),
+      active(true),
+      default_value('The dynamic list of Associated Documents could not be generated since you either do not have access to certain fields/field values, or the Matching Criteria Rules are longer valid. Please contact an Admin for assistance.'),
+      system_managed(true)
+   ),
+   Message all_object_types_without_config_plural__v(
+      label(),
+      active(true),
+      default_value('Hierarchies with the Same Object Type'),
+      system_managed(true)
+   ),
+   Message all_object_types_without_configuration__v(
+      label(),
+      active(true),
+      default_value('All object types without configuration'),
+      system_managed(true)
+   ),
+   Message assign_retention_schedule__v(
+      label(),
+      active(true),
+      default_value('Assign Retention Schedule'),
+      system_managed(true)
+   ),
+   Message assign_rs_dialog_note__v(
+      label(),
+      active(true),
+      default_value('This action creates a new ${object.label#quality_document_retention_schedule__v} record which references the specified ${object.label#quality_retention_schedule__v} record for this document.'),
+      system_managed(true)
+   ),
+   Message assoc_docs_auto__v(
+      label(),
+      active(true),
+      default_value('Associate Documents Automatically'),
+      system_managed(true)
+   ),
+   Message assoc_docs_manual__v(
+      label(),
+      active(true),
+      default_value('Associate Documents Manually'),
+      system_managed(true)
+   ),
+   Message associate_documents__v(
+      label(),
+      active(true),
+      default_value('Associate Documents'),
+      system_managed(true)
+   ),
+   Message associated_document_retention_schedule__v(
+      label(),
+      active(true),
+      default_value('Associated Document Retention Schedule'),
+      system_managed(true)
+   ),
+   Message associated_documents__v(
+      label(),
+      active(true),
+      default_value('Associated Documents'),
+      system_managed(true)
+   ),
+   Message association_type__v(
+      label(),
+      active(true),
+      default_value('Association Type'),
+      system_managed(true)
+   ),
+   Message auto__v(
+      label(),
+      active(true),
+      default_value('Auto'),
+      system_managed(true)
+   ),
+   Message automatically__v(
+      label(),
+      active(true),
+      default_value('Automatically'),
+      system_managed(true)
+   ),
+   Message button_process__v(
+      label(),
+      active(true),
+      default_value('Process'),
+      system_managed(true)
+   ),
+   Message button_reorder_processes__v(
+      label(),
+      active(true),
+      default_value('Reorder Processes'),
+      system_managed(true)
+   ),
+   Message cannot_access_field_no_perm__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to access the ${fieldLabel} field.'),
+      system_managed(true)
+   ),
+   Message cannot_display_parts_of_rule2__v(
+      label(),
+      active(true),
+      default_value('${ruleName} cannot be shown in its entirety because of the following reasons:'),
+      system_managed(true)
+   ),
+   Message cannot_display_parts_of_rule__v(
+      label(),
+      active(true),
+      default_value('${ruleName} cannot be shown in its entirety because of the following reasons: ${reasons}'),
+      system_managed(true)
+   ),
+   Message cannot_display_rule2__v(
+      label(),
+      active(true),
+      default_value('${ruleName} cannot be displayed because of the following reasons:'),
+      system_managed(true)
+   ),
+   Message cannot_display_rule__v(
+      label(),
+      active(true),
+      default_value('${ruleName} cannot be displayed because of the following reasons: ${reasons}'),
+      system_managed(true)
+   ),
+   Message cannot_read_hdar_field__v(
+      label(),
+      active(true),
+      default_value('One or more ${hdarLabel} fields cannot be read.'),
+      system_managed(true)
+   ),
+   Message cannot_read_parent_record__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to view the parent Visual Hierarchy record.'),
+      system_managed(true)
+   ),
+   Message cannot_read_referenced_object__v(
+      label(),
+      active(true),
+      default_value('The referenced object(s) cannot be read.'),
+      system_managed(true)
+   ),
+   Message cannot_remove_auto_docs__v(
+      label(),
+      active(true),
+      default_value('Automatically associated documents cannot be removed'),
+      system_managed(true)
+   ),
+   Message cannot_remove_dynamic_docs__v(
+      label(),
+      active(true),
+      default_value('Dynamically associated documents cannot be removed.'),
+      system_managed(true)
+   ),
+   Message cc_reconciliation_page_description__v(
+      label(),
+      active(true),
+      default_value('The QualityDocs Controlled Copies for Reconciliation page enables users to reconcile active controlled copies in a streamlined manner using barcodes or QR codes.'),
+      system_managed(true)
+   ),
+   Message change_auth_missing_target_doc_error__v(
+      label(),
+      active(true),
+      default_value('This operation could not be completed because there are one or more "${changeAuth}" records without a linked document. Please remove these "${changeAuth}" records from the "${dcc}" and re-link documents if needed.'),
+      system_managed(true)
+   ),
+   Message child_becoming_root_error__v(
+      label(),
+      active(true),
+      default_value('Unable to reparent record. A child hierarchy record cannot become a root hierarchy record. Create a new hierarchy root record and then reparent this record to the new hierarchy root record.'),
+      system_managed(true)
+   ),
+   Message classification__v(
+      label(),
+      active(true),
+      default_value('Classification'),
+      system_managed(true)
+   ),
+   Message confirm_delete_document_change_request__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete ${recordName}? Click "Confirm" to continue or "Cancel" to return.'),
+      system_managed(true)
+   ),
+   Message confirm_delete_document_relationship__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete this Document Relationship? Click "Confirm" to continue or "Cancel" to return.'),
+      system_managed(true)
+   ),
+   Message confirm_delete_hierarchy_rule__v(
+      label(),
+      active(true),
+      default_value('Confirm Delete Hierarchy Document Association Rule'),
+      system_managed(true)
+   ),
+   Message confirm_remove_document_association__v(
+      label(),
+      active(true),
+      default_value('Confirm Remove Document Association'),
+      system_managed(true)
+   ),
+   Message confirm_remove_document_from_process_nav__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to remove this document from the ${recordName} Process Navigator Hierarchy? Click "Confirm" to continue or "Cancel" to return.'),
+      system_managed(true)
+   ),
+   Message controlled_copies_for_reconciliation__v(
+      label(),
+      active(true),
+      default_value('Controlled Copies for Reconciliation'),
+      system_managed(true)
+   ),
+   Message create_doc_rel_limit_error__v(
+      label(),
+      active(true),
+      default_value('You cannot create more than ${limitCount} document relationships at a time. Please retry with ${limitCount} or fewer documents selected.'),
+      system_managed(true)
+   ),
+   Message create_visual_hierarchy_configuration__v(
+      label(),
+      active(true),
+      default_value('Create Visual Hierarchy Configuration'),
+      system_managed(true)
+   ),
+   Message criteria_all_operator__v(
+      label(),
+      active(true),
+      default_value('${docField} is all of the following: ${value}'),
+      system_managed(true)
+   ),
+   Message criteria_any_operator__v(
+      label(),
+      active(true),
+      default_value('${docField} is any of the following: ${value}'),
+      system_managed(true)
+   ),
+   Message criteria_dialog_filter_label__v(
+      label(),
+      active(true),
+      default_value('Documents will be dynamically associated if all the following conditions are true.'),
+      system_managed(true)
+   ),
+   Message criteria_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Document Association Criteria for ${hierarchyName}'),
+      system_managed(true)
+   ),
+   Message criteria_is_operator__v(
+      label(),
+      active(true),
+      default_value('${docField} is ${value}'),
+      system_managed(true)
+   ),
+   Message criteria_none_operator__v(
+      label(),
+      active(true),
+      default_value('${docField} is none of the following: ${value}'),
+      system_managed(true)
+   ),
+   Message date_order_err__v(
+      label(),
+      active(true),
+      default_value('Start Date must be on or before the End Date.'),
+      system_managed(true)
+   ),
+   Message days_before_param__v(
+      label(),
+      active(true),
+      default_value('Select the number of days before the Document Retention End Date that the Document Retention Review & Approval Workflow should be initiated'),
+      system_managed(true)
+   ),
+   Message days_before_param_help_text__v(
+      label(),
+      active(true),
+      default_value('This application setting determines how many days before the retention end date of a target document on the Quality Document Retention Schedule join object that the standard Document Retention Review & Approval Workflow should be initiated by the system. Allowed values are 0 days through 366 days.'),
+      system_managed(true)
+   ),
+   Message days_before_param_validation_error__v(
+      label(),
+      active(true),
+      default_value('Value must be a whole number between 0 and 366.'),
+      system_managed(true)
+   ),
+   Message days_open__v(
+      label(),
+      active(true),
+      default_value('Days Open'),
+      system_managed(true)
+   ),
+   Message days_open_gt__v(
+      label(),
+      active(true),
+      default_value('Days Open > ${days} Days'),
+      system_managed(true)
+   ),
+   Message days_open_lte__v(
+      label(),
+      active(true),
+      default_value('Days Open ≤ ${days} Days'),
+      system_managed(true)
+   ),
+   Message dcc_in_target_state_error__v(
+      label(),
+      active(true),
+      default_value('This workflow cannot be completed because the Update Document Change Control State System Action that is part of this workflow could not be executed. The Update Document Change Control State System Action could not be executed because the Document Change Control (${dcc_id_list}) record(s) is already in the lifecycle state that is assigned to the implementation_state_type__v state type. Therefore, this System Action cannot update the state of these Document Change Control record(s). Please remove the document(s) (${document_number_list}) associated to these Document Change Control record(s) from this workflow and try again.'),
+      system_managed(true)
+   ),
+   Message dcc_tria_section_training_not_enabled__v(
+      label(),
+      active(true),
+      default_value('This section requires Vault Training to be enabled.'),
+      system_managed(true)
+   ),
+   Message dch_filter_validation_error__v(
+      label(),
+      active(true),
+      default_value('One or more selected values are no longer valid. Please reconfigure the filters below.'),
+      system_managed(true)
+   ),
+   Message dch_filter_validation_info__v(
+      label(),
+      active(true),
+      default_value('One or more saved filters are now invalid and could not be applied. Please reconfigure the filters with valid values.'),
+      system_managed(true)
+   ),
+   Message dch_no_information_available__v(
+      label(),
+      active(true),
+      default_value('No information is available. There are either no records that are available or you do not have sufficient permissions to access the data. Please contact your system admin for assistance.'),
+      system_managed(true)
+   ),
+   Message dch_section_no_required_field_permission__v(
+      label(),
+      active(true),
+      default_value('This section cannot be displayed since you do not have permissions to view required fields: {0}. Please contact your Vault administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message dch_section_pr_start_date_not_accessible__v(
+      label(),
+      active(true),
+      default_value('No information is available to display. The Periodic Review Start Date setting has not been configured or you do not have sufficient permissions to access it. Please contact your system admin to configure the Periodic Review Start Date setting for use in the Document Control Homepage in the Admin>Settings>Application Settings page.'),
+      system_managed(true)
+   ),
+   Message delete_process__v(
+      label(),
+      active(true),
+      default_value('Delete Process'),
+      system_managed(true)
+   ),
+   Message delete_root_with_notebook_error__v(
+      label(),
+      active(true),
+      default_value('This root hierarchy record cannot be deleted because it is associated with an AI Notebook.'),
+      system_managed(true)
+   ),
+   Message delete_visual_nav_confirmation__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete the "{0}" process? Click "Confirm" to continue or "Cancel" to return.'),
+      system_managed(true)
+   ),
+   Message doc_association_criteria__v(
+      label(),
+      active(true),
+      default_value('Document Association Criteria'),
+      system_managed(true)
+   ),
+   Message doc_association_criteria_limit_notice__v(
+      label(),
+      active(true),
+      default_value('Notice: You may only add up to ${docFieldLimit} document fields for use with Dynamic Document Association. If you are unable to add up to ${docFieldLimit}, you may not have sufficient permission to view one or more of the configured fields.'),
+      system_managed(true)
+   ),
+   Message doc_relationship_type__v(
+      label(),
+      active(true),
+      default_value('Document Relationship Type'),
+      system_managed(true)
+   ),
+   Message document_association_criteria_help__v(
+      label(),
+      active(true),
+      default_value('Select the fields that you would like to be made available for the criteria rules to dynamically associate Process Navigator documents. Please note that only document fields with Object Reference, Boolean (Yes/No), and Picklist values are supported. Additionally, not all of the configured document fields may be visible for all users when creating document association criteria rules as the users may not have proper permissions or the document fields may not be configurable with the selected document types.'),
+      system_managed(true)
+   ),
+   Message document_list__v(
+      label(),
+      active(true),
+      default_value('Document List'),
+      system_managed(true)
+   ),
+   Message document_name__v(
+      label(),
+      active(true),
+      default_value('Document Name'),
+      system_managed(true)
+   ),
+   Message document_not_found__v(
+      label(),
+      active(true),
+      default_value('Document not found.'),
+      system_managed(true)
+   ),
+   Message document_number__v(
+      label(),
+      active(true),
+      default_value('Document Number'),
+      system_managed(true)
+   ),
+   Message document_relationship_label__v(
+      label(),
+      active(true),
+      default_value('Document Relationship'),
+      system_managed(true)
+   ),
+   Message document_relationship_plural_label__v(
+      label(),
+      active(true),
+      default_value('Document Relationships'),
+      system_managed(true)
+   ),
+   Message document_subtype__v(
+      label(),
+      active(true),
+      default_value('Document Subtype'),
+      system_managed(true)
+   ),
+   Message document_type__v(
+      label(),
+      active(true),
+      default_value('Document Type'),
+      system_managed(true)
+   ),
+   Message document_update_failed_error__v(
+      label(),
+      active(true),
+      default_value('Could not successfully update document. Please see the job logs for more details. (Job ID: ${jobId})'),
+      system_managed(true)
+   ),
+   Message document_workflow_tasks__v(
+      label(),
+      active(true),
+      default_value('Document Workflow Tasks'),
+      system_managed(true)
+   ),
+   Message documents_with_upcoming_periodic_reviews__v(
+      label(),
+      active(true),
+      default_value('Documents With Upcoming Periodic Reviews'),
+      system_managed(true)
+   ),
+   Message drm_bulk_action_notification_subject__v(
+      label(),
+      active(true),
+      default_value('${actionName} Job Completed'),
+      system_managed(true)
+   ),
+   Message drm_bulk_notification_body__v(
+      label(),
+      active(true),
+      default_value('Your ${actionName} bulk action has completed. ${succeededCount} document(s) succeeded; ${failedCount} document(s) failed. Review the job log for details.'),
+      system_managed(true)
+   ),
+   Message duplicate_hierarchy_documents_ba__v(
+      label(),
+      active(true),
+      default_value('This document (${duplicateRecord}) is already associated to the ${visualHierarchyName} ${visualHierarchyObjectLabel} record.'),
+      system_managed(true)
+   ),
+   Message duplicate_hierarchy_documents_pn__v(
+      label(),
+      active(true),
+      default_value('The following document(s) are already associated to the following ${visualHierarchyObjectLabel} record: ${visualHierarchyName}. Please remove the document(s) below and try again. ${duplicateRecordList}'),
+      system_managed(true)
+   ),
+   Message duplicate_notebook_assignment_error__v(
+      label(),
+      active(true),
+      default_value('The AI Notebook [${selectedNotebookName}] is already assigned to another root hierarchy record [${existingRecordName}].'),
+      system_managed(true)
+   ),
+   Message dynamic_list_of_docs_not_generated__v(
+      label(),
+      active(true),
+      default_value('The dynamic list of Associated Documents could not be generated due to a permission or configuration error in all rules. Please contact an admin for assistance.'),
+      system_managed(true)
+   ),
+   Message enable_review_workflow_param__v(
+      label(),
+      active(true),
+      default_value('Enable Document Retention Review & Approval Workflow'),
+      system_managed(true)
+   ),
+   Message enable_review_workflow_param_help_text__v(
+      label(),
+      active(true),
+      default_value('This application setting will initiate the Document Retention Review & Approval Workflow on the Quality Document Retention Schedule join object when the Document Retention End Date is upcoming.'),
+      system_managed(true)
+   ),
+   Message enter_description__v(
+      label(),
+      active(true),
+      default_value('Enter a description here.'),
+      system_managed(true)
+   ),
+   Message exceeds_max_criteria__v(
+      label(),
+      active(true),
+      default_value('The number of criteria configured exceeds the allowable limit ${maxNumCriteria}.'),
+      system_managed(true)
+   ),
+   Message expiration_date__v(
+      label(),
+      active(true),
+      default_value('Expiration Date: {0}'),
+      system_managed(true)
+   ),
+   Message export__v(
+      label(),
+      active(true),
+      default_value('Export'),
+      system_managed(true)
+   ),
+   Message export_document_association_list_error__v(
+      label(),
+      active(true),
+      default_value('Failed to export document association list for ${name}.csv'),
+      system_managed(true)
+   ),
+   Message export_document_list__v(
+      label(),
+      active(true),
+      default_value('Export Document List'),
+      system_managed(true)
+   ),
+   Message ext_collab_doc_field_limit__v(
+      label(),
+      active(true),
+      default_value('Only ${extCollabLimit} person record(s) can be selected in this field.'),
+      system_managed(true)
+   ),
+   Message extcollab_doc_download_error__v(
+      label(),
+      active(true),
+      default_value('The document you requested could not be downloaded. For assistance, please reach out to your contact at the company from which this document originated.'),
+      system_managed(true)
+   ),
+   Message external_collaborator_doc_field_limit__v(
+      label(),
+      active(true),
+      default_value('Only 1 person record can be selected in this field.'),
+      system_managed(true)
+   ),
+   Message fields_for_document_association_criteria__v(
+      label(),
+      active(true),
+      default_value('Fields for Document Association Criteria'),
+      system_managed(true)
+   ),
+   Message file_size__v(
+      label(),
+      active(true),
+      default_value('File Size: {0}'),
+      system_managed(true)
+   ),
+   Message file_size_kb__v(
+      label(),
+      active(true),
+      default_value('${fileSize} KB'),
+      system_managed(true)
+   ),
+   Message filtering_criteria__v(
+      label(),
+      active(true),
+      default_value('Filtering Criteria'),
+      system_managed(true)
+   ),
+   Message group_new_pr_owner_selected__v(
+      label(),
+      active(true),
+      default_value('The new owner of the Periodic Review record cannot be a group.'),
+      system_managed(true)
+   ),
+   Message hierarchy_already_has_max_rules__v(
+      label(),
+      active(true),
+      default_value('This hierarchy already has ${ruleLimit} active rules.'),
+      system_managed(true)
+   ),
+   Message hierarchy_change_type_error__v(
+      label(),
+      active(true),
+      default_value('Unable to change object type. Changing types is not a supported operation.'),
+      system_managed(true)
+   ),
+   Message hierarchy_circular_relationship__v(
+      label(),
+      active(true),
+      default_value('Unable to reparent record. Reparenting would result in a circular relationship.'),
+      system_managed(true)
+   ),
+   Message hierarchy_document_deletion_confirmation__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to remove this document from being associated with ${processName} Process? Click ''Confirm'' to continue or ''Cancel'' to return.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_create_validation__v(
+      label(),
+      active(true),
+      default_value('The Hierarchy Document Association Rules records must be created using the Document Association Criteria User Action in Process Navigator.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_deletion_confirmation__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete the following rule: ${ruleName}? Click ''Confirm'' to continue or ''Cancel'' to return.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_docclass_dne__v(
+      label(),
+      active(true),
+      default_value('The selected Document Classification does not exist.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_docclass_inactive__v(
+      label(),
+      active(true),
+      default_value('The selected Document Classification is inactive.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_docfield_dne__v(
+      label(),
+      active(true),
+      default_value('The document field ${item} does not exist.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_docfield_hidden__v(
+      label(),
+      active(true),
+      default_value('The document field ${item} is hidden.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_docfield_inactive__v(
+      label(),
+      active(true),
+      default_value('The document field ${item} is inactive.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_docfield_not_in_vhc__v(
+      label(),
+      active(true),
+      default_value('The document field ${item} has not been configured for this Visual Hierarchy Configuration.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_docsubtype_dne__v(
+      label(),
+      active(true),
+      default_value('The selected Document Subtype does not exist.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_docsubtype_inactive__v(
+      label(),
+      active(true),
+      default_value('The selected Document Subtype is inactive.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_doctype_dne__v(
+      label(),
+      active(true),
+      default_value('The selected Document Type does not exist.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_doctype_inactive__v(
+      label(),
+      active(true),
+      default_value('The selected Document Type is inactive.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_doctype_not_configured__v(
+      label(),
+      active(true),
+      default_value('The Document Type field has not been configured.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_invalid_operator__v(
+      label(),
+      active(true),
+      default_value('The operator ${item} is invalid.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_invalid_type_config__v(
+      label(),
+      active(true),
+      default_value('This Hierarchy Rule could not be created since it does not contain a valid Document Type, Subtype, and/or Classification configuration.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_no_create_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to create a rule.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_no_delete_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to delete a rule.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_no_update_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to update a rule.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_no_view_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to view a rule.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_object_record_dne__v(
+      label(),
+      active(true),
+      default_value('The object record ${item} does not exist.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_object_record_inactive__v(
+      label(),
+      active(true),
+      default_value('The object record ${item} is inactive.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_object_ref_inactive__v(
+      label(),
+      active(true),
+      default_value('The object reference ${item} is inactive.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_over_limit__v(
+      label(),
+      active(true),
+      default_value('This Hierarchy Rule could not be created since it exceeds the allowable limit (${maxNumHierarchyRuleRecords}) of rules that can be associated to a single Process Navigator (Visual Hierarchy) record.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_picklist_value_dne__v(
+      label(),
+      active(true),
+      default_value('The picklist value ${item} does not exist.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_picklist_value_inactive__v(
+      label(),
+      active(true),
+      default_value('The picklist value ${item} is inactive.'),
+      system_managed(true)
+   ),
+   Message hierarchy_rule_values_not_bool__v(
+      label(),
+      active(true),
+      default_value('The value ${item} should be a Yes or No.'),
+      system_managed(true)
+   ),
+   Message hierarchy_type_mismatch_error__v(
+      label(),
+      active(true),
+      default_value('A child hierarchy record must have the same object type as its parent.'),
+      system_managed(true)
+   ),
+   Message hierarchy_will_reach_max_rules__v(
+      label(),
+      active(true),
+      default_value('Creating this rule will reach the limit of ${ruleLimit} active rules.'),
+      system_managed(true)
+   ),
+   Message icon_selector__v(
+      label(),
+      active(true),
+      default_value('Icon Selector'),
+      system_managed(true)
+   ),
+   Message inactive_user__v(
+      label(),
+      active(true),
+      default_value('Inactive User'),
+      system_managed(true)
+   ),
+   Message insufficient_permission_read_rules__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to retrieve rules.'),
+      system_managed(true)
+   ),
+   Message invalid_revise_obsolete__v(
+      label(),
+      active(true),
+      default_value('You must provide a value for the "Revise or Obsolete" field in order to Approve this record'),
+      system_managed(true)
+   ),
+   Message lifecycle_state__v(
+      label(),
+      active(true),
+      default_value('Lifecycle State'),
+      system_managed(true)
+   ),
+   Message manual__v(
+      label(),
+      active(true),
+      default_value('Manual'),
+      system_managed(true)
+   ),
+   Message manually__v(
+      label(),
+      active(true),
+      default_value('Manually'),
+      system_managed(true)
+   ),
+   Message matching_criteria__v(
+      label(),
+      active(true),
+      default_value('Matching Criteria'),
+      system_managed(true)
+   ),
+   Message max_hierarchy_depth__v(
+      label(),
+      active(true),
+      default_value('Unable to create child record. A hierarchy can only be ${maxHierarchyDepth} levels deep.'),
+      system_managed(true)
+   ),
+   Message max_num_children_error__v(
+      label(),
+      active(true),
+      default_value('Unable to create child record. Up to ${maxNumChildren} child records are allowed per parent record.'),
+      system_managed(true)
+   ),
+   Message max_num_hierarchy_documents_ba__v(
+      label(),
+      active(true),
+      default_value('This document (${hierarchyDocRecord}) could not be associated to the ${visualHierarchyName} ${visualHierarchyObjectLabel} record because it exceeds the allowable limit (${maxNumHierarchyDocs}) of documents that can be associated to a single ${visualHierarchyObjectLabel} record.'),
+      system_managed(true)
+   ),
+   Message max_num_hierarchy_documents_error__v(
+      label(),
+      active(true),
+      default_value('Unable to create hierarchy document. Up to ${maxNumHierarchyDocs} hierarchy documents can be created for a single visual hierarchy record.'),
+      system_managed(true)
+   ),
+   Message max_num_hierarchy_documents_pn__v(
+      label(),
+      active(true),
+      default_value('The following document(s) could not be associated to the following ${visualHierarchyObjectLabel} record: ${visualHierarchyName} because it exceeds the allowable limit (${maxNumHierarchyDocs}) of documents that can be associated to a single ${visualHierarchyObjectLabel} record. ${hierarchyDocRecordList}'),
+      system_managed(true)
+   ),
+   Message max_num_root_error__v(
+      label(),
+      active(true),
+      default_value('Unable to create hierarchy. Up to ${maxNumRoots} hierarchies can be created for an object type.'),
+      system_managed(true)
+   ),
+   Message max_num_visual_hierarchy_records_error__v(
+      label(),
+      active(true),
+      default_value('Unable to create visual hierarchy record. Up to ${maxNumVisualHierarchyRecords} visual hierarchy records can be created for a single object type.'),
+      system_managed(true)
+   ),
+   Message max_selected_ccts_reached__v(
+      label(),
+      active(true),
+      default_value('Maximum number of selected "${cctLabel}" records (${limit}) reached.'),
+      system_managed(true)
+   ),
+   Message max_selections_reached__v(
+      label(),
+      active(true),
+      default_value('Maximum number of selections reached'),
+      system_managed(true)
+   ),
+   Message mdcc_docs_limit_error__v(
+      label(),
+      active(true),
+      default_value('You have exceeded the number of documents that are allowed (${limit} documents) in a single document_change_control__v record.'),
+      system_managed(true)
+   ),
+   Message mdcc_unsupported_workflow_no_doc__v(
+      label(),
+      active(true),
+      default_value('This document "${docName} (v${majDocVersion}.${minDocVersion})" is no longer associated to "${dccName}" due to an unsupported workflow. Please re-establish this link by adding the desired document to the DCC and try again. Please contact Veeva Support if you continue to experience this error.'),
+      system_managed(true)
+   ),
+   Message mdcc_unsupported_workflow_no_doc_generic__v(
+      label(),
+      active(true),
+      default_value('There is a document that is no longer associated to this DCC due to an unsupported workflow. Please re-establish this link by adding the desired document to the DCC and try again. Please contact Veeva Support if you continue to experience this error.'),
+      system_managed(true)
+   ),
+   Message message__v(
+      label(),
+      active(true),
+      default_value('Message'),
+      system_managed(true)
+   ),
+   Message misconfigured_filtering_criteria_error__v(
+      label(),
+      active(true),
+      default_value('The landing page is not visible because the Filtering Criteria values have been misconfigured. Please contact your System Administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message missing_change_control_fields_err_msg__v(
+      label(),
+      active(true),
+      default_value('No active workflows are displayed due to the following missing permissions: <${releaseChangeControlLabel}>, <${obsoleteChangeControlLabel}>'),
+      system_managed(true)
+   ),
+   Message missing_dcc_error__v(
+      label(),
+      active(true),
+      default_value('This workflow cannot be completed because one or more document(s) in this workflow are not associated to a Document Change Control (document_change_control__v) record. The Update Document Change Control State System Action that is part of this workflow cannot be completed because the following document(s) are not associated to a Document Change Control (document_change_control__v) record: ${records}'),
+      system_managed(true)
+   ),
+   Message missing_field__v(
+      label(),
+      active(true),
+      default_value('[${field}] does not have any value'),
+      system_managed(true)
+   ),
+   Message missing_field_update_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to update the field ${fieldName}.'),
+      system_managed(true)
+   ),
+   Message missing_obsolescence_approval_error__v(
+      label(),
+      active(true),
+      default_value('This workflow cannot be completed because one or more document(s) associated to the related Document Change Control (${dccName}) record is part of the Documents to be made Obsolete section of the Document Change Control. However, the value for the ‘Obsolescence Approval’ field under the QualityDocs application has not been configured in Admin>Settings>Application Settings. Please contact your System Administrator to update this configuration.'),
+      system_managed(true)
+   ),
+   Message missing_state_error__v(
+      label(),
+      active(true),
+      default_value('This workflow cannot be completed due to invalid configuration. A State must be assigned to the Implementation (implementation_state__v) state type on the Document Change Control (document_change_control_lifecycle__v) lifecycle. Please contact your System Administrator to update this configuration.'),
+      system_managed(true)
+   ),
+   Message multiple_new_pr_owners_selected__v(
+      label(),
+      active(true),
+      default_value('Cannot set more than one new owner on the Periodic Review record.'),
+      system_managed(true)
+   ),
+   Message my_records__v(
+      label(),
+      active(true),
+      default_value('My Records'),
+      system_managed(true)
+   ),
+   Message n_records_selected__v(
+      label(),
+      active(true),
+      default_value('${numSelected} record(s) selected'),
+      system_managed(true)
+   ),
+   Message needs_attention_later__v(
+      label(),
+      active(true),
+      default_value('Needs Attention Later'),
+      system_managed(true)
+   ),
+   Message needs_immediate_action__v(
+      label(),
+      active(true),
+      default_value('Needs Immediate Action'),
+      system_managed(true)
+   ),
+   Message next_record__v(
+      label(),
+      active(true),
+      default_value('Next Record'),
+      system_managed(true)
+   ),
+   Message no_active_workflows_available__v(
+      label(),
+      active(true),
+      default_value('No Active Workflows Available'),
+      system_managed(true)
+   ),
+   Message no_associated_documents__v(
+      label(),
+      active(true),
+      default_value('No Associated Documents Available'),
+      system_managed(true)
+   ),
+   Message no_immediate_action_needed__v(
+      label(),
+      active(true),
+      default_value('No Immediate Action Needed'),
+      system_managed(true)
+   ),
+   Message no_items_scanned__v(
+      label(),
+      active(true),
+      default_value('No Items Scanned'),
+      system_managed(true)
+   ),
+   Message notebook_ingestion_doc_limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('Process "${hierarchyNodeName}" has ${documentCount} associated documents, which exceeds the limit of ${documentLimit}. No documents were added to or removed from this AI Notebook.'),
+      system_managed(true)
+   ),
+   Message notebook_ingestion_inactive_notebook__v(
+      label(),
+      active(true),
+      default_value('Process "${hierarchyNodeName}" references an AI Notebook that is not active. No documents were added to or removed from this AI Notebook.'),
+      system_managed(true)
+   ),
+   Message notebook_root_only_error__v(
+      label(),
+      active(true),
+      default_value('The AI Notebook field can only be set on root hierarchy nodes.'),
+      system_managed(true)
+   ),
+   Message nudge__v(
+      label(),
+      active(true),
+      default_value('Nudge'),
+      system_managed(true)
+   ),
+   Message nudge_limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('Limit of ${limit} users is exceeded.'),
+      system_managed(true)
+   ),
+   Message nudge_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Limit of ${limit} users has been met'),
+      system_managed(true)
+   ),
+   Message nudge_limit_will_be_exceeded__v(
+      label(),
+      active(true),
+      default_value('The limit of ${limit} users will be exceeded'),
+      system_managed(true)
+   ),
+   Message nudge_workflow_participants__v(
+      label(),
+      active(true),
+      default_value('Nudge ${recordName} Workflow Participants'),
+      system_managed(true)
+   ),
+   Message number_order_err__v(
+      label(),
+      active(true),
+      default_value('First number must be less than or equal to the second number.'),
+      system_managed(true)
+   ),
+   Message open_records__v(
+      label(),
+      active(true),
+      default_value('Open Records'),
+      system_managed(true)
+   ),
+   Message pending_change_auth_prevent_action__v(
+      label(),
+      active(true),
+      default_value('The Update Document Change Control State action could not be executed due to one or more pending ${changeAuthObjLabel} records.'),
+      system_managed(true)
+   ),
+   Message periodic_review_start_date_gte__v(
+      label(),
+      active(true),
+      default_value('Periodic Review Start Date ≥ ${days} Days'),
+      system_managed(true)
+   ),
+   Message periodic_review_start_date_lt__v(
+      label(),
+      active(true),
+      default_value('Periodic Review Start Date < ${days} Days'),
+      system_managed(true)
+   ),
+   Message periodic_review_start_date_past__v(
+      label(),
+      active(true),
+      default_value('Periodic Review Start Date is in the Past'),
+      system_managed(true)
+   ),
+   Message please_enter_number__v(
+      label(),
+      active(true),
+      default_value('Please enter a number.'),
+      system_managed(true)
+   ),
+   Message prevent_doc_type_group_modification__v(
+      label(),
+      active(true),
+      default_value('This record is used for a Vault connection and cannot be deleted or modified'),
+      system_managed(true)
+   ),
+   Message prevent_draft_on_obsolescence_error__v(
+      label(),
+      active(true),
+      default_value('Draft document could not be created because document is targeted for obsolescence.'),
+      system_managed(true)
+   ),
+   Message prevent_multiple_drs_creation_error_2__v(
+      label(),
+      active(true),
+      default_value('Cannot create or update multiple ${drsObjectLabel} records for Document: ${docName}'),
+      system_managed(true)
+   ),
+   Message prevent_multiple_drs_creation_error__v(
+      label(),
+      active(true),
+      default_value('Document: ${docName} already has a ${drsObjectLabel} record: ${existingDrsName} associated with it.'),
+      system_managed(true)
+   ),
+   Message preview__v(
+      label(),
+      active(true),
+      default_value('Preview'),
+      system_managed(true)
+   ),
+   Message preview_limit__v(
+      label(),
+      active(true),
+      default_value('Preview Limit'),
+      system_managed(true)
+   ),
+   Message preview_limit_warning__v(
+      label(),
+      active(true),
+      default_value('Manually associated documents will not display in this preview. Additionally, no more than 200 documents can be associated to a given process'),
+      system_managed(true)
+   ),
+   Message previous_record__v(
+      label(),
+      active(true),
+      default_value('Previous Record'),
+      system_managed(true)
+   ),
+   Message process_filter_value_limit__v(
+      label(),
+      active(true),
+      default_value('The number of selected document association criteria filter values (${numberOfValuesInProcess}) for this process (${processName}) across all configured document association criteria rules (${numberOfRulesInProcess} rules) has exceeded the total number of allowed filter values (${maxValuesPerProcess}). Please remove some document association criteria filter values to continue.'),
+      system_managed(false)
+   ),
+   Message process_filter_value_limit_singular__v(
+      label(),
+      active(true),
+      default_value('The number of selected document association criteria filter values (${numberOfValuesInProcess}) for this process (${processName}) for the configured document association criteria rule has exceeded the total number of allowed filter values (${maxValuesPerProcess}). Please remove some document association criteria filter values to continue.'),
+      system_managed(false)
+   ),
+   Message process_information__v(
+      label(),
+      active(true),
+      default_value('Process Information'),
+      system_managed(true)
+   ),
+   Message processing_failed_error__v(
+      label(),
+      active(true),
+      default_value('Could not successfully update record. Please see the job logs for more details. (Job ID: ${jobId})'),
+      system_managed(true)
+   ),
+   Message reassign_pr_owner_wf_cancelled__v(
+      label(),
+      active(true),
+      default_value('The Reassign Doc & Periodic Review Owner workflow was cancelled.'),
+      system_managed(true)
+   ),
+   Message reconcile_cc_api_permission_error__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to retrieve data'),
+      system_managed(true)
+   ),
+   Message reconcile_cc_page_permission_error__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to view the content on this page.'),
+      system_managed(true)
+   ),
+   Message record_in_active_workflow__v(
+      label(),
+      active(true),
+      default_value('This record is part of an active workflow.'),
+      system_managed(true)
+   ),
+   Message record_transition_failed_error__v(
+      label(),
+      active(true),
+      default_value('Could not successfully transition record state. Please see the job logs for more details. (Job ID: ${jobId})'),
+      system_managed(true)
+   ),
+   Message relationship_type__v(
+      label(),
+      active(true),
+      default_value('Relationship Type'),
+      system_managed(true)
+   ),
+   Message remove_manual_doc__v(
+      label(),
+      active(true),
+      default_value('Remove manually associated document'),
+      system_managed(true)
+   ),
+   Message remove_retention_schedule__v(
+      label(),
+      active(true),
+      default_value('Remove Retention Schedule'),
+      system_managed(true)
+   ),
+   Message reorder_processes_hover_text__v(
+      label(),
+      active(true),
+      default_value('The ''Reorder Processes'' User Action can be used to reorder processes within a parent process.'),
+      system_managed(true)
+   ),
+   Message reparenting_root_error__v(
+      label(),
+      active(true),
+      default_value('Unable to reparent record. Reparenting the root record is not a supported operation.'),
+      system_managed(true)
+   ),
+   Message retention_period_in_years_tooltip__v(
+      label(),
+      active(true),
+      default_value('Retention Period in Years value is populated from the associated record in the quality_document_retention_schedule__v object that corresponds to this document''s retention information.'),
+      system_managed(true)
+   ),
+   Message retention_schedule__v(
+      label(),
+      active(true),
+      default_value('Retention Schedule'),
+      system_managed(true)
+   ),
+   Message rrmc_adminui_help__v(
+      label(),
+      active(true),
+      default_value('Regulatory Reference Management Configuration enables admins to define the regulatory intelligence object and related doc field.'),
+      system_managed(true)
+   ),
+   Message rrmc_dupe_config_err__v(
+      label(),
+      active(true),
+      default_value('Another record exists with the same Regulatory Requirement Object and Regulatory Requirement Doc Field pair.'),
+      system_managed(true)
+   ),
+   Message rrmc_label__v(
+      label(),
+      active(true),
+      default_value('Regulatory Reference Management Configuration'),
+      system_managed(true)
+   ),
+   Message rrmc_plural_label__v(
+      label(),
+      active(true),
+      default_value('Regulatory Reference Management Configurations'),
+      system_managed(true)
+   ),
+   Message rrmc_reg_req_doc_field__v(
+      label(),
+      active(true),
+      default_value('Regulatory Requirement Doc Field'),
+      system_managed(true)
+   ),
+   Message rrmc_reg_req_object__v(
+      label(),
+      active(true),
+      default_value('Regulatory Requirement Object'),
+      system_managed(true)
+   ),
+   Message rrmc_rrdf_inactive_err__v(
+      label(),
+      active(true),
+      default_value('[${docfield}] is not an active Docfield.'),
+      system_managed(true)
+   ),
+   Message rrmc_rrdf_not_obj_ref_err__v(
+      label(),
+      active(true),
+      default_value('[${docfield}] is not an object reference Docfield.'),
+      system_managed(true)
+   ),
+   Message rrmc_rrdf_not_refer_rro_err__v(
+      label(),
+      active(true),
+      default_value('[${docfield}] does not reference the object set in the Regulatory Requirement Object attribute.'),
+      system_managed(true)
+   ),
+   Message rrmc_rro_inactive_err__v(
+      label(),
+      active(true),
+      default_value('[${object}] is not an active Object.'),
+      system_managed(true)
+   ),
+   Message rule__v(
+      label(),
+      active(true),
+      default_value('Rule'),
+      system_managed(true)
+   ),
+   Message rules_docs_limit__v(
+      label(),
+      active(true),
+      default_value('Only the first ${docsLimit} documents will be displayed.'),
+      system_managed(true)
+   ),
+   Message rules_docs_limit_associated__v(
+      label(),
+      active(true),
+      default_value('Only the first ${docsLimit} documents will be displayed for the current process. Associated Process Documents do not count towards this limit.'),
+      system_managed(true)
+   ),
+   Message scanned_trace_not_found__v(
+      label(),
+      active(true),
+      default_value('No matches can be found to the scanned barcode or QR code or you do not have sufficient privileges to view the record.'),
+      system_managed(true)
+   ),
+   Message search_placeholder__v(
+      label(),
+      active(true),
+      default_value('Search'),
+      system_managed(true)
+   ),
+   Message search_term_exceeds_max_length__v(
+      label(),
+      active(true),
+      default_value('The search exceeds the maximum term length allowed [${limit}]'),
+      system_managed(true)
+   ),
+   Message select_filter_value_validation__v(
+      label(),
+      active(true),
+      default_value('Please select a filter value as indicated before saving'),
+      system_managed(true)
+   ),
+   Message select_object_type__v(
+      label(),
+      active(true),
+      default_value('Select an Object Type'),
+      system_managed(true)
+   ),
+   Message select_object_type_default__v(
+      label(),
+      active(true),
+      default_value('Select an Object Type Default'),
+      system_managed(true)
+   ),
+   Message select_up_to_n_records__v(
+      label(),
+      active(true),
+      default_value('Select up to ${limit} records'),
+      system_managed(true)
+   ),
+   Message select_via_scan__v(
+      label(),
+      active(true),
+      default_value('Select via scan'),
+      system_managed(true)
+   ),
+   Message selected_trace_in_workflow_error__v(
+      label(),
+      active(true),
+      default_value('The scanned/selected record is part of an active workflow and cannot be selected.'),
+      system_managed(true)
+   ),
+   Message set_default__v(
+      label(),
+      active(true),
+      default_value('Set Default'),
+      system_managed(true)
+   ),
+   Message set_default_process_hierarchy__v(
+      label(),
+      active(true),
+      default_value('Set Default Process Hierarchy'),
+      system_managed(true)
+   ),
+   Message show_associated_process_docs_tooltip__v(
+      label(),
+      active(true),
+      default_value('This option causes the Documents section to reload and display documents associated with the current process, its immediate parent, and its immediate children. Loading a large number of documents may take several seconds.'),
+      system_managed(true)
+   ),
+   Message show_associated_process_documents__v(
+      label(),
+      active(true),
+      default_value('Show Associated Process Documents'),
+      system_managed(true)
+   ),
+   Message show_controlled_copies__v(
+      label(),
+      active(true),
+      default_value('Show Controlled Copies Section'),
+      system_managed(true)
+   ),
+   Message show_document_change_controls__v(
+      label(),
+      active(true),
+      default_value('Show Document Change Controls Section'),
+      system_managed(true)
+   ),
+   Message show_periodic_reviews__v(
+      label(),
+      active(true),
+      default_value('Show Periodic Reviews Section'),
+      system_managed(true)
+   ),
+   Message show_upcoming_periodic_reviews__v(
+      label(),
+      active(true),
+      default_value('Show Documents with Upcoming Periodic Reviews'),
+      system_managed(true)
+   ),
+   Message some_invalid_rules2__v(
+      label(),
+      active(true),
+      default_value('The full dynamic list of Associated Documents could not be generated since you either do not have access to certain fields/field values, or a Matching Criteria Rule is misconfigured or no longer valid. Please contact an Admin for assistance.'),
+      system_managed(true)
+   ),
+   Message some_invalid_rules__v(
+      label(),
+      active(true),
+      default_value('The dynamic list of Associated Documents could not be generated since you either do not have access to certain fields/field values, or a Matching Criteria Rule is no longer valid. Please contact an Admin for assistance.'),
+      system_managed(true)
+   ),
+   Message source_document_plural_label__v(
+      label(),
+      active(true),
+      default_value('Source Documents'),
+      system_managed(true)
+   ),
+   Message source_document_tooltip__v(
+      label(),
+      active(true),
+      default_value('List of related documents where the current document is the target of the document relationship.'),
+      system_managed(true)
+   ),
+   Message start_retention_period__v(
+      label(),
+      active(true),
+      default_value('Start Retention Period'),
+      system_managed(true)
+   ),
+   Message subject__v(
+      label(),
+      active(true),
+      default_value('Subject'),
+      system_managed(true)
+   ),
+   Message system_managed_relationships__v(
+      label(),
+      active(true),
+      default_value('System Managed Relationships'),
+      system_managed(true)
+   ),
+   Message system_managed_tooltip__v(
+      label(),
+      active(true),
+      default_value('List of System Managed Relationships (i.e. Based On, Original Source, Linked Documents etc.).'),
+      system_managed(true)
+   ),
+   Message target_document_plural_label__v(
+      label(),
+      active(true),
+      default_value('Target Documents'),
+      system_managed(true)
+   ),
+   Message target_document_tooltip__v(
+      label(),
+      active(true),
+      default_value('List of related documents where the current document is the source of the document relationship.'),
+      system_managed(true)
+   ),
+   Message task_due_date__v(
+      label(),
+      active(true),
+      default_value('Task Due Date'),
+      system_managed(true)
+   ),
+   Message task_status__v(
+      label(),
+      active(true),
+      default_value('Task Status'),
+      system_managed(true)
+   ),
+   Message update_pr_owner_action_misconfigured__v(
+      label(),
+      active(true),
+      default_value('This action should only be configured on the periodic_review_owner_reassignment__v workflow.'),
+      system_managed(true)
+   ),
+   Message updated_filter_value_error__v(
+      label(),
+      active(true),
+      default_value('Related filter value has been updated. Please select a new valid filter value.'),
+      system_managed(true)
+   ),
+   Message user_action_insufficient_permissions__v(
+      label(),
+      active(true),
+      default_value('This User Action cannot be completed since you do not have permissions to execute the User Action. Please contact your Vault Admin for assistance.'),
+      system_managed(true)
+   ),
+   Message user_override_docfields__v(
+      label(),
+      active(true),
+      default_value('Allow User to Override the Default Fields'),
+      system_managed(true)
+   ),
+   Message version__v(
+      label(),
+      active(true),
+      default_value('Version'),
+      system_managed(true)
+   ),
+   Message vhc_fields_in_documents_help__v(
+      label(),
+      active(true),
+      default_value('Select the fields that you would like to display and the order of those fields in the Documents section of the Process Navigator Detail & Favorites pages. Please note that the Associated Processes/Hierarchies column will only be in the Documents section of the Process Navigator Detail page and will not display in the Documents section of the Favorites page.'),
+      system_managed(true)
+   ),
+   Message vhc_fields_to_display_maximum_notice__v(
+      label(),
+      active(true),
+      default_value('Notice: You may only add up to 15 total object fields in the Overview section for a single Visual Hierarchy Configuration.'),
+      system_managed(true)
+   ),
+   Message view_details__v(
+      label(),
+      active(true),
+      default_value('View Details'),
+      system_managed(true)
+   ),
+   Message view_qr_code__v(
+      label(),
+      active(true),
+      default_value('View QR Code'),
+      system_managed(true)
+   ),
+   Message visual_hierarchy__v(
+      label(),
+      active(true),
+      default_value('Visual Hierarchy'),
+      system_managed(true)
+   ),
+   Message visual_hierarchy_config__v(
+      label(),
+      active(true),
+      default_value('Visual Hierarchy Configurations'),
+      system_managed(true)
+   ),
+   Message visual_hierarchy_config_details_help__v(
+      label(),
+      active(true),
+      default_value('This page allows you to configure the Process Navigator Detail Page Layout for a given Visual Hierarchy Object Type.'),
+      system_managed(true)
+   ),
+   Message visual_hierarchy_config_fields_help__v(
+      label(),
+      active(true),
+      default_value('Select the fields that you would like to display and the order of those fields when a user accesses a hierarchy record from the Process Navigator Detail Page. The first five fields will be displayed on the page and additional fields can be viewed by clicking the "View more fields" button. Image fields will always display at the bottom of the Target list and the corresponding images (if configured) will be displayed at the bottom of the Overview section on the Process Navigator Detail page.'),
+      system_managed(true)
+   ),
+   Message visual_hierarchy_images__v(
+      label(),
+      active(true),
+      default_value('Visual Hierarchy Images'),
+      system_managed(true)
+   ),
+   Message visual_hierarchy_type__v(
+      label(),
+      active(true),
+      default_value('Visual Hierarchy Type'),
+      system_managed(true)
+   ),
+   Message visual_nav_required_fields_message__v(
+      label(),
+      active(true),
+      default_value('This option is disabled because there are custom required fields that have been configured. Please navigate to Business Admin to create these records instead.'),
+      system_managed(true)
+   ),
+   Message vn_associated_prefix__v(
+      label(),
+      active(true),
+      default_value('Associated ${objectTypePluralLabel}'),
+      system_managed(true)
+   ),
+   Message vn_no_hierarchies__v(
+      label(),
+      active(true),
+      default_value('No hierarchies found'),
+      system_managed(true)
+   ),
+   Message vn_no_parent_access__v(
+      label(),
+      active(true),
+      default_value('Unable to view page (no access to parent_v field)'),
+      system_managed(true)
+   ),
+   Message workflow_due_date__v(
+      label(),
+      active(true),
+      default_value('Workflow Due Date'),
+      system_managed(true)
+   ),
+   Message workflow_start_failed_error__v(
+      label(),
+      active(true),
+      default_value('Could not start Document Retention Review and Approval workflow for this batch of records. (Job ID: ${jobId})'),
+      system_managed(true)
+   ),
+   Message workflow_tasks__v(
+      label(),
+      active(true),
+      default_value('${objectLabel} Workflow Tasks'),
+      system_managed(true)
+   ),
+   Message workflows__v(
+      label(),
+      active(true),
+      default_value('Workflows'),
+      system_managed(true)
+   )
+);

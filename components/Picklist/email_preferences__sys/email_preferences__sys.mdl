@@ -1,0 +1,21 @@
+RECREATE Picklist email_preferences__sys (
+   label('Email Preferences'),
+   active(true),
+   Picklistentry never__sys(
+      value('Never'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry every_occurrence__sys(
+      value('Every Occurrence'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry summary__sys(
+      value('Summary'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

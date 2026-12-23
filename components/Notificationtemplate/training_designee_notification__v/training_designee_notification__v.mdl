@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate training_designee_notification__v (
+   label('VT: Notify: Training Designee'),
+   active(true),
+   description('Template used to notify a training designee of their new delegation.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.manager_position_delegate__v'),
+   subject('You are Assigned as a Training Designee'),
+   notification('<p>You have been designated as a Training Designee for ${Custom.team_name}. Access their organization via ${Custom.my_teams_link}. For more details review ${Custom.help_page_link}.</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist waitlist_status__v (
+   label('Waitlist Status'),
+   active(true),
+   Picklistentry in_waitlist__v(
+      value('In Waitlist'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry removed__v(
+      value('Removed'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

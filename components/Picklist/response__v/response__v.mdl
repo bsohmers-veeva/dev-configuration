@@ -1,0 +1,21 @@
+RECREATE Picklist response__v (
+   label('Response Type'),
+   active(true),
+   Picklistentry ack1__v(
+      value('ACK1'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry ack2__v(
+      value('ACK2'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry ack3__v(
+      value('ACK3'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

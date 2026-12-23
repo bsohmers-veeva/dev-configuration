@@ -1,0 +1,8 @@
+RECREATE Objectaction asset__v.lims_print_asset_labels__v (
+   label('Print Labels'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.integrations.labeling.actions.PrintAssetLabels'),
+   active(true),
+   available_all_states(true)
+);

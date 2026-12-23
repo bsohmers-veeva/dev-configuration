@@ -1,0 +1,9 @@
+RECREATE Reporttype training_assignment__v (
+   label('Training Assignment'),
+   active(true),
+   description('Training Assignment'),
+   primary_object('training_assignment__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

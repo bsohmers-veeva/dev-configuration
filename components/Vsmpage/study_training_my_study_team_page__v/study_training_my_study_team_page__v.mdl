@@ -1,0 +1,10 @@
+RECREATE Vsmpage study_training_my_study_team_page__v (
+   label('Vault Study Training: My Study Team Page'),
+   active(true),
+   description('The My Team Page is a one-stop place to track and manage training for learners on a clinical trial.'),
+   page(),
+   synonyms('Training management',
+      'CRA homepage',
+      'Site Training page'),
+   tab('Tab.study_training_my_study_team_tab__v')
+);

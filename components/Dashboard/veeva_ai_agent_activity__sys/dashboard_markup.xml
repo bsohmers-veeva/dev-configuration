@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Eighteen-Columns" layoutVersion="V2" combinePromptsBy="referencedField">
+    <vault:chart name="most_used_agent_actions__c" label="Most Used Agent Actions" type="table" report="Report.veeva_ai_actions_by_popularity__sys" description="Displays the top 3 most used agent actions" footer="">
+        <vault:position row="18" col="0" sizeX="9" sizeY="9" />
+        <vault:format showReportName="true" groupsToDisplay="3" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="agent_action_execution__sys.agent_action_label__sys" value="" />
+        </vault:series>
+        <vault:tableChartReportColumns showRecordDetails="false">
+            <vault:reportColumn key="grp_agent_action_execution__sys.agent_action_label__sys" label="Agent Action Execution &gt; Agent Action Label" property="data" />
+            <vault:reportColumn key="agent_action_execution__sys.object_count__v" label="Agent Action Execution &gt; Agent Action Execution Count" property="data" />
+        </vault:tableChartReportColumns>
+    </vault:chart>
+    <vault:chart name="least_used_agent_actions__c" label="Least Used Agent Actions" type="table" report="Report.veeva_ai_actions_least_used__sys" description="Displays the 3 least used agent actions" footer="">
+        <vault:position row="18" col="9" sizeX="9" sizeY="9" />
+        <vault:format showReportName="true" groupsToDisplay="3" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="agent_action_execution__sys.agent_action_label__sys" value="" />
+        </vault:series>
+        <vault:tableChartReportColumns showRecordDetails="false">
+            <vault:reportColumn key="grp_agent_action_execution__sys.agent_action_label__sys" label="Agent Action Execution &gt; Agent Action Label" property="data" />
+            <vault:reportColumn key="agent_action_execution__sys.object_count__v" label="Agent Action Execution &gt; Agent Action Execution Count" property="data" />
+        </vault:tableChartReportColumns>
+    </vault:chart>
+    <vault:chart name="total_agent_actions_by_week__c" label="Total Agent Actions by Week" type="line" report="Report.veeva_ai_actions_by_week_and_agent__sys" description="Trends the total number of agent actions being performed for each week" footer="">
+        <vault:position row="9" col="0" sizeX="9" sizeY="9" />
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Created Date (Week Ending)" yaxislabel="Record Count (Agent Action Execution)" />
+        <vault:series metric="RecordCount.agent_action_execution__sys___agent_instance__sys">
+            <vault:grouping key="agent_instance__sys.created_date__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="total_agent_actions_by_agent_and_week__c" label="Total Agent Actions by Agent and Week" type="column" report="Report.veeva_ai_actions_by_week_and_agent__sys" description="Displays a per week view of agent action usage to compare which actions are being used most often over time" footer="">
+        <vault:position row="9" col="9" sizeX="9" sizeY="9" />
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Created Date (Week Ending)" yaxislabel="Record Count (Agent Action Execution)" stacking="percent" />
+        <vault:series metric="RecordCount.agent_action_execution__sys___agent_instance__sys">
+            <vault:grouping key="agent_instance__sys.created_date__v" value="" />
+            <vault:grouping key="agent_instance__sys.agent_label__sys" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="daily_unique_users_total_agent_instanc__c" label="Daily Unique Users &amp; Total Agent Instances" type="combination" baseChartType="column" report="Report.veeva_ai_daily_unique_users__sys" description="Tracks the number of unique users using Vault AI each day and agent instances executed " footer="">
+        <vault:position row="0" col="0" sizeX="18" sizeY="9" />
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Created Date (Day)" yaxislabel="Unique User Count" secondaryYAxisLabel="Agent Instance Count" />
+        <vault:series metric="agent_instance__sys___owner__sys.id">
+            <vault:grouping key="agent_instance__sys.created_date__v" value="" />
+        </vault:series>
+        <vault:combinationMetrics>
+            <vault:additionalMetric metric="agent_instance__sys.object_count__v" primary="false" />
+        </vault:combinationMetrics>
+    </vault:chart>
+</vault:dashboard>

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate vt_notification_quiz_unlocked__v (
+   label('VT: Notify:TA Quiz Unlocked'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.training_assignment__v'),
+   subject('A quiz has been unlocked for ${Custom.quizUnlockedTrainingAssignmentName}.'),
+   notification('You can retake a quiz for ${Custom.quizUnlockedTrainingAssignmentLink}'),
+   email_body('<p>Dear ${recipientName},</p><p>A quiz for ${Custom.quizUnlockedTrainingAssignmentLink} has been unlocked.</p><p>Please go to Vault and retake a quiz.</p> <p>Access your vault here: <a href="${uiBaseExtUrl}">${vaultName}</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

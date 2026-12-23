@@ -1,0 +1,6 @@
+RECREATE Securityprofile qms_supplier_questionnaire_respondent__c (
+   label('QMS Supplier Questionnaire Respondent'),
+   active(true),
+   description('Security profile intended for the Supplier Questionnaire'),
+   permission_sets('qms_supplier_questionnaire_respondent__v')
+);

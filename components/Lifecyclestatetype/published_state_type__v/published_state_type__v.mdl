@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype published_state_type__v (
+   label('Published'),
+   active(true),
+   description('This state type will be used for inspection requests that have been published to inspectors.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.inspection_request_lifecycle__v'),
+   state_required(true)
+);

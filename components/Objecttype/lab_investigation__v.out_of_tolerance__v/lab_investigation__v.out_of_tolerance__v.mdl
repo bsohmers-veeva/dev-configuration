@@ -1,0 +1,327 @@
+RECREATE Objecttype lab_investigation__v.out_of_tolerance__v (
+   label('Out of Tolerance (OOT)'),
+   label_plural('Out of Tolerances (OOT)'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield additional_lab_testing_summary__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield amendment_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield calculation_comment__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield cancellation_reason_justification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield capa_plan_summary__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield collaborate_externally__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield comments__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield completed_lab_investigation__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield completed_lab_investigation_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield correct_calculations__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield correct_procedure__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield correct_raw_data__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield correct_sample1__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_closed__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield date_occurred__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield department__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield distributed_batch_impact__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield documentation_review_results__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield due_date__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield effectiveness_check_plan__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield existing_sample_retested__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield expiration_date_ok__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield external_collaborator__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield hypothesis_assessment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield impact__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield impact_analysis__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield impacted_areas__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield incorrect_procedure__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield initial_investigation_results_summary__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield instrument_comment__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield instrument_performed_to_specification__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield lab_investigation_conclusion__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield method_number__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield original_due_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owning_facility__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield phase_2_investigation_results_summary__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phase_ii_classification__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield preliminary_assessment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield previous_occurrence__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield priority__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield procedure_comment__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product_type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield reason_for_change_capture__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_check_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_check_result_state__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_issue_escalation__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield related_lab_deviation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield require_deviation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield require_effectiveness_check__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield sample_comment__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield sample_type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield sampling_procedures_review_completed__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield severity__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield source_record_deleted__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield times_in_initiated__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield title__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield trend_review__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield view_source_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction attachments_delete__sys(
+      action('lab_investigation__v.attachments_delete__sys')
+   ),
+   Typeaction attachments_edit__sys(
+      action('lab_investigation__v.attachments_edit__sys')
+   ),
+   Typeaction attachments_upload__sys(
+      action('lab_investigation__v.attachments_upload__sys')
+   ),
+   Typeaction attachments_view_download__sys(
+      action('lab_investigation__v.attachments_view_download__sys')
+   ),
+   Typeaction manage_sharing_settings__sys(
+      action('lab_investigation__v.manage_sharing_settings__sys')
+   ),
+   Typeaction secure_audit_trail__sys(
+      action('lab_investigation__v.secure_audit_trail__sys')
+   )
+);

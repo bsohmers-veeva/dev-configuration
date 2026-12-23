@@ -1,0 +1,21 @@
+RECREATE Picklist pharma_severity__v (
+   label('Pharma Severity'),
+   active(true),
+   Picklistentry minor__v(
+      value('Minor'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry major__v(
+      value('Major'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry critical__v(
+      value('Critical'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

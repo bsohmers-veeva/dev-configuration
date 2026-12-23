@@ -1,0 +1,14 @@
+RECREATE Page validation_test_script_page__v (
+   label('Validation Test Script Execution'),
+   active(true),
+   client_distribution(),
+   default_client_code('validation_test_script_page__v'),
+   description('The Test Script page is where a test can be performed on a particular Test Script.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.val.ui.controller.TestScriptExecutionPageController'),
+   url_path_name('validation-test-script-execution')
+);

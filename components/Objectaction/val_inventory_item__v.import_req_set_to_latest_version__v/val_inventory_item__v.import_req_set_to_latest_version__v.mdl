@@ -1,0 +1,8 @@
+RECREATE Objectaction val_inventory_item__v.import_req_set_to_latest_version__v (
+   label('Import Requirement Set to Latest Version'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.entity.ImportTemplateRequirementSetsToLatestVersionAction'),
+   active(true),
+   available_all_states(false)
+);

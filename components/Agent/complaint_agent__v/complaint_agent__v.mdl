@@ -1,0 +1,92 @@
+RECREATE Agent complaint_agent__v (
+   label('Complaint Agent'),
+   active(false),
+   agent_user('[agent]complaint_agent__v'),
+   class('Agentclass.com.veeva.vault.system.agent.BaseObjectAgent'),
+   description('This agent is responsible for supporting tasks throughout the lifecycle of a Complaint record such as generating narrative summaries for Investigations and CAPA Plans.'),
+   document_type(),
+   model_level('ADVANCED'),
+   object('Object.quality_event__qdm'),
+   object_type(),
+   objective(),
+   supplemental_objective(),
+   Agentaction ask_questions__v(
+      label('Ask Questions about the Complaint'),
+      active(true),
+      api_access(),
+      description('This action only applies to the following record sub_types: "Pharma Complaint" or "Complaint". This action does not apply to any Deviation sub_types. This action is used to answer specific questions about the record (eg: what is it about? when was it opened? who is responsible? what CAPA actions were taken?), provide overviews or insights, and check data quality or completeness.'),
+      hide_in_chat(true),
+      instructions(),
+      supplemental_instructions(),
+      support_chat(true),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   ),
+   Agentaction generate_capa_plan_summary__v(
+      label('Generate CAPA Plan Summary'),
+      active(true),
+      api_access(),
+      description('This action will generate a summary of corrective and preventative actions (CAPAs). This action is not responsible for answering general questions about the complaint or any related CAPAs, that are not related to the summary generation.'),
+      hide_in_chat(),
+      instructions(),
+      supplemental_instructions(),
+      support_chat(false),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   ),
+   Agentaction generate_investigation_summary__v(
+      label('Generate Investigation Summary'),
+      active(true),
+      api_access(),
+      description('This action will generate a summary of investigations. This action is not responsible for answering general questions about the complaint or its investigations that are not related to the summary generation.'),
+      hide_in_chat(),
+      instructions(),
+      supplemental_instructions(),
+      support_chat(false),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   ),
+   Agentactioncontext ask_questions_context__v(
+      label('Ask Questions Context'),
+      active(true),
+      action('Agentaction.ask_questions__v'),
+      agent('Agent.complaint_agent__v'),
+      context('Agentcontext.complaint_core_and_related_data__v')
+   ),
+   Agentactioncontext capa_plan_summary_context__v(
+      label('Generate CAPA Plan Summary Context'),
+      active(true),
+      action('Agentaction.generate_capa_plan_summary__v'),
+      agent('Agent.complaint_agent__v'),
+      context('Agentcontext.complaint_core_and_related_data__v')
+   ),
+   Agentactioncontext investigation_summary_context__v(
+      label('Generate Investigation Summary Context'),
+      active(true),
+      action('Agentaction.generate_investigation_summary__v'),
+      agent('Agent.complaint_agent__v'),
+      context('Agentcontext.complaint_core_and_related_data__v')
+   ),
+   Agentactiontool capa_plan_summary_output_tool__v(
+      label(),
+      active(false),
+      action('Agentaction.generate_capa_plan_summary__v'),
+      agent('Agent.complaint_agent__v'),
+      tool('Aitool.narrative_summary_response_output__v')
+   ),
+   Agentactiontool investigation_summary_output_tool__v(
+      label(),
+      active(false),
+      action('Agentaction.generate_investigation_summary__v'),
+      agent('Agent.complaint_agent__v'),
+      tool('Aitool.narrative_summary_response_output__v')
+   ),
+   Agentcontext complaint_core_and_related_data__v(
+      label('Complaint Core and Related Data'),
+      active(false),
+      always_include(false),
+      context_configuration(@Agentcontext.complaint_core_and_related_data__v.context_configuration.xml),
+      context_type('Aicontexttype.qms_object_data__v'),
+      description('This standard context provides comprehensive data to support agent execution across the entire Complaint lifecycle. It consists of all essential field values from the primary Complaint record, along with key field values from related records such as Investigations, Root Causes, CAPA Actions and more.')
+   )
+);

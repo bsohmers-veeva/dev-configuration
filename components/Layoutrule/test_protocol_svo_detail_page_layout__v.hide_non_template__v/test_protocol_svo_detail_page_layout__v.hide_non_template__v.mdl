@@ -1,0 +1,20 @@
+RECREATE Layoutrule test_protocol_svo_detail_page_layout__v.hide_non_template__v (
+   active(true),
+   description('Hide non-Template related fields if this test protocol is a template.'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('is_template__v'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls('executor__c'),
+   hide_fields('document__v',
+      'document_unbound__v',
+      'date_preapproved__v',
+      'date_postapproved__v',
+      'deliverable__v',
+      'copied_from_protocol__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Non-Template fields/controls'),
+   order(200)
+);

@@ -1,0 +1,26 @@
+RECREATE Picklist person_merge_history_status__v (
+   label('Person Merge History Status'),
+   active(true),
+   Picklistentry on_hold__v(
+      value('On Hold'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry ready_for_merge__v(
+      value('Ready for Merge'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry ready_for_retirement__v(
+      value('Ready for Retirement'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry person_deprecated__v(
+      value('Person Deprecated'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

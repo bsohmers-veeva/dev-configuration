@@ -1,0 +1,12 @@
+RECREATE Jobmetadata update_check_state_check_job__v (
+   label('Update Check State Check job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This sdk job is responsible for updating check state check roll up field'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.batchrelease.core.job.UpdateCheckStateCheckJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

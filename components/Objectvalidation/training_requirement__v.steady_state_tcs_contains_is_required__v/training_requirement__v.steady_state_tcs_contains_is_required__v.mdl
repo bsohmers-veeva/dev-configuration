@@ -1,0 +1,9 @@
+RECREATE Objectvalidation training_requirement__v.steady_state_tcs_contains_is_required__v (
+   label('Steady State TCS Contains is required'),
+   active(true),
+   expression('Not(And(additional_training_assignment_type__v = "steady_state_training_assignment__v",isBlank(steady_state_content_set_contains__v)))'),
+   description('This validation rule ensures that if Additional Training Assignment Type has a value, a value is also selected for Steady State Training Content Set Contains.'),
+   error_message('Missing value for Steady State Training Content Set Contains. Enter a value to continue.'),
+   error_location('assign_additional_training_assignment__v',
+      'steady_state_content_set_contains__v')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_test__v.lims_manually_complete_lab_test__v (
+   label('Manually Complete Lab Test'),
+   description('Manually complete execution of a test for a sample.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.testexecution.testexecutionpage.actions.ManuallyCompleteLabTest'),
+   active(true),
+   available_all_states(false)
+);

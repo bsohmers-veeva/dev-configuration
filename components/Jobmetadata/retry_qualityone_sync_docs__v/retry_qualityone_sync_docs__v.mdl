@@ -1,0 +1,12 @@
+RECREATE Jobmetadata retry_qualityone_sync_docs__v (
+   label('QualityOne-Training: Retry Sync Documents'),
+   active(true),
+   chunk_size(25),
+   continue_on_error(true),
+   description('A job to retry QualityOne To Training Documents Transfer/Sync for a User Exception Message.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.connections.qualityone.job.QualityOneSyncNonZipDocsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

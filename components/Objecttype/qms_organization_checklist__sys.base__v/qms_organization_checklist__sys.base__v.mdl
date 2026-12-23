@@ -1,0 +1,149 @@
+RECREATE Objecttype qms_organization_checklist__sys.base__v (
+   label('Base Organization Checklist'),
+   label_plural('Base Organization Checklists'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield ad_hoc_questions_allowed__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ad_hoc_sections_allowed__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield aggregate_checklists__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield checklist_design__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield checklist_type__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield field_matching_enabled__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield person_responsible__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield points__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield respondent__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield score__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield sum_score__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield target_object__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield translated_checklist__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield translation_reference__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield translation_versions__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield user_responsible__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield weightings_enabled__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield welcome_email_subject__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield welcome_email_text__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield welcome_notification_text__sys(
+      source('standard'),
+      required(false)
+   )
+);

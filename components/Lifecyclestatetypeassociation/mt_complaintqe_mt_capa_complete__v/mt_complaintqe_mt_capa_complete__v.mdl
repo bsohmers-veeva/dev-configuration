@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation mt_complaintqe_mt_capa_complete__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.mt_complaintqe_mt_capa_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.locked_state__v'),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

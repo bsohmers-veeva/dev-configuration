@@ -1,0 +1,8 @@
+RECREATE Objectaction batch_disposition__v.share_disposition__c (
+   label('Share Disposition'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.batchrelease.core.action.sharedisposition.ShareDispositionAction'),
+   active(true),
+   available_all_states(false)
+);

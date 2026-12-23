@@ -1,0 +1,37 @@
+RECREATE Integrationrule ehs_quality_documents__v (
+   label('EHS to Quality Documents'),
+   active(true),
+   connection('ehs_quality_connection__v'),
+   integration_point('ehs_quality_docs_inbound_intg_point__v'),
+   primary_query_object('documents'),
+   Fieldrule document_link__v(
+      label('Document Link'),
+      active(true),
+      query_object('documents'),
+      query_field('global_id__sys'),
+      target_object(),
+      target_object_field(),
+      target_docfield('Docfield.link__sys'),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('document_object_reference__sys'),
+      target_field_lookup()
+   ),
+   Fieldrule document_name__v(
+      label('Document Name'),
+      active(true),
+      query_object('documents'),
+      query_field('name__v'),
+      target_object(),
+      target_object_field(),
+      target_docfield('Docfield.name__v'),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type(),
+      target_field_lookup()
+   )
+);

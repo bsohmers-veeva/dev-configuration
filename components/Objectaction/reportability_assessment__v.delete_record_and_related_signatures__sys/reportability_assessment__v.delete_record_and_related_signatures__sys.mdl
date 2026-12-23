@@ -1,0 +1,8 @@
+RECREATE Objectaction reportability_assessment__v.delete_record_and_related_signatures__sys (
+   label('Delete record and related signatures'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.DeleteRecordAndRelatedSignatures'),
+   active(false),
+   available_all_states(true)
+);

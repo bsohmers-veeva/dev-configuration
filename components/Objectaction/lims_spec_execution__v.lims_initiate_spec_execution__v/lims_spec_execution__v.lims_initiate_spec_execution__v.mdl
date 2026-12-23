@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_spec_execution__v.lims_initiate_spec_execution__v (
+   label('Initiate Spec Execution'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.runtimegeneration.datageneration.actions.InitiateSpecExecution'),
+   active(true),
+   available_all_states(false)
+);

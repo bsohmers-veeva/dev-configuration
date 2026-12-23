@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate gen_spec_ex_no_effective_mapping__v (
+   label('Generate SpecExec:No effective SpecData'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_spec_execution__v'),
+   subject('Effective ${Custom.specDataLabel} not found during ${Custom.specExecLabel} generation'),
+   notification('${Custom.specDataMappingLabel} record contains a reference to a non-effective ${Custom.specDataLabel} version, ${Custom.specExecRecordLink} can not be mapped to ${Custom.specDataLabel}'),
+   email_body('${Custom.specDataMappingLabel} record contains a reference to a non-effective ${Custom.specDataLabel} version, ${Custom.specExecRecordLink} can not be mapped to ${Custom.specDataLabel}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

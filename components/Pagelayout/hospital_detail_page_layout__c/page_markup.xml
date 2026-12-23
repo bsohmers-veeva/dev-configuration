@@ -1,0 +1,37 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.hospital__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="hospital__v" />
+            <vault:field reference="address__v" />
+            <vault:field reference="address2__v" />
+            <vault:field reference="approval_conditions__v" />
+            <vault:field reference="cancellation_reasonjustification__v" />
+            <vault:field reference="city__v" />
+            <vault:field reference="country__v" />
+            <vault:field reference="date_cancelled__v" />
+            <vault:field reference="date_retired__v" />
+            <vault:field reference="last_audit_date__v" />
+            <vault:field reference="legal_name__v" />
+            <vault:field reference="phone__v" />
+            <vault:field reference="postal_code__v" />
+            <vault:field reference="qualification_date__v" />
+            <vault:field reference="state_address__v" />
+            <vault:field reference="zipcode__v" />
+            <vault:field reference="zip_extension__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

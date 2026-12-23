@@ -1,0 +1,32 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.quality_event_sent_notification__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="role_recipients__v" />
+            <vault:field reference="distribution_group_recipients__v" />
+            <vault:field reference="document_package__v" />
+            <vault:field reference="bounce_reason__v" />
+            <vault:field reference="email_message_id__v" />
+            <vault:field reference="message_id__v" />
+            <vault:field reference="message_template__v" />
+            <vault:field reference="en_enabled_record__v" />
+            <vault:field reference="recipient__v" />
+            <vault:field reference="reply_to__v" />
+            <vault:field reference="from__v" />
+            <vault:field reference="sent_by_user__v" />
+            <vault:field reference="sent_date__v" />
+            <vault:field reference="subject__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

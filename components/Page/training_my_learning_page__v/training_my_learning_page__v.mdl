@@ -1,0 +1,14 @@
+RECREATE Page training_my_learning_page__v (
+   label('Veeva Training Learner Homepage: My Learning Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('learner_home_page__v'),
+   description('The My Learning Page is a one-stop place for Learners to consume and interact with Training records. This page allows users to view open and completed Training Assignments and details about those Training Assignments.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.learnerhomepage.page.LearnerHomePage'),
+   url_path_name('my-learning')
+);

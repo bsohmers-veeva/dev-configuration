@@ -1,0 +1,11 @@
+RECREATE Picklist e_learning_quiz_status__v (
+   label('E-Learning Quiz Status'),
+   active(true),
+   Picklistentry quiz_locked__v(
+      value('Quiz Locked'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

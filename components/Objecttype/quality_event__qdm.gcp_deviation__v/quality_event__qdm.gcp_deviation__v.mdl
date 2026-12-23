@@ -1,0 +1,189 @@
+RECREATE Objecttype quality_event__qdm.gcp_deviation__v (
+   label('GCP Deviation'),
+   label_plural('GCP Deviations'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield amendment_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield awareness_date__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cancellation_reason_justification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield capa_required__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_record_link__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_record_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comments__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_closed__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_occurred__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield department__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description_translated__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield immediate_action_taken__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield investigation_summary_and_conclusion__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield original_due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield priority__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_for_change_capture__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_check_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_check_result_state__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_issue_escalation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield require_effectiveness_check__qdm(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_language__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield study__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_site__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield summary__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield supplier__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield target_language__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield title_translated__v(
+      source('standard'),
+      required(false)
+   )
+);

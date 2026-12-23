@@ -1,0 +1,12 @@
+RECREATE Jobmetadata push_risks_to_register__v (
+   label('Push Risks to Register'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job creates/updates Risk Event records in the specified Risk Registers from selected Assessment Risk Event records for the Push Risks to Register action'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.riskmanagement.job.PushRisksToRegister.PushRisksToRegisterJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

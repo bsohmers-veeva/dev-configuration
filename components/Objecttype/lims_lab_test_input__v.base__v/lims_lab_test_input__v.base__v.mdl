@@ -1,0 +1,117 @@
+RECREATE Objecttype lims_lab_test_input__v.base__v (
+   label('Base Lab Input'),
+   label_plural('Base Lab Inputs'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield amount__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield amount_units__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield asset__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield asset_family__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield consumable__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield consumable_family__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield consumable_family_object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lab_method_input__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield lab_sample__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield lab_test__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield lab_test_step__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield method_amount__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield order__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield required__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

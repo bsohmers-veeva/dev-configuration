@@ -1,0 +1,26 @@
+RECREATE Picklist exception_item_error_type__sys (
+   label('User Exception Item Error Type'),
+   active(true),
+   Picklistentry item_not_found__sys(
+      value('ITEM_NOT_FOUND'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry invalid_data__sys(
+      value('INVALID_DATA'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry reference_not_found__sys(
+      value('REFERENCE_NOT_FOUND'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry operation_not_allowed__sys(
+      value('OPERATION_NOT_ALLOWED'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

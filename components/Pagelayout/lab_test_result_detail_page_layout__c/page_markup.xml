@@ -1,0 +1,36 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.lims_test_result__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="committed__v" />
+            <vault:field reference="complete__v" />
+            <vault:field reference="data_entry_source__v" />
+            <vault:field reference="date_result__v" />
+            <vault:field reference="date_time_result__v" />
+            <vault:field reference="formatted_result__v" />
+            <vault:field reference="numeric_result__v" />
+            <vault:field reference="picklist__v" />
+            <vault:field reference="picklist_result__v" />
+            <vault:field reference="requires_authorization__v" />
+            <vault:field reference="revisions__v" />
+            <vault:field reference="sample__v" />
+            <vault:field reference="save_errors__v" />
+            <vault:field reference="spec_execution__v" />
+            <vault:field reference="test__v" />
+            <vault:field reference="test_definition__v" />
+            <vault:field reference="test_definition_result__v" />
+            <vault:field reference="test_step__v" />
+            <vault:field reference="text_result__v" />
+            <vault:field reference="value__v" />
+            <vault:field reference="order__v" />
+            <vault:field reference="invalid__v" />
+            <vault:field reference="recalculation_required__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

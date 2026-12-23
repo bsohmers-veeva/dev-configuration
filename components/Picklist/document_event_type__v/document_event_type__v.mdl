@@ -1,0 +1,26 @@
+RECREATE Picklist document_event_type__v (
+   label('Document Event Type'),
+   active(true),
+   Picklistentry enter_steady_state__v(
+      value('Enter Steady State'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry enter_obsolete_state__v(
+      value('Enter Obsolete State'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry enter_superseded_state__v(
+      value('Enter Superseded State'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry metadata_updated__v(
+      value('Metadata Updated'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist security_tree_assignment_source__sys (
+   label('Tree Assignment Source'),
+   active(true),
+   Picklistentry manual__sys(
+      value('Manual'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry user_reference_assignment__sys(
+      value('User Reference Assignment'),
+      order(1),
+      active(true)
+   ),
+   system_managed(true),
+   order_type('order_asc__sys')
+);

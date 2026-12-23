@@ -1,0 +1,12 @@
+RECREATE Jobmetadata add_disposition_job__v (
+   label('Add Disposition Checks Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This sdk job is responsible for adding a disposition checks to a disposition'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.batchrelease.core.job.AddDispositionJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

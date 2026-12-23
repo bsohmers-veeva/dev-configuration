@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate object_class_change_notify__v (
+   label('VT: Notify: Class Schedule Changed'),
+   active(true),
+   description('Created to message a Learner/Instructor when certain details of Class Schedule have changed.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.session__v'),
+   subject('Class schedule has changed for ${Custom.className}'),
+   notification('<p>Scheduling details have changed for ${Custom.className}.</p><p>Start Date: ${Object.start_date_time__v}  End Date: ${Object.end_date_time__v}  ${Object.location__v}</p><p>You can access your Class here: ${Custom.classLink}</p> <p>Add updated event to Calendar: ${Custom.iltCalendarLink}</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,14 @@
+RECREATE Page station_document_metadata_config_page__v (
+   label('Station Manager Configurations'),
+   active(true),
+   client_distribution(),
+   default_client_code('station_document_metadata_config_page__v'),
+   description('Station Manager Configurations allow an administrator to control what fields are displayed and the order of display for documents on a Station Device.'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.stationmanager.core.stationdocumentmetadata.page.StationDocumentMetadataPageController'),
+   url_path_name('station-document-metadata')
+);

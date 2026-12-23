@@ -1,0 +1,30 @@
+RECREATE Listlayout listlayout_val_discrepancy__v (
+   label('Listlayout for Discrepancy'),
+   active(true),
+   description('Listlayout to manage app controls for a Discrepancy'),
+   object('val_discrepancy__v'),
+   Listlayoutitem listlayout_val_discrepancy_attachments__v(
+      label(),
+      active(true),
+      control_label('Attachments'),
+      field_key(),
+      is_available(true),
+      is_editable(false),
+      layout_item_type('Control'),
+      object_control('Objectcontrol.listlayout_val_discrepancy_control__v'),
+      object_control_properties(),
+      omit_header_label()
+   ),
+   Listlayoutitem listlayout_val_discrepancy_steps__v(
+      label(),
+      active(true),
+      control_label('Impacted Test Steps'),
+      field_key(),
+      is_available(true),
+      is_editable(false),
+      layout_item_type('Control'),
+      object_control('Objectcontrol.val_discrepancy_impacted_steps__v'),
+      object_control_properties(),
+      omit_header_label()
+   )
+);

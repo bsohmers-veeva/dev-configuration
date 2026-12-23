@@ -1,0 +1,38 @@
+RECREATE Objectworkflow complete_evaluation_training_assignment__v (
+   label('Complete Evaluation Training Assignment'),
+   active(false),
+   object_lifecycles('Objectlifecycle.training_assignment_lifecycle__v'),
+   document_content_lifecycle(),
+   record_content_lifecycle(),
+   description('This workflow is initiated when a Training Assignment of type Evaluation Training Assignment is in the Assigned lifecycle state'),
+   auto_start(true),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('One'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   )
+);

@@ -1,0 +1,154 @@
+RECREATE Messagegroup qms_narrative_summary__v (
+   label('QMS Narrative Summary'),
+   active(true),
+   Message agent_object_alter_failure__v(
+      label(),
+      active(true),
+      default_value('Failed to update Primary Object on [${agentName}] due to: ${errorReasons}'),
+      system_managed(true)
+   ),
+   Message ask_questions_error__v(
+      label(),
+      active(true),
+      default_value('I''m sorry, I''m having trouble generating a response for this record right now.'),
+      system_managed(true)
+   ),
+   Message content_filter_agent_error__v(
+      label(),
+      active(true),
+      default_value('An error was encountered while processing the input. Please try again or contact your System Administrator if the issue persists.'),
+      system_managed(true)
+   ),
+   Message gen_summary_action_already_in_progress__v(
+      label(),
+      active(true),
+      default_value('This action is already in progress. Please wait for it to complete before retrying.'),
+      system_managed(true)
+   ),
+   Message gen_summary_ai_features_not_enabled__v(
+      label(),
+      active(true),
+      default_value('AI Features are not enabled on this Vault.'),
+      system_managed(true)
+   ),
+   Message gen_summary_inactive_action__v(
+      label(),
+      active(true),
+      default_value('This action is currently inactive.'),
+      system_managed(true)
+   ),
+   Message gen_summary_insufficient_permissions__v(
+      label(),
+      active(true),
+      default_value('Insufficient permissions to execute this action.'),
+      system_managed(true)
+   ),
+   Message gen_summary_non_supported_object__v(
+      label(),
+      active(true),
+      default_value('Summary generation is currently not available for this object.'),
+      system_managed(true)
+   ),
+   Message generate_summary_tooltip__v(
+      label(),
+      active(true),
+      default_value('Generate summary'),
+      system_managed(true)
+   ),
+   Message generating_content_msg__v(
+      label(),
+      active(true),
+      default_value('Generating Content'),
+      system_managed(true)
+   ),
+   Message invalid_context_exists__v(
+      label(),
+      active(true),
+      default_value('An invalid context exists on this Agent'),
+      system_managed(true)
+   ),
+   Message model_execution_error_generating_summary__v(
+      label(),
+      active(true),
+      default_value('An unexpected error occurred during the action execution. Please try again or contact your System Administrator if the issue persists.'),
+      system_managed(true)
+   ),
+   Message pending_summary_stale_alert_text__v(
+      label(),
+      active(true),
+      default_value('One or more fields on the record may have changed since the summary was last generated. Please review ''${fieldLabel}'' before saving.'),
+      system_managed(true)
+   ),
+   Message qms_context_resolution_not_allowed__v(
+      label(),
+      active(true),
+      default_value('QMS Object Data context can not be resolved for Object [${objectAndType}].'),
+      system_managed(true)
+   ),
+   Message review_pending_summary_helptext__v(
+      label(),
+      active(true),
+      default_value('Review generated content. This will replace current content.'),
+      system_managed(true)
+   ),
+   Message summary_canceled_status_msg__v(
+      label(),
+      active(true),
+      default_value('Canceled'),
+      system_managed(true)
+   ),
+   Message summary_character_limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('The summary exceeded the allowed character limit. Please try again or contact your System Administrator if the issue persists.'),
+      system_managed(true)
+   ),
+   Message summary_failed_status_msg__v(
+      label(),
+      active(true),
+      default_value('Error encountered. Please retry.'),
+      system_managed(true)
+   ),
+   Message summary_generation_inprogress_tooltip__v(
+      label(),
+      active(true),
+      default_value('Working on it...'),
+      system_managed(true)
+   ),
+   Message summary_success_status_msg__v(
+      label(),
+      active(true),
+      default_value('Success'),
+      system_managed(true)
+   ),
+   Message summary_timeout_status_msg__v(
+      label(),
+      active(true),
+      default_value('Action timed out. Please retry.'),
+      system_managed(true)
+   ),
+   Message timeout_error_generating_summary__v(
+      label(),
+      active(true),
+      default_value('The action took longer than expected to complete. Please try again or contact your System Administrator if the issue persists.'),
+      system_managed(true)
+   ),
+   Message unexpected_agent_configuration_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected Agent configuration error has occurred. Please try again or contact your System Administrator if the issue persists.'),
+      system_managed(true)
+   ),
+   Message unexpected_error_generating_summary__v(
+      label(),
+      active(true),
+      default_value('An unexpected system error occurred with the action. Please try again or contact your System Administrator if the issue persists.'),
+      system_managed(true)
+   ),
+   Message unsupported_action__v(
+      label(),
+      active(true),
+      default_value('The "${actionLabel}" action can not be executed on a record of this object and object type.'),
+      system_managed(true)
+   )
+);

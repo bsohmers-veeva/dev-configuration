@@ -1,0 +1,8 @@
+RECREATE Aicontexttype additional_information_context_type__sys (
+   label('Additional Information'),
+   active(true),
+   admin_configurable(true),
+   configuration_code('Aicontexttypeconfigurationcode.com.veeva.vault.system.context.AdditionalInformationConfigurationContextType'),
+   configuration_layout(@configuration_layout.xml),
+   runtime_code('Aicontexttyperuntimecode.com.veeva.vault.system.context.AdditionalInformationRuntimeContextType')
+);

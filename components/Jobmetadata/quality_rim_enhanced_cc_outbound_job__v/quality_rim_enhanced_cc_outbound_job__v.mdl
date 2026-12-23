@@ -1,0 +1,14 @@
+RECREATE Jobmetadata quality_rim_enhanced_cc_outbound_job__v (
+   label('QMS/RIM Enhanced Change Control Outbound Message Job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('This job informs the RIM Vault of updates to relevant records.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.connections.rim.job.RIMOutboundMessageJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

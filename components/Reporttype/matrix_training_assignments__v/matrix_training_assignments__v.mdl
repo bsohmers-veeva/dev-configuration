@@ -1,0 +1,9 @@
+RECREATE Reporttype matrix_training_assignments__v (
+   label('Matrix Training Assignments'),
+   active(true),
+   description(),
+   primary_object('curriculum__v.curriculum__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

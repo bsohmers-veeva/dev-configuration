@@ -1,0 +1,31 @@
+RECREATE Picklist tr_rules_properties__v (
+   label('Training Requirement Rules/Properties'),
+   active(true),
+   Picklistentry tr_has_quiz__v(
+      value('Training Requirement Has Quiz'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry tr_has_prereq__v(
+      value('Training Requirement Has Prerequisites'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry tr_has_substitutes__v(
+      value('Training Requirement Has Substitutes'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry tr_is_prereq__v(
+      value('Training Requirement Is A Prerequisite'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry tr_is_substitute__v(
+      value('Training Requirement Is A Substitute'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

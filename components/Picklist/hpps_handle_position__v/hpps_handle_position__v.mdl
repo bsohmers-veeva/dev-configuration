@@ -1,0 +1,26 @@
+RECREATE Picklist hpps_handle_position__v (
+   label('HACCP Plan Process Step Handle Position'),
+   active(true),
+   Picklistentry top__v(
+      value('Top'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry bottom__v(
+      value('Bottom'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry left__v(
+      value('Left'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry right__v(
+      value('Right'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

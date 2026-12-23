@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.qms_org_qualification__v.create_batch_disposition_items__c">
+            <lcActionLabelXmlIdentifier>Create Batch Disposition Items</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

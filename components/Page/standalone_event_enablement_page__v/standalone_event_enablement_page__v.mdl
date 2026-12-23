@@ -1,0 +1,14 @@
+RECREATE Page standalone_event_enablement_page__v (
+   label('Standalone Quality Event'),
+   active(true),
+   client_distribution(),
+   default_client_code('standalone_event_enablement_page__v'),
+   description('Quality Event Data Model Enablement'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qms.standaloneevent.page.controller.StandaloneEventEnablementPageController'),
+   url_path_name('standalone-event-enablement')
+);

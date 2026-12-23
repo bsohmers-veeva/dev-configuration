@@ -1,0 +1,26 @@
+RECREATE Vsmpicklist revise_obsolete__v (
+   label('Revise / Make Effective or Obsolete'),
+   active(true),
+   description('Defines revise / make effective or obsolete values used by change_authorization__v.revise_obsolete__v, including Revise / Make Effective and Make Obsolete, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.revise_obsolete__v'),
+   target_label('Revise or Obsolete'),
+   Vsmvalue make_obsolete__v(
+      label('Make Obsolete'),
+      active(true),
+      description('Indicates an intent to make the document Obsolete.'),
+      synonyms('Retire'),
+      target('make_obsolete__v'),
+      target_label('Make Obsolete')
+   ),
+   Vsmvalue needs_revision__v(
+      label('Revise / Make Effective'),
+      active(true),
+      description('Indicates an intent to create and release a new version of the document.'),
+      synonyms('New version',
+         'create new version',
+         'update'),
+      target('needs_revision__v'),
+      target_label('Needs Revision')
+   )
+);

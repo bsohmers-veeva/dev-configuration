@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_apqr_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_apqr_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.apqr__v'),
+      picklist(),
+      type('OBJECT')
+   )
+);

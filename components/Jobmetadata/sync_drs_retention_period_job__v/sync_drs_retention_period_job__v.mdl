@@ -1,0 +1,12 @@
+RECREATE Jobmetadata sync_drs_retention_period_job__v (
+   label('Sync Quality Document Retention Schedule Retention Period'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qualitydocs.documentretentionmanagement.job.SyncDrsRetentionPeriodJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

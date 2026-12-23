@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype retested_state_type__v (
+   label('Retested'),
+   active(true),
+   description('Transitory state type that applies the proper record changes during the retesting process. Will revert the record to a different correct state upon completion.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

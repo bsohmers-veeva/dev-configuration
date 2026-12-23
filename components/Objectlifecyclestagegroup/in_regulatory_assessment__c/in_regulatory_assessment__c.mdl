@@ -1,0 +1,29 @@
+RECREATE Objectlifecyclestagegroup in_regulatory_assessment__c (
+   label('Regulatory Activity Item'),
+   active(true),
+   description(),
+   object_lifecycle('Objectlifecycle.regulatory_activity_item_lifecycle__v'),
+   object_type('Objecttype.regulatory_activity_item__v.activity_product_change__v'),
+   Objectlifecyclestage in_regulatory_assessment__c(
+      label('In Regulatory Assessment'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.impact_identified_state__v',
+         'Objectlifecyclestate.in_assessment_state__v',
+         'Objectlifecyclestate.in_progress_state__v',
+         'Objectlifecyclestate.not_applicable__v',
+         'Objectlifecyclestate.planned_state__v',
+         'Objectlifecyclestate.waiting_for_reference_country_state__v'),
+      order(1)
+   ),
+   Objectlifecyclestage regulatory_decision_made__c(
+      label('Regulatory Decision Made'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.approved_ready_for_implementation_state__v',
+         'Objectlifecyclestate.completed_state__v',
+         'Objectlifecyclestate.not_approved_state__v',
+         'Objectlifecyclestate.partially_approved_state__v'),
+      order(2)
+   )
+);

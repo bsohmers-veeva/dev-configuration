@@ -1,0 +1,23 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.rc_insights_summary_data__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="field_1_name__v" />
+            <vault:field reference="field_1_value__v" />
+            <vault:field reference="field_2_name__v" />
+            <vault:field reference="field_2_value__v" />
+            <vault:field reference="summary_object__v" />
+            <vault:field reference="related_object__v" />
+            <vault:field reference="related_object_inbound_field__v" />
+            <vault:field reference="related_object_outbound_field__v" />
+            <vault:field reference="relationship_type__v" />
+            <vault:field reference="total__v" />
+            <vault:field reference="record_check_result__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

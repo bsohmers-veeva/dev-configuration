@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate aer_pdf_generation_failure__v (
+   label('AER PDF Generation Failure'),
+   active(true),
+   description('The notification sent to a user when an Adverse Event Report does not generate a pdf document'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.adverse_event_report__v'),
+   subject('Adverse Event Report ${Custom.AdverseEventReportName} Failure on the PDF document generation'),
+   notification('<p>Please note that an error occurred while generating the PDF document from Adverse Event Report ${Custom.AdverseEventReportType} ${Custom.AdverseEventReportLink}.</p> <p>${Custom.AdverseEventReportErrorMsgSummary}</p> <p>For the complete list of the errors, please refer to the notification sent to your email.</p>'),
+   email_body('<p>Please note that an error occurred while generating the PDF document from Adverse Event Report ${Custom.AdverseEventReportType} ${Custom.AdverseEventReportLink}.</p> <p>${Custom.AdverseEventReportErrorMsg}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

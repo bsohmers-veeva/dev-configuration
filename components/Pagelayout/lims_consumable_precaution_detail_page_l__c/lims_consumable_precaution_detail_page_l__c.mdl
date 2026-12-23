@@ -1,0 +1,8 @@
+RECREATE Pagelayout lims_consumable_precaution_detail_page_l__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Consumable Precaution Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

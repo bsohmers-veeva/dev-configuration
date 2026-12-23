@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype pending_complaints_state_type__v (
+   label('Pending Complaints'),
+   active(true),
+   description('This state type is for Complaint Intakes that has been assessed and promoted to Complaint but remains pending while the related Complaints are being processed.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.complaint_intake_lifecycle__v'),
+   state_required(true)
+);

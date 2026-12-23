@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_create_entity_version_job__v (
+   label('VAL: Create Entity Version'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Create a clone of the Entity Version record w/ all direct & outbound metadata copied'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.CreateValidationEntityVersionJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

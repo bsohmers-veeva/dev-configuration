@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate aggregate_calculations_failed__v (
+   label('Aggregate Calculations Failed'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_result__v'),
+   subject('Aggregate Calculations Failed'),
+   notification('Aggregate calculations failed for the following ${Custom.resultPluralLabel}: ${Custom.failedResultLinks}'),
+   email_body('${Custom.failedResultLinks}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

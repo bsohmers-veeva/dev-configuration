@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate vt_ilt_instructor_added_to_class__v (
+   label('VT: Notify: Added as Instructor to Class'),
+   active(true),
+   description('Created to message an Instructor when they’ve been added to the Instructor (internal) field on a Session.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.session__v'),
+   subject('You’ve been added as an Instructor to a Class for: ${Object.name__v}'),
+   notification('<p>You’re now the instructor of a Class for ${Object.name__v}. </p><p>Start Date: ${Object.start_date_time__v}  End Date: ${Object.end_date_time__v} </p><p>Location: ${Object.location__v}   </p><p>You can access your Class here: ${Custom.classScheduleLink} </p><p>Session Overview: ${Object.session_overview__v}</p> <p>${Custom.iltCalendarLink}</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

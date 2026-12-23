@@ -1,0 +1,8 @@
+RECREATE Pagelayout learner_role_depuser_role_setup_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Learner Role Dep-User Role Setup Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

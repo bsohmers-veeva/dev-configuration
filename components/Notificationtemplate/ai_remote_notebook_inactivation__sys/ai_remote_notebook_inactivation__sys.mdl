@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate ai_remote_notebook_inactivation__sys (
+   label('Remote AI Notebook Inactivation'),
+   active(true),
+   description('Notification sent when inactivating a Remote Notebook.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('AI Notebook ${notebookLabel} is inactive.'),
+   notification('
+       <p>Vault made the AI Notebook ${notebookLabel} inactive on ${inactivationDate} at ${inactivationTime}.</p>
+       <p>Users cannot ask questions in the ${notebookLabel} Notebook until it is active again.</p>
+       <p><b>Reason:</b> ${inactivationReason}</p>
+   '),
+   email_body('${notificationMessage}<p>Vault Name: ${vaultName} (ID: ${vaultId})</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

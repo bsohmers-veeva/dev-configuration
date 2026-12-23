@@ -1,0 +1,21 @@
+RECREATE Notificationtemplate qms_extcollab_goodbye_inv__v (
+   label('QMS External Collab Goodbye - Inv'),
+   active(true),
+   description('The email sent to a 3rd party collaborator when they are being inactivated by QMS Automation features.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.investigation__qdm'),
+   subject('Thank you for your collaboration: Goodbye from Veeva Vault'),
+   notification('As of now, you have completed all open tasks assigned to you, and your user account to our vault has been inactivated. We’ll reach out via other means to contact you regarding any additional actions needed. '),
+   email_body('<p>Thank you for your collaboration with MyCompany.
+
+${notificationMessage}
+
+You can learn more about this email and collaboration with MyCompany by clicking <a href="example.com">here.</a>
+
+<p>If you experience problems with the above link, or believe this email was sent in error, contact your contact team at MyCompany.
+
+<p>Should your expertise be needed again in the future, you will be contacted either directly by your contact team, or by Veeva Vault.</p>
+'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

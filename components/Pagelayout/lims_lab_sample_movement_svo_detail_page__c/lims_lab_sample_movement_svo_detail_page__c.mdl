@@ -1,0 +1,8 @@
+RECREATE Pagelayout lims_lab_sample_movement_svo_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Lab Sample Movement Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

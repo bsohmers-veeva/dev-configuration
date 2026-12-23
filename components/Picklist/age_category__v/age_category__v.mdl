@@ -1,0 +1,41 @@
+RECREATE Picklist age_category__v (
+   label('Age Category'),
+   active(true),
+   Picklistentry fetus__v(
+      value('Fetus'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry newborn__v(
+      value('Newborn'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry infant__v(
+      value('Infant'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry child__v(
+      value('Child'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry young_adult__v(
+      value('Young Adult'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry adult__v(
+      value('Adult'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry senior_citizen__v(
+      value('Senior Citizen'),
+      order(6),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

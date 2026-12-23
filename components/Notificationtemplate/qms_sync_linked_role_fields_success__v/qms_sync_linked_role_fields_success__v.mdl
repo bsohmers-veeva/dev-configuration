@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qms_sync_linked_role_fields_success__v (
+   label('QMS Sync Linked Role Fields Job Success'),
+   active(true),
+   description('Notification sent to inform an administrator that their requested job to sync linked field values of Quality Team Roles has completed successfully'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Sync Linked Role Fields Succeeded for Quality Team "${Custom.qualityTeamLabel}"'),
+   notification('<p>The job you requested to update Quality Team Roles'' linked fields with the current assignment value for that role updated all records successfully.</p> <p>You can view more information on which records were updated in the <a href="${Custom.jobLogLink}">complete job log</a>.</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

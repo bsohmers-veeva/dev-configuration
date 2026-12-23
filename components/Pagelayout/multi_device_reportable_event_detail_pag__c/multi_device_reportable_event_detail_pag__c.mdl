@@ -1,0 +1,8 @@
+RECREATE Pagelayout multi_device_reportable_event_detail_pag__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Multi Device Reportable Event Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

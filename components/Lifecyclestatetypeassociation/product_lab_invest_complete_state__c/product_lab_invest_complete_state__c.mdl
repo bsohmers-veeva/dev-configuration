@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation product_lab_invest_complete_state__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.product_lab_investigation_lifecycle__v'),
+   object_lifecycle_state(),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

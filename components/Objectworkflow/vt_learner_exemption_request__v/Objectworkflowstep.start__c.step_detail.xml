@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="wad" name="start__c">
+        <vwf:label>Start</vwf:label>
+        <vwf:controls>
+            <vwf:control name="part_learner_request_reviewer__c" label="Learner Request Reviewer" type="participant">
+                <vwf:vaultusergroups>
+                    <vwf:vaultusergroup reference="vault_owners__v" />
+                </vwf:vaultusergroups>
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+</vwf:stepdetails>

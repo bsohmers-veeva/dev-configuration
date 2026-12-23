@@ -1,0 +1,8 @@
+RECREATE Pagelayout gmp_deviation_state_layo__v (
+   active(false),
+   default_layout(false),
+   description('This is a sample standard layout illustrating a state-based view of a GMP deviation.  This layout can be used as a model and copied and modified to create custom layouts for other states'),
+   display_lifecycle_stages(false),
+   label('GMP Deviation State Layout'),
+   page_markup(@page_markup.xml)
+);

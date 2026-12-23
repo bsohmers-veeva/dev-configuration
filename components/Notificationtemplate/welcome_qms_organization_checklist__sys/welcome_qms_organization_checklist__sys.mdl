@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate welcome_qms_organization_checklist__sys (
+   label('Welcome: Organization Checklist'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component('Object.qms_organization_checklist__sys'),
+   subject('${Object.welcome_email_subject__sys}'),
+   notification('${Object.welcome_notification_text__sys}'),
+   email_body('<p>${recipientName},</p>
+
+  <p>${Object.welcome_email_text__sys}</p>
+
+  <p>${Object.name__v}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

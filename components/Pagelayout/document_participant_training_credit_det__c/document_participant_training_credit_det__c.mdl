@@ -1,0 +1,8 @@
+RECREATE Pagelayout document_participant_training_credit_det__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Document Participant Training Credit Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

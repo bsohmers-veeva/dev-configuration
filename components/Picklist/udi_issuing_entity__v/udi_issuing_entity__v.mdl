@@ -1,0 +1,36 @@
+RECREATE Picklist udi_issuing_entity__v (
+   label('UDI Issuing Entity'),
+   active(true),
+   Picklistentry na__v(
+      value('N/A'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry gs1__v(
+      value('GS1'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry hibcc__v(
+      value('HIBCC'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry iccbba__v(
+      value('ICCBBA'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry ifa__v(
+      value('IFA'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry eudamed__v(
+      value('EUDAMED'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

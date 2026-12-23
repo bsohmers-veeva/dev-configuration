@@ -1,0 +1,21 @@
+RECREATE Picklist completed_status_picklist__v (
+   label('Completed Status Picklist'),
+   active(true),
+   Picklistentry not_complete__v(
+      value('Not Complete'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry on_time__v(
+      value('On Time'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry late__v(
+      value('Late'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

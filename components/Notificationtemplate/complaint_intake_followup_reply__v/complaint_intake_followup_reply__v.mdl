@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate complaint_intake_followup_reply__v (
+   label('Complaint Intake Followup Email Reply'),
+   active(true),
+   description('Standard Notification Template used for Send Email Reply User Action'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.complaint_intake_followup_email__v'),
+   subject('${Custom.subject__v}'),
+   notification('${Custom.emailReplyText}<p>${Custom.email_body_text__v}</p><p>${Custom.documentPackageLink}</p>'),
+   email_body('${Custom.emailReplyText}<p>${Custom.email_body_text__v}</p><p>${Custom.documentPackageLink}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,11 @@
+RECREATE Sharingrule session_viewers__v (
+   label('Session Viewers'),
+   active(true),
+   description(),
+   object('session__v'),
+   criteria(),
+   Sharingrole viewer__v(
+      members('Group.all_internal_users__v',
+         'Group.read_only_users__v')
+   )
+);

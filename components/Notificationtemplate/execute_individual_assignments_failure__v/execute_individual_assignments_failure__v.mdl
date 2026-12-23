@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate execute_individual_assignments_failure__v (
+   label('VT:Notify:Execute Individual Assignments'),
+   active(true),
+   description('This notification is sent when processing an Individual Assignment Request has failed.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Execute Individual Assignments job has encountered errors'),
+   notification('<p>A job initiated by the System on your behalf has returned an error.</p> <p>Details: <ul> <li>Errors were encountered during the "Execute Individual Assignments" job.</li> <li>For more information, see the log available <a href=${Custom.jobHistoryLink}>here</a></li> </ul> </p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

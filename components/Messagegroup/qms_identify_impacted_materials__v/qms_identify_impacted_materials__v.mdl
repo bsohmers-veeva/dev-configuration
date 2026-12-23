@@ -1,0 +1,100 @@
+RECREATE Messagegroup qms_identify_impacted_materials__v (
+   label('QMS Identify Impacted Materials'),
+   active(true),
+   Message config_event_action_not_allowed__v(
+      label(),
+      active(true),
+      default_value('The Identify Impacted Materials Action cannot be used as an Event Action.'),
+      system_managed(true)
+   ),
+   Message config_mat_obj_types_help_text__v(
+      label(),
+      active(true),
+      default_value('Regulatory Change Item records will be created based on impacted materials or products associated to the input materials.'),
+      system_managed(true)
+   ),
+   Message config_material_object_types__v(
+      label(),
+      active(true),
+      default_value('Create Regulatory Change Items for the following Material object types:'),
+      system_managed(true)
+   ),
+   Message csv_error_rci_creation_failed__v(
+      label(),
+      active(true),
+      default_value('Regulatory Change Item could not be created, so this Downstream Change Control Material was not created.'),
+      system_managed(true)
+   ),
+   Message csv_error_records_not_rolled_back__v(
+      label(),
+      active(true),
+      default_value('The job did not complete successfully. Records created in other batches could not be rolled back and remain in the system.'),
+      system_managed(true)
+   ),
+   Message csv_header_record__v(
+      label(),
+      active(true),
+      default_value('Record'),
+      system_managed(true)
+   ),
+   Message csv_header_result__v(
+      label(),
+      active(true),
+      default_value('Result'),
+      system_managed(true)
+   ),
+   Message csv_result_failure__v(
+      label(),
+      active(true),
+      default_value('Failure'),
+      system_managed(true)
+   ),
+   Message csv_result_success__v(
+      label(),
+      active(true),
+      default_value('Success'),
+      system_managed(true)
+   ),
+   Message inactive_configured_object_type__v(
+      label(),
+      active(true),
+      default_value('Identify Impacted Materials Action Configuration Error:Object type(s) ${objectTypeLabels} of object [${objectLabel}] are inactive.'),
+      system_managed(true)
+   ),
+   Message inactive_field__v(
+      label(),
+      active(true),
+      default_value('Identify Impacted Materials Action Configuration Error: The field(s) ${fieldLabels} on object [${objectLabel}] are inactive.'),
+      system_managed(true)
+   ),
+   Message inactive_object__v(
+      label(),
+      active(true),
+      default_value('Identify Impacted Materials Action Configuration Error: The [${objectLabel}] object is inactive.'),
+      system_managed(true)
+   ),
+   Message inactive_object_type__v(
+      label(),
+      active(true),
+      default_value('Identify Impacted Materials Action Configuration Error: Object type(s) ${objectTypeLabels} of object [${objectLabel}] are inactive.'),
+      system_managed(true)
+   ),
+   Message invalid_qe_object_type__v(
+      label(),
+      active(true),
+      default_value('The "Identify Impacted Materials" action is not permitted on the configured object type.'),
+      system_managed(true)
+   ),
+   Message no_input_materials__v(
+      label(),
+      active(true),
+      default_value('No Materials are available. There are either no records or all records are inactive.'),
+      system_managed(true)
+   ),
+   Message types_disabled_on_object__v(
+      label(),
+      active(true),
+      default_value('Identify Impacted Materials Action Configuration Error: Types are disabled on the [${objectLabel}] object.'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,58 @@
+RECREATE Vsmentity qe_medtech_known_complaint__v (
+   label('MedTech Known Complaint (Quality Event)'),
+   active(false),
+   description('The object type on the Quality Event object to document a pre-approved, master record that documents a previously identified MedTech Complaint and characterized complaint type or failure mode for a product — including its associated risk assessment, hazard codes, investigation findings, root cause, and CAPA linkages. When a new incoming complaint matches the profile, it is associated (linked) to the profile, automatically inheriting the pre-approved content and relationships rather than requiring a fresh investigation and root cause analysis for each occurrence. This reuse mechanism reduces cycle times and ensures consistency for recurring, well-understood issues, while still allowing trending/volume monitoring to detect if the issue’s frequency or severity shifts beyond the known baseline.'),
+   synonyms('MedTech Known Issue'),
+   target('Objecttype.quality_event__qdm.medtech_known_complaint__v'),
+   target_label('MedTech Known Complaint (Quality Event)'),
+   Vsmfield material__v(
+      label('Material'),
+      active(false),
+      description('The specific commercial finished product or catalog item (ERP material number) identified in the customer complaint.  This field links the issue directly to the corresponding ERP material record, enabling rapid batch tracing, finished good trend analysis, and seamless cross-system integration.'),
+      example_values(),
+      synonyms(),
+      target('material__v'),
+      target_label('Material'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield name__v(
+      label('Name'),
+      active(false),
+      description('System-generated unique identifier or name for the quality event record. Typically an auto-numbered value used to reference and look up specific quality events. Use this field to search for or cite a specific event.'),
+      example_values(),
+      synonyms('event ID',
+         'record ID',
+         'event number',
+         'QE number'),
+      target('name__v'),
+      target_label('Name'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield object_type__v(
+      label('Quality Event Type'),
+      active(false),
+      description('This field drives the primary type of Quality Event the record is. The Quality Event Type is an object type of the object and used to differentiate one type of Quality Event from another.'),
+      example_values(),
+      synonyms('quality event type',
+         'event type',
+         'QE type',
+         'record type'),
+      target('object_type__v'),
+      target_label('Quality Event Type'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield source_complaint__v(
+      label('Source Complaint'),
+      active(false),
+      description('Used specifically with Known Complaint Profiles. This field is used to identify which Complaint record was used to create a Known Complaint record and enabled traceability between the Known Complaint and the Complaint from which it was created.'),
+      example_values(),
+      synonyms(),
+      target('source_complaint__v'),
+      target_label('Source Complaint'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

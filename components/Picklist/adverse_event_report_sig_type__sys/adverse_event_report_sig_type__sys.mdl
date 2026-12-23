@@ -1,0 +1,6 @@
+RECREATE Picklist adverse_event_report_sig_type__sys (
+   label('Adverse Event Report Signature Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,10 @@
+RECREATE Docfieldlayout periodic_review__c (
+   label('Periodic Review'),
+   active(true),
+   icon('UNDEFINED'),
+   order(6),
+   fields('Docfield.last_periodic_review_date__c',
+      'Docfield.next_periodic_review_date__c',
+      'Docfield.last_periodic_review_decision__c'),
+   panel('Documentpanel.doc_info_information__sys')
+);

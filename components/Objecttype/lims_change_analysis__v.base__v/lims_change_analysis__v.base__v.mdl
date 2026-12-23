@@ -1,0 +1,100 @@
+RECREATE Objecttype lims_change_analysis__v.base__v (
+   label('Base LIMS Change Analysis'),
+   label_plural('Base LIMS Change Analysis'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield change_analysis_blocked__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_items_effective_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield root_cause_sample_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield root_cause_spec_data__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield root_cause_test_definition__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typeaction lims_ca_completion_action__v(
+      action('lims_change_analysis__v.lims_ca_completion_action__v')
+   ),
+   Typeaction lims_ca_create_versions__v(
+      action('lims_change_analysis__v.lims_ca_create_versions__v')
+   ),
+   Typeaction lims_ca_effectiveness_check__v(
+      action('lims_change_analysis__v.lims_ca_effectiveness_check__v')
+   ),
+   Typeaction lims_ca_find_items__v(
+      action('lims_change_analysis__v.lims_ca_find_items__v')
+   ),
+   Typeaction lims_cancel_change_analysis__v(
+      action('lims_change_analysis__v.lims_cancel_change_analysis__v')
+   )
+);

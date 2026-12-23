@@ -1,0 +1,31 @@
+RECREATE Picklist val_change_reason__v (
+   label('Change Reason'),
+   active(true),
+   Picklistentry calculation_error__c(
+      value('Calculation Error'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry entry_error__c(
+      value('Entry Error'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry late_entry__c(
+      value('Late Entry'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry other__c(
+      value('Other'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry spelling_error__c(
+      value('Spelling Error'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

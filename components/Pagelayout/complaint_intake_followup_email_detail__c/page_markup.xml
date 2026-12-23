@@ -1,0 +1,35 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.complaint_intake_followup_email__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="complaint_intake_followup__v" />
+            <vault:field reference="email__v" />
+            <vault:field reference="direction__v" />
+            <vault:field reference="subject__v" />
+            <vault:field reference="email_body_text__v" />
+            <vault:field reference="email_body__v" />
+            <vault:field reference="email_reply_text__v" />
+            <vault:field reference="document_package__v" />
+            <vault:field reference="role_recipients__v" />
+            <vault:field reference="sent_by_user__v" />
+            <vault:field reference="replied_to_email__v" />
+            <vault:field reference="sent_date__v" />
+            <vault:field reference="received_date__v" />
+            <vault:field reference="original_sender_email__v" />
+            <vault:field reference="error_message__v" />
+            <vault:field reference="internal_recipients__v" />
+            <vault:field reference="cc_contacts__v" />
+            <vault:field reference="to__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

@@ -1,0 +1,16 @@
+RECREATE Picklist rounding_rule__v (
+   label('Rounding Rule'),
+   active(true),
+   Picklistentry usp__v(
+      value('USP'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry astm__v(
+      value('ASTM'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

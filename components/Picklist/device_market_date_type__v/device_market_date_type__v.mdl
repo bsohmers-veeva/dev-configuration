@@ -1,0 +1,31 @@
+RECREATE Picklist device_market_date_type__v (
+   label('Device Market Date Type'),
+   active(true),
+   Picklistentry first_declaration_of_conformity__v(
+      value('First declaration of conformity'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry the_device_first_ce_marked__v(
+      value('The device first CE marked'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry first_placed_on_the_market__v(
+      value('First placed on the market'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry first_put_into_service__v(
+      value('First put into service'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry if_software_date_first_made_available__v(
+      value('If software, date first made available'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

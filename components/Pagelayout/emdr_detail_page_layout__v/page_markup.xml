@@ -1,0 +1,120 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.adverse_event_report__v.emdr__v">
+    <vault:page label="Responsible People and Tasks" name="responsible_people_tasks_page__c">
+        <vault:section title="Help Section" name="help_content_section_control__c" reference="help_content_section_control__sys">
+            <vault:bind property="content" value="&lt;p&gt;Users that will participate in the process and timeline of their tasks performed to date&lt;/p&gt;" />
+            <vault:bind property="displayOnCreate" value="false" />
+        </vault:section>
+        <vault:section title="Quality Team" name="quality_team__c">
+            <vault:uiwidget name="quality_team_widget__v" />
+        </vault:section>
+    </vault:page>
+    <vault:page label="Report Details" name="report_details_page__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="vps_complaint__v" />
+                <vault:field reference="first_report__v" />
+                <vault:field reference="ae_severity__v" />
+                <vault:field reference="report_country__v" />
+                <vault:field reference="due_date__v" />
+                <vault:field reference="report_submitter__v" />
+                <vault:field reference="pdf_doc_submission__v" />
+                <vault:field reference="xml_doc_submission__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Report" name="report__c">
+        <vault:section title="A. Patient Information" name="vps_haforms_emdr_section_a__c" reference="vps_haforms_emdr_section__v">
+            <vault:bind property="customSection" value="eMDR Form - Section A" />
+        </vault:section>
+        <vault:section title="B. Adverse Event or Product Problem" name="vps_haforms_emdr_section_b__c" reference="vps_haforms_emdr_section__v">
+            <vault:bind property="customSection" value="eMDR Form - Section B" />
+        </vault:section>
+        <vault:section title="D. Suspect Medical Device" name="vps_haforms_emdr_section_d__c" reference="vps_haforms_emdr_section__v">
+            <vault:bind property="customSection" value="eMDR Form - Section D" />
+        </vault:section>
+        <vault:section title="E. Initial Reporter" name="vps_haforms_emdr_section_e__c" reference="vps_haforms_emdr_section__v">
+            <vault:bind property="customSection" value="eMDR Form - Section E" />
+        </vault:section>
+        <vault:section title="F. For Use By User Facility / Importer" name="vps_haforms_emdr_section_f__c" reference="vps_haforms_emdr_section__v">
+            <vault:bind property="customSection" value="eMDR Form - Section F" />
+        </vault:section>
+        <vault:section title="G. All Manufacturers" name="vps_haforms_emdr_section_g__c" reference="vps_haforms_emdr_section__v">
+            <vault:bind property="customSection" value="eMDR Form - Section G" />
+        </vault:section>
+        <vault:section title="H. Device Manufacturers Only" name="vps_haforms_emdr_section_h__c" reference="vps_haforms_emdr_section__v">
+            <vault:bind property="customSection" value="eMDR Form - Section H" />
+        </vault:section>
+    </vault:page>
+    <vault:page label="Validation Errors" name="validation_errors__c">
+        <vault:section title="Validation Errors" name="adverse_event_report_validations__c">
+            <vault:relatedObject relationship="adverse_event_report_validations__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:vqlFilterCriteria query="validation_type__v = 'validation_error__v' and status__v = 'active__v'" applyOnCreate="false" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="ha_section__v" width="200px" />
+                <vault:field reference="ha_field_name__v" width="200px" />
+                <vault:field reference="object_label__v" width="200px" />
+                <vault:field reference="field_label__v" width="200px" />
+                <vault:field reference="reason__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Truncation Errors" name="adverse_event_report_truncations__c">
+            <vault:relatedObject relationship="adverse_event_report_validations__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:vqlFilterCriteria query="validation_type__v = 'truncation_error__v' and status__v = 'active__v'" applyOnCreate="false" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="ha_section__v" width="200px" />
+                <vault:field reference="ha_field_name__v" width="200px" />
+                <vault:field reference="object_label__v" width="200px" />
+                <vault:field reference="field_label__v" width="200px" />
+                <vault:field reference="source_value__v" width="200px" />
+                <vault:field reference="mapped_value__v" width="200px" />
+                <vault:field reference="reason__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Attachments &amp; References" name="attachments_references_page__c">
+        <vault:section title="Documents" name="documents__c">
+            <vault:relatedDocument referenceField="adverse_event_report__v" preventDocumentAdd="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="document_number__v" width="200px" />
+                <vault:field reference="type__v" width="200px" />
+                <vault:field reference="subtype__v" width="200px" />
+                <vault:field reference="classification__v" width="200px" />
+                <vault:field reference="status__v" width="200px" />
+            </vault:relatedDocument>
+        </vault:section>
+        <vault:section title="Attachments" name="attachments__v">
+            <vault:attachments />
+        </vault:section>
+    </vault:page>
+    <vault:page label="Transmission" name="transmission_page__c">
+        <vault:section title="Transmission Details" name="transmission_details__c">
+            <vault:relatedObject relationship="transmissions__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="destination__v" width="200px" />
+                <vault:field reference="destination_id__v" width="200px" />
+                <vault:field reference="due_date__v" width="200px" />
+                <vault:field reference="file__v" width="200px" />
+                <vault:field reference="most_recent_response__v" width="200px" />
+                <vault:field reference="reason__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information_page__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Signatures" name="signatures__v">
+            <vault:relatedObject relationship="esig__sysr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="signature_name__sys" width="200px" />
+                <vault:field reference="signature_meaning__sys" width="200px" />
+                <vault:field reference="signature_status__sys" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+</vault:pages>

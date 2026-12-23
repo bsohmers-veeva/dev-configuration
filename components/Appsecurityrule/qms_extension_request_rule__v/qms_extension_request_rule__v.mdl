@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_extension_request_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_extension_request_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.extension_request__qdm'),
+      picklist(),
+      type('OBJECT')
+   )
+);

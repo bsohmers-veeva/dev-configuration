@@ -1,0 +1,694 @@
+RECREATE Messagegroup quality_qrm__v (
+   label('Quality QRM'),
+   active(true),
+   Message action_menu_compare_versions__v(
+      label(),
+      active(true),
+      default_value('Compare Versions'),
+      system_managed(true)
+   ),
+   Message action_menu_edit_mode_tooltip__v(
+      label(),
+      active(true),
+      default_value('Not available in Edit mode'),
+      system_managed(true)
+   ),
+   Message action_menu_reorder_mode_tooltip__v(
+      label(),
+      active(true),
+      default_value('Not available in Reorder mode'),
+      system_managed(true)
+   ),
+   Message action_menu_reset_frozen_columns__v(
+      label(),
+      active(true),
+      default_value('Reset Frozen Columns'),
+      system_managed(true)
+   ),
+   Message add_document__v(
+      label(),
+      active(true),
+      default_value('Add Document'),
+      system_managed(true)
+   ),
+   Message add_mitigation__v(
+      label(),
+      active(true),
+      default_value('Add Mitigation'),
+      system_managed(true)
+   ),
+   Message add_row_disabled_on_cell_edit__v(
+      label(),
+      active(true),
+      default_value('Not available while editing a cell'),
+      system_managed(true)
+   ),
+   Message added_in_current_version__v(
+      label(),
+      active(true),
+      default_value('Added in this version'),
+      system_managed(true)
+   ),
+   Message allow_users_to_override_columns__v(
+      label(),
+      active(true),
+      default_value('Allow users to override columns'),
+      system_managed(true)
+   ),
+   Message available_fields__v(
+      label(),
+      active(true),
+      default_value('Available Fields'),
+      system_managed(true)
+   ),
+   Message back_to_current_assessment__v(
+      label(),
+      active(true),
+      default_value('Back to Current Assessment'),
+      system_managed(true)
+   ),
+   Message back_to_heat_map__v(
+      label(),
+      active(true),
+      default_value('Back to Heat Map'),
+      system_managed(true)
+   ),
+   Message clone_row__v(
+      label(),
+      active(true),
+      default_value('Clone Row'),
+      system_managed(true)
+   ),
+   Message column_picker_available_columns__v(
+      label(),
+      active(true),
+      default_value('Available Columns'),
+      system_managed(true)
+   ),
+   Message column_picker_must_be_selected__v(
+      label(),
+      active(true),
+      default_value('must be selected'),
+      system_managed(true)
+   ),
+   Message column_picker_restore__v(
+      label(),
+      active(true),
+      default_value('Restore Default Columns'),
+      system_managed(true)
+   ),
+   Message column_picker_selected_columns__v(
+      label(),
+      active(true),
+      default_value('Selected Columns'),
+      system_managed(true)
+   ),
+   Message column_picker_title__v(
+      label(),
+      active(true),
+      default_value('Select Columns to Display'),
+      system_managed(true)
+   ),
+   Message completing_comparison__v(
+      label(),
+      active(true),
+      default_value('Completing comparison'),
+      system_managed(true)
+   ),
+   Message crfea_failures__v(
+      label(),
+      active(true),
+      default_value('failures'),
+      system_managed(true)
+   ),
+   Message crfea_limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('Limit Exceeded'),
+      system_managed(true)
+   ),
+   Message crfea_max_limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('You have selected more than the maximum limit of {0} records.'),
+      system_managed(true)
+   ),
+   Message crfea_please_try_again__v(
+      label(),
+      active(true),
+      default_value('Please try again.'),
+      system_managed(true)
+   ),
+   Message crfea_skipped__v(
+      label(),
+      active(true),
+      default_value('skipped'),
+      system_managed(true)
+   ),
+   Message crfea_states_action_param_label__v(
+      label(),
+      active(true),
+      default_value('${objectLabel} State(s)'),
+      system_managed(true)
+   ),
+   Message crfea_states_action_param_tooltip__v(
+      label(),
+      active(true),
+      default_value('Default lifecycle states used to filter ${targetLabel}'),
+      system_managed(true)
+   ),
+   Message crfea_successes__v(
+      label(),
+      active(true),
+      default_value('successes'),
+      system_managed(true)
+   ),
+   Message criticality__v(
+      label(),
+      active(true),
+      default_value('Criticality'),
+      system_managed(true)
+   ),
+   Message current_value__v(
+      label(),
+      active(true),
+      default_value('Current'),
+      system_managed(true)
+   ),
+   Message deselect_instruction__v(
+      label(),
+      active(true),
+      default_value('Delete ${count} related documents to proceed.'),
+      system_managed(true)
+   ),
+   Message discard_changes__v(
+      label(),
+      active(true),
+      default_value('Discard Changes'),
+      system_managed(true)
+   ),
+   Message duplicate_detected_in_target__v(
+      label(),
+      active(true),
+      default_value('Duplicate ${fieldLabel} detected in target ${objectLabel}.'),
+      system_managed(true)
+   ),
+   Message duplicate_risk_found__v(
+      label(),
+      active(true),
+      default_value('Duplicate Risk Found'),
+      system_managed(true)
+   ),
+   Message duplicate_rms_conflict__v(
+      label(),
+      active(true),
+      default_value('Cannot update Risk Matrix. There are duplicated Risk Matrix Setup records that have differing manually assigned values of Risk Level or Criticality Level. The groups of Risk Matrix Setup records with conflicts are ${rmsRecordsWithConflicts}. Ensure all Risk Matrix Setups with the same combination of Severity, Occurrence, and Detectability have the same values of Risk Level and Criticality Level or delete the duplicates to continue.'),
+      system_managed(true)
+   ),
+   Message edit_related_docs__v(
+      label(),
+      active(true),
+      default_value('Edit ${fieldLabel}'),
+      system_managed(true)
+   ),
+   Message error_assessment_history_not_linked__v(
+      label(),
+      active(true),
+      default_value('Assessment History not found or is not associated with this Risk Assessment.'),
+      system_managed(true)
+   ),
+   Message error_comparable_fields_load__v(
+      label(),
+      active(true),
+      default_value('Unable to retrieve the list of available fields. Please refresh the page and reach out to your admin if this issue persists.'),
+      system_managed(true)
+   ),
+   Message error_invalid_field_names__v(
+      label(),
+      active(true),
+      default_value('One or more selected fields are not valid to compare.'),
+      system_managed(true)
+   ),
+   Message error_message__v(
+      label(),
+      active(true),
+      default_value('Error Message'),
+      system_managed(true)
+   ),
+   Message error_multiple_risk_types_found__v(
+      label(),
+      active(true),
+      default_value('Configuration error detected. Multiple types of Risks found. Contact your administrator.'),
+      system_managed(true)
+   ),
+   Message error_no_permission_page__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to view this page.'),
+      system_managed(true)
+   ),
+   Message error_risk_assessment_not_found__v(
+      label(),
+      active(true),
+      default_value('Risk Assessment not found.'),
+      system_managed(true)
+   ),
+   Message error_too_many_records_to_compare__v(
+      label(),
+      active(true),
+      default_value('Too many records to compare. The maximum supported is ${maxRecords}.'),
+      system_managed(true)
+   ),
+   Message failed_create_record_missing_permissions__v(
+      label(),
+      active(true),
+      default_value('Failed to create ${objectLabel} because of missing permissions.'),
+      system_managed(true)
+   ),
+   Message failed_to_set_field_when_create_record__v(
+      label(),
+      active(true),
+      default_value('Failed to create ${objectLabel} because system failed to set ${fieldLabel}.'),
+      system_managed(true)
+   ),
+   Message fields_to_display_empty__v(
+      label(),
+      active(true),
+      default_value('Fields to display must not be empty'),
+      system_managed(true)
+   ),
+   Message filter_disabled_no_risks__v(
+      label(),
+      active(true),
+      default_value('At least one Risk is required to Apply Filters'),
+      system_managed(true)
+   ),
+   Message filter_disabled_unsaved_changes__v(
+      label(),
+      active(true),
+      default_value('Please Save your changes to Apply Filters'),
+      system_managed(true)
+   ),
+   Message filter_risks__v(
+      label(),
+      active(true),
+      default_value('Filter Risks'),
+      system_managed(true)
+   ),
+   Message flag_for_review__v(
+      label(),
+      active(true),
+      default_value('Flag for Review'),
+      system_managed(true)
+   ),
+   Message flagged__v(
+      label(),
+      active(true),
+      default_value('Flagged'),
+      system_managed(true)
+   ),
+   Message generate_heat_map__v(
+      label(),
+      active(true),
+      default_value('Generate Heat Map'),
+      system_managed(true)
+   ),
+   Message heatmap_disabled_risks_limit__v(
+      label(),
+      active(true),
+      default_value('Cannot generate heat map because there are more than 3000 Assessment Risks'),
+      system_managed(true)
+   ),
+   Message heatmap_disabled_when_ordering__v(
+      label(),
+      active(true),
+      default_value('Cannot generate heat map when ordering'),
+      system_managed(true)
+   ),
+   Message historical_risk_assessment__v(
+      label(),
+      active(true),
+      default_value('Historical Risk Assessment'),
+      system_managed(true)
+   ),
+   Message historical_value__v(
+      label(),
+      active(true),
+      default_value('Historical'),
+      system_managed(true)
+   ),
+   Message insert_row_above__v(
+      label(),
+      active(true),
+      default_value('Insert Row Above'),
+      system_managed(true)
+   ),
+   Message insert_row_below__v(
+      label(),
+      active(true),
+      default_value('Insert Row Below'),
+      system_managed(true)
+   ),
+   Message insufficient_permissions__v(
+      label(),
+      active(true),
+      default_value('Insufficient permissions'),
+      system_managed(true)
+   ),
+   Message invalid_risk_factor_value_and_weightage__v(
+      label(),
+      active(true),
+      default_value('Invalid ${riskFactorValueLabel} and ${weightageLabel} detected. Please update the ${riskFactorValueLabel} and try again.'),
+      system_managed(true)
+   ),
+   Message last_generated__v(
+      label(),
+      active(true),
+      default_value('Last Generated'),
+      system_managed(true)
+   ),
+   Message last_saved__v(
+      label(),
+      active(true),
+      default_value('Last saved'),
+      system_managed(true)
+   ),
+   Message limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('Limit Exceeded'),
+      system_managed(true)
+   ),
+   Message limit_reached__v(
+      label(),
+      active(true),
+      default_value('You have reached the maximum of ${limit} related documents.'),
+      system_managed(true)
+   ),
+   Message modify_selection__v(
+      label(),
+      active(true),
+      default_value('Modify Selection'),
+      system_managed(true)
+   ),
+   Message move_down__v(
+      label(),
+      active(true),
+      default_value('Move down'),
+      system_managed(true)
+   ),
+   Message move_to_bottom__v(
+      label(),
+      active(true),
+      default_value('Move to bottom'),
+      system_managed(true)
+   ),
+   Message move_to_top__v(
+      label(),
+      active(true),
+      default_value('Move to top'),
+      system_managed(true)
+   ),
+   Message move_up__v(
+      label(),
+      active(true),
+      default_value('Move up'),
+      system_managed(true)
+   ),
+   Message no_changes_to_save__v(
+      label(),
+      active(true),
+      default_value('No changes to save'),
+      system_managed(true)
+   ),
+   Message no_process_steps__v(
+      label(),
+      active(true),
+      default_value('No Process Steps'),
+      system_managed(true)
+   ),
+   Message no_risk_matrix__v(
+      label(),
+      active(true),
+      default_value('Cannot generate heatmap for Assessment ${assessmentId} because no Risk Matrix is selected.'),
+      system_managed(true)
+   ),
+   Message not_available_while_creating_row_tooltip__v(
+      label(),
+      active(true),
+      default_value('Not available while a new row is being created'),
+      system_managed(true)
+   ),
+   Message one_risk_required__v(
+      label(),
+      active(true),
+      default_value('At least one Risk with Risk Scores is required to Generate the Heat Map'),
+      system_managed(true)
+   ),
+   Message only_one_section_warning__v(
+      label(),
+      active(true),
+      default_value('Only one Assessment Risks section is supported per page.'),
+      system_managed(true)
+   ),
+   Message paste_row__v(
+      label(),
+      active(true),
+      default_value('Paste Row'),
+      system_managed(true)
+   ),
+   Message remove_flag__v(
+      label(),
+      active(true),
+      default_value('Remove Flag'),
+      system_managed(true)
+   ),
+   Message reorder_button__v(
+      label(),
+      active(true),
+      default_value('Reorder'),
+      system_managed(true)
+   ),
+   Message reorder_disabled_permissions__v(
+      label(),
+      active(true),
+      default_value('Remove all filters and ensure you have the correct permissions to reorder'),
+      system_managed(true)
+   ),
+   Message require_mitigations__v(
+      label(),
+      active(true),
+      default_value('Viewing Risks that Require Mitigations'),
+      system_managed(true)
+   ),
+   Message require_responses__v(
+      label(),
+      active(true),
+      default_value('Viewing Risks that Require Responses'),
+      system_managed(true)
+   ),
+   Message return__v(
+      label(),
+      active(true),
+      default_value('Return'),
+      system_managed(true)
+   ),
+   Message risk_already_exists__v(
+      label(),
+      active(true),
+      default_value('Risk already exists'),
+      system_managed(true)
+   ),
+   Message risk_builder_filter_button__v(
+      label(),
+      active(true),
+      default_value('Risk Builder Filter Button'),
+      system_managed(true)
+   ),
+   Message risk_matrix_setup_color_unassigned__v(
+      label(),
+      active(true),
+      default_value('Cannot generate heat map for Risk Matrix ${riskMatrixName} because ${riskMatrixName} is incomplete. ${riskMatrixName} has Risk Levels that do not have color assigned. Assign colors to each Risk Level to continue.'),
+      system_managed(true)
+   ),
+   Message risk_matrix_setup_criticality_unassigned__v(
+      label(),
+      active(true),
+      default_value('Cannot generate heat map for Risk Matrix ${riskMatrixName}  because ${riskMatrixName} is incomplete. ${riskMatrixName} does not have Criticality assigned to each possible scoring for Risks. Assign Criticality Scores and Criticality Levels to each Risk Matrix Setup in ${riskMatrixName} to continue.'),
+      system_managed(true)
+   ),
+   Message risk_matrix_setup_risk_level_unassigned__v(
+      label(),
+      active(true),
+      default_value('Cannot generate heat map for Risk Matrix ${riskMatrixName}  because ${riskMatrixName} is incomplete. ${riskMatrixName} does not have Risk Level assigned to each possible scoring for Risks. Assign Risk Levels to each Risk Matrix Setup in ${riskMatrixName} to continue.'),
+      system_managed(true)
+   ),
+   Message rows_not_saved_error__v(
+      label(),
+      active(true),
+      default_value('${numberOfErrorRows} row(s) were not saved due to errors'),
+      system_managed(true)
+   ),
+   Message saving__v(
+      label(),
+      active(true),
+      default_value('Saving'),
+      system_managed(true)
+   ),
+   Message search__v(
+      label(),
+      active(true),
+      default_value('Search'),
+      system_managed(true)
+   ),
+   Message select_document__v(
+      label(),
+      active(true),
+      default_value('Select Document'),
+      system_managed(true)
+   ),
+   Message select_fields_to_compare__v(
+      label(),
+      active(true),
+      default_value('Select Fields to Compare'),
+      system_managed(true)
+   ),
+   Message select_fields_to_compare_disabled__v(
+      label(),
+      active(true),
+      default_value('Please select at least ${minFieldCount} and no more than ${maxFieldCount} fields to continue.'),
+      system_managed(true)
+   ),
+   Message select_mitigation__v(
+      label(),
+      active(true),
+      default_value('Select Mitigation'),
+      system_managed(true)
+   ),
+   Message select_mitigation_type__v(
+      label(),
+      active(true),
+      default_value('Select Mitigation Type'),
+      system_managed(true)
+   ),
+   Message select_up_to_max_fields__v(
+      label(),
+      active(true),
+      default_value('Select up to ${maxFieldCount} fields for comparison'),
+      system_managed(true)
+   ),
+   Message selected_fields__v(
+      label(),
+      active(true),
+      default_value('Selected Fields'),
+      system_managed(true)
+   ),
+   Message to_mitigate__v(
+      label(),
+      active(true),
+      default_value('To Mitigate'),
+      system_managed(true)
+   ),
+   Message to_respond__v(
+      label(),
+      active(true),
+      default_value('To Respond'),
+      system_managed(true)
+   ),
+   Message to_review__v(
+      label(),
+      active(true),
+      default_value('${numberOfItemsToReview} To Review'),
+      system_managed(true)
+   ),
+   Message too_many_risk_levels__v(
+      label(),
+      active(true),
+      default_value('Cannot generate heat map for Risk Matrix ${riskMatrixName} because ${riskMatrixName} is not supported. ${riskMatrixName} has more than ${maxRiskLevel} Risk Levels.'),
+      system_managed(true)
+   ),
+   Message total_records_label__v(
+      label(),
+      active(true),
+      default_value('Total Records'),
+      system_managed(true)
+   ),
+   Message total_risks__v(
+      label(),
+      active(true),
+      default_value('Total Risks'),
+      system_managed(true)
+   ),
+   Message unsupported_dimension__v(
+      label(),
+      active(true),
+      default_value('Cannot generate heat map for Risk Matrix ${riskMatrixName} because ${riskMatrixName} is not supported. ${riskMatrixName} uses dimensions [${dimensions}]. Heat maps may only be generated for Risk Matrices that use Severity and Occurrence only or Severity, Occurrence, and Detectability.'),
+      system_managed(true)
+   ),
+   Message version_compare__v(
+      label(),
+      active(true),
+      default_value('Version Compare'),
+      system_managed(true)
+   ),
+   Message version_compare_added__v(
+      label(),
+      active(true),
+      default_value('Added'),
+      system_managed(true)
+   ),
+   Message version_compare_do_not_refresh_warning__v(
+      label(),
+      active(true),
+      default_value('Please do not refresh or close the page.'),
+      system_managed(true)
+   ),
+   Message version_compare_high_volume_warning__v(
+      label(),
+      active(true),
+      default_value('This process is taking longer than usual due to the high volume of records.'),
+      system_managed(true)
+   ),
+   Message version_compare_modified__v(
+      label(),
+      active(true),
+      default_value('Modified'),
+      system_managed(true)
+   ),
+   Message version_compare_unchanged__v(
+      label(),
+      active(true),
+      default_value('Unchanged'),
+      system_managed(true)
+   ),
+   Message view_historical_assessments__v(
+      label(),
+      active(true),
+      default_value('View Historical Assessments'),
+      system_managed(true)
+   ),
+   Message view_related_docs__v(
+      label(),
+      active(true),
+      default_value('View ${fieldLabel}'),
+      system_managed(true)
+   ),
+   Message viewing_all_risks__v(
+      label(),
+      active(true),
+      default_value('Viewing All Risks'),
+      system_managed(true)
+   ),
+   Message viewing_risks_flagged_for_review__v(
+      label(),
+      active(true),
+      default_value('Viewing Risks Flagged for Review'),
+      system_managed(true)
+   ),
+   Message viewing_risks_with__v(
+      label(),
+      active(true),
+      default_value('Viewing risks with ${filterDescription}'),
+      system_managed(true)
+   )
+);

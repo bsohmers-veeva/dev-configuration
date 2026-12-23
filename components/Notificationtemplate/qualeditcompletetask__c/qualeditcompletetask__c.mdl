@@ -1,0 +1,22 @@
+RECREATE Notificationtemplate qualeditcompletetask__c (
+   label('QUAL-Edit-CompleteTask'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('New Task: Edit "${docNameNoLink}"'),
+   notification('Edit the source file for ${docName} by checking it out and checking it back in when not in use.  You may check out the file any number of times.  Complete the task when you finish editing.'),
+   email_body('<p>You have been assigned a task for <b>${docName}</b>.  
+${notificationMessage}</p>
+
+
+<br><b>Task Information:</b><br>
+Due date: ${taskDueDate}<br>
+Document owner: ${docOwnerName}<br>
+Workflow owner: ${workflowInitiatorName}<br>
+Additional task instructions: ${taskInstructions}<br>
+
+<p>You can see all of your tasks on your Vault home page under <a href="${taskHome}">Tasks</a>.</p>'),
+   entity_type('document'),
+   notification_category('tasks__sys')
+);

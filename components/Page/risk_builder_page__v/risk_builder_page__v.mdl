@@ -1,0 +1,14 @@
+RECREATE Page risk_builder_page__v (
+   label('Risk Builder Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('risk_builder_page__v'),
+   description('Risk Builder Page'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qms.riskmanagement.assessmentriskssection.RiskBuilderPage'),
+   url_path_name('risk-builder')
+);

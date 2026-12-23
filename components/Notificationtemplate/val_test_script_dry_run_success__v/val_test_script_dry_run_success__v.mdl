@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_test_script_dry_run_success__v (
+   label('Val: Test Script Dry Run Copy Success'),
+   active(true),
+   description('The notification is sent to a user after a successful dry run copies of a given test script.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_test_script_svo__v'),
+   subject('Notification: Dry Run(s) of ${Custom.ValTriggeringTestScriptName} have been successfully copied'),
+   notification('<p>The Dry Run copy(s) of Test Script ${Custom.ValTriggeringTestScriptName} have successfully completed, the workflow has been started and have been assigned to the Dry Run Executor(s).</p>'),
+   email_body('<p>The Dry Run copy(s) of Test Script ${Custom.ValTriggeringTestScriptName} have successfully completed, the workflow has been started and have been assigned to the Dry Run Executor(s).</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

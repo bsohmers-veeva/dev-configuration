@@ -1,0 +1,41 @@
+RECREATE Picklist val_activity_type__v (
+   label('Activity Type'),
+   active(true),
+   Picklistentry initial_qualification_commissioning__v(
+      value('Initial Qualification / Commissioning'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry change_modification__v(
+      value('Change / Modification'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry periodic_review__v(
+      value('Periodic Review'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry commissioning__v(
+      value('Commissioning'),
+      order(3),
+      active(false)
+   ),
+   Picklistentry initial_qualification__v(
+      value('Initial Qualification'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry requalification__v(
+      value('Requalification'),
+      order(5),
+      active(false)
+   ),
+   Picklistentry monitoring__v(
+      value('Monitoring'),
+      order(6),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,41 @@
+RECREATE Picklist hhe_hazards__v (
+   label('HHE: Hazards'),
+   active(true),
+   Picklistentry lifethreatening__v(
+      value('Life-threatening'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry permanent_impairment_of_body_function__v(
+      value('Permanent impairment of body function'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry necessitates_medical_or_surgical_interve__v(
+      value('Necessitates medical or surgical intervention'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry temporary_or_reversible__v(
+      value('Temporary or reversible'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry limited__v(
+      value('Limited'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry no_adverse_health_consequences__v(
+      value('No adverse health consequences'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry hazard_cannot_be_assessed_with_the_data__v(
+      value('Hazard cannot be assessed with the data currently available'),
+      order(6),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

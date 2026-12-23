@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation issue_escalation_s_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.issue_escalation_sent_notif_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.sent_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

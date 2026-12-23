@@ -1,0 +1,97 @@
+RECREATE Objecttype curriculum_outcome_status__v.base__v (
+   label('Base Curriculum Outcome Status'),
+   label_plural('Base Curriculum Outcome Statuses'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield creation_rule_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield curriculum__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield curriculum_completion_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield curriculum_training_rule__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield curriculum_training_rule_set__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield fulfillment_status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield latest_automation_update__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learner_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield uniqueness_key__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield user__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield user_role__v(
+      source('standard'),
+      required(false)
+   )
+);

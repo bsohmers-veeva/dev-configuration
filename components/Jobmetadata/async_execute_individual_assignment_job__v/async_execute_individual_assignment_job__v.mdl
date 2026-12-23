@@ -1,0 +1,12 @@
+RECREATE Jobmetadata async_execute_individual_assignment_job__v (
+   label('Execute Individual Assignments'),
+   active(true),
+   chunk_size(50),
+   continue_on_error(true),
+   description('Associates Curricula to Individual Learner Roles because of the Execute Individual Assignments action'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.directassigncurricula.job.AsyncExecuteIndividualAssignmentJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

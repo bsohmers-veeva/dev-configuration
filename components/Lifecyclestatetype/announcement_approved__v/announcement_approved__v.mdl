@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype announcement_approved__v (
+   label('Approved State'),
+   active(true),
+   description(),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.announcement_lifecycle__v'),
+   state_required(true)
+);

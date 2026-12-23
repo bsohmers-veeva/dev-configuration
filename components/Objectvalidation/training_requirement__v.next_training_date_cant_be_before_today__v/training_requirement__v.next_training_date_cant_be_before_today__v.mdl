@@ -1,0 +1,9 @@
+RECREATE Objectvalidation training_requirement__v.next_training_date_cant_be_before_today__v (
+   label('Next Training Date cant be before today'),
+   active(true),
+   expression('Not(And(recurrence_type__v="absolute__v", next_training_date_recurrence__v < today()))'),
+   description('This validation rules ensures that Next Training Date (Recurrence) cannot be set to a value before today’s date.'),
+   error_message('Next Training Date (Recurrence) cannot be before today. Update Next Training Date (Recurrence) to continue.'),
+   error_location('next_training_date_recurrence__v',
+      'recurrence_type__v')
+);

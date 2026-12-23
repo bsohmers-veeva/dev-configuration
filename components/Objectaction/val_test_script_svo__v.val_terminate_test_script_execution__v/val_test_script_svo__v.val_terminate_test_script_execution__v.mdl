@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_script_svo__v.val_terminate_test_script_execution__v (
+   label('Terminate Test Execution'),
+   description('Terminate execution of a test script.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.script.TerminateTestScriptExecutionAction'),
+   active(true),
+   available_all_states(false)
+);

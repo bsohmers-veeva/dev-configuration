@@ -1,0 +1,73 @@
+RECREATE Objecttype action_step__v.base__v (
+   label('Base Action Step'),
+   label_plural('Base Action Steps'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield change_control__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield quality_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield step_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield step_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield step_status__v(
+      source('standard'),
+      required(false)
+   )
+);

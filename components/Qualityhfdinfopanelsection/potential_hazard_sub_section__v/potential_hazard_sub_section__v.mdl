@@ -1,0 +1,10 @@
+RECREATE Qualityhfdinfopanelsection potential_hazard_sub_section__v (
+   label('Potential Hazard Subsection'),
+   active(true),
+   description(),
+   hide_section(false),
+   max_fields(8),
+   object('Object.process_hazard_analysis__v'),
+   parent_section('Qualityhfdinfopanelsection.hazard_analysis_section__v'),
+   support_fields(true)
+);

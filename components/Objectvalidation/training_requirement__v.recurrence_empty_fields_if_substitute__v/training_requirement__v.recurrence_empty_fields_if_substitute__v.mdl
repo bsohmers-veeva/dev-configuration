@@ -1,0 +1,11 @@
+RECREATE Objectvalidation training_requirement__v.recurrence_empty_fields_if_substitute__v (
+   label('Recurrence: Empty Fields if Substitute'),
+   active(true),
+   expression('Not(And(is_a_substitute_tr__v = true, Or(Not(isBlank(assign_recurrence_before__v)), Not(isBlank(assign_recurrence_before_unit__v)), Not(isBlank(next_training_date_recurrence_formula__v)))))'),
+   description('If Is a Substitute Training Requirement = Yes, Assign Recurrence Before, Assign Recurrence Before Unit, and Next Training Date (Recurrence) Formula must be empty.'),
+   error_message('If Is a Substitute Training Requirement = Yes, Assign Recurrence Before, Assign Recurrence Before Unit, and Next Training Date (Recurrence) Formula must be empty. Update record to continue.'),
+   error_location('is_a_substitute_tr__v',
+      'assign_recurrence_before__v',
+      'assign_recurrence_before_unit__v',
+      'next_training_date_recurrence_formula__v')
+);

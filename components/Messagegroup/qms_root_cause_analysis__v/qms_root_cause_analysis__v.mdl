@@ -1,0 +1,52 @@
+RECREATE Messagegroup qms_root_cause_analysis__v (
+   label('QMS Root Cause Analysis'),
+   active(true),
+   Message controlling_field_missing__v(
+      label(),
+      active(true),
+      default_value('This field is disabled because it has a missing controlling field named "{0}". Please contact a Vault administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message create_update_object_error__v(
+      label(),
+      active(true),
+      default_value('Could not create/update [${objectName}] object records due to the following: ${errorMessages}'),
+      system_managed(true)
+   ),
+   Message create_update_object_type_error__v(
+      label(),
+      active(true),
+      default_value('Could not create/update [${objectName}] object type [${objectTypeApiName}] records due to the following: ${errorMessages}'),
+      system_managed(true)
+   ),
+   Message delete_object_error__v(
+      label(),
+      active(true),
+      default_value('Could not delete [${objectName}] object records due to the following: ${errorMessages}'),
+      system_managed(true)
+   ),
+   Message edit_to_view__v(
+      label(),
+      active(true),
+      default_value('Edit Field To View Content'),
+      system_managed(true)
+   ),
+   Message open_dialog_to_view__v(
+      label(),
+      active(true),
+      default_value('Open Dialog To View Content'),
+      system_managed(true)
+   ),
+   Message root_cause_object_type__v(
+      label(),
+      active(true),
+      default_value('Root Cause Object Type'),
+      system_managed(true)
+   ),
+   Message root_cause_yes_incomplete__v(
+      label(),
+      active(true),
+      default_value('This Root Cause Analysis Item is marked as a Root Cause. It must have all fields marked as Required populated.'),
+      system_managed(true)
+   )
+);

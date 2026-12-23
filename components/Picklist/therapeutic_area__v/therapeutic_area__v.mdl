@@ -1,0 +1,6 @@
+RECREATE Picklist therapeutic_area__v (
+   label('Therapeutic Area'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

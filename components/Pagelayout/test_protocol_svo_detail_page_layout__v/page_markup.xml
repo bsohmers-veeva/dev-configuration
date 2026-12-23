@@ -1,0 +1,50 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.val_test_protocol_svo__v">
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="title__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="deliverable__v" />
+            <vault:field reference="validation_inventory_item__v" />
+            <vault:field reference="validation_entity_version__v" />
+            <vault:field reference="is_template__v" />
+            <vault:control reference="val_app_test_protocol_user_control__v" name="author__c" label="Author" helpContent="Populate list of users from Validation Team members for: author__v">
+                <vault:bind property="fieldNameToControl" value="author__v" />
+            </vault:control>
+            <vault:control reference="val_app_test_protocol_user_control__v" name="executor__c" label="Lead Executor" helpContent="Populate list of users from Validation Team members for: executor__v">
+                <vault:bind property="fieldNameToControl" value="executor__v" />
+            </vault:control>
+            <vault:field reference="document__v" />
+            <vault:field reference="copied_from_protocol__v" />
+            <vault:field reference="date_preapproved__v" />
+            <vault:field reference="date_postapproved__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Test Scripts" name="test_scripts__c">
+        <vault:relatedObject relationship="val_test_scripts_svo__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="test_type__v" width="200px" />
+            <vault:field reference="title__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="author__v" width="200px" />
+            <vault:field reference="executor__v" width="200px" />
+            <vault:field reference="state__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="System Details" name="system_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="test_protocol_id__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

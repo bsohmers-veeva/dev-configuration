@@ -1,0 +1,16 @@
+RECREATE Picklist steady_state_content_set_contains__v (
+   label('Steady State Content Set Contains'),
+   active(true),
+   Picklistentry steady_state_version_only__v(
+      value('Steady State version for each Ready For Training document'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry steady_state_version_and_other_trainable__v(
+      value('Steady State version and other trainable documents'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

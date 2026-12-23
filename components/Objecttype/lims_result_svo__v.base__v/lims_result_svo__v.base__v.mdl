@@ -1,0 +1,191 @@
+RECREATE Objecttype lims_result_svo__v.base__v (
+   label('Base Lab Result'),
+   label_plural('Base Lab Results'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield actual_data_entry_method__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield based_on__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield batch__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield calculation_formula__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complete__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield converted_number_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield data_entry_method__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield date_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield datetime_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield decimal_places__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield formatted_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lab_sample__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lab_test__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield notation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield order__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield out_of_control__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield out_of_specification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield picklist__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield picklist_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield previously_out_of_specification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield required__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield revisions__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield rounding_rule__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield save_errors__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield significant_figures__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield test_step__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield text_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unit_of_measure__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction delete_record_and_related_signatures__sys(
+      action('lims_result_svo__v.delete_record_and_related_signatures__sys')
+   ),
+   Typeaction lims_view_history__v(
+      action('lims_result_svo__v.lims_view_history__v')
+   )
+);

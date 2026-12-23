@@ -1,0 +1,14 @@
+RECREATE Page share_disposition_page__v (
+   label('Share Disposition Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('batchrelease_share_disposition_page__v'),
+   description('The Share Disposition Page allows users to view and download disposition documents.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.batchrelease.page.controller.ShareDispositionPageController'),
+   url_path_name('share-disposition')
+);

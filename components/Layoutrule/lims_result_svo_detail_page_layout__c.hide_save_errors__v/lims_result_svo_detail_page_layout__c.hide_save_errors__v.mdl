@@ -1,0 +1,15 @@
+RECREATE Layoutrule lims_result_svo_detail_page_layout__c.hide_save_errors__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('TRUE'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('save_errors__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Save Errors'),
+   order(100)
+);

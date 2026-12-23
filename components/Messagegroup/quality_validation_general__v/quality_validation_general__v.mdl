@@ -1,0 +1,760 @@
+RECREATE Messagegroup quality_validation_general__v (
+   label('Quality Validation General'),
+   active(true),
+   Message acceptance_criteria__v(
+      label(),
+      active(true),
+      default_value('Acceptance Criteria'),
+      system_managed(true)
+   ),
+   Message actual__v(
+      label(),
+      active(true),
+      default_value('Actual'),
+      system_managed(true)
+   ),
+   Message add_col_header__v(
+      label(),
+      active(true),
+      default_value('Add Column Header'),
+      system_managed(true)
+   ),
+   Message add_step_rows__v(
+      label(),
+      active(true),
+      default_value('Add Step Rows'),
+      system_managed(true)
+   ),
+   Message all_activities__v(
+      label(),
+      active(true),
+      default_value('All ${object.label_plural#val_activity__v}'),
+      system_managed(true)
+   ),
+   Message allowed__v(
+      label(),
+      active(true),
+      default_value('Allowed'),
+      system_managed(true)
+   ),
+   Message arc_fo_invalid_param_error__v(
+      label(),
+      active(true),
+      default_value('The parameter provided for the Activity Requirements Content Generator is invalid.'),
+      system_managed(true)
+   ),
+   Message arc_fo_min_check_no_perm__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to view the data required to generate this report. Please contact your administrator for support.'),
+      system_managed(true)
+   ),
+   Message attachment_table_title__v(
+      label(),
+      active(true),
+      default_value('Test Step Attachments'),
+      system_managed(true)
+   ),
+   Message attachment_table_warning__v(
+      label(),
+      active(true),
+      default_value('Only image attachments under 10 MB are embedded in the document. All other files must be downloaded separately.'),
+      system_managed(true)
+   ),
+   Message attachments__v(
+      label(),
+      active(true),
+      default_value('Attachments'),
+      system_managed(true)
+   ),
+   Message blank_others__v(
+      label(),
+      active(true),
+      default_value('+${count} other(s).'),
+      system_managed(true)
+   ),
+   Message by_exe_on_datetime__v(
+      label(),
+      active(true),
+      default_value('By ${executor} on ${datetime}'),
+      system_managed(true)
+   ),
+   Message col_ac_help_text__v(
+      label(),
+      active(true),
+      default_value('Define the rules for valid entries (such as percentage range or upper/lower limits). Leave the value field blank if you do not want to enforce acceptance criteria for this column.'),
+      system_managed(true)
+   ),
+   Message col_attachments_help_text__v(
+      label(),
+      active(true),
+      default_value('Choose whether executors are allowed, required, or forbidden to upload files along with each row in the table.'),
+      system_managed(true)
+   ),
+   Message col_comments_help_text__v(
+      label(),
+      active(true),
+      default_value('Control whether executors can leave additional text notes or context alongside this specific row execution.'),
+      system_managed(true)
+   ),
+   Message col_def_initial_save__v(
+      label(),
+      active(true),
+      default_value('Define your columns below. Click Save to view the table and continue drafting this step by adding rows.'),
+      system_managed(true)
+   ),
+   Message col_header_label__v(
+      label(),
+      active(true),
+      default_value('Column Header Label'),
+      system_managed(true)
+   ),
+   Message col_label_help_text__v(
+      label(),
+      active(true),
+      default_value('Enter the name or title of the column exactly as it should appear to the executors.'),
+      system_managed(true)
+   ),
+   Message col_settings_help_text__v(
+      label(),
+      active(true),
+      default_value('Configure the requiredness for this column, such as making it required, optional, or disabled if applicable.'),
+      system_managed(true)
+   ),
+   Message col_type__v(
+      label(),
+      active(true),
+      default_value('Column Type'),
+      system_managed(true)
+   ),
+   Message col_type_help_text__v(
+      label(),
+      active(true),
+      default_value('Select the format of the data expected in this column from the available dropdown options.'),
+      system_managed(true)
+   ),
+   Message col_unit_help_text__v(
+      label(),
+      active(true),
+      default_value('Set a default unit of measurement (e.g., mm, kg, 180°C) to automatically apply to all rows. You can override this unit on individual rows later.'),
+      system_managed(true)
+   ),
+   Message col_verdict_help_text__v(
+      label(),
+      active(true),
+      default_value('Control whether executors must assign a specific verdict (e.g., Pass, Fail, N/A) for each row, or simply use a ''Complete'' button.'),
+      system_managed(true)
+   ),
+   Message column__v(
+      label(),
+      active(true),
+      default_value('Column'),
+      system_managed(true)
+   ),
+   Message column_contains_values__v(
+      label(),
+      active(true),
+      default_value('Column contains values'),
+      system_managed(true)
+   ),
+   Message column_def_delete_warning__v(
+      label(),
+      active(true),
+      default_value('Deleting this column will discard current content upon saving. Do you wish to continue?'),
+      system_managed(true)
+   ),
+   Message column_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Column limit reached'),
+      system_managed(true)
+   ),
+   Message comments__v(
+      label(),
+      active(true),
+      default_value('Comments'),
+      system_managed(true)
+   ),
+   Message comments_allowed__v(
+      label(),
+      active(true),
+      default_value('Comments Allowed'),
+      system_managed(true)
+   ),
+   Message comments_disabled__v(
+      label(),
+      active(true),
+      default_value('Comments Disabled'),
+      system_managed(true)
+   ),
+   Message copy_req_states_tooltip__v(
+      label(),
+      active(true),
+      default_value('Specify requirement states to copy traced ${object.label_plural#val_requirement_svo__v} according to the ${object.label#val_requirement_svo__v}''s lifecycle state. If there is no specified state, Vault clones all traced ${object.label_plural#val_requirement_svo__v}.'),
+      system_managed(true)
+   ),
+   Message copying_activity_banner_msg__v(
+      label(),
+      active(true),
+      default_value('Copying this ${object.label#val_activity__v}, you will receive a notification when this operation completes.'),
+      system_managed(true)
+   ),
+   Message create_act_from_src_help_text__v(
+      label(),
+      active(true),
+      default_value('Traced ${object.label_plural#val_requirement_svo__v} are only copied if the entity for the new ${object.label#val_activity__v} is the same as the source.'),
+      system_managed(true)
+   ),
+   Message deep_copy_already_in_progress__v(
+      label(),
+      active(true),
+      default_value('A deep copy operation is already in progress for this Entity. Please wait for the operation to complete before trying again.'),
+      system_managed(true)
+   ),
+   Message deep_copy_script_deliverable_empty__v(
+      label(),
+      active(true),
+      default_value('Unable to proceed because the ${object.field.label#val_test_script_svo__v.deliverable__v} is empty.'),
+      system_managed(true)
+   ),
+   Message default_unit__v(
+      label(),
+      active(true),
+      default_value('Default Unit'),
+      system_managed(true)
+   ),
+   Message delete_column_header_error__v(
+      label(),
+      active(true),
+      default_value('Unable to delete column headers:'),
+      system_managed(true)
+   ),
+   Message delete_column_limit_warning__v(
+      label(),
+      active(true),
+      default_value('Table must have at least one column.'),
+      system_managed(true)
+   ),
+   Message delete_row_confirmation__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete this row?'),
+      system_managed(true)
+   ),
+   Message delete_table_row_warning__v(
+      label(),
+      active(true),
+      default_value('Table must have at least one row.'),
+      system_managed(true)
+   ),
+   Message dialog_warning_message__v(
+      label(),
+      active(true),
+      default_value('Note: Traced ${object.label_plural#val_requirement_svo__v} are only copied if the entity for the new ${object.label#val_activity__v} is the same as the source activity.'),
+      system_managed(true)
+   ),
+   Message duplicate_error__v(
+      label(),
+      active(true),
+      default_value('Unable to save as there is a duplicate.'),
+      system_managed(true)
+   ),
+   Message duplicate_table_row_number__v(
+      label(),
+      active(true),
+      default_value('Unable to save because a row with row number ${rowNumber} already exists in this table.'),
+      system_managed(true)
+   ),
+   Message edit_column_field_label__v(
+      label(),
+      active(true),
+      default_value('Edit Column ${columnNumber}'),
+      system_managed(true)
+   ),
+   Message edit_columns__v(
+      label(),
+      active(true),
+      default_value('Edit Columns'),
+      system_managed(true)
+   ),
+   Message edit_columns_warning__v(
+      label(),
+      active(true),
+      default_value('Save the step to edit columns.'),
+      system_managed(true)
+   ),
+   Message embed_rip_warning__v(
+      label(),
+      active(true),
+      default_value('Only image type reference instructions under 10 MB can be embedded.'),
+      system_managed(true)
+   ),
+   Message executed__v(
+      label(),
+      active(true),
+      default_value('Executed'),
+      system_managed(true)
+   ),
+   Message executor__v(
+      label(),
+      active(true),
+      default_value('Executor'),
+      system_managed(true)
+   ),
+   Message existing_activities__v(
+      label(),
+      active(true),
+      default_value('Existing ${object.label_plural#val_activity__v} Only'),
+      system_managed(true)
+   ),
+   Message expected__v(
+      label(),
+      active(true),
+      default_value('Expected'),
+      system_managed(true)
+   ),
+   Message file_name__v(
+      label(),
+      active(true),
+      default_value('File Name'),
+      system_managed(true)
+   ),
+   Message fixed_range__v(
+      label(),
+      active(true),
+      default_value('(±${number} of Expected)'),
+      system_managed(true)
+   ),
+   Message generating_zip_banner__v(
+      label(),
+      active(true),
+      default_value('Generating a zip file for the test script’s test step and/or discrepancy attachments.  You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message include_activities_from__v(
+      label(),
+      active(true),
+      default_value('Include ${object.label_plural#val_activity__v} From'),
+      system_managed(true)
+   ),
+   Message include_activities_from_tooltip__v(
+      label(),
+      active(true),
+      default_value('Select an option to include which ${object.label_plural#val_activity__v} will be included from a search dialog.'),
+      system_managed(true)
+   ),
+   Message insufficient_configuration_error__v(
+      label(),
+      active(true),
+      default_value('Unable to proceed due to missing configuration. Please contact the admin for support.'),
+      system_managed(true)
+   ),
+   Message invalid_file_format_err__v(
+      label(),
+      active(true),
+      default_value('The file must be in .xlsx format.'),
+      system_managed(true)
+   ),
+   Message invalid_value__v(
+      label(),
+      active(true),
+      default_value('Invalid value.'),
+      system_managed(true)
+   ),
+   Message large_record_operation_warning__v(
+      label(),
+      active(true),
+      default_value('Applying changes to a large number of records may take a few moments. Please wait until the process is complete.'),
+      system_managed(true)
+   ),
+   Message limits__v(
+      label(),
+      active(true),
+      default_value('Limits'),
+      system_managed(true)
+   ),
+   Message lower_limit__v(
+      label(),
+      active(true),
+      default_value('(≥ -${number} of Expected)'),
+      system_managed(true)
+   ),
+   Message lower_limit_oos_tooltip__v(
+      label(),
+      active(true),
+      default_value('Actual result should be equal to or greater than ${limit}.'),
+      system_managed(true)
+   ),
+   Message number_max_value_validation__v(
+      label(),
+      active(true),
+      default_value('Please enter a value less than or equal to ${max}.'),
+      system_managed(true)
+   ),
+   Message number_min_value_validation__v(
+      label(),
+      active(true),
+      default_value('Please enter a value greater than or equal to ${min}.'),
+      system_managed(true)
+   ),
+   Message number_validation__v(
+      label(),
+      active(true),
+      default_value('Please enter a valid number.'),
+      system_managed(true)
+   ),
+   Message only_incl_last_runs_label__v(
+      label(),
+      active(true),
+      default_value('Only include last runs of ${object.label_plural#val_test_protocol_svo__v} and ${object.label_plural#val_test_script_svo__v}'),
+      system_managed(true)
+   ),
+   Message only_incl_last_runs_tooltip__v(
+      label(),
+      active(true),
+      default_value('Check this option to only copy last runs of ${object.label_plural#val_test_protocol_svo__v} and ${object.label_plural#val_test_script_svo__v}. If unchecked, all ${object.label_plural#val_test_protocol_svo__v} and ${object.label_plural#val_test_script_svo__v} will be copied.'),
+      system_managed(true)
+   ),
+   Message percentage_range__v(
+      label(),
+      active(true),
+      default_value('(±${number}% of Expected)'),
+      system_managed(true)
+   ),
+   Message prompt_limit_reached_error__v(
+      label(),
+      active(true),
+      default_value('Maximum limit reached: ${limit} prompts per step and ${limit} columns per table'),
+      system_managed(true)
+   ),
+   Message qualityvalteamwarningcontrol_label__v(
+      label(),
+      active(true),
+      default_value('Validation Team Warning Control'),
+      system_managed(true)
+   ),
+   Message range_oos_tooltip__v(
+      label(),
+      active(true),
+      default_value('Actual result should be in a range of ${lowerBound} – ${upperBound}.'),
+      system_managed(true)
+   ),
+   Message ranges__v(
+      label(),
+      active(true),
+      default_value('Ranges'),
+      system_managed(true)
+   ),
+   Message reassign_step_no_task_warning__v(
+      label(),
+      active(true),
+      default_value('Step reassigned successfully. However, the new executor will not receive a task or notification because the original executor no longer has an active task to reassign. Please contact the new executor directly to ensure they complete this step.'),
+      system_managed(true)
+   ),
+   Message req_file_dup_data_validation_val__v(
+      label(),
+      active(true),
+      default_value('Invalid file structure. The data validation sheet ${sheetName} contains empty or duplicate active values. Please ensure all values are non-empty and unique.'),
+      system_managed(true)
+   ),
+   Message req_file_duplicate_external_id_error__v(
+      label(),
+      active(true),
+      default_value('Duplicate ${object.field.label#val_requirement_svo__v.external_requirement_id__v} found: ''${value}''.'),
+      system_managed(true)
+   ),
+   Message req_file_duplicate_header__v(
+      label(),
+      active(true),
+      default_value('Invalid file structure. The uploaded file contains one or more duplicate column headers. Please remove the duplicate column(s) and try again.'),
+      system_managed(true)
+   ),
+   Message req_file_duplicate_uniqueness_key_error__v(
+      label(),
+      active(true),
+      default_value('Duplicate ${object.field.label#val_requirement_svo__v.uniqueness_key__v} found: ''${value}''.'),
+      system_managed(true)
+   ),
+   Message req_file_exceed_limit_data__v(
+      label(),
+      active(true),
+      default_value('The uploaded file exceeds the maximum number of rows for processing (${limitRows}).'),
+      system_managed(true)
+   ),
+   Message req_file_exceed_size_limit__v(
+      label(),
+      active(true),
+      default_value('The uploaded file exceeds the maximum size of 5 MB.'),
+      system_managed(true)
+   ),
+   Message req_file_invalid_struct__v(
+      label(),
+      active(true),
+      default_value('Invalid file structure. The uploaded file is missing the required Requirement Upload worksheet or essential columns. Please download a new template and try again.'),
+      system_managed(true)
+   ),
+   Message req_file_missing_sheet__v(
+      label(),
+      active(true),
+      default_value('Invalid file structure. The uploaded file is missing the in-use ${sheetName} worksheet.'),
+      system_managed(true)
+   ),
+   Message req_file_no_data__v(
+      label(),
+      active(true),
+      default_value('The uploaded file has no requirements.'),
+      system_managed(true)
+   ),
+   Message req_file_rollback_error__v(
+      label(),
+      active(true),
+      default_value('Batch Transaction Failed: One or more records in this batch failed. The entire batch was rolled back. Error: ${combinedUniqueErrors}.'),
+      system_managed(true)
+   ),
+   Message req_file_size_limit__v(
+      label(),
+      active(true),
+      default_value('Maximum size: 5 MB'),
+      system_managed(true)
+   ),
+   Message req_file_skip_error__v(
+      label(),
+      active(true),
+      default_value('Skipped and not processed due to a critical error in another row.'),
+      system_managed(true)
+   ),
+   Message req_loader_column_error__v(
+      label(),
+      active(true),
+      default_value('Error'),
+      system_managed(true)
+   ),
+   Message req_loader_download_banner__v(
+      label(),
+      active(true),
+      default_value('Generating requirements download file. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message req_loader_download_button_tooltip__v(
+      label(),
+      active(true),
+      default_value('Download a template for bulk creation or select requirements to update.'),
+      system_managed(true)
+   ),
+   Message req_loader_missing_validation_sheet__v(
+      label(),
+      active(true),
+      default_value('The uploaded file is missing the validation sheet for a field that is being used in the upload sheet'),
+      system_managed(true)
+   ),
+   Message req_loader_start_upload__v(
+      label(),
+      active(true),
+      default_value('Start Upload'),
+      system_managed(true)
+   ),
+   Message req_loader_too_many_columns__v(
+      label(),
+      active(true),
+      default_value('The requested template exceeds the limit of ${maxColumns} columns.'),
+      system_managed(true)
+   ),
+   Message req_loader_too_many_reqs__v(
+      label(),
+      active(true),
+      default_value('The number of selected requirements has exceeded the download limit of ${maxRequirements}.'),
+      system_managed(true)
+   ),
+   Message req_loader_upload_banner__v(
+      label(),
+      active(true),
+      default_value('Performing requirements upload. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message req_loader_upload_button_tooltip__v(
+      label(),
+      active(true),
+      default_value('Upload a template to create or update requirements.'),
+      system_managed(true)
+   ),
+   Message req_loader_upload_reqs__v(
+      label(),
+      active(true),
+      default_value('Upload Requirements'),
+      system_managed(true)
+   ),
+   Message req_loader_upload_too_many_columns__v(
+      label(),
+      active(true),
+      default_value('The uploaded template exceeds the limit of ${maxColumns} columns.'),
+      system_managed(true)
+   ),
+   Message req_loader_utc_label__v(
+      label(),
+      active(true),
+      default_value('UTC'),
+      system_managed(true)
+   ),
+   Message result__v(
+      label(),
+      active(true),
+      default_value('Result'),
+      system_managed(true)
+   ),
+   Message results__v(
+      label(),
+      active(true),
+      default_value('Results'),
+      system_managed(true)
+   ),
+   Message row__v(
+      label(),
+      active(true),
+      default_value('Row'),
+      system_managed(true)
+   ),
+   Message row_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Row limit reached'),
+      system_managed(true)
+   ),
+   Message row_limit_validation__v(
+      label(),
+      active(true),
+      default_value('Row limit reached. Max is ${max}.'),
+      system_managed(true)
+   ),
+   Message rows__v(
+      label(),
+      active(true),
+      default_value('Rows'),
+      system_managed(true)
+   ),
+   Message same_job_run_error_msg_ent__v(
+      label(),
+      active(true),
+      default_value('An activity is already being created from ${sourceActivityName} for this ${object.label#val_entity__v}. Please wait for the current process to complete.'),
+      system_managed(true)
+   ),
+   Message same_job_run_error_msg_inv__v(
+      label(),
+      active(true),
+      default_value('An activity is already being created from ${sourceActivityName} for this ${object.label#val_inventory_item__v}. Please wait for the current process to complete.'),
+      system_managed(true)
+   ),
+   Message settings__v(
+      label(),
+      active(true),
+      default_value('Settings'),
+      system_managed(true)
+   ),
+   Message step_table__v(
+      label(),
+      active(true),
+      default_value('Step Table'),
+      system_managed(true)
+   ),
+   Message step_table_contains_no_rows__v(
+      label(),
+      active(true),
+      default_value('Unable to link requirements because this table has no rows.'),
+      system_managed(true)
+   ),
+   Message step_type_change_blocked_in_table__v(
+      label(),
+      active(true),
+      default_value('Step Type cannot be changed as this is part of the Test Step Table.'),
+      system_managed(true)
+   ),
+   Message table_has_duplicate_records_error__v(
+      label(),
+      active(true),
+      default_value('Unable to transition to the next state because there are duplicate records for below cells:'),
+      system_managed(true)
+   ),
+   Message table_missing_fields_error__v(
+      label(),
+      active(true),
+      default_value('Unable to transition to the next state because the following step tables are missing required fields and must be completed first:'),
+      system_managed(true)
+   ),
+   Message table_section_title__v(
+      label(),
+      active(true),
+      default_value('Test Step Table'),
+      system_managed(true)
+   ),
+   Message template_activities__v(
+      label(),
+      active(true),
+      default_value('Template ${object.label_plural#val_activity__v} Only'),
+      system_managed(true)
+   ),
+   Message test_protocol_target_lifecycle_label__v(
+      label(),
+      active(true),
+      default_value('Target Lifecycle state for ${object.label_plural#val_test_protocol_svo__v}'),
+      system_managed(true)
+   ),
+   Message test_protocol_target_lifecycle_tooltip__v(
+      label(),
+      active(true),
+      default_value('Specify the target state for new ${object.label_plural#val_test_protocol_svo__v}.'),
+      system_managed(true)
+   ),
+   Message test_script_target_lifecycle_label__v(
+      label(),
+      active(true),
+      default_value('Target Lifecycle state for ${object.label_plural#val_test_script_svo__v}'),
+      system_managed(true)
+   ),
+   Message test_script_target_lifecycle_tooltip__v(
+      label(),
+      active(true),
+      default_value('Specify the target state for new ${object.label_plural#val_test_script_svo__v} that do not have the ${object.label#val_test_protocol_svo__v} values.'),
+      system_managed(true)
+   ),
+   Message ts_fo_min_check_no_perm__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to view the data required to generate this report. Please contact your administrator for support.'),
+      system_managed(true)
+   ),
+   Message ts_fo_no_params_supported_error__v(
+      label(),
+      active(true),
+      default_value('Test step content generator does not support parameters'),
+      system_managed(true)
+   ),
+   Message unit__v(
+      label(),
+      active(true),
+      default_value('Unit'),
+      system_managed(true)
+   ),
+   Message update_row_deleted_conflict__v(
+      label(),
+      active(true),
+      default_value('Unable to save changes as another user deleted the row/column that you are trying to update.'),
+      system_managed(true)
+   ),
+   Message upper_limit__v(
+      label(),
+      active(true),
+      default_value('(≤ +${number} of Expected)'),
+      system_managed(true)
+   ),
+   Message upper_limit_oos_tooltip__v(
+      label(),
+      active(true),
+      default_value('Actual result should be equal to or less than ${limit}.'),
+      system_managed(true)
+   ),
+   Message xlsx_file__v(
+      label(),
+      active(true),
+      default_value('XLSX File'),
+      system_managed(true)
+   )
+);

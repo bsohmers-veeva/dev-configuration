@@ -1,0 +1,6 @@
+RECREATE Picklist impact_assessment_template_sig_type__sys (
+   label('Impact Assessment Templat Signature Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

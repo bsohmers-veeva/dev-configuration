@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate lab_sample_job_success__v (
+   label('Lab Sample Job Success'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_sample_old__v'),
+   subject('Test(s) created'),
+   notification('${Custom.sampleRecordLink} successfully initiated, and Lab Tests have been generated.'),
+   email_body('${Custom.sampleRecordLink} successfully initiated, and Lab Tests have been generated.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

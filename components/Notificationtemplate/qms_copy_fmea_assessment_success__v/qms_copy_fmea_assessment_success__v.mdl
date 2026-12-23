@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate qms_copy_fmea_assessment_success__v (
+   label('QMS Copy FMEA Risk Assessment Success'),
+   active(true),
+   description('This notification is sent to a user when their request to copy an FMEA Risk Assessment via the Application feature is successful.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Copy FMEA Risk Assessment Successful ${Custom.fmeaRiskAssessmentNames}'),
+   notification('<p>Your FMEA Risk Assessment was copied successfully, creating: ${Custom.fmeaRiskAssessmentLinks}</p> <p> Copy Job ID: ${Custom.jobId} </p> <p> Status: ${Custom.jobStatus} </p>'),
+   email_body('<p>Your FMEA Risk Assessment was copied successfully, creating: ${Custom.fmeaRiskAssessmentLinks}</p> <p> Copy Job ID: ${Custom.jobId} </p> <p> Status: ${Custom.jobStatus} </p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

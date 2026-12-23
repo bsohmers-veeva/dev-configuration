@@ -1,0 +1,26 @@
+RECREATE Picklist retraining_reason__v (
+   label('Retraining Reason'),
+   active(true),
+   Picklistentry capa__v(
+      value('CAPA'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry deviation__v(
+      value('Deviation'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry return_from_leave__v(
+      value('Return from Leave'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry training_change_request__v(
+      value('Training Change Request'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

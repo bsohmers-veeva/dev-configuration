@@ -1,0 +1,12 @@
+RECREATE Jobmetadata enhanced_cancel_open_ta_job__v (
+   label('VT: Cancel Open Training Assignments'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Cancels Open Training Assignment Records'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.core.job.EnhancedCancelOpenTrainingAssignmentsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

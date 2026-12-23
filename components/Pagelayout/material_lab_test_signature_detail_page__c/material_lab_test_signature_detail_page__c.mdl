@@ -1,0 +1,8 @@
+RECREATE Pagelayout material_lab_test_signature_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Material Lab Test Signature Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

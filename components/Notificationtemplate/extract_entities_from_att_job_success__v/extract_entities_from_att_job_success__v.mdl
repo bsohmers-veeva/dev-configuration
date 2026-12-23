@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate extract_entities_from_att_job_success__v (
+   label('Extract Entities From Att Job Success'),
+   active(true),
+   description('The notification sent to a user after extract entities from attachments is completed on SCN Record'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Extract Entities From Attachments : Job Completed'),
+   notification('<p>[${Custom.actionLabel}] has completed successfully for Supplier Change Notification Record ${Custom.recordName}</p>'),
+   email_body('<p>[${Custom.actionLabel}] has completed successfully for Supplier Change Notification Record ${Custom.recordName}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

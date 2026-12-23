@@ -1,0 +1,21 @@
+RECREATE Picklist quality_event_type__v (
+   label('Quality Event Type'),
+   active(true),
+   Picklistentry deviation__v(
+      value('Deviation'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry lab_investigation__v(
+      value('Lab Investigation'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry continuous_improvement__v(
+      value('Continuous Improvement'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

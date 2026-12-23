@@ -1,0 +1,36 @@
+RECREATE Picklist product_type__v (
+   label('Product Type'),
+   active(true),
+   Picklistentry final_product__v(
+      value('Final Product'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry in_process__v(
+      value('In Process'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry stability__v(
+      value('Stability'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry environmental_monitoring__v(
+      value('Environmental Monitoring'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry investigational__v(
+      value('Investigational'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry raw_material__v(
+      value('Raw Material'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

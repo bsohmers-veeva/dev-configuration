@@ -1,0 +1,105 @@
+RECREATE Objecttype daily_agent_action_activity__sys.base__v (
+   label('Base Daily Agent Action Activity'),
+   label_plural('Base Daily Agent Action Activities'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield 90pct_execution_time__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield agent_action_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield agent_action_label__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield agent_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield agent_label__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield aggregation_date__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield avg_execution_time__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield failed_action_executions__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield input_tokens__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield median_execution_time__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield output_tokens__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield successful_action_executions__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield total_tokens__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unique_chat_ids__sys(
+      source('standard'),
+      required(false)
+   )
+);

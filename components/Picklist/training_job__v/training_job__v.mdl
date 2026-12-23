@@ -1,0 +1,16 @@
+RECREATE Picklist training_job__v (
+   label('Training Job'),
+   active(true),
+   Picklistentry state_change_training_assignments__v(
+      value('State Change Training Assignments'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry cancel_training_assignments_for_person__v(
+      value('Cancel Training Assignments For Person'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,37 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.security_profile__sys">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="profile_key__sys" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="profile_name__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="security_profile__sys" name="security_profile_sys__c">
+        <vault:relatedObject relationship="veevaid_invites_vault_user_creations__sysr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="modified_date__v" width="200px" />
+            <vault:field reference="system_registration_id__sys" width="200px" />
+            <vault:field reference="initiating_user__sys" width="200px" />
+            <vault:field reference="registrant_email__sys" width="200px" />
+            <vault:field reference="registrant_user__sys" width="200px" />
+            <vault:field reference="vault_user_creation__sys" width="200px" />
+            <vault:field reference="failure_reason__sys" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Security Profiles" name="security_profiles__c">
+        <vault:relatedObject relationship="users_securityprofile__sysr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="email__sys" width="200px" />
+            <vault:field reference="username__sys" width="200px" />
+            <vault:field reference="company__sys" width="200px" />
+            <vault:field reference="title__sys" width="200px" />
+            <vault:field reference="mobile_phone__sys" width="200px" />
+            <vault:field reference="office_phone__sys" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+</vault:page>

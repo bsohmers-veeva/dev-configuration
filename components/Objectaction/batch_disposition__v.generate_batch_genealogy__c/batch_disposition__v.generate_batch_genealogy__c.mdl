@@ -1,0 +1,8 @@
+RECREATE Objectaction batch_disposition__v.generate_batch_genealogy__c (
+   label('Generate Batch Genealogy'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.batchrelease.batchgenealogy.action.GenerateBatchGenealogyAction'),
+   active(true),
+   available_all_states(false)
+);

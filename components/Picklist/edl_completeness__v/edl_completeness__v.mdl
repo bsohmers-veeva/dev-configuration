@@ -1,0 +1,21 @@
+RECREATE Picklist edl_completeness__v (
+   label('EDL Completeness'),
+   active(true),
+   Picklistentry complete__v(
+      value('Complete'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry inprogress__v(
+      value('In Progress'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry notstarted__v(
+      value('Not Started'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

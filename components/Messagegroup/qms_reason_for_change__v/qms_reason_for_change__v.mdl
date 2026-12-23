@@ -1,0 +1,322 @@
+RECREATE Messagegroup qms_reason_for_change__v (
+   label('Reason for Change'),
+   active(true),
+   Message admin_java_sdk_read_permission__v(
+      label(),
+      active(true),
+      default_value('Admin Vault Java SDK Read Permission'),
+      system_managed(true)
+   ),
+   Message admin_obj_lc_config_read_permission__v(
+      label(),
+      active(true),
+      default_value('Admin Object Lifecycle Configuration Read Permission'),
+      system_managed(true)
+   ),
+   Message admin_object_config_read_permission__v(
+      label(),
+      active(true),
+      default_value('Admin Object Configuration Read Permission'),
+      system_managed(true)
+   ),
+   Message affected_fields__v(
+      label(),
+      active(true),
+      default_value('Affected Fields'),
+      system_managed(true)
+   ),
+   Message audit_event_column__v(
+      label(),
+      active(true),
+      default_value('Event'),
+      system_managed(true)
+   ),
+   Message audit_event_description__v(
+      label(),
+      active(true),
+      default_value('Event Description'),
+      system_managed(true)
+   ),
+   Message audit_event_time_column__v(
+      label(),
+      active(true),
+      default_value('Event Time'),
+      system_managed(true)
+   ),
+   Message audit_field_column__v(
+      label(),
+      active(true),
+      default_value('Field'),
+      system_managed(true)
+   ),
+   Message audit_text_field_altered_from_to__v(
+      label(),
+      active(true),
+      default_value('${oldRichTextValue} to ${newRichTextValue}'),
+      system_managed(true)
+   ),
+   Message audit_text_field_new_value__v(
+      label(),
+      active(true),
+      default_value('new value'),
+      system_managed(true)
+   ),
+   Message audit_text_field_old_value__v(
+      label(),
+      active(true),
+      default_value('old value'),
+      system_managed(true)
+   ),
+   Message audit_trail_insufficient_permission__v(
+      label(),
+      active(true),
+      default_value('Insufficient permission to view audit trail data.'),
+      system_managed(true)
+   ),
+   Message capture_field__v(
+      label(),
+      active(true),
+      default_value('Capture Field'),
+      system_managed(true)
+   ),
+   Message capture_field_cannot_be_required_msg__v(
+      label(),
+      active(true),
+      default_value('The Reason for Change capture field [${reasonForChangeCaptureField}] cannot be required.'),
+      system_managed(true)
+   ),
+   Message capture_field_is_required_error__v(
+      label(),
+      active(true),
+      default_value('Capture Field cannot be required'),
+      system_managed(true)
+   ),
+   Message capture_field_max_length_error__v(
+      label(),
+      active(true),
+      default_value('Capture Field must have a max length of at least ${maxLength}'),
+      system_managed(true)
+   ),
+   Message capture_field_should_be_blank_error__v(
+      label(),
+      active(true),
+      default_value('Field value for Reason For Change Capture must be empty/blank.'),
+      system_managed(true)
+   ),
+   Message class_name__v(
+      label(),
+      active(true),
+      default_value('Class Name'),
+      system_managed(true)
+   ),
+   Message comment_criteria_config_description__v(
+      label(),
+      active(true),
+      default_value('Comment Required for the following Reason for Change picklist values'),
+      system_managed(true)
+   ),
+   Message comments__v(
+      label(),
+      active(true),
+      default_value('Comments'),
+      system_managed(true)
+   ),
+   Message create_reason_for_change_trigger__v(
+      label(),
+      active(true),
+      default_value('Create Reason for Change Record Trigger'),
+      system_managed(true)
+   ),
+   Message dialog_select_label__v(
+      label(),
+      active(true),
+      default_value('Reason for Change'),
+      system_managed(true)
+   ),
+   Message dialog_textarea_label__v(
+      label(),
+      active(true),
+      default_value('Comment'),
+      system_managed(true)
+   ),
+   Message dialog_title__v(
+      label(),
+      active(true),
+      default_value('Reason for Change'),
+      system_managed(true)
+   ),
+   Message duplicate_trigger_name_error__v(
+      label(),
+      active(true),
+      default_value('A record trigger already exists with the name [${triggerName}].'),
+      system_managed(true)
+   ),
+   Message error_getting_rfc_config__v(
+      label(),
+      active(true),
+      default_value('An error has occurred. To edit this field, please select the record and edit the field in the details view.'),
+      system_managed(true)
+   ),
+   Message error_saving_reason_for_change__v(
+      label(),
+      active(true),
+      default_value('There was an error saving Reason for Change data.'),
+      system_managed(true)
+   ),
+   Message event_description__v(
+      label(),
+      active(true),
+      default_value('Event Description'),
+      system_managed(true)
+   ),
+   Message field_criteria__v(
+      label(),
+      active(true),
+      default_value('Field Criteria'),
+      system_managed(true)
+   ),
+   Message field_label__v(
+      label(),
+      active(true),
+      default_value('Field Label'),
+      system_managed(true)
+   ),
+   Message illegal_trigger_class_name__v(
+      label(),
+      active(true),
+      default_value('Trigger class name must start with a letter and only contain alphanumeric characters and underscores.'),
+      system_managed(true)
+   ),
+   Message missing_edit_perm_on_capt_field_msg__v(
+      label(),
+      active(true),
+      default_value('The following fields cannot be updated. You do not have the necessary edit permission on the Reason for Change Capture field to modify a field governed by Reason for Change. This field will not be updated or saved. Please contact an administrator.'),
+      system_managed(true)
+   ),
+   Message modified_field_labels__v(
+      label(),
+      active(true),
+      default_value('Modified Field Labels'),
+      system_managed(true)
+   ),
+   Message picklist_comment_criteria__v(
+      label(),
+      active(true),
+      default_value('Picklist Comment Criteria'),
+      system_managed(true)
+   ),
+   Message reason_for_change__v(
+      label(),
+      active(true),
+      default_value('Reason for Change'),
+      system_managed(true)
+   ),
+   Message reason_for_change_configurations__v(
+      label(),
+      active(true),
+      default_value('Reason for Change Configurations'),
+      system_managed(true)
+   ),
+   Message reason_for_change_history__v(
+      label(),
+      active(true),
+      default_value('Reason For Change History'),
+      system_managed(true)
+   ),
+   Message reason_for_change_trigger_dialog_msg__v(
+      label(),
+      active(true),
+      default_value('Reason for Change requires a custom Record Trigger to be created for the object [${objectName}]. Please provide a class name for the custom record trigger.'),
+      system_managed(true)
+   ),
+   Message record_trigger__v(
+      label(),
+      active(true),
+      default_value('Record Trigger'),
+      system_managed(true)
+   ),
+   Message record_trigger_deletion_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Delete Reason for Change Record Trigger'),
+      system_managed(true)
+   ),
+   Message record_trigger_deletion_msg__v(
+      label(),
+      active(true),
+      default_value('The following reason for change Record Trigger is no longer associated with any Reason for Change Configurations and will no longer be associated with new Reason for Change Configurations.'),
+      system_managed(true)
+   ),
+   Message record_trigger_deletion_prompt_msg__v(
+      label(),
+      active(true),
+      default_value('Would you like to delete this Record Trigger?'),
+      system_managed(true)
+   ),
+   Message rfc_admin_page_insufficient_perm_msg__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to view this page. You need the following permissions to view this page:'),
+      system_managed(true)
+   ),
+   Message rfc_audit_entry_message__v(
+      label(),
+      active(true),
+      default_value('"${fieldLabel}" changed from "${oldDisplayValue}" to "${newDisplayValue}"'),
+      system_managed(true)
+   ),
+   Message rfc_config_read_permission__v(
+      label(),
+      active(true),
+      default_value('Admin Reason for Change Configuration Read Permission'),
+      system_managed(true)
+   ),
+   Message rfc_content_generator_validation_error__v(
+      label(),
+      active(true),
+      default_value('Reason for Change content generator does not support parameters'),
+      system_managed(true)
+   ),
+   Message rfc_no_items_found__v(
+      label(),
+      active(true),
+      default_value('No Reason for Change items found.'),
+      system_managed(true)
+   ),
+   Message rich_text_field_change_msg__v(
+      label(),
+      active(true),
+      default_value('old value to new value'),
+      system_managed(true)
+   ),
+   Message source_record_deleted__v(
+      label(),
+      active(true),
+      default_value('Source record has been deleted.'),
+      system_managed(true)
+   ),
+   Message states__v(
+      label(),
+      active(true),
+      default_value('States'),
+      system_managed(true)
+   ),
+   Message trigger_orphan_dialog_text__v(
+      label(),
+      active(true),
+      default_value('The following Reason for Change Record Trigger has been created but not associated to a reason for change configuration:'),
+      system_managed(true)
+   ),
+   Message trigger_orphan_dialog_warning__v(
+      label(),
+      active(true),
+      default_value('Leaving this page without saving will cause the record trigger above to become disassociated from the Reason for Change feature.'),
+      system_managed(true)
+   ),
+   Message value__v(
+      label(),
+      active(true),
+      default_value('Value'),
+      system_managed(true)
+   )
+);

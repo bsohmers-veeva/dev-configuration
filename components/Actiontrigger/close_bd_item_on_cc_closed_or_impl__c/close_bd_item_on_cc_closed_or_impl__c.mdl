@@ -1,0 +1,18 @@
+RECREATE Actiontrigger close_bd_item_on_cc_closed_or_impl__c (
+   label('Change Control Closed or Implemented'),
+   active(true),
+   description('Closes a newly created Disposition Item on AFTER_INSERT when its linked Quality Event is a Change Control (change_control__qdm) and is Closed (closed_state__c) or Implemented (implemented__c).'),
+   object('Object.batch_disposition_item__v'),
+   event('AFTER_INSERT'),
+   order(100),
+   Actionblock action_block1__c(
+      label('Action Block 1'),
+      active(true),
+      description(),
+      order(1),
+      code(<ActionScript>IF
+Not(IsBlank(quality_event__v)) && quality_event__vr.object_type__vr.api_name__v="change_control__qdm" && (quality_event__vr.state__v="closed_state__c" || quality_event__vr.state__v="implemented__c")
+THEN
+ChangeState(ThisRecord(), $closed_state__v);</ActionScript>)
+   )
+);

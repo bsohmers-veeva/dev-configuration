@@ -1,0 +1,8 @@
+RECREATE Pagelayout document_training_requirement_layout__v (
+   active(false),
+   default_layout(false),
+   description('Template Layout for Document Training Requirement. Copy it to use as a starting point for your Layouts.'),
+   display_lifecycle_stages(false),
+   label('Vault Document Training Requirement Template Layout'),
+   page_markup(@page_markup.xml)
+);

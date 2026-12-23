@@ -1,0 +1,12 @@
+RECREATE Qualityhaccpplancopyobject pha_hazard__v (
+   label('Process Hazard Analysis - Hazard'),
+   active(true),
+   create_order(120),
+   create_stage(120),
+   join_field(),
+   join_reference_object(),
+   object('Object.pha_hazard__v'),
+   reference_field('Field.process_hazard_analysis__v'),
+   reference_object('Object.process_hazard_analysis__v'),
+   self_reference_field()
+);

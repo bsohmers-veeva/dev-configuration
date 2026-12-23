@@ -1,0 +1,11 @@
+RECREATE Vsmentity audit_external_ext_notif_recipient__v (
+   label('Audit-Ext Notif Recipient'),
+   active(true),
+   description('Represents external recipients designated to receive audit-related notifications outside of the Vault system. This object is used in audit workflows to track and manage individuals or entities (such as external auditors, regulators, or third-party contacts) who need to be notified of audit events or findings.'),
+   synonyms('external notification recipient',
+      'audit notification recipient',
+      'ext notif recipient',
+      'audit alert recipient'),
+   target('Object.audit_external_ext_notif_recipient__v'),
+   target_label('Audit-Ext Notif Recipient')
+);

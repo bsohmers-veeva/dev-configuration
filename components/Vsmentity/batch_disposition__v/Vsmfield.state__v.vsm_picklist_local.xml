@@ -1,0 +1,27 @@
+<state__vs>
+    <value_overrides>
+        <value_override>
+            <name>canceled_state__v</name>
+            <label>Canceled</label>
+        </value_override>
+        <value_override>
+            <name>closed_state__v</name>
+            <label>Closed</label>
+            <description>Disposition Decision has been made. This record can no longer be modified.</description>
+        </value_override>
+        <value_override>
+            <name>in_review_state__v</name>
+            <label>In Review</label>
+            <description>Disposition is awaiting final sign-off.</description>
+        </value_override>
+        <value_override>
+            <name>inactive_state__v</name>
+            <label>Inactive</label>
+        </value_override>
+        <value_override>
+            <name>open_state__v</name>
+            <label>Open</label>
+            <description>The Batch Disposition checks and tasks are ready to be performed.</description>
+        </value_override>
+    </value_overrides>
+</state__vs>

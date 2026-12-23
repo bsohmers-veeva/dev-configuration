@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="dcc_initiated__v" label="Re-open this Change Control" publicKey="reopen_this_change_control__vs" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="closed__c" label="Close this Change Control" publicKey="close_this_change_control__vs" />
+            </action>
+        </actions>
+    </rule>
+</rules>

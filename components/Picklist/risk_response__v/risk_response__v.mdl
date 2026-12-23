@@ -1,0 +1,26 @@
+RECREATE Picklist risk_response__v (
+   label('Risk Response'),
+   active(true),
+   Picklistentry accept__v(
+      value('Accept'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry avoid__v(
+      value('Avoid'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry mitigate__v(
+      value('Mitigate'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry transfer__v(
+      value('Transfer'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

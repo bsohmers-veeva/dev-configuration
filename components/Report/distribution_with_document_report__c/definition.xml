@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_doc_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_doc_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_major_version__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_minor_version__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_created_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.REPORT_ACTION_COLUMN" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="distribution.dist_doc_name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

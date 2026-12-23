@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_deep_copy_test_script_job__v (
+   label('VAL: Deep Copy Test Script'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Deep Copy of test script with test steps and requirements'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.DeepCopyTestScriptJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,21 @@
+RECREATE Picklist finding_type__v (
+   label('Finding Type'),
+   active(true),
+   Picklistentry observation__v(
+      value('Observation'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry opp_for_improvement__v(
+      value('Opportunity for Improvement'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry nonconformance__v(
+      value('Nonconformance'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

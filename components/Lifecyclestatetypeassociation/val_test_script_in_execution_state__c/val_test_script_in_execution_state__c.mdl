@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation val_test_script_in_execution_state__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.val_test_script_svo_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.in_execution_state__v'),
+   state_type('Lifecyclestatetype.val_in_execution__v')
+);

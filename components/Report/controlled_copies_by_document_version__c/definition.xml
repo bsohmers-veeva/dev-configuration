@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_doc_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_created_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_created_by__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_recipient__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_audience_details__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_reason_justification__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_copy_id__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.REPORT_ACTION_COLUMN" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_modified_by__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="distribution.dist_event__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="distribution.dist_subtype__v" rightValue="controlled_copy" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="distribution.dist_doc_name__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="distribution.dist_major_version__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="distribution.dist_minor_version__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="distribution.dist_subtype__v" groupBySortOn="distribution.dist_subtype__v" groupBySortOrder="ASCENDING" />
+        <vrp:groupItem index="1" name="distribution.dist_status__v" groupBySortOn="distribution.dist_status__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="distribution.dist_doc_name__v" sortDirection="DESCENDING" />
+    </vrp:order>
+</vrp:query>

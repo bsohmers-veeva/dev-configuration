@@ -1,0 +1,12 @@
+RECREATE Qualityhaccpplancopyobject pha_hhc__v (
+   label('PHA - HHC'),
+   active(true),
+   create_order(170),
+   create_stage(170),
+   join_field('Field.haccp_hazard_control__v'),
+   join_reference_object('Object.haccp_hazard_control__v'),
+   object('Object.pha_hhc__v'),
+   reference_field('Field.process_hazard_analysis__v'),
+   reference_object('Object.process_hazard_analysis__v'),
+   self_reference_field()
+);

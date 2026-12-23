@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_change_analysis__v.lims_ca_create_versions__v (
+   label('Create Versions for Change Analysis Item'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.versioning.changeanalysis.actions.createnewversionforchangeanalysisitems.CreateNewVersionForChangeAnalysisItemsAction'),
+   active(true),
+   available_all_states(false)
+);

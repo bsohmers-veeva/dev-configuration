@@ -1,0 +1,27 @@
+RECREATE Job val_deep_copy_deletion_job__v (
+   active(false),
+   active_after_clone(false),
+   auto_complete_workflow_step(false),
+   day_of_month(0),
+   hourly_interval(),
+   label('VAL: Deep Copy Cleanup Job'),
+   month_repeat_type(),
+   owner('group:Group.system_administrators__v'),
+   priority('normal'),
+   repeat_on_days('Sun'),
+   schedule('weekly'),
+   Sdkbatchjobaction val_deep_copy_deletion_job__v(
+      job_metadata('Jobmetadata.val_deep_copy_deletion_job__v'),
+      label('VAL: Deep Copy Deletion Job'),
+      parameters(),
+      primary_action(true)
+   ),
+   time('5:00'),
+   timezone('GMT'),
+   trigger_date(),
+   type('Jobtype.sdk_batch_job__v'),
+   usages(),
+   use_vault_time(false),
+   week_day(),
+   week_number(0)
+);

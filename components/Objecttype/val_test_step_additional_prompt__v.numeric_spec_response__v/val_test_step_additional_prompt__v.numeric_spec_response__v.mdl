@@ -1,0 +1,138 @@
+RECREATE Objecttype val_test_step_additional_prompt__v.numeric_spec_response__v (
+   label('Numeric Spec Response'),
+   label_plural('Numeric Spec Responses'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield acceptance_criteria_setting__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield acceptance_criteria_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield actual_number_response__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield author__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield executor__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield expected_number_instruction__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield is_column_definition__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield prompt_label__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield prompt_order__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield prompt_required__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_prompt_dry_run__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield table_column_definition__v(
+      source('standard'),
+      required(false),
+      relationship_criteria([test_step__v = {{this.test_step__vr.test_step_table__v}} and is_column_definition__v = true and object_type__vr.api_name__v = 'numeric_spec_response__v'])
+   ),
+   Typefield test_script__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_step__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unit_of_measure__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield validation_inventory_item__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield witness__v(
+      source('standard'),
+      required(false)
+   )
+);

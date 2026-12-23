@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_drop_hvo_objects_job__v (
+   label('VAL: Drop HVO Objects'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Drop deprecated HVO objects and components'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.DropHVOObjectsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

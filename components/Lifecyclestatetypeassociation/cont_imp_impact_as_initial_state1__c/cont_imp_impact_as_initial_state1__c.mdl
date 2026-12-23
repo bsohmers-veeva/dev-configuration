@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation cont_imp_impact_as_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.cont_imp_impact_assessment_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.unlocked_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

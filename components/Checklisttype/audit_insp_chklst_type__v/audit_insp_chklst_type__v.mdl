@@ -1,0 +1,7 @@
+RECREATE Checklisttype audit_insp_chklst_type__v (
+   label('Inspection Checklist Type'),
+   active(true),
+   target_object('Object.audit__qdm'),
+   target_object_type('Objecttype.audit__qdm.inspection__v'),
+   version_controlled(false)
+);

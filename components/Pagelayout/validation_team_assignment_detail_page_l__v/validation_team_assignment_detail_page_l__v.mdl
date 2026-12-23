@@ -1,0 +1,8 @@
+RECREATE Pagelayout validation_team_assignment_detail_page_l__v (
+   active(false),
+   default_layout(false),
+   description('Standard page layout for Validation Team Assignment'),
+   display_lifecycle_stages(false),
+   label('Validation Team Assignment Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

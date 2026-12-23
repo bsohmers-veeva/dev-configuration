@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation lims_result_history_discarded__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.lims_result_history_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.discarded_state__c'),
+   state_type('Lifecyclestatetype.discarded_state_type__v')
+);

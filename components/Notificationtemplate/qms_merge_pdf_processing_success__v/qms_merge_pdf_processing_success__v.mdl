@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate qms_merge_pdf_processing_success__v (
+   label('QMS Merge PDF Processing Success'),
+   active(true),
+   description('Notification sent to the executing user of the Generate Merged PDF action if doc generation succeeds.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('${Custom.actionLabel} Success'),
+   notification('
+        <p>The ${Custom.actionLabel} action for ${Custom.reportLabel}: ${Custom.reportLink} completed successfully.</p>
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

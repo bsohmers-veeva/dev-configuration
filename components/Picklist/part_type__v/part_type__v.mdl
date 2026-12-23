@@ -1,0 +1,6 @@
+RECREATE Picklist part_type__v (
+   label('Part Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

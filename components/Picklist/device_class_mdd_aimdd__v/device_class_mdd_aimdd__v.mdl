@@ -1,0 +1,51 @@
+RECREATE Picklist device_class_mdd_aimdd__v (
+   label('Device Class - MDD/AIMDD'),
+   active(true),
+   Picklistentry active_implant__v(
+      value('active implant'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry class_iii__v(
+      value('class III'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry class_iib__v(
+      value('class IIb'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry class_iia__v(
+      value('class IIa'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry class_i__v(
+      value('class I'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry class_is__v(
+      value('class Is'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry class_ism__v(
+      value('class Ism'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry class_im__v(
+      value('class Im'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry custommade__v(
+      value('custom-made'),
+      order(8),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,21 @@
+RECREATE Picklist vault_package_type__v (
+   label('Inbound Package Type'),
+   active(true),
+   Picklistentry migration__v(
+      value('Migration'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry application__v(
+      value('Application'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry test_data__sys(
+      value('Test Data'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

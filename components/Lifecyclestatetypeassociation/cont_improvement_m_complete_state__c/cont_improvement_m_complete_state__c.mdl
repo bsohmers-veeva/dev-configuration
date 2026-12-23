@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation cont_improvement_m_complete_state__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.cont_improvement_material_lifecycle__v'),
+   object_lifecycle_state(),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

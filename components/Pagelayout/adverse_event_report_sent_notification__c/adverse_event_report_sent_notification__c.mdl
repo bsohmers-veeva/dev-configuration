@@ -1,0 +1,8 @@
+RECREATE Pagelayout adverse_event_report_sent_notification__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Adverse Event Report - Sent Notification Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

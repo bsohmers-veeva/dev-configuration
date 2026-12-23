@@ -1,0 +1,10 @@
+RECREATE Layout batch_release_page_layout__v (
+   label('Batch Release Page Layout'),
+   active(true),
+   description('The layout for the Batch Release Page.'),
+   layout_markup(@layout_markup.xml),
+   page('Page.batch_release_page__v'),
+   properties(@properties.xml),
+   url_path_name('default'),
+   validator_code()
+);

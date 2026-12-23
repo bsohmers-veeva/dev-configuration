@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.quality_batch__v.add_disposition__c">
+            <lcActionLabelXmlIdentifier>Add Disposition</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

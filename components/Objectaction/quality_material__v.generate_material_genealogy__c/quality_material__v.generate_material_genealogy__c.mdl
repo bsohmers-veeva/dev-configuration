@@ -1,0 +1,8 @@
+RECREATE Objectaction quality_material__v.generate_material_genealogy__c (
+   label('Generate Material Genealogy'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.batchrelease.materialgenealogy.action.GenerateMaterialGenealogyAction'),
+   active(true),
+   available_all_states(false)
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata qtm_cascade_delete_in_aft_delete_job__v (
+   label('Quality Team Member Cascade Delete in AFTER_DELETE'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Enables Quality Team Member Cascade Delete in AFTER_DELETE. Kicked off by the QualityTeamMemberCascadeDeleteInAfterDeleteUpgradeTask.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.easyroleassignment.jobs.QualityTeamMemberCascadeDeleteInAfterDeleteJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,201 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.deviation__v.gmp_deviation__v">
+    <vault:page label="Start Here" name="start_here_page__c">
+        <vault:section title="Start Here" name="help_content_section_control2__c" reference="help_content_section_control__sys">
+            <vault:bind property="content" value="&lt;SPAN STYLE=&quot;font-size:12.0pt&quot;&gt; &lt;em&gt; This record is in the In Initial Submission / Initiated state.  Please perform the following: &lt;br&gt;&#xA;&lt;ul&gt;&#xA;     &lt;li&gt; Review Deviation details are correct &lt;/li&gt;&#xA;     &lt;li&gt; Execute a Record Check to determine if this is a recurring deviation &lt;/li&gt;&#xA;     &lt;li&gt; Determine if a root cause can be determined now or if further investigation is required &lt;/li&gt;&#xA;     &lt;li&gt; If no further investigation is required, populate the &lt;b&gt;Summary and Conclusion section&lt;/b&gt; &lt;/li&gt;&#xA;     &lt;li&gt; If you have a task on this record, please complete your task to progress this Deviation for Quality Review &lt;/li&gt;" />
+            <vault:bind property="displayOnCreate" value="false" />
+        </vault:section>
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="title__v" />
+                <vault:field reference="description__v" />
+                <vault:field reference="date_occurred__v" />
+                <vault:field reference="awareness_date__v" />
+                <vault:field reference="deviation_type__v" />
+                <vault:field reference="internalexternal__v" />
+                <vault:field reference="owning_facility__v" />
+                <vault:field reference="department__v" />
+                <vault:field reference="immediate_action_taken__v" />
+                <vault:field reference="due_date__v" />
+                <vault:field reference="investigation_required__v" />
+                <vault:control reference="help_content_control__sys" name="help_content_control1__c">
+                    <vault:bind property="content" value="If Further Investigation Required = No, provide a root cause(s) if applicable and populate all fields in the Summary and Conclusion section.  The deviation will then be processed for approval upon task completion." />
+                    <vault:bind property="contentOnly" value="false" />
+                </vault:control>
+                <vault:field reference="comments__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Responsible People and Tasks" name="responsible_people_tasks_page__c">
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+        <vault:section title="Quality Teams Help" name="help_content_section_control3__c" reference="help_content_section_control__sys">
+            <vault:bind property="content" value="If your implementation is leveraging Quality Teams, add the Related Quality Team to this section and then remove this help content." />
+            <vault:bind property="displayOnCreate" value="false" />
+        </vault:section>
+    </vault:page>
+    <vault:page label="Scope" name="scope_page__c">
+        <vault:section title="Materials" name="materials__c">
+            <vault:relatedObject relationship="deviation_materials__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="material__vr.name__v" width="200px" />
+                <vault:field reference="material__vr.external_id__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Batches" name="deviation_batches__c">
+            <vault:relatedObject relationship="deviation_batches__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="quality_batch__v" width="200px" />
+                <vault:field reference="deviation__v" width="200px" />
+                <vault:field reference="quality_batch__vr.name__v" width="200px" />
+                <vault:field reference="quality_batch__vr.due_date__v" width="200px" />
+                <vault:field reference="quality_batch__vr.external_batch_id__v" width="200px" />
+                <vault:field reference="quality_batch__vr.country__v" width="200px" />
+                <vault:field reference="quality_batch__vr.release_specification__v" width="200px" />
+                <vault:field reference="quality_batch__vr.material__v" width="200px" />
+                <vault:field reference="quality_batch__vr.protocol__v" width="200px" />
+                <vault:field reference="quality_batch__vr.organization__v" width="200px" />
+                <vault:field reference="quality_batch__vr.quantity__v" width="200px" />
+                <vault:field reference="quality_batch__vr.manufacture_date__v" width="200px" />
+                <vault:field reference="quality_batch__vr.unit_of_measure__v" width="200px" />
+                <vault:field reference="quality_batch__vr.expiration_date__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Assets" name="assets__c">
+            <vault:relatedObject relationship="deviation_assets__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="asset__vr.name__v" width="200px" />
+                <vault:field reference="asset__vr.asset_family__v" width="200px" />
+                <vault:field reference="asset__vr.manufacturer__v" width="200px" />
+                <vault:field reference="asset__vr.next_due__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Impacted Organizations" name="organizations__c">
+            <vault:relatedObject relationship="deviation_organizations__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="organization__vr.name__v" width="200px" />
+                <vault:field reference="organization__vr.object_type__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Investigations &amp; Root Causes" name="investigations_root_causes_page__c">
+        <vault:section title="Record Check Results" name="record_check_results__c">
+            <vault:relatedObject relationship="record_check_results__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="check_type__v" width="200px" />
+                <vault:field reference="initiated_by_user__v" width="200px" />
+                <vault:field reference="record_check_configuration_name__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Investigations" name="investigations__c">
+            <vault:relatedObject relationship="investigations__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="type__qdm" width="200px" />
+                <vault:field reference="department__qdm" width="200px" />
+                <vault:field reference="due_date__qdm" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Root Cause Analyses" name="root_cause_analyses__c">
+            <vault:relatedObject relationship="root_cause_analyses__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="problem__v" width="200px" />
+                <vault:field reference="due_date__v" width="200px" />
+                <vault:field reference="completed_date__v" width="200px" />
+                <vault:field reference="description__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Root Causes" name="root_causes__c">
+            <vault:relatedObject relationship="root_causes__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="root_cause_type__qdm" width="200px" />
+                <vault:field reference="category__v" width="200px" />
+                <vault:field reference="subcategory__v" width="200px" />
+                <vault:field reference="related_rca_item__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Events" name="related_events_page__c">
+        <vault:section title="Related Events" name="re_app_section_deviation__c" reference="re_app_section_deviation__v" />
+    </vault:page>
+    <vault:page label="Summary and Conclusion" name="summary_conclusion_page__c">
+        <vault:section title="Summary &amp; Conclusion" name="summary_conclusion__c">
+            <vault:detailform type="One-Column">
+                <vault:control reference="help_content_control__sys" name="help_content_control__c">
+                    <vault:bind property="content" value="&lt;SPAN STYLE=&quot;font-size:12.0pt&quot;&gt;&lt;em&gt;Please populate all the fields below.  The deviation will then be processed for approval.&lt;/em&gt;" />
+                    <vault:bind property="contentOnly" value="true" />
+                </vault:control>
+                <vault:field reference="impact__v" />
+                <vault:field reference="impact_analysis__v" />
+                <vault:field reference="investigation_summary_and_conclusion__v" />
+                <vault:field reference="capa_required__v" />
+                <vault:control reference="help_content_control__sys" name="capa_required_help_content__c">
+                    <vault:bind property="content" value="&lt;b&gt; Please ensure that at least one CAPA Action record exists and is not in the Define Team state. &lt;/b&gt;" />
+                    <vault:bind property="contentOnly" value="false" />
+                </vault:control>
+                <vault:field reference="capa_plan_summary__v" />
+                <vault:field reference="require_effectiveness_check__v" />
+                <vault:field reference="effectiveness_check_plan__v" />
+                <vault:control reference="help_content_control__sys" name="effectiveness_check_help_content__c">
+                    <vault:bind property="content" value="&lt;b&gt; Please ensure that at least one Effectiveness Check record exists and is not in the Define Team state" />
+                    <vault:bind property="contentOnly" value="false" />
+                </vault:control>
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="CAPA Action Help" name="help_content_section_control__c" reference="help_content_section_control__sys">
+            <vault:bind property="content" value="&lt;SPAN STYLE=&quot;font-size:12.0pt&quot;&gt;&lt;em&gt; Since a CAPA is required, please ensure that at least one CAPA Action exists and is not in the Define Team state &lt;/em&gt;" />
+            <vault:bind property="displayOnCreate" value="false" />
+        </vault:section>
+        <vault:section title="CAPA Actions" name="capa_actions__c">
+            <vault:relatedObject relationship="capa_actions__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="action_type__qdm" width="200px" />
+                <vault:field reference="due_date__qdm" width="200px" />
+                <vault:field reference="priority__qdm" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Effectiveness Check Help" name="help_content_section_control1__c" reference="help_content_section_control__sys">
+            <vault:bind property="content" value="&lt;SPAN STYLE=&quot;font-size:12.0pt&quot;&gt;&lt;em&gt; Since an Effectiveness Check is required, please ensure that at least one Effectiveness Check record exists and is not in the Define Team state &lt;/em&gt;" />
+            <vault:bind property="displayOnCreate" value="false" />
+        </vault:section>
+        <vault:section title="Effectiveness Checks" name="effectiveness_checks__c">
+            <vault:relatedObject relationship="effectiveness_checks__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Processes" name="related_processes_page__c">
+        <vault:section title="Issue Escalations" name="issue_escalations__c">
+            <vault:relatedObject relationship="issue_escalations__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="title__v" width="200px" />
+                <vault:field reference="occurrence_date__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Extension Requests" name="extension_requests__c">
+            <vault:relatedObject relationship="extension_requests__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'extension_request_deviation__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="date_granted__qdm" width="200px" />
+                <vault:field reference="date_requested__qdm" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="SCARs" name="scars__c">
+            <vault:relatedObject relationship="scars__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Attachments &amp; References" name="attachments_references_page__c">
+        <vault:section title="Attachments" name="attachments__v">
+            <vault:attachments />
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information_page__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

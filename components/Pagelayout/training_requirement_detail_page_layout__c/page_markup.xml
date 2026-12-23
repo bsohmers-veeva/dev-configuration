@@ -1,0 +1,35 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.training_requirement__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="document__v" />
+            <vault:field reference="duration__v" />
+            <vault:field reference="recurrence__v" />
+            <vault:field reference="is_recurring__v" />
+            <vault:field reference="title__v" />
+            <vault:field reference="recurrence_unit__v" />
+            <vault:field reference="duration_unit__v" />
+            <vault:field reference="estimated_time_minutes__v" />
+            <vault:field reference="start_date__v" />
+            <vault:field reference="do_not_re_train__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="class_completion_criteria__v" />
+            <vault:field reference="proof_required__v" />
+            <vault:field reference="instructions__v" />
+            <vault:field reference="in_use_steady_state_training_content_set__v" />
+            <vault:field reference="learning_objective__v" />
+            <vault:field reference="supplemental_training_content_set__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

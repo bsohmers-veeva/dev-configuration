@@ -1,0 +1,16 @@
+RECREATE Picklist adverse_event_report_validation_type__v (
+   label('Adverse Event Report Validation Type'),
+   active(true),
+   Picklistentry validation_error__v(
+      value('Validation Error'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry truncation_error__v(
+      value('Truncation Error'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

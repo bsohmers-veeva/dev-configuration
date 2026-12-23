@@ -1,0 +1,12 @@
+RECREATE Jobmetadata create_related_record_job__v (
+   label('Create Related Record'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job creates a new related record using Create Related Record Setup.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.createrelatedrecord.job.CreateRelatedRecordJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

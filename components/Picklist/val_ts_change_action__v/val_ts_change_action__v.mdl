@@ -1,0 +1,21 @@
+RECREATE Picklist val_ts_change_action__v (
+   label('Test Script Change Action'),
+   active(true),
+   Picklistentry pause_test_execution__v(
+      value('Pause Test Execution'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry resume_test_execution__v(
+      value('Resume Test Execution'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry terminate_test_execution__v(
+      value('Terminate Test Execution'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

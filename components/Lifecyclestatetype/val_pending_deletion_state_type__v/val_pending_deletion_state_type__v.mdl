@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype val_pending_deletion_state_type__v (
+   label('Pending Deletion'),
+   active(true),
+   description('A system state type used to categorize records that are queued for automated permanent deletion by a background job.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

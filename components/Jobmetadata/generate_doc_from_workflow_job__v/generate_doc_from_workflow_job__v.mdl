@@ -1,0 +1,12 @@
+RECREATE Jobmetadata generate_doc_from_workflow_job__v (
+   label('Generate Document from Workflow Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Queues the creation of documents in the Vault library from a workflow.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.generatedocfromrecord.job.GenerateDocumentWorkflowJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

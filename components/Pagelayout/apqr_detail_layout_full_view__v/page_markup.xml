@@ -1,0 +1,44 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.apqr__v">
+    <vault:page label="Responsible People and Tasks" name="responsible_people_tasks_page__c">
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+        <vault:section title="Team" name="quality_team__c">
+            <vault:uiwidget name="quality_team_widget__v" />
+        </vault:section>
+    </vault:page>
+    <vault:page label="APQR Details" name="apqr_details_page__c">
+        <vault:section title="APQR Details" name="apqr_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="description__v" />
+                <vault:field reference="country__v" />
+                <vault:field reference="owning_facility__v" />
+                <vault:field reference="product__v" />
+                <vault:field reference="data_start_date__v" />
+                <vault:field reference="data_end_date__v" />
+                <vault:field reference="apqr_due_date__v" />
+                <vault:field reference="apqr_binder__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="APQR Items" name="apqr_items__c">
+            <vault:relatedObject relationship="apqr_item__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="document__v" width="200px" />
+                <vault:field reference="display_order__v" width="200px" />
+                <vault:field reference="completion_status__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information_page__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="management_review_template__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

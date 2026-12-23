@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate intermediate_batch_creation_error__v (
+   label('Intermediate Batch Creation Error'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.quality_batch__v'),
+   subject('Intermediate Batch is not created'),
+   notification('Intermediate Batch for ${Custom.batchLink} could not be created'),
+   email_body('Intermediate Batch for ${Custom.batchLink} could not be created'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

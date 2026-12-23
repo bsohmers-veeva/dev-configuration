@@ -1,0 +1,12 @@
+RECREATE Vsmentity assessment_hazard__v (
+   label('Assessment - Hazard'),
+   active(true),
+   description('Represents a specific hazard identified and evaluated within a safety or risk assessment. This object links hazardous conditions or substances to formal assessments, capturing the relationship between identified risks and the evaluation process used to manage them. It is typically used in life sciences or regulated industry workflows where hazard identification is a required step in safety, environmental, or quality risk management processes.'),
+   synonyms('hazard',
+      'assessment hazard',
+      'risk hazard',
+      'hazard assessment',
+      'safety hazard'),
+   target('Object.assessment_hazard__v'),
+   target_label('Assessment - Hazard')
+);

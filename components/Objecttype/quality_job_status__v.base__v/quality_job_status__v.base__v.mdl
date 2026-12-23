@@ -1,0 +1,89 @@
+RECREATE Objecttype quality_job_status__v.base__v (
+   label('Base Quality Job Status'),
+   label_plural('Base Quality Job Statuses'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield action_name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield failure_reason__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield job_end_time__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield job_request_time__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield job_start_time__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield jobid__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield source_object__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield source_object_name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield source_record_id__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield source_record_name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

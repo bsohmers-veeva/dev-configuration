@@ -1,0 +1,36 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.product_return__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="comments__v" />
+            <vault:field reference="courier__v" />
+            <vault:field reference="final_attempt_comments__v" />
+            <vault:field reference="final_attempt_contact__v" />
+            <vault:field reference="final_attempt_date__v" />
+            <vault:field reference="final_attempt_method__v" />
+            <vault:field reference="initial_attempt_comments__v" />
+            <vault:field reference="initial_attempt_contact__v" />
+            <vault:field reference="initial_attempt_date__v" />
+            <vault:field reference="initial_attempt_method__v" />
+            <vault:field reference="investigation_site__v" />
+            <vault:field reference="product_received__v" />
+            <vault:field reference="received_by__v" />
+            <vault:field reference="received_date__v" />
+            <vault:field reference="rma_number__v" />
+            <vault:field reference="second_attempt_comments__v" />
+            <vault:field reference="second_attempt_contact__v" />
+            <vault:field reference="second_attempt_date__v" />
+            <vault:field reference="second_attempt_method__v" />
+            <vault:field reference="sterilization_date__v" />
+            <vault:field reference="sterilization_required__v" />
+            <vault:field reference="storage_date__v" />
+            <vault:field reference="storage_site__v" />
+            <vault:field reference="tracking_number__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

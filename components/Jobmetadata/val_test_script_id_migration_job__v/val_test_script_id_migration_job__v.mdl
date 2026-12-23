@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_test_script_id_migration_job__v (
+   label('VAL: Test Script ID Migration'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Migrates Test Script records to use the new naming scheme.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.testscript.TestScriptIdMigrationJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,10 @@
+RECREATE Docfieldlayout change_impacts__c (
+   label('Change Impacts'),
+   active(true),
+   icon('UNDEFINED'),
+   order(10),
+   fields('Docfield.regulatory_impact__c',
+      'Docfield.regulatory_impact_details__c',
+      'Docfield.impact_summary__c'),
+   panel('Documentpanel.doc_info_information__sys')
+);

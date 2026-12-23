@@ -1,0 +1,21 @@
+RECREATE Job update_training_assignment__v (
+   active(false),
+   active_after_clone(false),
+   auto_complete_workflow_step(false),
+   day_of_month(0),
+   hourly_interval(),
+   label('Update Training Assignments'),
+   month_repeat_type(),
+   owner('user:User.System'),
+   priority('normal'),
+   repeat_on_days(),
+   schedule('daily'),
+   time('0:00'),
+   timezone(),
+   trigger_date(),
+   type('BaseJobType.update_training_assignment__v'),
+   usages(),
+   use_vault_time(true),
+   week_day(),
+   week_number(0)
+);

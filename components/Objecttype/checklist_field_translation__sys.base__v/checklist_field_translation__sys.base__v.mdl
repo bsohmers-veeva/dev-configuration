@@ -1,0 +1,101 @@
+RECREATE Objecttype checklist_field_translation__sys.base__v (
+   label('Base Checklist Field Translation'),
+   label_plural('Base Checklist Field Translations'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield available_answer_design__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield checklist_design__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield checklist_design_translation__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield checklist_field__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_unbound__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield in_use__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield language__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield question_design__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield question_design_reference_document__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield section_design__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield text_value__sys(
+      source('standard'),
+      required(false)
+   )
+);

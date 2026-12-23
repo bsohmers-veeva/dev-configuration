@@ -1,0 +1,8 @@
+RECREATE Aicontexttype qms_object_data__v (
+   label('QMS Object Data'),
+   active(true),
+   admin_configurable(false),
+   configuration_code(),
+   configuration_layout(@configuration_layout.xml),
+   runtime_code('Aicontexttyperuntimecode.com.veeva.vault.app.quality.ai.qms.narrativesummary.context.QMSObjectDataContextType')
+);

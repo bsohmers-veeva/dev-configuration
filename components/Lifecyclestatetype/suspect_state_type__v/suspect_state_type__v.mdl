@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype suspect_state_type__v (
+   label('Suspect'),
+   active(true),
+   description('This state type will be assigned to the object record if a result is out of specification.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

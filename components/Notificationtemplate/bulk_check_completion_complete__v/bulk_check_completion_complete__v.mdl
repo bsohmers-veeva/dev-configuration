@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate bulk_check_completion_complete__v (
+   label('Bulk Check Completion Complete'),
+   active(true),
+   description('Notification sent to the initiating user when a bulk check completion job finishes.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.batch_disposition__v'),
+   subject('Bulk Check Completion Complete'),
+   notification('<p>Bulk Check Completion executed on ${Custom.disposition_url}</p><p>${Custom.success_csv}</p><p>${Custom.failure_csv}</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

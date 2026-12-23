@@ -1,0 +1,310 @@
+RECREATE Messagegroup quality_training_ilt__v (
+   label('Quality Training Instructor Led Training'),
+   active(true),
+   Message add_to_class_waitlist__v(
+      label(),
+      active(true),
+      default_value('Add to Class Waitlist'),
+      system_managed(true)
+   ),
+   Message add_to_waitlist__v(
+      label(),
+      active(true),
+      default_value('Add to waitlist'),
+      system_managed(true)
+   ),
+   Message attendance_not_recorded__v(
+      label(),
+      active(true),
+      default_value('Failed to record attendance:'),
+      system_managed(true)
+   ),
+   Message attendance_recorded__v(
+      label(),
+      active(true),
+      default_value('Your attendance for this class has been recorded.'),
+      system_managed(true)
+   ),
+   Message button_copy_link__v(
+      label(),
+      active(true),
+      default_value('Copy Link'),
+      system_managed(true)
+   ),
+   Message canceled_ta_waitlist_message__v(
+      label(),
+      active(true),
+      default_value('Error: Cannot waitlist. Your training is in an invalid state. Please contact your training administrator'),
+      system_managed(true)
+   ),
+   Message cannot_add_users_to_class_waitlist__v(
+      label(),
+      active(true),
+      default_value('We were unable to add the following users to Class Waitlist:'),
+      system_managed(true)
+   ),
+   Message class_invalid_state__v(
+      label(),
+      active(true),
+      default_value('Class not in valid state.'),
+      system_managed(true)
+   ),
+   Message class_roster_limit__v(
+      label(),
+      active(true),
+      default_value('You cannot have more than 1000 rostered learners in a class.'),
+      system_managed(true)
+   ),
+   Message class_roster_spots_left__v(
+      label(),
+      active(true),
+      default_value('${number} Roster Spots Left'),
+      system_managed(true)
+   ),
+   Message confirm_add_learner_to_waitlist__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to add ${learnerName} to the Class Roster? The current size of the class is ${classRosterCount}'),
+      system_managed(true)
+   ),
+   Message confirm_increase_size_of_waitlist__v(
+      label(),
+      active(true),
+      default_value('Warning: This class is currently full. You may continue to add to the class roster and the system will automatically increase class size for you. Select ''Confirm'' to continue adding to the class roster.'),
+      system_managed(true)
+   ),
+   Message confirm_remove_learner_from_waitlist__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to remove ${learnerName} from the Class Waitlist?'),
+      system_managed(true)
+   ),
+   Message create_class_roster_in_progress__v(
+      label(),
+      active(true),
+      default_value('Class roster currently being modified for class ${className} by job ${activeJobs}. Please try again later'),
+      system_managed(true)
+   ),
+   Message error_saving_class_waitlist__v(
+      label(),
+      active(true),
+      default_value('Error saving “Class Waitlist”'),
+      system_managed(true)
+   ),
+   Message esig_disallow_modification__v(
+      label(),
+      active(true),
+      default_value('The ''eSignature Required'' field cannot be modified on completed classes.'),
+      system_managed(true)
+   ),
+   Message existing_workflow_error__v(
+      label(),
+      active(true),
+      default_value('Failed to start Learner eSignature workflow. There is already an open workflow for this Training Assignment. Learner eSignature functionality is not compatible with current configuration - please contact an administrator'),
+      system_managed(true)
+   ),
+   Message generate_qrcode_for_attendance__v(
+      label(),
+      active(true),
+      default_value('Generate QR Code for Attendance'),
+      system_managed(true)
+   ),
+   Message ilt_learner_inactive__v(
+      label(),
+      active(true),
+      default_value('Inactive Users cannot be a part of published classes. Please remove any inactive users from the class.'),
+      system_managed(true)
+   ),
+   Message instructor_name__v(
+      label(),
+      active(true),
+      default_value('Instructor Name'),
+      system_managed(true)
+   ),
+   Message learner_date_removed_from_waitlist__v(
+      label(),
+      active(true),
+      default_value('Date Removed From Waitlist'),
+      system_managed(true)
+   ),
+   Message learner_date_waitlisted__v(
+      label(),
+      active(true),
+      default_value('Date Waitlisted'),
+      system_managed(true)
+   ),
+   Message learner_due_date__v(
+      label(),
+      active(true),
+      default_value('Due Date'),
+      system_managed(true)
+   ),
+   Message learner_not_found__v(
+      label(),
+      active(true),
+      default_value('Unable to find learner for vault user.'),
+      system_managed(true)
+   ),
+   Message maximum_attendees__v(
+      label(),
+      active(true),
+      default_value('Maximum Attendees'),
+      system_managed(true)
+   ),
+   Message no_duplicate_supplemental_docs__v(
+      label(),
+      active(true),
+      default_value('Duplicate Supplemental Training Documents not supported.'),
+      system_managed(true)
+   ),
+   Message no_learners_added_to_waitlist__v(
+      label(),
+      active(true),
+      default_value('There aren’t any Learners on your Waitlist yet — add some now!'),
+      system_managed(true)
+   ),
+   Message prevent_decrease_class_size__v(
+      label(),
+      active(true),
+      default_value('Cannot decrease class max attendees size for class ${classScheduleName} due to current class roster size of ${classSize}'),
+      system_managed(true)
+   ),
+   Message prevent_max_attendees_decrease_error__v(
+      label(),
+      active(true),
+      default_value('The value of Max Attendees for class "${className}" cannot be changed to ${newMaxAttendeesValue} since the current class roster size ${currentClassSize} is greater than the new value.'),
+      system_managed(true)
+   ),
+   Message prevent_waitlist_no_max_attendees_set__v(
+      label(),
+      active(true),
+      default_value('Cannot add to waitlist for class ${classScheduleName} because the max attendees size is unset'),
+      system_managed(true)
+   ),
+   Message qr_code_file_download_error__v(
+      label(),
+      active(true),
+      default_value('A PDF file could not be generated for this QR code at this time. Please try again later.'),
+      system_managed(true)
+   ),
+   Message qr_unable_to_access_class_schedule__v(
+      label(),
+      active(true),
+      default_value('Unable to find class schedule.'),
+      system_managed(true)
+   ),
+   Message remove_from_waitlist__v(
+      label(),
+      active(true),
+      default_value('Remove From Waitlist'),
+      system_managed(true)
+   ),
+   Message self_reg_and_waitlist_banner_no_dd__v(
+      label(),
+      active(true),
+      default_value('Select your preferred class and click Register. If the class is full, you may waitlist.'),
+      system_managed(true)
+   ),
+   Message self_reg_and_waitlist_banner_text__v(
+      label(),
+      active(true),
+      default_value('Select your preferred class and click Register. If the class is full, you may waitlist. Your assignment is due to be completed on ${dueDate}'),
+      system_managed(true)
+   ),
+   Message self_registration_confirm_waitlist__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to sign up for the waitlist for "${classScheduleName}"? You will be added to the class waitlist.'),
+      system_managed(true)
+   ),
+   Message session_invalid_state__v(
+      label(),
+      active(true),
+      default_value('Session not in valid state.'),
+      system_managed(true)
+   ),
+   Message session_name__v(
+      label(),
+      active(true),
+      default_value('Session Name'),
+      system_managed(true)
+   ),
+   Message session_not_found__v(
+      label(),
+      active(true),
+      default_value('Unable to find class session.'),
+      system_managed(true)
+   ),
+   Message session_roster_not_found__v(
+      label(),
+      active(true),
+      default_value('Unable to find session roster for learner.'),
+      system_managed(true)
+   ),
+   Message show_learner_added_to_waitlist_banner__v(
+      label(),
+      active(true),
+      default_value('You have been added to the waitlist for class ${classScheduleName}'),
+      system_managed(true)
+   ),
+   Message start_date_after_end_date_error__v(
+      label(),
+      active(true),
+      default_value('Start Date cannot be after End Date.'),
+      system_managed(true)
+   ),
+   Message update_waitlist_state_change_error__v(
+      label(),
+      active(true),
+      default_value('ERRORS FOUND: Could not state change ${objectName} ${recordId}. Reason: ${error}'),
+      system_managed(true)
+   ),
+   Message update_waitlist_state_change_errors__v(
+      label(),
+      active(true),
+      default_value('ERRORS FOUND: Could not state change ${objectName} with list of records ${recordIds}. Reason: ${error}'),
+      system_managed(true)
+   ),
+   Message view_qr_code__v(
+      label(),
+      active(true),
+      default_value('View QR Code'),
+      system_managed(true)
+   ),
+   Message waitlist__v(
+      label(),
+      active(true),
+      default_value('Waitlist'),
+      system_managed(true)
+   ),
+   Message waitlist_learner_image__v(
+      label(),
+      active(true),
+      default_value('Learner'),
+      system_managed(true)
+   ),
+   Message waitlist_learner_name__v(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message waitlist_order__v(
+      label(),
+      active(true),
+      default_value('Order'),
+      system_managed(true)
+   ),
+   Message waitlist_tooltip_message__v(
+      label(),
+      active(true),
+      default_value('You are on the waitlist for this class'),
+      system_managed(true)
+   ),
+   Message waitlisted__v(
+      label(),
+      active(true),
+      default_value('Waitlisted'),
+      system_managed(true)
+   )
+);

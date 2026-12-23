@@ -1,0 +1,10 @@
+RECREATE Qualityhfdinfopanelsection hazard_analysis_section__v (
+   label('Hazard Analysis Section'),
+   active(true),
+   description(),
+   hide_section(false),
+   max_fields(),
+   object('Object.process_hazard_analysis__v'),
+   parent_section(),
+   support_fields(false)
+);

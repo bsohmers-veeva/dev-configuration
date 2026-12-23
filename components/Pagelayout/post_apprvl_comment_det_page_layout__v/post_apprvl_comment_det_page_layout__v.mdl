@@ -1,0 +1,8 @@
+RECREATE Pagelayout post_apprvl_comment_det_page_layout__v (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Post-Approval Comment Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

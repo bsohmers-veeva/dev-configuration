@@ -1,0 +1,12 @@
+RECREATE Jobmetadata update_batch_genealogy_job__v (
+   label('Update Batch Genealogy Records'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('A job to update Batch Genealogy records when related batch records are added, modified, or removed.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.batchrelease.batchgenealogy.job.UpdateBatchGenealogyJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

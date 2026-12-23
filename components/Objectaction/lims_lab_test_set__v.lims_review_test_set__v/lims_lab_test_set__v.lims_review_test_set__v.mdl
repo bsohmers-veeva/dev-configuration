@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_lab_test_set__v.lims_review_test_set__v (
+   label('Review Test Set'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.actions.TestSetReviewTestSet'),
+   active(true),
+   available_all_states(false)
+);

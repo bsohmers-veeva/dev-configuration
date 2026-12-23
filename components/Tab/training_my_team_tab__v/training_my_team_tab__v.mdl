@@ -1,0 +1,10 @@
+RECREATE Tab training_my_team_tab__v (
+   active(false),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('My Team'),
+   order(2500),
+   page('Page.training_my_team_page__v'),
+   parent(),
+   url('https://${Vault.domain}/ui/#app/page/${Page.url_path_name}')
+);

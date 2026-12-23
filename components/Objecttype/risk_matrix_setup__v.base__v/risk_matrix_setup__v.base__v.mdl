@@ -1,0 +1,101 @@
+RECREATE Objecttype risk_matrix_setup__v.base__v (
+   label('Base Risk Matrix Setup'),
+   label_plural('Base Risk Matrix Setup'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield criticality_level__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield criticality_score__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield detectability__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield occurrence__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield risk_level__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_level_color_icon__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_level_qual_color__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_level_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_level_value_color__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_matrix__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield risk_score__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield severity__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

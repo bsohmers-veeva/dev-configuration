@@ -1,0 +1,2872 @@
+RECREATE Messagegroup quality_training__v (
+   label('Quality Training'),
+   active(true),
+   Message access_your_classroom_ta__v(
+      label(),
+      active(true),
+      default_value('Access your Classroom Training Assignment: ${taLink}'),
+      system_managed(true)
+   ),
+   Message add_binder_error_message__v(
+      label(),
+      active(true),
+      default_value('Unable to add "${docName}" for the following reason:  Binders cannot be added as Supplemental Materials'),
+      system_managed(true)
+   ),
+   Message add_learners__v(
+      label(),
+      active(true),
+      default_value('Add learners'),
+      system_managed(true)
+   ),
+   Message add_placeholder_error_message__v(
+      label(),
+      active(true),
+      default_value('Unable to add "${docName}" for the following reason:  Placeholders cannot be added as Supplemental Materials'),
+      system_managed(true)
+   ),
+   Message add_to_calendar_label__v(
+      label(),
+      active(true),
+      default_value('Add to Calendar'),
+      system_managed(true)
+   ),
+   Message add_to_class_roster__v(
+      label(),
+      active(true),
+      default_value('Add to Class Roster'),
+      system_managed(true)
+   ),
+   Message add_to_google_calendar_label__v(
+      label(),
+      active(true),
+      default_value('Add to Google Calendar'),
+      system_managed(true)
+   ),
+   Message add_to_outlook_label__v(
+      label(),
+      active(true),
+      default_value('Add to Outlook'),
+      system_managed(true)
+   ),
+   Message add_training_materials__v(
+      label(),
+      active(true),
+      default_value('Add Training Materials'),
+      system_managed(true)
+   ),
+   Message adding_learners_ellipses__v(
+      label(),
+      active(true),
+      default_value('Adding Learners...'),
+      system_managed(true)
+   ),
+   Message adding_learners_extended_duration__v(
+      label(),
+      active(true),
+      default_value('This could take up to 30 seconds'),
+      system_managed(true)
+   ),
+   Message admin_child_job_id_col__v(
+      label(),
+      active(true),
+      default_value('Child Job ID
+'),
+      system_managed(true)
+   ),
+   Message admin_child_job_name_col__v(
+      label(),
+      active(true),
+      default_value('Child Job Name
+'),
+      system_managed(true)
+   ),
+   Message admin_complete_time_col__v(
+      label(),
+      active(true),
+      default_value('Completion Time
+'),
+      system_managed(true)
+   ),
+   Message admin_history_jobs__v(
+      label(),
+      active(true),
+      default_value('Job History
+'),
+      system_managed(true)
+   ),
+   Message admin_job_status_download_log__v(
+      label(),
+      active(true),
+      default_value('Download Log
+'),
+      system_managed(true)
+   ),
+   Message admin_running_jobs__v(
+      label(),
+      active(true),
+      default_value('Running
+'),
+      system_managed(true)
+   ),
+   Message admin_start_time_col__v(
+      label(),
+      active(true),
+      default_value('Start Time
+'),
+      system_managed(true)
+   ),
+   Message admin_status_col__v(
+      label(),
+      active(true),
+      default_value('Status
+'),
+      system_managed(true)
+   ),
+   Message admin_uta_job_id_col__v(
+      label(),
+      active(true),
+      default_value('Update Training Assignments Job ID
+'),
+      system_managed(true)
+   ),
+   Message all_items_viewed__v(
+      label(),
+      active(true),
+      default_value('All ${numItems} items viewed'),
+      system_managed(true)
+   ),
+   Message all_open__v(
+      label(),
+      active(true),
+      default_value('All Open'),
+      system_managed(true)
+   ),
+   Message assign_addtl_ta_and_is_subs_set_true__v(
+      label(),
+      active(true),
+      default_value('is_a_substitute_tr__v and assign_additional_training_assignment__v cannot both be true. Please update either to continue.'),
+      system_managed(true)
+   ),
+   Message assign_addtl_ta_cannot_be_true__v(
+      label(),
+      active(true),
+      default_value('Cannot set assign_additional_training_assignment__v to yes if is_a_substitute_tr__v is yes. Update is_a_substitute_tr__v to continue.'),
+      system_managed(true)
+   ),
+   Message assign_effective_tr_type_not_supported__v(
+      label(),
+      active(true),
+      default_value('Can only set assign_additional_training_assignment_v to yes for Vault Document Training Requirement type. Update assign_additional_training_assignment_v to continue.'),
+      system_managed(true)
+   ),
+   Message assign_recur_before_greater_than_recur__v(
+      label(),
+      active(true),
+      default_value('Assign Recurrence Before and Assign Recurrence Before Unit cannot be greater than or equal to Recurrence and Recurrence Unit'),
+      system_managed(true)
+   ),
+   Message assign_to_individual__v(
+      label(),
+      active(true),
+      default_value('Assign to Learner
+'),
+      system_managed(true)
+   ),
+   Message attendance__v(
+      label(),
+      active(true),
+      default_value('Attendance'),
+      system_managed(true)
+   ),
+   Message attendance_not_marked_cannot_issue_quiz__v(
+      label(),
+      active(true),
+      default_value('You must finish taking attendance before issuing the quiz'),
+      system_managed(true)
+   ),
+   Message begin_training__v(
+      label(),
+      active(true),
+      default_value('Begin Training'),
+      system_managed(true)
+   ),
+   Message begin_training_caps__v(
+      label(),
+      active(true),
+      default_value('BEGIN TRAINING'),
+      system_managed(true)
+   ),
+   Message cannot_add_invalid_ta__v(
+      label(),
+      active(true),
+      default_value('Cannot add Training Assignment: ${fieldName} is not null
+'),
+      system_managed(true)
+   ),
+   Message cannot_add_required_to_supplemental__v(
+      label(),
+      active(true),
+      default_value('Cannot add required documents to Training Content Set with supplemental documents.'),
+      system_managed(true)
+   ),
+   Message cannot_add_supplemental_to_required__v(
+      label(),
+      active(true),
+      default_value('Cannot add supplemental documents to In-Use Training Content Set or Training Content Set with required documents.'),
+      system_managed(true)
+   ),
+   Message cannot_add_ta_with_incomp_curr_prereq__v(
+      label(),
+      active(true),
+      default_value('Unable to add record. Training Assignment’s Curriculum Prerequisite Status is Incomplete.'),
+      system_managed(true)
+   ),
+   Message cannot_add_ta_with_incomplete_prereq__v(
+      label(),
+      active(true),
+      default_value('Unable to add record. Training Assignment’s Prerequisite Status is Incomplete.'),
+      system_managed(true)
+   ),
+   Message cannot_add_users_to_class_roster__v(
+      label(),
+      active(true),
+      default_value('We were unable to add the following users to Class Roster:'),
+      system_managed(true)
+   ),
+   Message cannot_comp_task_with_incomp_curr_prereq__v(
+      label(),
+      active(true),
+      default_value('Cannot complete workflow task because there is at least one unfulfilled Curriculum prerequisite.'),
+      system_managed(true)
+   ),
+   Message cannot_comp_task_with_incomp_prereq__v(
+      label(),
+      active(true),
+      default_value('Cannot complete workflow task because there is at least one open prerequisite Training Assignment.'),
+      system_managed(true)
+   ),
+   Message cannot_del_tr_curr_with_prereq_rule_ref__v(
+      label(),
+      active(true),
+      default_value('Cannot remove ${trCurrName} because it is used in the following prerequisite configuration: ${trainingRuleSets}. Delete prerequisite rule and try again.'),
+      system_managed(true)
+   ),
+   Message cannot_delete_rta_with_non_import_ta_ref__v(
+      label(),
+      active(true),
+      default_value('Cannot delete a Related Training Assignment record that references non-imported Training Assignments.'),
+      system_managed(true)
+   ),
+   Message cannot_manually_delete_de_lrp_joins__v(
+      label(),
+      active(true),
+      default_value('Records created through Dynamic Enrollment cannot be manually deleted.'),
+      system_managed(true)
+   ),
+   Message changes_make_affect_training__v(
+      label(),
+      active(true),
+      default_value('Making changes to this training matrix may affect currently open training.'),
+      system_managed(true)
+   ),
+   Message changes_to_assignments_not_saved__v(
+      label(),
+      active(true),
+      default_value('Changes to ${objectLabel} assignments will not be saved.'),
+      system_managed(true)
+   ),
+   Message choose_training_action__v(
+      label(),
+      active(true),
+      default_value('Choose Training'),
+      system_managed(true)
+   ),
+   Message choose_training_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Choose Alternative Training Assignment'),
+      system_managed(true)
+   ),
+   Message class_closed_error__v(
+      label(),
+      active(true),
+      default_value('This class has already been closed. Please select a different class.'),
+      system_managed(true)
+   ),
+   Message class_details__v(
+      label(),
+      active(true),
+      default_value('Class Details'),
+      system_managed(true)
+   ),
+   Message class_information__v(
+      label(),
+      active(true),
+      default_value('Class Information'),
+      system_managed(true)
+   ),
+   Message class_not_registered__v(
+      label(),
+      active(true),
+      default_value('NOT REGISTERED'),
+      system_managed(true)
+   ),
+   Message class_overview__v(
+      label(),
+      active(true),
+      default_value('Class Overview'),
+      system_managed(true)
+   ),
+   Message class_past_due_date__v(
+      label(),
+      active(true),
+      default_value('This class completes after your assignment due date'),
+      system_managed(true)
+   ),
+   Message class_registered__v(
+      label(),
+      active(true),
+      default_value('REGISTERED'),
+      system_managed(true)
+   ),
+   Message class_results__v(
+      label(),
+      active(true),
+      default_value('Class Results'),
+      system_managed(true)
+   ),
+   Message class_roster_ta_wrong_states__v(
+      label(),
+      active(true),
+      default_value('${learner} Training Assignment must not be in the ${completed}, ${cancelled}, ${pendingSubsCompletion}, or ${completedNotQualified} lifecycle states (record: ${record})'),
+      system_managed(true)
+   ),
+   Message class_self_not_registered__v(
+      label(),
+      active(true),
+      default_value('Not Registered'),
+      system_managed(true)
+   ),
+   Message class_self_registered__v(
+      label(),
+      active(true),
+      default_value('Registered'),
+      system_managed(true)
+   ),
+   Message classroom_registration__v(
+      label(),
+      active(true),
+      default_value('Classroom Training Registration: ${trainingAssignmentName}'),
+      system_managed(true)
+   ),
+   Message classroom_registration_page__v(
+      label(),
+      active(true),
+      default_value('class registration'),
+      system_managed(true)
+   ),
+   Message classroom_type__v(
+      label(),
+      active(true),
+      default_value('Classroom'),
+      system_managed(true)
+   ),
+   Message co_person_not_user_lau__v(
+      label(),
+      active(true),
+      default_value('Person is not a vault user. User Role record cannot be created.'),
+      system_managed(true)
+   ),
+   Message co_user_role_created_lau__v(
+      label(),
+      active(true),
+      default_value('User Role record created based on Curriculum completion (${currId})'),
+      system_managed(true)
+   ),
+   Message co_user_role_error_lau__v(
+      label(),
+      active(true),
+      default_value('${jobID} completed with errors encountered. User Role Record not created. Error: ${error}'),
+      system_managed(true)
+   ),
+   Message co_user_role_exists_lau__v(
+      label(),
+      active(true),
+      default_value('User Role already exists for this Person <> Application Role combination'),
+      system_managed(true)
+   ),
+   Message complete_training__v(
+      label(),
+      active(true),
+      default_value('Complete Training'),
+      system_managed(true)
+   ),
+   Message complete_training_on__v(
+      label(),
+      active(true),
+      default_value('${taskLabel} on ${trainingAssignmentName}'),
+      system_managed(true)
+   ),
+   Message completed_elearning_content_ltp__v(
+      label(),
+      active(true),
+      default_value('This content is complete
+'),
+      system_managed(true)
+   ),
+   Message completed_elearning_content_ltp_button__v(
+      label(),
+      active(true),
+      default_value('View content'),
+      system_managed(true)
+   ),
+   Message completion_prerequisite__v(
+      label(),
+      active(true),
+      default_value('Completion Prerequisite'),
+      system_managed(true)
+   ),
+   Message confirm_add_doc_to_tr__v(
+      label(),
+      active(true),
+      default_value('Adding or removing documents from Training Requirements could impact open Training Assignments. Are you sure you want to add this document to the ${recordName} Training Requirement? Click "Confirm" to continue or "Cancel" to return.'),
+      system_managed(true)
+   ),
+   Message confirm_docs_removal__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to remove these documents?'),
+      system_managed(true)
+   ),
+   Message confirm_publish_class__v(
+      label(),
+      active(true),
+      default_value('Continuing will publish this class for use and will notify rostered Learners. Do you want to proceed?'),
+      system_managed(true)
+   ),
+   Message confirm_remove_doc_from_tr__v(
+      label(),
+      active(true),
+      default_value('Adding or removing documents from Training Requirements could impact open Training Assignments. Are you sure you want to remove this document from the ${recordName} Training Requirement? Click "Confirm" to continue or "Cancel" to return.'),
+      system_managed(true)
+   ),
+   Message confirm_remove_impact_open_ta__v(
+      label(),
+      active(true),
+      default_value('Removing ${itemName} could impact open Training Assignments. Are you sure you want to remove?'),
+      system_managed(true)
+   ),
+   Message confirm_remove_learner_from_class_roster__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to remove ${learnerName} from the Class Roster?'),
+      system_managed(true)
+   ),
+   Message confirm_remove_material__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to remove this Material?'),
+      system_managed(true)
+   ),
+   Message confirm_remove_quiz__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to remove this Quiz?'),
+      system_managed(true)
+   ),
+   Message confirm_submit_class_results__v(
+      label(),
+      active(true),
+      default_value('Continuing will submit your finalized Class Results and will complete this class. Do you want to proceed?'),
+      system_managed(true)
+   ),
+   Message create_class__v(
+      label(),
+      active(true),
+      default_value('Create Class
+'),
+      system_managed(true)
+   ),
+   Message create_eval_cl_banner_email_on_success__v(
+      label(),
+      active(true),
+      default_value('Creating a Checklist for ${evaluationDesignName}. Please wait a few minutes. An email will be sent when the Checklist is successfully created.'),
+      system_managed(true)
+   ),
+   Message create_eval_cl_missing_eval_design__v(
+      label(),
+      active(true),
+      default_value('Missing ${evaluationDesignLabel} reference. Update record and try again.'),
+      system_managed(true)
+   ),
+   Message create_eval_cl_not_evaluation_ta_type__v(
+      label(),
+      active(true),
+      default_value('Cannot run action. Training Assignment must be of object type ${evaluationTaTypeLabel}.'),
+      system_managed(true)
+   ),
+   Message curr_cannot_be_retired_or_inactive__v(
+      label(),
+      active(true),
+      default_value('Curriculum cannot be in a retired or inactive state.'),
+      system_managed(true)
+   ),
+   Message curr_outcome_app_role_added__v(
+      label(),
+      active(true),
+      default_value('Application Role Added'),
+      system_managed(true)
+   ),
+   Message curr_outcome_type_app_role__v(
+      label(),
+      active(true),
+      default_value('Application Role'),
+      system_managed(true)
+   ),
+   Message curr_outcomes_dialog_msg_compl_awards__v(
+      label(),
+      active(true),
+      default_value('Completion Awards'),
+      system_managed(true)
+   ),
+   Message curr_outcomes_dialog_msg_curr_compl__v(
+      label(),
+      active(true),
+      default_value('When Learner completes Curriculum:'),
+      system_managed(true)
+   ),
+   Message curr_outcomes_dialog_outcomes__v(
+      label(),
+      active(true),
+      default_value('Outcomes'),
+      system_managed(true)
+   ),
+   Message curr_outcomes_dialog_the__v(
+      label(),
+      active(true),
+      default_value('the'),
+      system_managed(true)
+   ),
+   Message curr_prereq_rule_exceed_lr_limit__v(
+      label(),
+      active(true),
+      default_value('This Learner Role cannot have more than ${limit} Prerequisite Curriculum Prerequisite Rules. To continue, remove other Curriculum Training Rule Sets from this Learner Role.'),
+      system_managed(true)
+   ),
+   Message curr_prereq_rule_updated_val_error__v(
+      label(),
+      active(true),
+      default_value('Not able to add: ${learnerName}. Curriculum Prerequisite rules were updated, but were not evaluated for selected Learners. Open Training Assignment for each Learner and then add to Roster again.'),
+      system_managed(true)
+   ),
+   Message curr_prereqs_button_label_create_rule__v(
+      label(),
+      active(true),
+      default_value('Create Rule'),
+      system_managed(true)
+   ),
+   Message curr_prereqs_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Curriculum Prerequisites'),
+      system_managed(true)
+   ),
+   Message curr_prereqs_dialog_message__v(
+      label(),
+      active(true),
+      default_value('Create prerequisites between curricula in the order they currently appear. Saving will override any existing prerequisite configuration.'),
+      system_managed(true)
+   ),
+   Message curr_prereqs_duration_default_label__v(
+      label(),
+      active(true),
+      default_value('Durations start when Learner Role is assigned (default)'),
+      system_managed(true)
+   ),
+   Message curr_prereqs_duration_field_label__v(
+      label(),
+      active(true),
+      default_value('Duration start for all Curricula:'),
+      system_managed(true)
+   ),
+   Message curr_prereqs_offset_due_dates_label__v(
+      label(),
+      active(true),
+      default_value('Durations start when Curriculum is available (offset due dates)'),
+      system_managed(true)
+   ),
+   Message curr_prereqs_pill_label_completed__v(
+      label(),
+      active(true),
+      default_value('${number} must be completed'),
+      system_managed(true)
+   ),
+   Message curr_prereqs_pill_label_offset_due_dates__v(
+      label(),
+      active(true),
+      default_value('Offset Due Dates'),
+      system_managed(true)
+   ),
+   Message curr_prereqs_rules_dialog_due_dates__v(
+      label(),
+      active(true),
+      default_value('Due Dates'),
+      system_managed(true)
+   ),
+   Message curr_prereqs_rules_dialog_duration_start__v(
+      label(),
+      active(true),
+      default_value('Duration Start'),
+      system_managed(true)
+   ),
+   Message curr_prereqs_rules_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Curriculum Rules for ${curriculumName}'),
+      system_managed(true)
+   ),
+   Message curr_prereqs_rules_dialog_message__v(
+      label(),
+      active(true),
+      default_value('To unlock this curriculum, the following curriculum must be completed by the Learner.'),
+      system_managed(true)
+   ),
+   Message curr_prereqs_rules_dialog_prerequisites__v(
+      label(),
+      active(true),
+      default_value('Prerequisites'),
+      system_managed(true)
+   ),
+   Message curr_reorder_notification_message__v(
+      label(),
+      active(true),
+      default_value('A Dependent Curriculum cannot be sequenced before its Prerequisite Curriculum.'),
+      system_managed(true)
+   ),
+   Message curr_reorder_notification_title__v(
+      label(),
+      active(true),
+      default_value('Unable to Reorder'),
+      system_managed(true)
+   ),
+   Message curr_rule_builder_curricula_help_text__v(
+      label(),
+      active(true),
+      default_value('Drag and drop to reorder this list of active Curricula, or use the up and down arrow keys on your keyboard. Click the arrow buttons on a Curriculum to move it to the top or bottom of the order.'),
+      system_managed(true)
+   ),
+   Message curr_rule_builder_enforce_sequence__v(
+      label(),
+      active(true),
+      default_value('Enforce Sequence'),
+      system_managed(true)
+   ),
+   Message curr_rule_builder_header_help_text__v(
+      label(),
+      active(true),
+      default_value('The Curriculum Sequencing Rule Builder lets you define a suggested order for Learners to complete Curricula within a Learner Role.'),
+      system_managed(true)
+   ),
+   Message curr_rule_builder_move_to_bottom__v(
+      label(),
+      active(true),
+      default_value('Move to bottom'),
+      system_managed(true)
+   ),
+   Message curr_rule_builder_move_to_top__v(
+      label(),
+      active(true),
+      default_value('Move to top'),
+      system_managed(true)
+   ),
+   Message curr_rule_exceed_curr_limit__v(
+      label(),
+      active(true),
+      default_value('This Curriculum cannot be used as a Prerequisite for more than ${limit} other Curricula. To continue, remove other Curriculum Training Rules that reference this Curriculum.'),
+      system_managed(true)
+   ),
+   Message curr_training_rule_rel_curr_in_lr__v(
+      label(),
+      active(true),
+      default_value('The Related Curriculum must be in the Learner Role.'),
+      system_managed(true)
+   ),
+   Message curr_training_rule_set_cannot_change__v(
+      label(),
+      active(true),
+      default_value('Curriculum and Learner Role cannot be changed once set on Curriculum Training Rule Set.'),
+      system_managed(true)
+   ),
+   Message curr_training_rule_set_curr_in_lr__v(
+      label(),
+      active(true),
+      default_value('The Curriculum must be in the Learner Role.'),
+      system_managed(true)
+   ),
+   Message curr_training_rules_no_sub__v(
+      label(),
+      active(true),
+      default_value('Curricula in Curriculum Training Rules cannot contain Training Requirement(s) that have Substitute Training Requirement(s).'),
+      system_managed(true)
+   ),
+   Message curr_training_rules_same_tr__v(
+      label(),
+      active(true),
+      default_value('Curriculum Training Rules cannot be configured with multiple Curricula within the same Learner Role containing the same Training Requirement(s). ${curriculum1} and ${curriculum2} contain the same Training Requirement(s).'),
+      system_managed(true)
+   ),
+   Message curr_with_curr_prereq_prevent_retire__v(
+      label(),
+      active(true),
+      default_value('Cannot retire ${curriculumName} because it is used in the following curriculum prerequisite configuration(s): ${curriculumTrainingRulesList}. Delete curriculum prerequisite rule(s) and try again.'),
+      system_managed(true)
+   ),
+   Message curr_with_prereq_rules_cannot_be_retired__v(
+      label(),
+      active(true),
+      default_value('Curricula with defined prerequisites cannot be retired. Remove the prerequisites and try again.'),
+      system_managed(true)
+   ),
+   Message curriculum_rule_builder_header__v(
+      label(),
+      active(true),
+      default_value('Curriculum Sequencing Rule Builder'),
+      system_managed(true)
+   ),
+   Message dar_state_change_error__v(
+      label(),
+      active(true),
+      default_value('Error encountered while state changing DAR ${darId}: ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message days_overdue__v(
+      label(),
+      active(true),
+      default_value('Days Overdue'),
+      system_managed(true)
+   ),
+   Message de_configuration_invalid__v(
+      label(),
+      active(true),
+      default_value('The Dynamic Enrollment configuration record must be active and contain at least one active matching field.'),
+      system_managed(true)
+   ),
+   Message de_configuration_not_populated__v(
+      label(),
+      active(true),
+      default_value('A Dynamic Enrollment configuration record is required to allow Dynamic Enrollment.'),
+      system_managed(true)
+   ),
+   Message de_lrp_created_lau__v(
+      label(),
+      active(true),
+      default_value('Created based on Dynamic Enrollment rule.'),
+      system_managed(true)
+   ),
+   Message de_lrp_deleted_lau__v(
+      label(),
+      active(true),
+      default_value('Deleted because user no longer matched the Dynamic Enrollment rule ${configName}.'),
+      system_managed(true)
+   ),
+   Message de_lrp_updated_lau__v(
+      label(),
+      active(true),
+      default_value('Updated based on Dynamic Enrollment rule.'),
+      system_managed(true)
+   ),
+   Message dear_person_first_last_name__v(
+      label(),
+      active(true),
+      default_value('Dear ${person_first_name} ${person_last_name},'),
+      system_managed(true)
+   ),
+   Message delegate_complete_training_error__v(
+      label(),
+      active(true),
+      default_value('Delegate users cannot complete training on behalf of other users'),
+      system_managed(true)
+   ),
+   Message delete_attachment__v(
+      label(),
+      active(true),
+      default_value('Delete Attachment'),
+      system_managed(true)
+   ),
+   Message delete_auto_created_joins_confirmation__v(
+      label(),
+      active(true),
+      default_value('Running this action will delete all related LearnerRole-Person records that were created via Dynamic Enrollment. This process is asynchronous and you will be notified of any failures.'),
+      system_managed(true)
+   ),
+   Message delete_auto_created_lrp_job_id__v(
+      label(),
+      active(true),
+      default_value('Delete Auto-Created Person Associations: ${jobId}'),
+      system_managed(true)
+   ),
+   Message delete_quiz__v(
+      label(),
+      active(true),
+      default_value('Delete Quiz'),
+      system_managed(true)
+   ),
+   Message deleted_by_action_lau__v(
+      label(),
+      active(true),
+      default_value('Deleted via the ${actionName} Action.'),
+      system_managed(true)
+   ),
+   Message deselect__v(
+      label(),
+      active(true),
+      default_value('Deselect'),
+      system_managed(true)
+   ),
+   Message deselect_all__v(
+      label(),
+      active(true),
+      default_value('Deselect All'),
+      system_managed(true)
+   ),
+   Message direct_assign_exceed_max_learners__v(
+      label(),
+      active(true),
+      default_value('Number of Learners selected (${learnerSelectedCount}) is more than the allowed number (${learnerSelectedLimit}). Update record to continue.
+'),
+      system_managed(true)
+   ),
+   Message direct_assignment_curr_description__v(
+      label(),
+      active(true),
+      default_value('List of Training Assignments assigned to you via Direct Assignment. Direct Assignments originate from / are manually assigned by a Manager, Training Administrator, or other user.'),
+      system_managed(true)
+   ),
+   Message disallow_clearing_field__v(
+      label(),
+      active(true),
+      default_value('${fieldName} field value cannot be cleared once a value exists. To update, enter new value and then save.'),
+      system_managed(true)
+   ),
+   Message display_order__v(
+      label(),
+      active(true),
+      default_value('Display Order'),
+      system_managed(true)
+   ),
+   Message displayed_learners_limit__v(
+      label(),
+      active(true),
+      default_value('Limit of ${learnerCount} displayed Learners reached'),
+      system_managed(true)
+   ),
+   Message doc_matrix_removal_impact__v(
+      label(),
+      active(true),
+      default_value('Documents will be removed from all Training Requirements. This could impact open Training Assignments.'),
+      system_managed(true)
+   ),
+   Message document_information__v(
+      label(),
+      active(true),
+      default_value('Document Information'),
+      system_managed(true)
+   ),
+   Message document_not_trainable__v(
+      label(),
+      active(true),
+      default_value('Document ${name} is not in the ${steadyState} or ${readyForTraining} state types'),
+      system_managed(true)
+   ),
+   Message document_number__v(
+      label(),
+      active(true),
+      default_value('Document Number'),
+      system_managed(true)
+   ),
+   Message download_will_begin_label__v(
+      label(),
+      active(true),
+      default_value('Download Will Begin Shortly'),
+      system_managed(true)
+   ),
+   Message drp_tr_remove_missing_permission__v(
+      label(),
+      active(true),
+      default_value('You lack the necessary permissions. Contact your Vault administrator to resolve this issue.'),
+      system_managed(true)
+   ),
+   Message due_later_assignments__v(
+      label(),
+      active(true),
+      default_value('Due Later Assignments'),
+      system_managed(true)
+   ),
+   Message due_soon_assignments__v(
+      label(),
+      active(true),
+      default_value('Due Soon Assignments'),
+      system_managed(true)
+   ),
+   Message duplicate_curr_lr_rule_set__v(
+      label(),
+      active(true),
+      default_value('A Curriculum can have only one Curriculum Training Rule Set. Remove a Curriculum Training Rule Set and try again.'),
+      system_managed(true)
+   ),
+   Message duplicate_tr_curr_combo_not_allowed__v(
+      label(),
+      active(true),
+      default_value('A Training Requirement and Curriculum can have only one Training Rule Set. Remove a Training Rule Set and try again.'),
+      system_managed(true)
+   ),
+   Message dynamic_enrollment_assign_to_all_label__v(
+      label(),
+      active(true),
+      default_value('Assign to all'),
+      system_managed(true)
+   ),
+   Message dynamic_enrollment_assign_to_all_limit__v(
+      label(),
+      active(true),
+      default_value('Only up to ${assignToAllLimit} Learner Roles may have Assign To All at any given time.'),
+      system_managed(true)
+   ),
+   Message dynamic_enrollment_job_id__v(
+      label(),
+      active(true),
+      default_value('Dynamic Enrollment Job ID: ${jobId}'),
+      system_managed(true)
+   ),
+   Message edit_class__v(
+      label(),
+      active(true),
+      default_value('Edit Class'),
+      system_managed(true)
+   ),
+   Message elearning_content_open_notif__v(
+      label(),
+      active(true),
+      default_value('Your content will launch in another window
+'),
+      system_managed(true)
+   ),
+   Message elearning_content_open_warn__v(
+      label(),
+      active(true),
+      default_value('If you do not see your content, check your popup blocker settings
+'),
+      system_managed(true)
+   ),
+   Message email_has_study_name_body__v(
+      label(),
+      active(true),
+      default_value('As part of your participation in Study ${study_name}, you have been selected to receive training via Veeva Study Training. Veeva Study Training will guide you to the Training Assignments you must complete.'),
+      system_managed(true)
+   ),
+   Message email_has_study_name_subject_no_sponsor__v(
+      label(),
+      active(true),
+      default_value('You’re invited to train on Study ${study_name}'),
+      system_managed(true)
+   ),
+   Message email_has_study_name_subject_sponsor__v(
+      label(),
+      active(true),
+      default_value('${sponsor_name} invites you to train on ${study_name}'),
+      system_managed(true)
+   ),
+   Message email_no_study_body__v(
+      label(),
+      active(true),
+      default_value('You have been selected to receive training via Veeva Study Training. Veeva Study Training will guide you to the Training Assignments you must complete.'),
+      system_managed(true)
+   ),
+   Message email_no_study_subject__v(
+      label(),
+      active(true),
+      default_value('You’re invited to train using Veeva Study Training'),
+      system_managed(true)
+   ),
+   Message enroll__v(
+      label(),
+      active(true),
+      default_value('Enroll'),
+      system_managed(true)
+   ),
+   Message enrolling__v(
+      label(),
+      active(true),
+      default_value('Enrolling...'),
+      system_managed(true)
+   ),
+   Message enrolling_in__v(
+      label(),
+      active(true),
+      default_value('Enrolling in ${recordName}. You will be taken to the Training Assignment shortly.'),
+      system_managed(true)
+   ),
+   Message enrolling_in_tr__v(
+      label(),
+      active(true),
+      default_value('Enrolling in ${recordName}. You will be taken to the Training Assignment shortly'),
+      system_managed(true)
+   ),
+   Message error_registering_with_lgxp__v(
+      label(),
+      active(true),
+      default_value('Error registering with the LearnGxP Vault: ${uuid}'),
+      system_managed(true)
+   ),
+   Message error_saving_class_roster__v(
+      label(),
+      active(true),
+      default_value('Error saving “Class Roster”'),
+      system_managed(true)
+   ),
+   Message evaluation_type__v(
+      label(),
+      active(true),
+      default_value('Evaluation'),
+      system_managed(true)
+   ),
+   Message external_type__v(
+      label(),
+      active(true),
+      default_value('External'),
+      system_managed(true)
+   ),
+   Message external_verdict_with_comment__v(
+      label(),
+      active(true),
+      default_value('${verdictLabel} by ${displayName}: "${verdictComment}"
+'),
+      system_managed(true)
+   ),
+   Message external_verdict_without_comment__v(
+      label(),
+      active(true),
+      default_value('${verdictLabel} by ${displayName}
+'),
+      system_managed(true)
+   ),
+   Message facilitated_request_ta_wrong_curr__v(
+      label(),
+      active(true),
+      default_value('training_assignment__v ${taId}’s curriculum__v must match facilitated_training_request__v ${ftrId}'),
+      system_managed(true)
+   ),
+   Message facilitated_request_ta_wrong_fields__v(
+      label(),
+      active(true),
+      default_value('training_assignment__v ${taId}’s part_of_class__v must be false or null, prerequisite_status__v must be complete__v or null, training_job__v must be blank, and state__v must be “is not Completed or not Pending Substitute Completion or not Completed - Not Qualified”'),
+      system_managed(true)
+   ),
+   Message facilitated_request_ta_wrong_tr__v(
+      label(),
+      active(true),
+      default_value('training_assignment__v ${taId}’s training_requirement__v must match facilitated_training_request__v ${ftrId}'),
+      system_managed(true)
+   ),
+   Message first_x_classes_shown__v(
+      label(),
+      active(true),
+      default_value('First ${numberOfClasses} classes shown'),
+      system_managed(true)
+   ),
+   Message ftr_invalid_criteria__v(
+      label(),
+      active(true),
+      default_value('record does not meet 1 or more criteria: ${criteriaList}
+'),
+      system_managed(true)
+   ),
+   Message global__v(
+      label(),
+      active(true),
+      default_value('Global'),
+      system_managed(true)
+   ),
+   Message google_calendar_label__v(
+      label(),
+      active(true),
+      default_value('Google Calendar'),
+      system_managed(true)
+   ),
+   Message group_by__v(
+      label(),
+      active(true),
+      default_value('Group by...
+'),
+      system_managed(true)
+   ),
+   Message group_training_by_curriculum__v(
+      label(),
+      active(true),
+      default_value('Group training by curriculum'),
+      system_managed(true)
+   ),
+   Message hide_completed__v(
+      label(),
+      active(true),
+      default_value('Hide Completed
+'),
+      system_managed(true)
+   ),
+   Message hide_completed_assignments__v(
+      label(),
+      active(true),
+      default_value('Hide completed assignments'),
+      system_managed(true)
+   ),
+   Message ilp_all_tab__v(
+      label(),
+      active(true),
+      default_value('All'),
+      system_managed(true)
+   ),
+   Message ilp_completed_tab__v(
+      label(),
+      active(true),
+      default_value('Completed'),
+      system_managed(true)
+   ),
+   Message ilp_training_matrix__v(
+      label(),
+      active(true),
+      default_value('Training Matrix'),
+      system_managed(true)
+   ),
+   Message ilt_class__v(
+      label(),
+      active(true),
+      default_value('Class: ${className}'),
+      system_managed(true)
+   ),
+   Message ilt_class_attachments_description__v(
+      label(),
+      active(true),
+      default_value('Resources for the instructor or admin; Learners cannot access.'),
+      system_managed(true)
+   ),
+   Message ilt_class_materials_description__v(
+      label(),
+      active(true),
+      default_value('Content that Learners can access from their Training Assignment.'),
+      system_managed(true)
+   ),
+   Message ilt_class_missing_session__v(
+      label(),
+      active(true),
+      default_value('Class Schedule record must have an associated Session record
+'),
+      system_managed(true)
+   ),
+   Message ilt_class_missing_session_roster__v(
+      label(),
+      active(true),
+      default_value('Class Roster records must have associated Session Roster records
+'),
+      system_managed(true)
+   ),
+   Message ilt_class_no_edit__v(
+      label(),
+      active(true),
+      default_value('You do not have edit permission on this class.
+'),
+      system_managed(true)
+   ),
+   Message ilt_instructor_inactive__v(
+      label(),
+      active(true),
+      default_value('Instructor''s Person record is Inactive. Set Instructor''s Person record to Active to assign them to the Class, or select a different Person as an Instructor.'),
+      system_managed(true)
+   ),
+   Message ilt_instructor_not_a_vault_user__v(
+      label(),
+      active(true),
+      default_value('Instructor''s Person record is not associated with a Vault User. Instructors must be able to log in with a user to instruct a course. Set a user on the Instructor''s Person, or select a different Person as an Instructor.'),
+      system_managed(true)
+   ),
+   Message ilt_submit_with_outstanding_wf__v(
+      label(),
+      active(true),
+      default_value('1 or more outstanding workflow tasks exist on this record. To cancel open workflow tasks, use the "Cancel Class Schedule Workflow Tasks" user action, then Submit Results again. To continue completing this class with outstanding workflow tasks, click continue
+'),
+      system_managed(true)
+   ),
+   Message ilt_update_instructor_cancel_wf__v(
+      label(),
+      active(true),
+      default_value('When this instructor change is saved, the previous Instructor''s workflow task will be canceled.'),
+      system_managed(true)
+   ),
+   Message impact_alert_quiz__v(
+      label(),
+      active(true),
+      default_value('Updates to the Quiz section will impact up to ${numTA} open Training Assignment. ${learnMore}'),
+      system_managed(true)
+   ),
+   Message impact_alert_quiz_plural__v(
+      label(),
+      active(true),
+      default_value('Updates to the Quiz section will impact up to ${numTA} open Training Assignments. ${learnMore}'),
+      system_managed(true)
+   ),
+   Message impact_alert_recurrence__v(
+      label(),
+      active(true),
+      default_value('Updating the Recurrence section could impact any open or closed Training Assignments. ${learnMore}'),
+      system_managed(true)
+   ),
+   Message impact_alert_smartmatch_curr__v(
+      label(),
+      active(true),
+      default_value('Updates to Curriculum metadata may impact Training Assignments if used in Curriculum Matching enabled Learner Roles. ${learnMore}'),
+      system_managed(true)
+   ),
+   Message impact_alert_smartmatch_lr__v(
+      label(),
+      active(true),
+      default_value('Updates to Curriculum Matching enablement or configuration may impact Training Assignments. ${learnMore}'),
+      system_managed(true)
+   ),
+   Message impact_alert_toggle_de__v(
+      label(),
+      active(true),
+      default_value('Changing from True to False will prevent this Learner Role from being auto-assigned in the future. Existing records will not be deleted. ${learnMore}'),
+      system_managed(true)
+   ),
+   Message impact_alert_update_de_config__v(
+      label(),
+      active(true),
+      default_value('Updates to Dynamic Enrollment configuration could impact existing assignments. ${learnMore}'),
+      system_managed(true)
+   ),
+   Message impact_to_ta__v(
+      label(),
+      active(true),
+      default_value('Impact to Training Assignments'),
+      system_managed(true)
+   ),
+   Message inactive_dynamic_enrollment_config__v(
+      label(),
+      active(true),
+      default_value('There are Dynamic Enrollment rules with inactive fields configured on Learner Roles. Please correct them before proceeding.'),
+      system_managed(true)
+   ),
+   Message inactive_dynamic_enrollment_fields__v(
+      label(),
+      active(true),
+      default_value('Dynamic Enrollment rule ${ruleName} is invalid. Person fields [${inactivePersonFields}] are inactive. Learner Role fields [${inactiveLearnerRoles}] are inactive.'),
+      system_managed(true)
+   ),
+   Message incomplete_elearning_content_ltp__v(
+      label(),
+      active(true),
+      default_value('Launch content to complete your training
+'),
+      system_managed(true)
+   ),
+   Message incomplete_elearning_content_ltp_button__v(
+      label(),
+      active(true),
+      default_value('Launch Content
+'),
+      system_managed(true)
+   ),
+   Message incomplete_prerequisites__v(
+      label(),
+      active(true),
+      default_value('Incomplete Prerequisites'),
+      system_managed(true)
+   ),
+   Message inconsistent_rule_and_rule_set_obj_type__v(
+      label(),
+      active(true),
+      default_value('Training Rule Set and Training Rule object types must match. Update record and try again.'),
+      system_managed(true)
+   ),
+   Message ind_curr_outcomes_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Curriculum Outcomes for ${curriculumName}'),
+      system_managed(true)
+   ),
+   Message individual_curr_outcome__v(
+      label(),
+      active(true),
+      default_value('This outcome is associated to this Curriculum and applies to all Learner Roles. To edit, you must update from the Curriculum record'),
+      system_managed(true)
+   ),
+   Message individual_learner_role_block_state__v(
+      label(),
+      active(true),
+      default_value('Learner Roles of Type: Individual cannot be moved to the Retired/Inactive state.'),
+      system_managed(true)
+   ),
+   Message individual_learner_role_card_help_text__v(
+      label(),
+      active(true),
+      default_value('These trainings were assigned to you specifically as part of your individual learner role'),
+      system_managed(true)
+   ),
+   Message individual_learner_role_name__v(
+      label(),
+      active(true),
+      default_value('${learnerName} Learner Role'),
+      system_managed(true)
+   ),
+   Message individual_learner_role_wrong_person__v(
+      label(),
+      active(true),
+      default_value('learner_role__v ${lrId}’s person__v must match person__v ${personId}'),
+      system_managed(true)
+   ),
+   Message inprogress_elearning_content_ltp__v(
+      label(),
+      active(true),
+      default_value('Resume content to complete your training
+'),
+      system_managed(true)
+   ),
+   Message inprogress_elearning_content_ltp_button__v(
+      label(),
+      active(true),
+      default_value('Resume Content
+'),
+      system_managed(true)
+   ),
+   Message instructed_by__v(
+      label(),
+      active(true),
+      default_value('Instructed by ${instructorName}'),
+      system_managed(true)
+   ),
+   Message instructor__v(
+      label(),
+      active(true),
+      default_value('Instructor'),
+      system_managed(true)
+   ),
+   Message invalid_assignment_error__v(
+      label(),
+      active(true),
+      default_value('There is an issue with this Training Assignment. Please contact your Training Administrator or Manager.
+'),
+      system_managed(true)
+   ),
+   Message invalid_assignments_display__v(
+      label(),
+      active(true),
+      default_value('There are ${count} Training Assignments that cannot be displayed. Please contact your Training Administrator or Manager.
+'),
+      system_managed(true)
+   ),
+   Message invalid_trs_expression_tr_external_ids__v(
+      label(),
+      active(true),
+      default_value('Child Training Rule record does not exist or training_rule_set_expression_tr_external_ids__v does not match Training Requirement External IDs.'),
+      system_managed(true)
+   ),
+   Message invalid_trs_expression_tr_ids__v(
+      label(),
+      active(true),
+      default_value('Child Training Rule record does not exist or  training_rule_set_expression_tr_ids__v does not match Training Requirement Record IDs.'),
+      system_managed(true)
+   ),
+   Message is_past_class__v(
+      label(),
+      active(true),
+      default_value('This class has already occurred
+'),
+      system_managed(true)
+   ),
+   Message is_subs_tr_cannot_be_true__v(
+      label(),
+      active(true),
+      default_value('Cannot set is_a_substitute_tr__v to yes if assign_additional_training_assignment__v is yes. Update assign_additional_training_assignment__v to continue.'),
+      system_managed(true)
+   ),
+   Message issue_quiz__v(
+      label(),
+      active(true),
+      default_value('Issue quiz'),
+      system_managed(true)
+   ),
+   Message items_remaining__v(
+      label(),
+      active(true),
+      default_value('${numRemaining}/${numItems} items remaining'),
+      system_managed(true)
+   ),
+   Message last_month__v(
+      label(),
+      active(true),
+      default_value('Last Month'),
+      system_managed(true)
+   ),
+   Message last_published_date__v(
+      label(),
+      active(true),
+      default_value('Last Published ${date}'),
+      system_managed(true)
+   ),
+   Message last_week__v(
+      label(),
+      active(true),
+      default_value('Last Week'),
+      system_managed(true)
+   ),
+   Message last_year__v(
+      label(),
+      active(true),
+      default_value('Last Year'),
+      system_managed(true)
+   ),
+   Message learner__v(
+      label(),
+      active(true),
+      default_value('Learner'),
+      system_managed(true)
+   ),
+   Message learner_choice_available__v(
+      label(),
+      active(true),
+      default_value('Choice available'),
+      system_managed(true)
+   ),
+   Message learner_choice_confirm_selection__v(
+      label(),
+      active(true),
+      default_value('Are you sure you wish to select this training? Note that the due date of the assignment may be updated.'),
+      system_managed(true)
+   ),
+   Message learner_choice_confirm_selection_title__v(
+      label(),
+      active(true),
+      default_value('Confirm Training Selection'),
+      system_managed(true)
+   ),
+   Message learner_choice_instructions__v(
+      label(),
+      active(true),
+      default_value('This training has alternative choices available. Choose a Training Assignment from the list of ${number} below. Making a choice will navigate you to that training and may update the Training due date.'),
+      system_managed(true)
+   ),
+   Message learner_choice_only_for_primary__v(
+      label(),
+      active(true),
+      default_value('You can only set Allow Learner Choice for a primary training requirement.'),
+      system_managed(true)
+   ),
+   Message learner_choice_only_if_rules_exist__v(
+      label(),
+      active(true),
+      default_value('You cannot set Allow Learner Choice for this training requirement because no substitute training rules are defined for this training requirement.'),
+      system_managed(true)
+   ),
+   Message learner_choice_recommended_options_help__v(
+      label(),
+      active(true),
+      default_value('These Training Assignments are recommended because they are already open and assigned to you as part of another requirement.'),
+      system_managed(true)
+   ),
+   Message learner_count__v(
+      label(),
+      active(true),
+      default_value('${count} Learners'),
+      system_managed(true)
+   ),
+   Message learner_details__v(
+      label(),
+      active(true),
+      default_value('Learner Details'),
+      system_managed(true)
+   ),
+   Message learner_homepage__v(
+      label(),
+      active(true),
+      default_value('Learner Homepage'),
+      system_managed(true)
+   ),
+   Message learner_matched_rule__v(
+      label(),
+      active(true),
+      default_value('Learner matched the rule ${configName}.'),
+      system_managed(true)
+   ),
+   Message learner_role_person_field_inactive__v(
+      label(),
+      active(true),
+      default_value('Person field is required to create an Individual Learner Role. Make Person field active, then try again.'),
+      system_managed(true)
+   ),
+   Message learners__v(
+      label(),
+      active(true),
+      default_value('Learners'),
+      system_managed(true)
+   ),
+   Message learners_selected__v(
+      label(),
+      active(true),
+      default_value('${learnerCount} Learners Selected'),
+      system_managed(true)
+   ),
+   Message learngxp_admin_setting_uneditable__v(
+      label(),
+      active(true),
+      default_value('LearnGxP ContentDirect settings are read-only and cannot be modified.'),
+      system_managed(true)
+   ),
+   Message learngxp_licensing_sync_error__v(
+      label(),
+      active(true),
+      default_value('Your Vault does not have any available licenses to LearnGxP content. Please contact your administrator for assistance.'),
+      system_managed(true)
+   ),
+   Message lhp_all_training__v(
+      label(),
+      active(true),
+      default_value('All Training'),
+      system_managed(true)
+   ),
+   Message lhp_begin_training__v(
+      label(),
+      active(true),
+      default_value('Begin Training'),
+      system_managed(true)
+   ),
+   Message lhp_card_view__v(
+      label(),
+      active(true),
+      default_value('Card View'),
+      system_managed(true)
+   ),
+   Message lhp_cards__v(
+      label(),
+      active(true),
+      default_value('Cards'),
+      system_managed(true)
+   ),
+   Message lhp_choices_available_popup_text__v(
+      label(),
+      active(true),
+      default_value('This course has substitutes available'),
+      system_managed(true)
+   ),
+   Message lhp_choose_training_card_hover__v(
+      label(),
+      active(true),
+      default_value('You must choose a training assignment to fulfill this training requirement.'),
+      system_managed(true)
+   ),
+   Message lhp_due_later__v(
+      label(),
+      active(true),
+      default_value('Due Later'),
+      system_managed(true)
+   ),
+   Message lhp_due_soon__v(
+      label(),
+      active(true),
+      default_value('Due Soon'),
+      system_managed(true)
+   ),
+   Message lhp_elearning_label__v(
+      label(),
+      active(true),
+      default_value('E-Learning'),
+      system_managed(true)
+   ),
+   Message lhp_explore__v(
+      label(),
+      active(true),
+      default_value('Explore'),
+      system_managed(true)
+   ),
+   Message lhp_filter_assignments__v(
+      label(),
+      active(true),
+      default_value('Filter assignments'),
+      system_managed(true)
+   ),
+   Message lhp_filter_last_day__v(
+      label(),
+      active(true),
+      default_value('Last Day'),
+      system_managed(true)
+   ),
+   Message lhp_filter_last_seven_days__v(
+      label(),
+      active(true),
+      default_value('Last 7 Days'),
+      system_managed(true)
+   ),
+   Message lhp_filter_last_two_weeks__v(
+      label(),
+      active(true),
+      default_value('Last 2 Weeks'),
+      system_managed(true)
+   ),
+   Message lhp_filter_requirements__v(
+      label(),
+      active(true),
+      default_value('Filter requirements'),
+      system_managed(true)
+   ),
+   Message lhp_history__v(
+      label(),
+      active(true),
+      default_value('History'),
+      system_managed(true)
+   ),
+   Message lhp_learning_history__v(
+      label(),
+      active(true),
+      default_value('Learning History'),
+      system_managed(true)
+   ),
+   Message lhp_list__v(
+      label(),
+      active(true),
+      default_value('List'),
+      system_managed(true)
+   ),
+   Message lhp_list_view__v(
+      label(),
+      active(true),
+      default_value('List View'),
+      system_managed(true)
+   ),
+   Message lhp_multi_item_label__v(
+      label(),
+      active(true),
+      default_value('Multi-item'),
+      system_managed(true)
+   ),
+   Message lhp_no_tasks__v(
+      label(),
+      active(true),
+      default_value('No tasks are currently assigned to you.'),
+      system_managed(true)
+   ),
+   Message lhp_not_in_class__v(
+      label(),
+      active(true),
+      default_value('You have not yet been added to a class roster for this training. Check here again later.'),
+      system_managed(true)
+   ),
+   Message lhp_not_registered__v(
+      label(),
+      active(true),
+      default_value('This training requires you to register for a class. You are currently not registered.'),
+      system_managed(true)
+   ),
+   Message lhp_open__v(
+      label(),
+      active(true),
+      default_value('Open'),
+      system_managed(true)
+   ),
+   Message lhp_open_assignments__v(
+      label(),
+      active(true),
+      default_value('Open Assignments'),
+      system_managed(true)
+   ),
+   Message lhp_overdue__v(
+      label(),
+      active(true),
+      default_value('Overdue'),
+      system_managed(true)
+   ),
+   Message lhp_registered__v(
+      label(),
+      active(true),
+      default_value('You are registered for a class for this training:'),
+      system_managed(true)
+   ),
+   Message lhp_required_training__v(
+      label(),
+      active(true),
+      default_value('Required Training'),
+      system_managed(true)
+   ),
+   Message lhp_self_enrolled_training__v(
+      label(),
+      active(true),
+      default_value('Self Enrolled Training'),
+      system_managed(true)
+   ),
+   Message lhp_sort_by_category__v(
+      label(),
+      active(true),
+      default_value('Sort by category'),
+      system_managed(true)
+   ),
+   Message lhp_sort_by_order__v(
+      label(),
+      active(true),
+      default_value('Sort by order'),
+      system_managed(true)
+   ),
+   Message lhp_view_other_tasks__v(
+      label(),
+      active(true),
+      default_value('View Other Tasks'),
+      system_managed(true)
+   ),
+   Message loading_learners__v(
+      label(),
+      active(true),
+      default_value('Loading Learners...'),
+      system_managed(true)
+   ),
+   Message locked_assignments__v(
+      label(),
+      active(true),
+      default_value('Locked Assignments'),
+      system_managed(true)
+   ),
+   Message locked_assignments_info__v(
+      label(),
+      active(true),
+      default_value('Locked assignments are currently unavailable due to incomplete prerequisites. Once prerequisites are met, the assignment due dates will take effect.'),
+      system_managed(true)
+   ),
+   Message locked_due_to_incomplete_prereqs__v(
+      label(),
+      active(true),
+      default_value('This content is locked due to incomplete prerequisites'),
+      system_managed(true)
+   ),
+   Message locked_due_to_prereq__v(
+      label(),
+      active(true),
+      default_value('This course is locked due to incomplete prerequisites'),
+      system_managed(true)
+   ),
+   Message major_version__v(
+      label(),
+      active(true),
+      default_value('Major Version'),
+      system_managed(true)
+   ),
+   Message manage_registration__v(
+      label(),
+      active(true),
+      default_value('Manage Registration'),
+      system_managed(true)
+   ),
+   Message mark_absent__v(
+      label(),
+      active(true),
+      default_value('Mark absent'),
+      system_managed(true)
+   ),
+   Message mark_all_present__v(
+      label(),
+      active(true),
+      default_value('Mark all present'),
+      system_managed(true)
+   ),
+   Message mark_present__v(
+      label(),
+      active(true),
+      default_value('Mark present'),
+      system_managed(true)
+   ),
+   Message materials__v(
+      label(),
+      active(true),
+      default_value('Materials'),
+      system_managed(true)
+   ),
+   Message materials_update_error__v(
+      label(),
+      active(true),
+      default_value('Unable to add documents "${docNameList}" for the following reasons:'),
+      system_managed(true)
+   ),
+   Message matrix_document_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Add/Remove Documents to Training Matrix'),
+      system_managed(true)
+   ),
+   Message matrix_finalize_unavailable__v(
+      label(),
+      active(true),
+      default_value('Check at least one box to Finalize'),
+      system_managed(true)
+   ),
+   Message matrix_object_updates__v(
+      label(),
+      active(true),
+      default_value('${objectLabel} Updates'),
+      system_managed(true)
+   ),
+   Message matrix_tr_document_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Add/Remove Documents to Training Requirement'),
+      system_managed(true)
+   ),
+   Message message__v(
+      label(),
+      active(true),
+      default_value('Message'),
+      system_managed(true)
+   ),
+   Message minor_version__v(
+      label(),
+      active(true),
+      default_value('Minor Version'),
+      system_managed(true)
+   ),
+   Message mismatched_curriculum_rule_object_type__v(
+      label(),
+      active(true),
+      default_value('Curriculum Training Rule Set and Curriculum Training Rule object types must match. Update record and try again.'),
+      system_managed(true)
+   ),
+   Message missing_training_materials__v(
+      label(),
+      active(true),
+      default_value('Missing Training Materials'),
+      system_managed(true)
+   ),
+   Message mobile_cltp_class_materials__v(
+      label(),
+      active(true),
+      default_value('Class Materials (${numItems})'),
+      system_managed(true)
+   ),
+   Message mobile_content_label__v(
+      label(),
+      active(true),
+      default_value('Content (${numItems})'),
+      system_managed(true)
+   ),
+   Message mobile_exit_dialog_description__v(
+      label(),
+      active(true),
+      default_value('To exit this task you must log out of Vault or go to the Home page. Tap outside the dialog to return to task.'),
+      system_managed(true)
+   ),
+   Message mobile_exit_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Exit Task'),
+      system_managed(true)
+   ),
+   Message mobile_lhp_exit_my_learning__v(
+      label(),
+      active(true),
+      default_value('Exit ${tabLabel}'),
+      system_managed(true)
+   ),
+   Message mstp_learner_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Limit of ${learnerLimit} Learners reached. Use report to view data.'),
+      system_managed(true)
+   ),
+   Message must_complete_all_following_training__v(
+      label(),
+      active(true),
+      default_value('To complete this training, you must complete all the following Training Assignments:'),
+      system_managed(true)
+   ),
+   Message must_complete_following_curricula__v(
+      label(),
+      active(true),
+      default_value('To complete this training, you must first complete the following Curricula:'),
+      system_managed(true)
+   ),
+   Message must_complete_following_training__v(
+      label(),
+      active(true),
+      default_value('To complete this training, you must complete one of the following Training Assignments:'),
+      system_managed(true)
+   ),
+   Message my_team__v(
+      label(),
+      active(true),
+      default_value('My Team'),
+      system_managed(true)
+   ),
+   Message no_active_learners_on_site__v(
+      label(),
+      active(true),
+      default_value('There are no active Learners at this Site'),
+      system_managed(true)
+   ),
+   Message no_assignments__v(
+      label(),
+      active(true),
+      default_value('There are no Training Assignments for this Learner'),
+      system_managed(true)
+   ),
+   Message no_attachments_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have proper Attachments permissions. Please contact your Vault Administrator
+'),
+      system_managed(true)
+   ),
+   Message no_classes_for_registration__v(
+      label(),
+      active(true),
+      default_value('No classes currently available for registration. Check here again later.'),
+      system_managed(true)
+   ),
+   Message no_completed_assignments__v(
+      label(),
+      active(true),
+      default_value('There are no Completed Training Assignments for this Learner'),
+      system_managed(true)
+   ),
+   Message no_direct_reports__v(
+      label(),
+      active(true),
+      default_value('You Have No Direct Reports'),
+      system_managed(true)
+   ),
+   Message no_learners_added_to_class__v(
+      label(),
+      active(true),
+      default_value('There aren’t any Learners on your Roster yet — add some now!'),
+      system_managed(true)
+   ),
+   Message no_open_assignments__v(
+      label(),
+      active(true),
+      default_value('There are no Open Training Assignments for this Learner'),
+      system_managed(true)
+   ),
+   Message no_open_training__v(
+      label(),
+      active(true),
+      default_value('No Open Training'),
+      system_managed(true)
+   ),
+   Message no_section_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have the proper permissions'),
+      system_managed(true)
+   ),
+   Message no_updated_ui_for_cs_with_multi_sessions__v(
+      label(),
+      active(true),
+      default_value('Class Schedules with more than one Session cannot set updated_ui__v to true'),
+      system_managed(true)
+   ),
+   Message non_approved_evaluation_design__v(
+      label(),
+      active(true),
+      default_value('The referenced ${objectName} record is not in the ${stateName} state.'),
+      system_managed(true)
+   ),
+   Message non_evaluation_checklist_design__v(
+      label(),
+      active(true),
+      default_value('Evaluation Design must be of object type ${checklistTypePubKey}. Update Evaluation Design record to continue.'),
+      system_managed(true)
+   ),
+   Message none__v(
+      label(),
+      active(true),
+      default_value('None
+'),
+      system_managed(true)
+   ),
+   Message nontrainable_direct_assignment__v(
+      label(),
+      active(true),
+      default_value('1 or more documents are not trainable: ${docInfo}. Cannot state change.'),
+      system_managed(true)
+   ),
+   Message not_started__v(
+      label(),
+      active(true),
+      default_value('Not Started'),
+      system_managed(true)
+   ),
+   Message nudge__v(
+      label(),
+      active(true),
+      default_value('Nudge'),
+      system_managed(true)
+   ),
+   Message nudge_confirmation__v(
+      label(),
+      active(true),
+      default_value('The following people do not have Users and will not be nudged'),
+      system_managed(true)
+   ),
+   Message nudge_disabled__v(
+      label(),
+      active(true),
+      default_value('Select learners before nudging'),
+      system_managed(true)
+   ),
+   Message objecttype_requires_study_training__v(
+      label(),
+      active(true),
+      default_value('${objectType} ${object} can only be created or updated if Study Training application is available on this Vault'),
+      system_managed(true)
+   ),
+   Message objecttype_requires_training__v(
+      label(),
+      active(true),
+      default_value('${objectType} ${object} can only be created or updated if Veeva Training application is available on this Vault'),
+      system_managed(true)
+   ),
+   Message old_ui_learner_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Legacy Classroom Training does not support greater than 100 Learners. Enable the Updated UI to allow for a larger roster.'),
+      system_managed(true)
+   ),
+   Message outlook_label__v(
+      label(),
+      active(true),
+      default_value('Outlook Calendar (.ics)'),
+      system_managed(true)
+   ),
+   Message overdue_assignments__v(
+      label(),
+      active(true),
+      default_value('Overdue Assignments'),
+      system_managed(true)
+   ),
+   Message please_click_the_button__v(
+      label(),
+      active(true),
+      default_value('Please click the button below and take a few moments to register for a VeevaID account, set your personal information and permanent password, and log in to the system.'),
+      system_managed(true)
+   ),
+   Message plus_x_more__v(
+      label(),
+      active(true),
+      default_value('+${number} more'),
+      system_managed(true)
+   ),
+   Message possible_training_impact__v(
+      label(),
+      active(true),
+      default_value('Possible Training Impact'),
+      system_managed(true)
+   ),
+   Message prereq_circular_dependency_chain_exist__v(
+      label(),
+      active(true),
+      default_value('There is 1 or more circular reference chain: ${circularChain}.'),
+      system_managed(true)
+   ),
+   Message prereq_rule_not_allowed_on_diff_curr_tr__v(
+      label(),
+      active(true),
+      default_value('Training Requirements must be in the same curriculum.'),
+      system_managed(true)
+   ),
+   Message prereq_rule_not_allowed_on_retired_tr__v(
+      label(),
+      active(true),
+      default_value('Retired Training Requirements cannot have Prerequisites.'),
+      system_managed(true)
+   ),
+   Message prereq_rule_not_allowed_on_substitute_tr__v(
+      label(),
+      active(true),
+      default_value('Substitute Training Requirements cannot have Prerequisites.'),
+      system_managed(true)
+   ),
+   Message prereq_rule_sets_per_curr_exceed_limit__v(
+      label(),
+      active(true),
+      default_value('You cannot have more than ${maxPrereqRuleSetsPerCurriculum} Prerequisite Rule Sets for a Curriculum ${curriculumName}.'),
+      system_managed(true)
+   ),
+   Message prereq_rule_updated_validation_error__v(
+      label(),
+      active(true),
+      default_value('Not able to add: ${learnerName}. Prerequisite rules were updated. Open Training Assignment and then try selecting again.'),
+      system_managed(true)
+   ),
+   Message prevent_import_assignment_mismatch__v(
+      label(),
+      active(true),
+      default_value('Training Assignment ${taId}\''s object type: ${taObjectTypeKey} does not match Training Requirement ${trId}\''s object type: ${trObjectTypeKey}. Training Assignment not created. Update record to continue.'),
+      system_managed(true)
+   ),
+   Message prevent_import_assignment_type_mismatch__v(
+      label(),
+      active(true),
+      default_value('Training Assignment ${taId}’s object type: ${taObjectTypeKey} does not match Training Requirement ${trId}’s object type: ${trObjectTypeKey}. Training Assignment not created. Update record to continue.'),
+      system_managed(true)
+   ),
+   Message primary_tr_has_primary_sub__v(
+      label(),
+      active(true),
+      default_value('Training Requirement and Related Training Requirement both cannot be Primary Training Requirements'),
+      system_managed(true)
+   ),
+   Message proof_of_completion__v(
+      label(),
+      active(true),
+      default_value('Proof of Completion (${numItems})'),
+      system_managed(true)
+   ),
+   Message publish_class__v(
+      label(),
+      active(true),
+      default_value('Publish Class'),
+      system_managed(true)
+   ),
+   Message publish_confirmation__v(
+      label(),
+      active(true),
+      default_value('Vault will issue Training Assignments to Learners shortly after you finalize this Training Matrix.'),
+      system_managed(true)
+   ),
+   Message publish_matrix__v(
+      label(),
+      active(true),
+      default_value('Finalize Matrix'),
+      system_managed(true)
+   ),
+   Message publish_matrix_download_job_log__v(
+      label(),
+      active(true),
+      default_value('Download Job Log'),
+      system_managed(true)
+   ),
+   Message publish_matrix_error_clr_create__v(
+      label(),
+      active(true),
+      default_value('ERRORS FOUND: Could not create curriculum_learner_role__v between learner_role__v ${lrId} and curriculum__v ${currId}. Reason: ${error}'),
+      system_managed(true)
+   ),
+   Message publish_matrix_error_clr_delete__v(
+      label(),
+      active(true),
+      default_value('ERRORS FOUND: Could not delete curriculum_learner_role__v between learner_role__v ${lrId} and curriculum__v ${currId}. Reason: ${error}'),
+      system_managed(true)
+   ),
+   Message publish_matrix_most_recent_failed__v(
+      label(),
+      active(true),
+      default_value('The most recent publish attempt failed'),
+      system_managed(true)
+   ),
+   Message publish_matrix_state_change_error__v(
+      label(),
+      active(true),
+      default_value('ERRORS FOUND: Could not state change ${objectName} ${recordId}. Reason: ${error}'),
+      system_managed(true)
+   ),
+   Message publish_may_navigate_away__v(
+      label(),
+      active(true),
+      default_value('You may navigate away from this page. The process will continue.'),
+      system_managed(true)
+   ),
+   Message publishing__v(
+      label(),
+      active(true),
+      default_value('Publishing'),
+      system_managed(true)
+   ),
+   Message quiz__v(
+      label(),
+      active(true),
+      default_value('Quiz'),
+      system_managed(true)
+   ),
+   Message quiz_available_for_reissue__v(
+      label(),
+      active(true),
+      default_value('Quiz is available for reissue'),
+      system_managed(true)
+   ),
+   Message quiz_disallowed_past_class__v(
+      label(),
+      active(true),
+      default_value('Quiz cannot be added to a past class (${publicKeyRepresentation})
+'),
+      system_managed(true)
+   ),
+   Message quiz_issued__v(
+      label(),
+      active(true),
+      default_value('Quiz issued'),
+      system_managed(true)
+   ),
+   Message recipients__v(
+      label(),
+      active(true),
+      default_value('Recipients'),
+      system_managed(true)
+   ),
+   Message recur_config_missing__v(
+      label(),
+      active(true),
+      default_value('Values must exist for "recurrence__v" and "recurrence_unit__v" if "is_recurring__v" is set to "Yes"'),
+      system_managed(true)
+   ),
+   Message registered_for_class__v(
+      label(),
+      active(true),
+      default_value('You are registered for this class'),
+      system_managed(true)
+   ),
+   Message registration_needed__v(
+      label(),
+      active(true),
+      default_value('Registration needed'),
+      system_managed(true)
+   ),
+   Message registration_needed_popup_text__v(
+      label(),
+      active(true),
+      default_value('This course requires self-registration'),
+      system_managed(true)
+   ),
+   Message reissue_quiz_to_class_for_updates__v(
+      label(),
+      active(true),
+      default_value('A new Quiz or Learner has been added to your Class. Re-issue to issue latest to Learners who haven’t completed a previous Quiz.'),
+      system_managed(true)
+   ),
+   Message remove__v(
+      label(),
+      active(true),
+      default_value('Remove'),
+      system_managed(true)
+   ),
+   Message remove_doc_from_tr_warning__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to remove this document from the ${recordName} Training Requirement?'),
+      system_managed(true)
+   ),
+   Message remove_learner__v(
+      label(),
+      active(true),
+      default_value('Remove Learner'),
+      system_managed(true)
+   ),
+   Message remove_material__v(
+      label(),
+      active(true),
+      default_value('Remove Material'),
+      system_managed(true)
+   ),
+   Message reorder__v(
+      label(),
+      active(true),
+      default_value('Reorder'),
+      system_managed(true)
+   ),
+   Message resume_training__v(
+      label(),
+      active(true),
+      default_value('Resume Training'),
+      system_managed(true)
+   ),
+   Message resume_training_caps__v(
+      label(),
+      active(true),
+      default_value('RESUME TRAINING'),
+      system_managed(true)
+   ),
+   Message roster__v(
+      label(),
+      active(true),
+      default_value('Roster'),
+      system_managed(true)
+   ),
+   Message select__v(
+      label(),
+      active(true),
+      default_value('Select'),
+      system_managed(true)
+   ),
+   Message select_all__v(
+      label(),
+      active(true),
+      default_value('Select All'),
+      system_managed(true)
+   ),
+   Message select_study__v(
+      label(),
+      active(true),
+      default_value('Select Study'),
+      system_managed(true)
+   ),
+   Message select_study_country__v(
+      label(),
+      active(true),
+      default_value('Select Study Country'),
+      system_managed(true)
+   ),
+   Message select_study_site__v(
+      label(),
+      active(true),
+      default_value('Select Study Site'),
+      system_managed(true)
+   ),
+   Message select_study_to_view_learners__v(
+      label(),
+      active(true),
+      default_value('Select a Study, Study Country, and Study Site to view Learners'),
+      system_managed(true)
+   ),
+   Message selected_learner_count__v(
+      label(),
+      active(true),
+      default_value('${selectedLearnerCount} of ${totalLearnerCount} Learners Selected'),
+      system_managed(true)
+   ),
+   Message self_enrolled_curr_description__v(
+      label(),
+      active(true),
+      default_value('List of Training Assignments assigned to you via Self-Enrollment. Self-Enrollment Training Assignments are trainings which were enrolled in from the Explore tab.'),
+      system_managed(true)
+   ),
+   Message self_enrollment_ta_creation_error__v(
+      label(),
+      active(true),
+      default_value('Training Assignment could not be created. Please contact your System Administrator'),
+      system_managed(true)
+   ),
+   Message self_enrollment_ta_creation_error_code__v(
+      label(),
+      active(true),
+      default_value('Error code:'),
+      system_managed(true)
+   ),
+   Message self_reg_banner_text__v(
+      label(),
+      active(true),
+      default_value('Select your preferred class and click Register. Your assignment is due to be completed on ${dueDate}'),
+      system_managed(true)
+   ),
+   Message self_reg_page_name__v(
+      label(),
+      active(true),
+      default_value('self-registration page'),
+      system_managed(true)
+   ),
+   Message self_registration__v(
+      label(),
+      active(true),
+      default_value('Self Registration'),
+      system_managed(true)
+   ),
+   Message self_registration_confirm_cancel__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to remove yourself from "${classScheduleName}"? You will need to register for another class to complete this training.'),
+      system_managed(true)
+   ),
+   Message self_registration_confirm_cancel_title__v(
+      label(),
+      active(true),
+      default_value('Confirm Registration Cancellation'),
+      system_managed(true)
+   ),
+   Message self_registration_confirm_register__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to register for "${classScheduleName}"? You will be added to the class roster.'),
+      system_managed(true)
+   ),
+   Message self_registration_confirm_register_title__v(
+      label(),
+      active(true),
+      default_value('Confirm Registration'),
+      system_managed(true)
+   ),
+   Message self_registration_confirm_switch__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to remove yourself from "${oldClassScheduleName}" and switch to "${newClassScheduleName}"?'),
+      system_managed(true)
+   ),
+   Message self_registration_confirm_switch_title__v(
+      label(),
+      active(true),
+      default_value('Confirm Registration Change'),
+      system_managed(true)
+   ),
+   Message session_details__v(
+      label(),
+      active(true),
+      default_value('Session Details'),
+      system_managed(true)
+   ),
+   Message show_completed__v(
+      label(),
+      active(true),
+      default_value('Show Completed'),
+      system_managed(true)
+   ),
+   Message show_completed_assignments__v(
+      label(),
+      active(true),
+      default_value('Show completed assignments'),
+      system_managed(true)
+   ),
+   Message show_next_count__v(
+      label(),
+      active(true),
+      default_value('Show next ${pageSize} of ${remainingSize}'),
+      system_managed(true)
+   ),
+   Message show_next_remaining_count__v(
+      label(),
+      active(true),
+      default_value('Show next ${remainingSize}'),
+      system_managed(true)
+   ),
+   Message smartmatch_configuration_invalid__v(
+      label(),
+      active(true),
+      default_value('The Curriculum Matching configuration record must be active and contain at least one active matching field.'),
+      system_managed(true)
+   ),
+   Message smartmatch_configuration_not_populated__v(
+      label(),
+      active(true),
+      default_value('A Curriculum Matching configuration record is required to enable Curriculum Matching.'),
+      system_managed(true)
+   ),
+   Message st_delete_automation_tr_error_msg__v(
+      label(),
+      active(true),
+      default_value('You cannot delete this Training Requirement that was created by the system because the Training Requirement is required by one or more Training features.'),
+      system_managed(true)
+   ),
+   Message st_system_aided_matrix_help_text__v(
+      label(),
+      active(true),
+      default_value('Use this page to build a matrix of Training Requirements linked with Roles for the Study.'),
+      system_managed(true)
+   ),
+   Message start_date_end_date__v(
+      label(),
+      active(true),
+      default_value('Start Date - End Date'),
+      system_managed(true)
+   ),
+   Message status__v(
+      label(),
+      active(true),
+      default_value('Status'),
+      system_managed(true)
+   ),
+   Message study_curriculum__v(
+      label(),
+      active(true),
+      default_value('Study Curriculum'),
+      system_managed(true)
+   ),
+   Message study_site_license_exceeded__v(
+      label(),
+      active(true),
+      default_value('Study Site ${siteLicenseCount} is more than allowed: ${siteLicenseLimit}'),
+      system_managed(true)
+   ),
+   Message study_training_matrix_help_text__v(
+      label(),
+      active(true),
+      default_value('Use this page to build a matrix of Curricula, Training Requirements, and Training Materials for this Study, linking them with Roles.'),
+      system_managed(true)
+   ),
+   Message study_training_required_for_veevaid__v(
+      label(),
+      active(true),
+      default_value('The Study Training application is required to invite Persons to VeevaID'),
+      system_managed(true)
+   ),
+   Message sub_w_mult_prim_tr_not_have_curr_prereq__v(
+      label(),
+      active(true),
+      default_value('Substitute Training Requirement ${subTrainingRequirement} has multiple primary Training Requirements that have curriculum prerequisites. Primary Training Requirements cannot have curriculum prerequisites. Primary Training Requirements: ${primaryTrainingRequirements}'),
+      system_managed(true)
+   ),
+   Message sub_with_mult_prim_tr_cannot_have_prereq__v(
+      label(),
+      active(true),
+      default_value('Substitute Training Requirement ${subTrainingRequirement} has multiple primary Training Requirements that have prerequisites. Primary Training Requirements cannot have prerequisites. Primary Training Requirements: ${primaryTrainingRequirements}'),
+      system_managed(true)
+   ),
+   Message subject__v(
+      label(),
+      active(true),
+      default_value('Subject'),
+      system_managed(true)
+   ),
+   Message submit__v(
+      label(),
+      active(true),
+      default_value('Submit'),
+      system_managed(true)
+   ),
+   Message submit_class_results__v(
+      label(),
+      active(true),
+      default_value('Submit Class Results'),
+      system_managed(true)
+   ),
+   Message submit_results__v(
+      label(),
+      active(true),
+      default_value('Submit Results'),
+      system_managed(true)
+   ),
+   Message submit_results_help__v(
+      label(),
+      active(true),
+      default_value('Make sure you’ve marked Attendance and Results for every Learner on your Roster, and that any attached quizzes have been issued.'),
+      system_managed(true)
+   ),
+   Message substitute_fulfills_requirements__v(
+      label(),
+      active(true),
+      default_value('This assignment fulfills ${number} training requirements'),
+      system_managed(true)
+   ),
+   Message substitute_tr_as_substitute__v(
+      label(),
+      active(true),
+      default_value('Training Requirement and Related Training Requirement both cannot be Substitute Training Requirements
+'),
+      system_managed(true)
+   ),
+   Message supplemental_materials__v(
+      label(),
+      active(true),
+      default_value('Supplemental Materials'),
+      system_managed(true)
+   ),
+   Message ta_attachments_disabled__v(
+      label(),
+      active(true),
+      default_value('Attachments not enabled for Training Assignment. Please contact your Vault Administrator
+'),
+      system_managed(true)
+   ),
+   Message ta_invalid_quiz_design_update__v(
+      label(),
+      active(true),
+      default_value('Cannot update quiz_design__v if quiz_passed__v is true'),
+      system_managed(true)
+   ),
+   Message ta_invalid_runtime_curr_prereq__v(
+      label(),
+      active(true),
+      default_value('Curriculum Prerequisite Status is not Incomplete'),
+      system_managed(true)
+   ),
+   Message ta_invalid_runtime_lc__v(
+      label(),
+      active(true),
+      default_value('Lifecycle of the TA is not Terminal or Pending Substitute
+'),
+      system_managed(true)
+   ),
+   Message ta_invalid_runtime_orig_job__v(
+      label(),
+      active(true),
+      default_value('Originating Training Job is blank
+'),
+      system_managed(true)
+   ),
+   Message ta_invalid_runtime_poc__v(
+      label(),
+      active(true),
+      default_value('Part of Class is not true
+'),
+      system_managed(true)
+   ),
+   Message ta_invalid_runtime_prereq__v(
+      label(),
+      active(true),
+      default_value('Prerequisite Status is not Incomplete
+'),
+      system_managed(true)
+   ),
+   Message ta_with_curr_prereq_no_state_change__v(
+      label(),
+      active(true),
+      default_value('Cannot manually state change Training Assignments that have curriculum prerequisite configuration.'),
+      system_managed(true)
+   ),
+   Message technical_issues__v(
+      label(),
+      active(true),
+      default_value('If you have technical issues or questions or feel you are not the intended recipient of this email, please contact your Site Coordinator, Site CRA, or'),
+      system_managed(true)
+   ),
+   Message time_estimate__v(
+      label(),
+      active(true),
+      default_value('Time Estimate'),
+      system_managed(true)
+   ),
+   Message title__v(
+      label(),
+      active(true),
+      default_value('Title'),
+      system_managed(true)
+   ),
+   Message tr_curr_same_tr_curr_training_rules__v(
+      label(),
+      active(true),
+      default_value('Curricula within the same Learner Role in Curriculum Training Rules cannot contain the same Training Requirement(s). ${curriculum1} and ${curriculum2} contain the same Training Requirement(s).'),
+      system_managed(true)
+   ),
+   Message tr_doc_change_impact_warning__v(
+      label(),
+      active(true),
+      default_value('Adding or removing documents from Training Requirements could impact open Training Assignments.'),
+      system_managed(true)
+   ),
+   Message tr_w_multi_prim_sub_no_curr_prereq__v(
+      label(),
+      active(true),
+      default_value('Training Requirement ${dependentTrainingRequirement} has a Substitute Training Requirement ${subTrainingRequirement} that has multiple primary Training Requirements. Primary Training Requirements cannot have curriculum prerequisites. Primary Training Requirements: ${primaryTrainingRequirements}'),
+      system_managed(true)
+   ),
+   Message tr_with_multi_prim_sub_no_prereq_allowed__v(
+      label(),
+      active(true),
+      default_value('Training Requirement ${dependentTrainingRequirement} has a Substitute Training Requirement ${subTrainingRequirement} that has multiple primary Training Requirements. Primary Training Requirements cannot have prerequisites. Primary Training Requirements: ${primaryTrainingRequirements}'),
+      system_managed(true)
+   ),
+   Message tr_with_prereq_cannot_be_retired_rs__v(
+      label(),
+      active(true),
+      default_value('Training Requirements with defined prerequisites ${trainingRuleSets} cannot be retired. Remove the prerequisites and try again.'),
+      system_managed(true)
+   ),
+   Message tr_with_prereq_rules_cannot_be_retired__v(
+      label(),
+      active(true),
+      default_value('Training Requirements with defined prerequisites cannot be retired. Remove the prerequisites and try again.'),
+      system_managed(true)
+   ),
+   Message training_assignment_completed__v(
+      label(),
+      active(true),
+      default_value('${trainingAssignmentName} completed'),
+      system_managed(true)
+   ),
+   Message training_assignment_in_processing__v(
+      label(),
+      active(true),
+      default_value('Vault is still processing this Training Assignment. Please check back later.'),
+      system_managed(true)
+   ),
+   Message training_details__v(
+      label(),
+      active(true),
+      default_value('Training Details
+'),
+      system_managed(true)
+   ),
+   Message training_eligibility_cannot_be_toggled__v(
+      label(),
+      active(true),
+      default_value('Training Eligibility cannot be updated while the training job ${jobId} is running'),
+      system_managed(true)
+   ),
+   Message training_matrix_builder__v(
+      label(),
+      active(true),
+      default_value('Training Matrix Builder'),
+      system_managed(true)
+   ),
+   Message training_req_not_part_of_selected_curr__v(
+      label(),
+      active(true),
+      default_value('Training Requirement is not part of the selected Curriculum or Curriculum is not part of the selected Training Requirement.'),
+      system_managed(true)
+   ),
+   Message training_requirement__v(
+      label(),
+      active(true),
+      default_value('Training Requirement'),
+      system_managed(true)
+   ),
+   Message training_requirement_missing_documents__v(
+      label(),
+      active(true),
+      default_value('Training Requirement does not have at least one document'),
+      system_managed(true)
+   ),
+   Message training_requirements__v(
+      label(),
+      active(true),
+      default_value('Training Requirements'),
+      system_managed(true)
+   ),
+   Message training_selection_page__v(
+      label(),
+      active(true),
+      default_value('training selection
+'),
+      system_managed(true)
+   ),
+   Message training_type__v(
+      label(),
+      active(true),
+      default_value('${type} Training'),
+      system_managed(true)
+   ),
+   Message ui_downgrade_learner_limit__v(
+      label(),
+      active(true),
+      default_value('This class has greater than 100 Learners and the updated UI cannot be disabled.'),
+      system_managed(true)
+   ),
+   Message unenroll__v(
+      label(),
+      active(true),
+      default_value('Unenroll'),
+      system_managed(true)
+   ),
+   Message unenrolling__v(
+      label(),
+      active(true),
+      default_value('Unenrolling...'),
+      system_managed(true)
+   ),
+   Message unenrolling_in__v(
+      label(),
+      active(true),
+      default_value('Unenrolling from ${recordName}...'),
+      system_managed(true)
+   ),
+   Message unenrollment_error__v(
+      label(),
+      active(true),
+      default_value('Could not unenroll from ${recordName}. Please contact your System Administrator'),
+      system_managed(true)
+   ),
+   Message unsupported_mobile_content__v(
+      label(),
+      active(true),
+      default_value('Content is not supported on mobile. Please view content from desktop'),
+      system_managed(true)
+   ),
+   Message update_and_reissue_quiz_warning__v(
+      label(),
+      active(true),
+      default_value('Updating will issue latest Quiz to Learners who haven’t completed a previous Quiz.'),
+      system_managed(true)
+   ),
+   Message update_quiz__v(
+      label(),
+      active(true),
+      default_value('Update Quiz'),
+      system_managed(true)
+   ),
+   Message upload_proof__v(
+      label(),
+      active(true),
+      default_value('UPLOAD PROOF
+'),
+      system_managed(true)
+   ),
+   Message uploading_files__v(
+      label(),
+      active(true),
+      default_value('Uploading Files
+'),
+      system_managed(true)
+   ),
+   Message urs_fields_inactive__v(
+      label(),
+      active(true),
+      default_value('The fields ${inactiveFields} must be active on the User Role Setup object before you can create Learner Role Dependency records.'),
+      system_managed(true)
+   ),
+   Message urs_fields_invalid__v(
+      label(),
+      active(true),
+      default_value('The fields ${invalidFields} on the User Role Setup must be of type object reference before you can create Learner Role Dependency records.'),
+      system_managed(true)
+   ),
+   Message urs_fields_missing__v(
+      label(),
+      active(true),
+      default_value('The fields ${missingFields} must exist on the User Role Setup object before you can create Learner Role Dependency records.'),
+      system_managed(true)
+   ),
+   Message vault_training_not_enabled__v(
+      label(),
+      active(true),
+      default_value('Vault Training is not enabled on this Vault
+'),
+      system_managed(true)
+   ),
+   Message veevaid_person_has_user__v(
+      label(),
+      active(true),
+      default_value('Person [${person}] cannot be invited to VeevaID because they already have a User'),
+      system_managed(true)
+   ),
+   Message veevaid_person_missing_email__v(
+      label(),
+      active(true),
+      default_value('Person [${person}] must have an email address to be invited to VeevaID'),
+      system_managed(true)
+   ),
+   Message view_all_tasks__v(
+      label(),
+      active(true),
+      default_value('VIEW ALL TASKS'),
+      system_managed(true)
+   ),
+   Message view_curriculum__v(
+      label(),
+      active(true),
+      default_value('View Curriculum
+'),
+      system_managed(true)
+   ),
+   Message view_role__v(
+      label(),
+      active(true),
+      default_value('View Role
+'),
+      system_managed(true)
+   ),
+   Message view_training__v(
+      label(),
+      active(true),
+      default_value('View Training'),
+      system_managed(true)
+   ),
+   Message x_training_assignments__v(
+      label(),
+      active(true),
+      default_value('${number} Training Assignment(s)'),
+      system_managed(true)
+   ),
+   Message x_without_due_date__v(
+      label(),
+      active(true),
+      default_value('${number} Without Due Date'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,11 @@
+RECREATE Picklist hazard_status__v (
+   label('Hazard Status'),
+   active(true),
+   Picklistentry deferred__v(
+      value('Deferred'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,11 @@
+RECREATE Picklist related_curriculum_type__v (
+   label('Related Curriculum Type'),
+   active(true),
+   Picklistentry prerequisite__v(
+      value('Prerequisite'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist role_type__v (
+   label('Role Type'),
+   active(true),
+   Picklistentry project_team__v(
+      value('Project Team'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry site_staff__v(
+      value('Site Staff'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

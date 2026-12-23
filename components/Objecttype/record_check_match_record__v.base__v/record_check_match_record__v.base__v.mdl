@@ -1,0 +1,137 @@
+RECREATE Objecttype record_check_match_record__v.base__v (
+   label('Base Record Check Match Record'),
+   label_plural('Base Record Check Match Records'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield is_original__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield is_unrelated__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield justification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_check_result__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield record_check_rule_detail__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_change_control__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_change_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_complaint__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_complaint_intake__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_continuous_improvement__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_deviation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_finding__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_lab_investigation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_medtech_capa__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_nonconformance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_quality_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_quality_incident__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_supplier_change_notification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield similarity_score__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield verdict__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield warn_user__v(
+      source('standard'),
+      required(false)
+   )
+);

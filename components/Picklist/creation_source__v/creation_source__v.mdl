@@ -1,0 +1,31 @@
+RECREATE Picklist creation_source__v (
+   label('Creation Source'),
+   active(true),
+   Picklistentry system__v(
+      value('System'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry direct_assignment__v(
+      value('Direct Assignment'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry import__v(
+      value('Import'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry substitute__v(
+      value('Substitute'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry self_enrolled__v(
+      value('Self-Enrolled'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

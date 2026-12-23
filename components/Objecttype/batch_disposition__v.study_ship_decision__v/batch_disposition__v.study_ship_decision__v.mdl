@@ -1,0 +1,197 @@
+RECREATE Objecttype batch_disposition__v.study_ship_decision__v (
+   label('Study Ship Decision'),
+   label_plural('Study Ship Decisions'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield batch__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield check_decision_check__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield check_state_check__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield check_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completion_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield decision__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield disposition_plan__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield disposition_plan_id_autonumber__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date_only__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield genealogy_report__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield genealogy_report_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield generate_genealogy__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield item_creation_status__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield justification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield market__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield material__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield organization__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(true)
+   ),
+   Typeaction attachments_delete__sys(
+      action('batch_disposition__v.attachments_delete__sys')
+   ),
+   Typeaction attachments_edit__sys(
+      action('batch_disposition__v.attachments_edit__sys')
+   ),
+   Typeaction attachments_upload__sys(
+      action('batch_disposition__v.attachments_upload__sys')
+   ),
+   Typeaction attachments_view_download__sys(
+      action('batch_disposition__v.attachments_view_download__sys')
+   ),
+   Typeaction delete_record_and_related_signatures__sys(
+      action('batch_disposition__v.delete_record_and_related_signatures__sys')
+   ),
+   Typeaction download_documents1__c(
+      action('batch_disposition__v.download_documents1__c')
+   ),
+   Typeaction download_documents__c(
+      action('batch_disposition__v.download_documents__c')
+   ),
+   Typeaction edit_markets__c(
+      action('batch_disposition__v.edit_markets__c')
+   ),
+   Typeaction generate_batch_genealogy__c(
+      action('batch_disposition__v.generate_batch_genealogy__c')
+   ),
+   Typeaction manage_sharing_settings__sys(
+      action('batch_disposition__v.manage_sharing_settings__sys')
+   ),
+   Typeaction secure_audit_trail__sys(
+      action('batch_disposition__v.secure_audit_trail__sys')
+   ),
+   Typeaction share_disposition__c(
+      action('batch_disposition__v.share_disposition__c')
+   )
+);

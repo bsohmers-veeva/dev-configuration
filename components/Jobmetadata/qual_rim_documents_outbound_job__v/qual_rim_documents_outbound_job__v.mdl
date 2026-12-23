@@ -1,0 +1,13 @@
+RECREATE Jobmetadata qual_rim_documents_outbound_job__v (
+   label('Quality/RIM Documents Outbound Job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Responsible for informing the RIM Vault that crosslinks will need to be created or updated.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qualitydocs.connections.rimintegration.job.QualityRimDocumentTransferOutboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

@@ -1,0 +1,6 @@
+RECREATE Securityprofile recordlocking__c (
+   label('RecordLocking'),
+   active(true),
+   description(),
+   permission_sets('recordlocking__c')
+);

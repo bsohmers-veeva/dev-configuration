@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate ack3_error__v (
+   label('ACK3 error(s) encountered'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component('Object.transmission__v'),
+   subject('${Custom.objectType} ${Custom.transmissionName}: ACK 3 error(s) encountered'),
+   notification('<b>ACK 3 Failed</b> - Please note that an error has occurred in submitting ${Custom.transmissionNameLink} for ${Custom.objectType} of ${Custom.AdverseEventReport}. <p>See below for reason: ${Custom.errorReasons}</p>'),
+   email_body('<b>ACK 3 Failed</b> - Please note that an error has occurred in submitting ${Custom.transmissionNameLink} for ${Custom.objectType} of ${Custom.AdverseEventReport}. <p>See below for reason: ${Custom.errorReasons}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

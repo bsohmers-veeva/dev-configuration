@@ -1,0 +1,12 @@
+RECREATE Jobmetadata delete_dynamic_enrollment_person_joins__v (
+   label('Delete Dynamic Enrollment Person Joins'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Deletes LearnerRole-Person joins for a Learner Role that is no longer using Dynamic Enrollment'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.dynamicenrollment.job.DeleteAutoCreatedPersonAssociationsAsyncJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

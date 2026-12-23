@@ -1,0 +1,37 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.val_deliverable_svo__v.design_requirements_deliverable__v">
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="short_description_title__v" />
+            <vault:field reference="deliverable_details__v" />
+            <vault:field reference="validation_activity__v" />
+            <vault:control reference="val_app_deliverable_user_control__v" name="deliverable_owner__c" label="Deliverable Owner" helpContent="Populate list of users from Validation Team members for: deliverable_owner__v">
+                <vault:bind property="fieldNameToControl" value="deliverable_owner__v" />
+            </vault:control>
+            <vault:spacer />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="validation_inventory_item__v" />
+            <vault:field reference="name__v" />
+            <vault:field reference="start_date__v" />
+            <vault:field reference="due_date__v" />
+            <vault:field reference="completion_date__v" />
+            <vault:field reference="vault_document_latest__v" />
+            <vault:field reference="vault_document__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="System Details" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

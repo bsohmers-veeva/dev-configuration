@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.training_assignment__v.creation_source__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>import__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="LIFECYCLE_STATE_CHANGE_ACTION" transitionState="Objectlifecyclestate.completed_state__v" />
+    </actions>
+</rule>

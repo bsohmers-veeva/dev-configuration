@@ -1,0 +1,26 @@
+RECREATE Picklist hhe_hazards_prob__v (
+   label('HHE - Hazards Probability'),
+   active(true),
+   Picklistentry every_time__v(
+      value('Every Time'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry reasonable_probability_that_use_will_cau__v(
+      value('Reasonable Probability that Use will Cause'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry remote_probability_that_use_will_cause__v(
+      value('Remote Probability that Use will Cause'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry not_likely_that_use_will_cause_any_adver__v(
+      value('Not Likely that Use will Cause Any Adverse Events'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

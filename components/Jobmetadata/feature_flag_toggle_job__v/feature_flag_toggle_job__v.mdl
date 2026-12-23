@@ -1,0 +1,12 @@
+RECREATE Jobmetadata feature_flag_toggle_job__v (
+   label('Feature Flag Toggle Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job toggles a feature flag to a provided value'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.common.job.FeatureFlagToggleJob'),
+   queue(),
+   single_instance_states('running'),
+   timeout_duration()
+);

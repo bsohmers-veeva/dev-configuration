@@ -1,0 +1,151 @@
+RECREATE Picklist ppe_type__v (
+   label('PPE Type'),
+   active(true),
+   Picklistentry chemical_splash_apron__v(
+      value('Body Protection - Chemical Splash Apron'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry cooling_vest__v(
+      value('Body Protection - Cooling Vest'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry high_visibility_clothing__v(
+      value('Body Protection - High-Visibility Clothing'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry la_coat__v(
+      value('Body Protection - Lab Coat'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry reflective_clothing__v(
+      value('Body Protection - Reflective Clothing'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry scrub__v(
+      value('Body Protection - Scrub'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry welding_apron__v(
+      value('Body Protection - Welding Apron'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry welding_coat__v(
+      value('Body Protection - Welding Coat'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry eye_face_shields__v(
+      value('Face/Eye Protection - Eye and Face Shields'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry safety_glasses_goggles__v(
+      value('Face/Eye Protection - Safety Glasses and Goggles'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry visors__v(
+      value('Face/Eye Protection - Visors'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry body_harness__v(
+      value('Fall Protection - Body Harness'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry fall_arrest_system__v(
+      value('Fall Protection - Fall-Arrest System'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry lowering_harness__v(
+      value('Fall Protection - Lowering Harness'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry work_gloves__v(
+      value('Hand Protection - Work Gloves and Gauntlets'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry wrist_cuff_arm_nets__v(
+      value('Hand Protection - Wrist Cuff Arm Nets'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry bump_cap__v(
+      value('Head Protection - Bump Cap'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry guard__v(
+      value('Head Protection - Guard'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry hard_hat__v(
+      value('Head Protection - Hard Hat'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry helmet__v(
+      value('Head Protection - Helmet'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry acoustic_foam__v(
+      value('Hearing Protection - Acoustic Foam'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry earplugs_defenders__v(
+      value('Hearing Protection - Earplugs and Defenders'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry noise_meters__v(
+      value('Hearing Protection - Noise Meters'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry breathing_apparatus__v(
+      value('Respiratory Protection - Breathing Apparatus'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry disposible_face_mask__v(
+      value('Respiratory Protection - Disposable Face Mask'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry full_half_face_mask__v(
+      value('Respiratory Protection - Full/Half Face Mask'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry powered_respirator__v(
+      value('Respiratory Protection - Powered Respirator'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry protective_hood__v(
+      value('Respiratory Protection - Protective Hood'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(28),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

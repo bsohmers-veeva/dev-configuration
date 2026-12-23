@@ -1,0 +1,21 @@
+RECREATE Picklist recurrence_check_tier_label_singular__v (
+   label('Recurrence Check Tier Label (singular values)'),
+   active(true),
+   Picklistentry likely_matches__v(
+      value('Likely'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry possible_matches__v(
+      value('Possible'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry unlikely_matches__v(
+      value('Unlikely'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

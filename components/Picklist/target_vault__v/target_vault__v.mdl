@@ -1,0 +1,16 @@
+RECREATE Picklist target_vault__v (
+   label('Target Vault'),
+   active(true),
+   Picklistentry rim__v(
+      value('RIM'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry lims__v(
+      value('LIMS'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

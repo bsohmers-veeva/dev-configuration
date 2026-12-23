@@ -1,0 +1,21 @@
+RECREATE Picklist training_requirement_impact__v (
+   label('Training Requirement Impact'),
+   active(false),
+   Picklistentry update_training_requirement__v(
+      value('Update Training Requirement'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry retire_training_requirement__v(
+      value('Retire Training Requirement'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry wait_for_additional_documents__v(
+      value('Wait for additional documents'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

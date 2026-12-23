@@ -1,0 +1,256 @@
+RECREATE Messagegroup quality_study_training__v (
+   label('Quality Study Training'),
+   active(true),
+   Message add_study_country__v(
+      label(),
+      active(true),
+      default_value('Add Study Country'),
+      system_managed(true)
+   ),
+   Message ccs_no_update_lrp_training_compl_date__v(
+      label(),
+      active(true),
+      default_value('CCS [${ccsId}] did not update the following Learner Role-Person records with Clinical Access Training Completion Date due to incomplete training: ${lrpIds}.'),
+      system_managed(true)
+   ),
+   Message ccs_update_lrp_training_compl_date__v(
+      label(),
+      active(true),
+      default_value('CCS [${ccsId}] updated the following Learner Role-Person records with Clinical Access Training Completion Date: ${lrpIds}.'),
+      system_managed(true)
+   ),
+   Message cm_resp_lr_cud_error_msg__v(
+      label(),
+      active(true),
+      default_value('Records cannot be created, updated, or deleted for ${lrPluralObjectLabel} where "${trainingTypeFieldLabel}" equals "${responsibilityPicklistValue}".'),
+      system_managed(true)
+   ),
+   Message connected_tr_contains_version__v(
+      label(),
+      active(true),
+      default_value('Source document values must match the ${sourceDocVersion} field.'),
+      system_managed(true)
+   ),
+   Message connected_tr_doc_match__v(
+      label(),
+      active(true),
+      default_value('Document IDs must match on ${sourceDoc} and ${sourceDocVersion}.'),
+      system_managed(true)
+   ),
+   Message curr_add_system_aided_study_err_msg__v(
+      label(),
+      active(true),
+      default_value('Curricula created outside of the Training Matrix UI cannot be added to a Study where System Aided Matrix Management is "Yes".'),
+      system_managed(true)
+   ),
+   Message curr_lr_system_aided_study_err_msg__v(
+      label(),
+      active(true),
+      default_value('Curriculum-Learner Role records cannot be created or deleted if the associated Study''s System Aided Matrix Management is "Yes".'),
+      system_managed(true)
+   ),
+   Message dupe_person_training_elig_no_update__v(
+      label(),
+      active(true),
+      default_value('Training Eligibility cannot be updated for a Person that has been merged.'),
+      system_managed(true)
+   ),
+   Message enter_study__v(
+      label(),
+      active(true),
+      default_value('Enter Study'),
+      system_managed(true)
+   ),
+   Message enter_study_country__v(
+      label(),
+      active(true),
+      default_value('Enter Study Country'),
+      system_managed(true)
+   ),
+   Message enter_study_site__v(
+      label(),
+      active(true),
+      default_value('Enter Study Site'),
+      system_managed(true)
+   ),
+   Message gcp_training_cert_registry_get_error__v(
+      label(),
+      active(true),
+      default_value('GCP Training Registry GET operation failed. Error Type: ${errorType}.'),
+      system_managed(true)
+   ),
+   Message gcp_training_cert_registry_put_error__v(
+      label(),
+      active(true),
+      default_value('GCP Training Certificate Registry PUT operation failed. Error Type: ${errorType}.'),
+      system_managed(true)
+   ),
+   Message gcp_training_cert_s3_delete_error__v(
+      label(),
+      active(true),
+      default_value('GCP Training Certificate S3 Delete operation failed. Error Id: ${errorId}. Error Message: ${errorMsg}.'),
+      system_managed(true)
+   ),
+   Message gcp_training_cert_s3_download_error__v(
+      label(),
+      active(true),
+      default_value('GCP Training Certificate S3 Download operation failed for Training Assignment ${taId}. Error Id: ${errorId}. Error Message: ${errorMsg}.'),
+      system_managed(true)
+   ),
+   Message gcp_training_cert_s3_upload_error__v(
+      label(),
+      active(true),
+      default_value('GCP Training Certificate S3 Upload operation failed. Error Id: ${errorId}. Error Message: ${errorMsg}.'),
+      system_managed(true)
+   ),
+   Message matrix_conversion_dialog_info__v(
+      label(),
+      active(true),
+      default_value('This action will convert this Study''s Training Matrix from Version 1 to Version 2 of the Matrix.'),
+      system_managed(true)
+   ),
+   Message matrix_conversion_dialog_unavailable__v(
+      label(),
+      active(true),
+      default_value('During the conversion, your Study''s Training Matrix will be unavailable.'),
+      system_managed(true)
+   ),
+   Message matrix_conversion_finalize__v(
+      label(),
+      active(true),
+      default_value('The following Studies are currently being Finalized and cannot be Converted until completed: ${studies}'),
+      system_managed(true)
+   ),
+   Message matrix_conversion_inprogress__v(
+      label(),
+      active(true),
+      default_value('Your Training Matrix is currently being converted. Check back later.'),
+      system_managed(true)
+   ),
+   Message matrix_conversion_migration_running__v(
+      label(),
+      active(true),
+      default_value('Study cannot be converted while migration is running. Try again later.'),
+      system_managed(true)
+   ),
+   Message my_study_team__v(
+      label(),
+      active(true),
+      default_value('My Study Team'),
+      system_managed(true)
+   ),
+   Message report_for_site_evidence_label__v(
+      label(),
+      active(true),
+      default_value('Report for Site Evidence'),
+      system_managed(true)
+   ),
+   Message report_for_trial_team_evidence_label__v(
+      label(),
+      active(true),
+      default_value('Report for Trial Team'),
+      system_managed(true)
+   ),
+   Message responsibility_lr_cud_error_msg__v(
+      label(),
+      active(true),
+      default_value('${lrPluralObjectLabel} where "${trainingTypeFieldLabel}" equals "${responsibilityPicklistValue}" cannot be manually created/updated/deleted.'),
+      system_managed(true)
+   ),
+   Message send_evidence_to_etmf_picklist_desc__v(
+      label(),
+      active(true),
+      default_value('Select the Report you want to create.'),
+      system_managed(true)
+   ),
+   Message source_key_field_validation__v(
+      label(),
+      active(true),
+      default_value('${sourceKeyFieldLabel} must be global_id__sys or system_id__v'),
+      system_managed(true)
+   ),
+   Message study_path_routing_info__v(
+      label(),
+      active(true),
+      default_value('Please enter the information for your current Study so that your request may be routed appropriately.'),
+      system_managed(true)
+   ),
+   Message sub_rule_ref_gcp_tr_error__v(
+      label(),
+      active(true),
+      default_value('Substitute Training Rule cannot reference Training Requirement with Training Requirement Transfer Type equals Site GCP Collection'),
+      system_managed(true)
+   ),
+   Message sub_rule_set_ref_gcp_tr_error__v(
+      label(),
+      active(true),
+      default_value('Substitute Training Rule Set cannot reference Training Requirement with Training Requirement Transfer Type equals Site GCP Collection'),
+      system_managed(true)
+   ),
+   Message ta_consent_to_share_invalid__v(
+      label(),
+      active(true),
+      default_value('Transfer Type must be Site GCP Collection when Consent to Share is marked as true.'),
+      system_managed(true)
+   ),
+   Message ta_exemption_request_in_progress__v(
+      label(),
+      active(true),
+      default_value('Certificate attached to Exemption Request. Click Exemption Request ${viewDetails} to view.'),
+      system_managed(true)
+   ),
+   Message ta_gcp_one_attachment_allowed__v(
+      label(),
+      active(true),
+      default_value('Only one document may be added as Proof of Completion'),
+      system_managed(true)
+   ),
+   Message ta_invalid_tr_transfer_type__v(
+      label(),
+      active(true),
+      default_value('Training Requirement Transfer Type is not Site GCP Collection'),
+      system_managed(true)
+   ),
+   Message tr_gcp_transfer_type_invalid__v(
+      label(),
+      active(true),
+      default_value('Training Requirements with Transfer Type - Site GCP Collection must have External Object Type, Proof Required as Yes, Is Verification Required as Yes, Allow Learner Exemption as False, and Is A Substitute as False.'),
+      system_managed(true)
+   ),
+   Message tr_gcp_transfer_type_rules_invalid__v(
+      label(),
+      active(true),
+      default_value('Training Requirement Transfer Type cannot be changed to Site GCP Collection when referenced by Substitute Training Rule Sets or Substitute Training Rules.'),
+      system_managed(true)
+   ),
+   Message tr_gcp_transfer_type_tas_invalid__v(
+      label(),
+      active(true),
+      default_value('Training Requirement Transfer Type cannot be changed to or from Site GCP Collection when referenced by Open Training Assignments.'),
+      system_managed(true)
+   ),
+   Message tr_missing_source_doc_version__v(
+      label(),
+      active(true),
+      default_value('Cannot apply Training Requirement Naming Rule: Training Requirement [${trainingRequirement}] is missing an associated source document version.'),
+      system_managed(true)
+   ),
+   Message tr_system_created_delete_err_msg__v(
+      label(),
+      active(true),
+      default_value('Training Requirements that were automatically created by the system cannot be deleted.'),
+      system_managed(true)
+   ),
+   Message tr_system_created_update_study_err_msg__v(
+      label(),
+      active(true),
+      default_value('Training Requirements that were automatically created by the system cannot change Study.'),
+      system_managed(true)
+   ),
+   Message tr_transfer_type_warning__v(
+      label(),
+      active(true),
+      default_value('When Training Requirement Transfer Type is “Site GCP Collection,” Learner completions will be made available across customer vaults. Certain settings on this Training Requirement could be overwritten, including “Proof Required” and “Recurrence Based On.” Do you wish to continue?'),
+      system_managed(true)
+   )
+);

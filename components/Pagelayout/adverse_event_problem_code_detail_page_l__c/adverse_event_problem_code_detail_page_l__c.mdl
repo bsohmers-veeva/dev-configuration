@@ -1,0 +1,8 @@
+RECREATE Pagelayout adverse_event_problem_code_detail_page_l__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Adverse Event Problem Code Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

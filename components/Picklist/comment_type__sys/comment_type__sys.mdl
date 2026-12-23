@@ -1,0 +1,21 @@
+RECREATE Picklist comment_type__sys (
+   label('Comment Type'),
+   active(true),
+   Picklistentry text__sys(
+      value('Text'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry long_text__sys(
+      value('Long Text'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry rich_text__sys(
+      value('Rich Text'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

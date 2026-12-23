@@ -1,0 +1,197 @@
+RECREATE Objecttype complaint_intake_followup__v.complaint_intake_followup__v (
+   label('Complaint Intake Follow-Up'),
+   label_plural('Complaint Intake Follow-Ups'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield attempt_nbr__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield communication_language__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complaint__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complaint_contacts__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complaint_intake__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield contact_method__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield email_body_custom_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield email_sent__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield email_subject_custom_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield error_message__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield from__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield internal_notes__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield latest_email_body_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield latest_email_response_body__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield latest_response_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield latest_response_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield notification_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield primary_contact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quality_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield remaining_retries__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reply_to__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reported_batch_numbers__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield request_type__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield retry_due_on__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield retry_frequency__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield retry_processed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield retry_rule__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield send_email_on_create__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_attempt__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typeaction attachments_delete__sys(
+      action('complaint_intake_followup__v.attachments_delete__sys')
+   ),
+   Typeaction attachments_edit__sys(
+      action('complaint_intake_followup__v.attachments_edit__sys')
+   ),
+   Typeaction attachments_upload__sys(
+      action('complaint_intake_followup__v.attachments_upload__sys')
+   ),
+   Typeaction attachments_view_download__sys(
+      action('complaint_intake_followup__v.attachments_view_download__sys')
+   )
+);

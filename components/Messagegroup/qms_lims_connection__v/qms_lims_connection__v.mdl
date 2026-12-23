@@ -1,0 +1,10 @@
+RECREATE Messagegroup qms_lims_connection__v (
+   label('QMS LIMS Connection'),
+   active(true),
+   Message only_one_integration_point_active__v(
+      label(),
+      active(true),
+      default_value('${integrationPointName1} is currently active. Disable prior to activating ${integrationPointName2}.'),
+      system_managed(true)
+   )
+);

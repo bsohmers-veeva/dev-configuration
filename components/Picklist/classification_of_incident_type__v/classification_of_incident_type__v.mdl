@@ -1,0 +1,26 @@
+RECREATE Picklist classification_of_incident_type__v (
+   label('Classification of Incident - Type'),
+   active(true),
+   Picklistentry investigational_testing__v(
+      value('Investigational testing'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry bug__v(
+      value('Bug'),
+      order(1),
+      active(false)
+   ),
+   Picklistentry special_access_program__v(
+      value('Special Access Program'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry infectious_disease__v(
+      value('Infectious Disease'),
+      order(3),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

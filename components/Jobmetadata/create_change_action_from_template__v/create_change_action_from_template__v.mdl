@@ -1,0 +1,12 @@
+RECREATE Jobmetadata create_change_action_from_template__v (
+   label('Create Change Action From Template'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Creates a set of new records using existing template records'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.changeaction.job.CreateRecordFromTemplateJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

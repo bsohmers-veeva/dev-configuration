@@ -1,0 +1,11 @@
+RECREATE Picklist training_requirement_transfer_type__v (
+   label('Training Requirement Transfer Type'),
+   active(true),
+   Picklistentry site_gcp_collection__v(
+      value('Site GCP Collection'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

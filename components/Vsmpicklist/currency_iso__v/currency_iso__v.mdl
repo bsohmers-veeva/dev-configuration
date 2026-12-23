@@ -1,0 +1,2265 @@
+RECREATE Vsmpicklist currency_iso__v (
+   label('Currency ISO'),
+   active(true),
+   description('Specifies the ISO 4217 standard currency code (e.g., USD, EUR, GBP) used to identify the currency associated with a monetary value or transaction.'),
+   synonyms('currency code',
+      'ISO currency',
+      'monetary currency',
+      'currency type',
+      'money code',
+      'currency identifier'),
+   target('Picklist.currency_iso__sys'),
+   target_label('Currency ISO'),
+   Vsmvalue adp__v(
+      label('ADP'),
+      active(true),
+      description('The Andorran Peseta (ADP), a former currency of Andorra used prior to the adoption of the Euro.'),
+      synonyms('Andorran peseta',
+         'Andorra currency'),
+      target('adp__sys'),
+      target_label('ADP')
+   ),
+   Vsmvalue aed__v(
+      label('AED'),
+      active(true),
+      description('The United Arab Emirates Dirham (AED), the official currency of the UAE, used for transactions in Dubai, Abu Dhabi, and other emirates.'),
+      synonyms('UAE dirham',
+         'United Arab Emirates currency',
+         'Dubai currency'),
+      target('aed__sys'),
+      target_label('AED')
+   ),
+   Vsmvalue afa__v(
+      label('AFA'),
+      active(true),
+      description('The old Afghan Afghani (AFA), a former currency of Afghanistan replaced by the redenominated AFN in 2003.'),
+      synonyms('Afghan afghani old',
+         'Afghanistan old currency'),
+      target('afa__sys'),
+      target_label('AFA')
+   ),
+   Vsmvalue afn__v(
+      label('AFN'),
+      active(true),
+      description('The Afghan Afghani (AFN), the official currency of Afghanistan, introduced in 2003 to replace the previous afghani.'),
+      synonyms('Afghan afghani',
+         'Afghanistan currency'),
+      target('afn__sys'),
+      target_label('AFN')
+   ),
+   Vsmvalue all__v(
+      label('ALL'),
+      active(true),
+      description('The Albanian Lek (ALL), the official currency of Albania, used for all domestic financial transactions.'),
+      synonyms('Albanian lek',
+         'Albania currency'),
+      target('all__sys'),
+      target_label('ALL')
+   ),
+   Vsmvalue amd__v(
+      label('AMD'),
+      active(true),
+      description('The Armenian Dram (AMD), the official currency of Armenia, used for all commercial and financial transactions in the country.'),
+      synonyms('Armenian dram',
+         'Armenia currency'),
+      target('amd__sys'),
+      target_label('AMD')
+   ),
+   Vsmvalue ang__v(
+      label('ANG'),
+      active(true),
+      description('The Netherlands Antillean Guilder (ANG), the currency used in Curaçao and Sint Maarten in the Caribbean.'),
+      synonyms('Netherlands Antillean guilder',
+         'Dutch Caribbean currency',
+         'Antilles guilder'),
+      target('ang__sys'),
+      target_label('ANG')
+   ),
+   Vsmvalue aoa__v(
+      label('AOA'),
+      active(true),
+      description('The Angolan Kwanza (AOA), the official currency of Angola, used for all domestic and international trade transactions.'),
+      synonyms('Angolan kwanza',
+         'Angola currency'),
+      target('aoa__sys'),
+      target_label('AOA')
+   ),
+   Vsmvalue ars__v(
+      label('ARS'),
+      active(true),
+      description('The Argentine Peso (ARS), the official currency of Argentina, used for all commercial transactions within the country.'),
+      synonyms('Argentine peso',
+         'Argentina currency'),
+      target('ars__sys'),
+      target_label('ARS')
+   ),
+   Vsmvalue ats__v(
+      label('ATS'),
+      active(true),
+      description('The Austrian Schilling (ATS), the former currency of Austria before it was replaced by the Euro in 2002.'),
+      synonyms('Austrian schilling',
+         'Austria old currency'),
+      target('ats__sys'),
+      target_label('ATS')
+   ),
+   Vsmvalue aud__v(
+      label('AUD'),
+      active(true),
+      description('The Australian Dollar (AUD), the official currency of Australia and several Pacific island nations, widely used in international trade.'),
+      synonyms('Australian dollar',
+         'Australia currency',
+         'AUD dollar'),
+      target('aud__sys'),
+      target_label('AUD')
+   ),
+   Vsmvalue awg__v(
+      label('AWG'),
+      active(true),
+      description('The Aruban Florin (AWG), the official currency of Aruba, used for all financial transactions on the island.'),
+      synonyms('Aruban florin',
+         'Aruba currency'),
+      target('awg__sys'),
+      target_label('AWG')
+   ),
+   Vsmvalue aym__v(
+      label('AYM'),
+      active(true),
+      description('The old Azerbaijani Manat (AYM), a former currency of Azerbaijan that was replaced by the redenominated AZN in 2006.'),
+      synonyms('Azerbaijani manat old',
+         'Azerbaijan old currency'),
+      target('aym__sys'),
+      target_label('AYM')
+   ),
+   Vsmvalue azm__v(
+      label('AZM'),
+      active(true),
+      description('The legacy Azerbaijani Manat (AZM), a prior currency code for Azerbaijan before the currency redenomination introduced AZN.'),
+      synonyms('Azerbaijani manat legacy',
+         'Azerbaijan legacy currency'),
+      target('azm__sys'),
+      target_label('AZM')
+   ),
+   Vsmvalue azn__v(
+      label('AZN'),
+      active(true),
+      description('The Azerbaijani Manat (AZN), the official currency of Azerbaijan introduced in 2006 following currency redenomination.'),
+      synonyms('Azerbaijani manat',
+         'Azerbaijan currency'),
+      target('azn__sys'),
+      target_label('AZN')
+   ),
+   Vsmvalue bam__v(
+      label('BAM'),
+      active(true),
+      description('The Bosnia and Herzegovina Convertible Mark (BAM), the official currency of Bosnia and Herzegovina, pegged to the Euro.'),
+      synonyms('Bosnia-Herzegovina convertible mark',
+         'Bosnia currency',
+         'convertible mark'),
+      target('bam__sys'),
+      target_label('BAM')
+   ),
+   Vsmvalue bbd__v(
+      label('BBD'),
+      active(true),
+      description('The Barbadian Dollar (BBD), the official currency of Barbados, pegged to the US Dollar at a fixed rate.'),
+      synonyms('Barbadian dollar',
+         'Barbados currency'),
+      target('bbd__sys'),
+      target_label('BBD')
+   ),
+   Vsmvalue bdt__v(
+      label('BDT'),
+      active(true),
+      description('The Bangladeshi Taka (BDT), the official currency of Bangladesh, used for all domestic and international financial transactions.'),
+      synonyms('Bangladeshi taka',
+         'Bangladesh currency'),
+      target('bdt__sys'),
+      target_label('BDT')
+   ),
+   Vsmvalue bef__v(
+      label('BEF'),
+      active(true),
+      description('The Belgian Franc (BEF), the former currency of Belgium before it was replaced by the Euro in 2002.'),
+      synonyms('Belgian franc',
+         'Belgium old currency'),
+      target('bef__sys'),
+      target_label('BEF')
+   ),
+   Vsmvalue bgl__v(
+      label('BGL'),
+      active(true),
+      description('The old Bulgarian Lev (BGL), the former currency of Bulgaria prior to the redenomination that introduced the BGN in 1999.'),
+      synonyms('Bulgarian lev old',
+         'Bulgaria old currency'),
+      target('bgl__sys'),
+      target_label('BGL')
+   ),
+   Vsmvalue bgn__v(
+      label('BGN'),
+      active(true),
+      description('The Bulgarian Lev (BGN), the official currency of Bulgaria, pegged to the Euro and used for all domestic transactions.'),
+      synonyms('Bulgarian lev',
+         'Bulgaria currency'),
+      target('bgn__sys'),
+      target_label('BGN')
+   ),
+   Vsmvalue bhd__v(
+      label('BHD'),
+      active(true),
+      description('The Bahraini Dinar (BHD), the official currency of Bahrain, one of the highest-valued currency units in the world.'),
+      synonyms('Bahraini dinar',
+         'Bahrain currency'),
+      target('bhd__sys'),
+      target_label('BHD')
+   ),
+   Vsmvalue bif__v(
+      label('BIF'),
+      active(true),
+      description('The Burundian Franc (BIF), the official currency of Burundi, used for all financial and commercial transactions in the country.'),
+      synonyms('Burundian franc',
+         'Burundi currency'),
+      target('bif__sys'),
+      target_label('BIF')
+   ),
+   Vsmvalue bmd__v(
+      label('BMD'),
+      active(true),
+      description('The Bermudian Dollar (BMD), the official currency of Bermuda, pegged at parity with the US Dollar.'),
+      synonyms('Bermudian dollar',
+         'Bermuda currency'),
+      target('bmd__sys'),
+      target_label('BMD')
+   ),
+   Vsmvalue bnd__v(
+      label('BND'),
+      active(true),
+      description('The Brunei Dollar (BND), the official currency of Brunei Darussalam, interchangeable at parity with the Singapore Dollar.'),
+      synonyms('Brunei dollar',
+         'Brunei currency'),
+      target('bnd__sys'),
+      target_label('BND')
+   ),
+   Vsmvalue bob__v(
+      label('BOB'),
+      active(true),
+      description('The Bolivian Boliviano (BOB), the official currency of Bolivia, used for all domestic commercial and financial transactions.'),
+      synonyms('Bolivian boliviano',
+         'Bolivia currency'),
+      target('bob__sys'),
+      target_label('BOB')
+   ),
+   Vsmvalue bov__v(
+      label('BOV'),
+      active(true),
+      description('The Bolivian MVDOL (BOV), a funds code used in Bolivia for inflation-indexed financial transactions and accounting purposes.'),
+      synonyms('Bolivian MVDOL',
+         'Bolivia indexed unit'),
+      target('bov__sys'),
+      target_label('BOV')
+   ),
+   Vsmvalue brl__v(
+      label('BRL'),
+      active(true),
+      description('The Brazilian Real (BRL), the official currency of Brazil and one of the most traded currencies in Latin America.'),
+      synonyms('Brazilian real',
+         'Brazil currency'),
+      target('brl__sys'),
+      target_label('BRL')
+   ),
+   Vsmvalue bsd__v(
+      label('BSD'),
+      active(true),
+      description('The Bahamian Dollar (BSD), the official currency of the Bahamas, pegged at parity with the US Dollar.'),
+      synonyms('Bahamian dollar',
+         'Bahamas currency'),
+      target('bsd__sys'),
+      target_label('BSD')
+   ),
+   Vsmvalue btn__v(
+      label('BTN'),
+      active(true),
+      description('The Bhutanese Ngultrum (BTN), the official currency of Bhutan, pegged at parity with the Indian Rupee.'),
+      synonyms('Bhutanese ngultrum',
+         'Bhutan currency'),
+      target('btn__sys'),
+      target_label('BTN')
+   ),
+   Vsmvalue bwp__v(
+      label('BWP'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Botswana.'),
+      synonyms('Botswana Pula',
+         'Pula'),
+      target('bwp__sys'),
+      target_label('BWP')
+   ),
+   Vsmvalue byb__v(
+      label('BYB'),
+      active(true),
+      description('Use when recording legacy monetary amounts in the pre-2000 Belarusian Ruble, superseded by BYR and later BYN.'),
+      synonyms('Belarusian Ruble (old)',
+         'Belarus Ruble pre-2000'),
+      target('byb__sys'),
+      target_label('BYB')
+   ),
+   Vsmvalue byn__v(
+      label('BYN'),
+      active(true),
+      description('Use when recording monetary amounts in the current official currency of Belarus, introduced in 2016.'),
+      synonyms('Belarusian Ruble',
+         'Belarus Ruble',
+         'BYN Ruble'),
+      target('byn__sys'),
+      target_label('BYN')
+   ),
+   Vsmvalue byr__v(
+      label('BYR'),
+      active(true),
+      description('Use when recording historical monetary amounts in the Belarusian Ruble that was in circulation from 2000 to 2016.'),
+      synonyms('Belarusian Ruble (2000–2016)',
+         'Old Belarus Ruble'),
+      target('byr__sys'),
+      target_label('BYR')
+   ),
+   Vsmvalue bzd__v(
+      label('BZD'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Belize.'),
+      synonyms('Belize Dollar',
+         'BZ Dollar'),
+      target('bzd__sys'),
+      target_label('BZD')
+   ),
+   Vsmvalue cad__v(
+      label('CAD'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Canada.'),
+      synonyms('Canadian Dollar',
+         'Canada Dollar',
+         'Loonie'),
+      target('cad__sys'),
+      target_label('CAD')
+   ),
+   Vsmvalue cdf__v(
+      label('CDF'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of the Democratic Republic of the Congo.'),
+      synonyms('Congolese Franc',
+         'Congo Franc',
+         'DRC Franc'),
+      target('cdf__sys'),
+      target_label('CDF')
+   ),
+   Vsmvalue che__v(
+      label('CHE'),
+      active(true),
+      description('Use when recording monetary amounts in the WIR Euro, a complementary currency used by the Swiss WIR Bank alongside the Swiss Franc.'),
+      synonyms('WIR Euro',
+         'Swiss WIR Euro',
+         'CHE complementary currency'),
+      target('che__sys'),
+      target_label('CHE')
+   ),
+   Vsmvalue chf__v(
+      label('CHF'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Switzerland and Liechtenstein.'),
+      synonyms('Swiss Franc',
+         'Switzerland Franc',
+         'Franc suisse'),
+      target('chf__sys'),
+      target_label('CHF')
+   ),
+   Vsmvalue chw__v(
+      label('CHW'),
+      active(true),
+      description('Use when recording monetary amounts in the WIR Franc, a complementary currency used by the Swiss WIR Bank for business transactions.'),
+      synonyms('WIR Franc',
+         'Swiss WIR Franc',
+         'CHW complementary currency'),
+      target('chw__sys'),
+      target_label('CHW')
+   ),
+   Vsmvalue clf__v(
+      label('CLF'),
+      active(true),
+      description('Use when recording monetary amounts in Chile''s Unidad de Fomento, an inflation-indexed unit of account used in financial and real estate transactions.'),
+      synonyms('Chilean Unidad de Fomento',
+         'Chile UF',
+         'CLF index unit'),
+      target('clf__sys'),
+      target_label('CLF')
+   ),
+   Vsmvalue clp__v(
+      label('CLP'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Chile.'),
+      synonyms('Chilean Peso',
+         'Chile Peso'),
+      target('clp__sys'),
+      target_label('CLP')
+   ),
+   Vsmvalue cny__v(
+      label('CNY'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of the People''s Republic of China.'),
+      synonyms('Chinese Yuan',
+         'Renminbi',
+         'RMB',
+         'Yuan'),
+      target('cny__sys'),
+      target_label('CNY')
+   ),
+   Vsmvalue cop__v(
+      label('COP'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Colombia.'),
+      synonyms('Colombian Peso',
+         'Colombia Peso'),
+      target('cop__sys'),
+      target_label('COP')
+   ),
+   Vsmvalue cou__v(
+      label('COU'),
+      active(true),
+      description('Use when recording monetary amounts in Colombia''s Unidad de Valor Real, an inflation-indexed unit of account used in financial transactions.'),
+      synonyms('Colombian Unidad de Valor Real',
+         'Colombia UVR',
+         'COU index unit'),
+      target('cou__sys'),
+      target_label('COU')
+   ),
+   Vsmvalue crc__v(
+      label('CRC'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Costa Rica.'),
+      synonyms('Costa Rican Colón',
+         'Costa Rica Colon',
+         'Colón'),
+      target('crc__sys'),
+      target_label('CRC')
+   ),
+   Vsmvalue csd__v(
+      label('CSD'),
+      active(true),
+      description('Use when recording historical monetary amounts in the Serbian Dinar code used prior to 2006, before Serbia adopted the current RSD code.'),
+      synonyms('Serbian Dinar (old)',
+         'Former Serbian Dinar',
+         'Yugoslavia Dinar'),
+      target('csd__sys'),
+      target_label('CSD')
+   ),
+   Vsmvalue cuc__v(
+      label('CUC'),
+      active(true),
+      description('Use when recording monetary amounts in the Cuban Convertible Peso, a currency formerly used alongside the Cuban Peso in Cuba.'),
+      synonyms('Cuban Convertible Peso',
+         'Cuba CUC',
+         'Convertible Peso'),
+      target('cuc__sys'),
+      target_label('CUC')
+   ),
+   Vsmvalue cup__v(
+      label('CUP'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Cuba.'),
+      synonyms('Cuban Peso',
+         'Cuba Peso'),
+      target('cup__sys'),
+      target_label('CUP')
+   ),
+   Vsmvalue cve__v(
+      label('CVE'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Cape Verde.'),
+      synonyms('Cape Verdean Escudo',
+         'Cape Verde Escudo'),
+      target('cve__sys'),
+      target_label('CVE')
+   ),
+   Vsmvalue cyp__v(
+      label('CYP'),
+      active(true),
+      description('Use when recording historical monetary amounts in the Cypriot Pound, which was replaced by the Euro in 2008.'),
+      synonyms('Cypriot Pound',
+         'Cyprus Pound'),
+      target('cyp__sys'),
+      target_label('CYP')
+   ),
+   Vsmvalue czk__v(
+      label('CZK'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of the Czech Republic.'),
+      synonyms('Czech Koruna',
+         'Czech Crown',
+         'Koruna'),
+      target('czk__sys'),
+      target_label('CZK')
+   ),
+   Vsmvalue dem__v(
+      label('DEM'),
+      active(true),
+      description('Use when recording historical monetary amounts in the Deutsche Mark, Germany''s currency prior to the adoption of the Euro in 2002.'),
+      synonyms('German Mark',
+         'Deutsche Mark',
+         'Deutschmark'),
+      target('dem__sys'),
+      target_label('DEM')
+   ),
+   Vsmvalue djf__v(
+      label('DJF'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Djibouti.'),
+      synonyms('Djiboutian Franc',
+         'Djibouti Franc'),
+      target('djf__sys'),
+      target_label('DJF')
+   ),
+   Vsmvalue dkk__v(
+      label('DKK'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Denmark, Greenland, and the Faroe Islands.'),
+      synonyms('Danish Krone',
+         'Denmark Krone',
+         'Krone'),
+      target('dkk__sys'),
+      target_label('DKK')
+   ),
+   Vsmvalue dop__v(
+      label('DOP'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of the Dominican Republic.'),
+      synonyms('Dominican Peso',
+         'Dominican Republic Peso'),
+      target('dop__sys'),
+      target_label('DOP')
+   ),
+   Vsmvalue dzd__v(
+      label('DZD'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Algeria.'),
+      synonyms('Algerian Dinar',
+         'Algeria Dinar'),
+      target('dzd__sys'),
+      target_label('DZD')
+   ),
+   Vsmvalue eek__v(
+      label('EEK'),
+      active(true),
+      description('Use when recording historical monetary amounts in the Estonian Kroon, which was replaced by the Euro in 2011.'),
+      synonyms('Estonian Kroon',
+         'Estonia Kroon'),
+      target('eek__sys'),
+      target_label('EEK')
+   ),
+   Vsmvalue egp__v(
+      label('EGP'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Egypt.'),
+      synonyms('Egyptian Pound',
+         'Egypt Pound'),
+      target('egp__sys'),
+      target_label('EGP')
+   ),
+   Vsmvalue ern__v(
+      label('ERN'),
+      active(true),
+      description('Use when recording monetary amounts in the official currency of Eritrea.'),
+      synonyms('Eritrean Nakfa',
+         'Eritrea Nakfa',
+         'Nakfa'),
+      target('ern__sys'),
+      target_label('ERN')
+   ),
+   Vsmvalue esp__v(
+      label('ESP'),
+      active(true),
+      description('The Spanish Peseta (ESP), the former official currency of Spain prior to the adoption of the Euro in 2002, used for historical or legacy financial records.'),
+      synonyms('Spanish peseta',
+         'peseta',
+         'Spain currency'),
+      target('esp__sys'),
+      target_label('ESP')
+   ),
+   Vsmvalue etb__v(
+      label('ETB'),
+      active(true),
+      description('The Ethiopian Birr (ETB), the official currency of Ethiopia, used for transactions and financial records involving Ethiopian business operations.'),
+      synonyms('Ethiopian birr',
+         'birr',
+         'Ethiopia currency'),
+      target('etb__sys'),
+      target_label('ETB')
+   ),
+   Vsmvalue eur__v(
+      label('EUR'),
+      active(true),
+      description('The Euro (EUR), the official currency shared by eurozone member states of the European Union, used for transactions across a wide range of European countries.'),
+      synonyms('Euro',
+         'eurozone currency',
+         'European currency'),
+      target('eur__sys'),
+      target_label('EUR')
+   ),
+   Vsmvalue fim__v(
+      label('FIM'),
+      active(true),
+      description('The Finnish Markka (FIM), the former official currency of Finland prior to the adoption of the Euro in 2002, used for historical or legacy financial records.'),
+      synonyms('Finnish markka',
+         'markka',
+         'Finland currency'),
+      target('fim__sys'),
+      target_label('FIM')
+   ),
+   Vsmvalue fjd__v(
+      label('FJD'),
+      active(true),
+      description('The Fijian Dollar (FJD), the official currency of Fiji, used for transactions and financial records involving business operations in Fiji.'),
+      synonyms('Fijian dollar',
+         'Fiji dollar',
+         'Fiji currency'),
+      target('fjd__sys'),
+      target_label('FJD')
+   ),
+   Vsmvalue fkp__v(
+      label('FKP'),
+      active(true),
+      description('The Falkland Islands Pound (FKP), the official currency of the Falkland Islands, used for transactions and financial records involving the Falkland Islands.'),
+      synonyms('Falkland Islands pound',
+         'Falkland pound',
+         'Falkland Islands currency'),
+      target('fkp__sys'),
+      target_label('FKP')
+   ),
+   Vsmvalue frf__v(
+      label('FRF'),
+      active(true),
+      description('The French Franc (FRF), the former official currency of France prior to the adoption of the Euro in 2002, used for historical or legacy financial records.'),
+      synonyms('French franc',
+         'franc',
+         'France currency'),
+      target('frf__sys'),
+      target_label('FRF')
+   ),
+   Vsmvalue gbp__v(
+      label('GBP'),
+      active(true),
+      description('The British Pound Sterling (GBP), the official currency of the United Kingdom, used for transactions and financial records involving UK business operations.'),
+      synonyms('British pound',
+         'pound sterling',
+         'UK currency',
+         'sterling'),
+      target('gbp__sys'),
+      target_label('GBP')
+   ),
+   Vsmvalue gel__v(
+      label('GEL'),
+      active(true),
+      description('The Georgian Lari (GEL), the official currency of Georgia, used for transactions and financial records involving business operations in Georgia.'),
+      synonyms('Georgian lari',
+         'lari',
+         'Georgia currency'),
+      target('gel__sys'),
+      target_label('GEL')
+   ),
+   Vsmvalue ghc__v(
+      label('GHC'),
+      active(true),
+      description('The Ghanaian Cedi (GHC), the former currency unit of Ghana replaced by the Ghana Cedi (GHS) in 2007, used for historical or legacy financial records.'),
+      synonyms('Ghanaian cedi old',
+         'old cedi',
+         'Ghana legacy currency'),
+      target('ghc__sys'),
+      target_label('GHC')
+   ),
+   Vsmvalue ghs__v(
+      label('GHS'),
+      active(true),
+      description('The Ghana Cedi (GHS), the official currency of Ghana introduced in 2007, used for transactions and financial records involving Ghanaian business operations.'),
+      synonyms('Ghanaian cedi',
+         'Ghana cedi',
+         'Ghana currency'),
+      target('ghs__sys'),
+      target_label('GHS')
+   ),
+   Vsmvalue gip__v(
+      label('GIP'),
+      active(true),
+      description('The Gibraltar Pound (GIP), the official currency of Gibraltar, used for transactions and financial records involving business operations in Gibraltar.'),
+      synonyms('Gibraltar pound',
+         'Gibraltar currency'),
+      target('gip__sys'),
+      target_label('GIP')
+   ),
+   Vsmvalue gmd__v(
+      label('GMD'),
+      active(true),
+      description('The Gambian Dalasi (GMD), the official currency of The Gambia, used for transactions and financial records involving business operations in The Gambia.'),
+      synonyms('Gambian dalasi',
+         'dalasi',
+         'Gambia currency'),
+      target('gmd__sys'),
+      target_label('GMD')
+   ),
+   Vsmvalue gnf__v(
+      label('GNF'),
+      active(true),
+      description('The Guinean Franc (GNF), the official currency of Guinea, used for transactions and financial records involving business operations in Guinea.'),
+      synonyms('Guinean franc',
+         'Guinea franc',
+         'Guinea currency'),
+      target('gnf__sys'),
+      target_label('GNF')
+   ),
+   Vsmvalue grd__v(
+      label('GRD'),
+      active(true),
+      description('The Greek Drachma (GRD), the former official currency of Greece prior to the adoption of the Euro in 2002, used for historical or legacy financial records.'),
+      synonyms('Greek drachma',
+         'drachma',
+         'Greece legacy currency'),
+      target('grd__sys'),
+      target_label('GRD')
+   ),
+   Vsmvalue gtq__v(
+      label('GTQ'),
+      active(true),
+      description('The Guatemalan Quetzal (GTQ), the official currency of Guatemala, used for transactions and financial records involving Guatemalan business operations.'),
+      synonyms('Guatemalan quetzal',
+         'quetzal',
+         'Guatemala currency'),
+      target('gtq__sys'),
+      target_label('GTQ')
+   ),
+   Vsmvalue gwp__v(
+      label('GWP'),
+      active(true),
+      description('The Guinea-Bissau Peso (GWP), the former currency of Guinea-Bissau before adoption of the West African CFA franc, used for historical or legacy financial records.'),
+      synonyms('Guinea-Bissau peso',
+         'Guinea-Bissau currency',
+         'legacy peso'),
+      target('gwp__sys'),
+      target_label('GWP')
+   ),
+   Vsmvalue gyd__v(
+      label('GYD'),
+      active(true),
+      description('The Guyanese Dollar (GYD), the official currency of Guyana, used for transactions and financial records involving business operations in Guyana.'),
+      synonyms('Guyanese dollar',
+         'Guyana dollar',
+         'Guyana currency'),
+      target('gyd__sys'),
+      target_label('GYD')
+   ),
+   Vsmvalue hkd__v(
+      label('HKD'),
+      active(true),
+      description('The Hong Kong Dollar (HKD), the official currency of Hong Kong, used for transactions and financial records involving business operations in Hong Kong.'),
+      synonyms('Hong Kong dollar',
+         'HK dollar',
+         'Hong Kong currency'),
+      target('hkd__sys'),
+      target_label('HKD')
+   ),
+   Vsmvalue hnl__v(
+      label('HNL'),
+      active(true),
+      description('The Honduran Lempira (HNL), the official currency of Honduras, used for transactions and financial records involving Honduran business operations.'),
+      synonyms('Honduran lempira',
+         'lempira',
+         'Honduras currency'),
+      target('hnl__sys'),
+      target_label('HNL')
+   ),
+   Vsmvalue hrk__v(
+      label('HRK'),
+      active(true),
+      description('The Croatian Kuna (HRK), the former official currency of Croatia prior to the adoption of the Euro in 2023, used for historical or legacy financial records.'),
+      synonyms('Croatian kuna',
+         'kuna',
+         'Croatia currency'),
+      target('hrk__sys'),
+      target_label('HRK')
+   ),
+   Vsmvalue htg__v(
+      label('HTG'),
+      active(true),
+      description('The Haitian Gourde (HTG), the official currency of Haiti, used for transactions and financial records involving business operations in Haiti.'),
+      synonyms('Haitian gourde',
+         'gourde',
+         'Haiti currency'),
+      target('htg__sys'),
+      target_label('HTG')
+   ),
+   Vsmvalue huf__v(
+      label('HUF'),
+      active(true),
+      description('The Hungarian Forint (HUF), the official currency of Hungary, used for transactions and financial records involving Hungarian business operations.'),
+      synonyms('Hungarian forint',
+         'forint',
+         'Hungary currency'),
+      target('huf__sys'),
+      target_label('HUF')
+   ),
+   Vsmvalue idr__v(
+      label('IDR'),
+      active(true),
+      description('The Indonesian Rupiah (IDR), the official currency of Indonesia, used for transactions and financial records involving Indonesian business operations.'),
+      synonyms('Indonesian rupiah',
+         'rupiah',
+         'Indonesia currency'),
+      target('idr__sys'),
+      target_label('IDR')
+   ),
+   Vsmvalue iep__v(
+      label('IEP'),
+      active(true),
+      description('The Irish Pound (IEP), the former official currency of Ireland prior to the adoption of the Euro in 2002, used for historical or legacy financial records.'),
+      synonyms('Irish pound',
+         'Irish punt',
+         'Ireland legacy currency'),
+      target('iep__sys'),
+      target_label('IEP')
+   ),
+   Vsmvalue ils__v(
+      label('ILS'),
+      active(true),
+      description('The Israeli New Shekel (ILS), the official currency of Israel, used for transactions and financial records involving Israeli business operations.'),
+      synonyms('Israeli shekel',
+         'new shekel',
+         'Israel currency'),
+      target('ils__sys'),
+      target_label('ILS')
+   ),
+   Vsmvalue inr__v(
+      label('INR'),
+      active(true),
+      description('The Indian Rupee (INR), the official currency of India, used for transactions and financial records involving Indian business operations.'),
+      synonyms('Indian rupee',
+         'rupee',
+         'India currency'),
+      target('inr__sys'),
+      target_label('INR')
+   ),
+   Vsmvalue iqd__v(
+      label('IQD'),
+      active(true),
+      description('The Iraqi Dinar (IQD), the official currency of Iraq, used for transactions and financial records involving business operations in Iraq.'),
+      synonyms('Iraqi dinar',
+         'dinar',
+         'Iraq currency'),
+      target('iqd__sys'),
+      target_label('IQD')
+   ),
+   Vsmvalue irr__v(
+      label('IRR'),
+      active(true),
+      description('The Iranian Rial (IRR), the official currency of Iran, used for transactions and financial records involving business operations in Iran.'),
+      synonyms('Iranian rial',
+         'rial',
+         'Iran currency'),
+      target('irr__sys'),
+      target_label('IRR')
+   ),
+   Vsmvalue isk__v(
+      label('ISK'),
+      active(true),
+      description('The Icelandic Króna (ISK), the official currency of Iceland, used for transactions and financial records involving Icelandic business operations.'),
+      synonyms('Icelandic krona',
+         'krona',
+         'Iceland currency'),
+      target('isk__sys'),
+      target_label('ISK')
+   ),
+   Vsmvalue itl__v(
+      label('ITL'),
+      active(true),
+      description('The Italian Lira (ITL), the former official currency of Italy prior to its replacement by the Euro in 2002, used for legacy or historical financial records denominated in Italian lira.'),
+      synonyms('Italian lira',
+         'lira',
+         'ITL'),
+      target('itl__sys'),
+      target_label('ITL')
+   ),
+   Vsmvalue jmd__v(
+      label('JMD'),
+      active(true),
+      description('The Jamaican Dollar (JMD), the official currency of Jamaica, used for transactions, pricing, and financial records involving Jamaican markets.'),
+      synonyms('Jamaican dollar',
+         'Jamaica dollar',
+         'JMD'),
+      target('jmd__sys'),
+      target_label('JMD')
+   ),
+   Vsmvalue jod__v(
+      label('JOD'),
+      active(true),
+      description('The Jordanian Dinar (JOD), the official currency of Jordan, used for transactions, pricing, and financial records involving Jordanian markets.'),
+      synonyms('Jordanian dinar',
+         'Jordan dinar',
+         'JOD'),
+      target('jod__sys'),
+      target_label('JOD')
+   ),
+   Vsmvalue jpy__v(
+      label('JPY'),
+      active(true),
+      description('The Japanese Yen (JPY), the official currency of Japan, used for transactions, pricing, and financial records involving Japanese markets.'),
+      synonyms('Japanese yen',
+         'yen',
+         'JPY'),
+      target('jpy__sys'),
+      target_label('JPY')
+   ),
+   Vsmvalue kes__v(
+      label('KES'),
+      active(true),
+      description('The Kenyan Shilling (KES), the official currency of Kenya, used for transactions, pricing, and financial records involving Kenyan markets.'),
+      synonyms('Kenyan shilling',
+         'Kenya shilling',
+         'KES'),
+      target('kes__sys'),
+      target_label('KES')
+   ),
+   Vsmvalue kgs__v(
+      label('KGS'),
+      active(true),
+      description('The Kyrgyzstani Som (KGS), the official currency of Kyrgyzstan, used for transactions, pricing, and financial records involving Kyrgyz markets.'),
+      synonyms('Kyrgyzstani som',
+         'Kyrgyz som',
+         'KGS'),
+      target('kgs__sys'),
+      target_label('KGS')
+   ),
+   Vsmvalue khr__v(
+      label('KHR'),
+      active(true),
+      description('The Cambodian Riel (KHR), the official currency of Cambodia, used for transactions, pricing, and financial records involving Cambodian markets.'),
+      synonyms('Cambodian riel',
+         'riel',
+         'KHR'),
+      target('khr__sys'),
+      target_label('KHR')
+   ),
+   Vsmvalue kmf__v(
+      label('KMF'),
+      active(true),
+      description('The Comorian Franc (KMF), the official currency of the Comoros, used for transactions, pricing, and financial records involving Comorian markets.'),
+      synonyms('Comorian franc',
+         'Comoros franc',
+         'KMF'),
+      target('kmf__sys'),
+      target_label('KMF')
+   ),
+   Vsmvalue kpw__v(
+      label('KPW'),
+      active(true),
+      description('The North Korean Won (KPW), the official currency of the Democratic People''s Republic of Korea, used for financial records involving North Korean denominations.'),
+      synonyms('North Korean won',
+         'DPRK won',
+         'KPW'),
+      target('kpw__sys'),
+      target_label('KPW')
+   ),
+   Vsmvalue krw__v(
+      label('KRW'),
+      active(true),
+      description('The South Korean Won (KRW), the official currency of the Republic of Korea, used for transactions, pricing, and financial records involving South Korean markets.'),
+      synonyms('South Korean won',
+         'Korean won',
+         'KRW'),
+      target('krw__sys'),
+      target_label('KRW')
+   ),
+   Vsmvalue kwd__v(
+      label('KWD'),
+      active(true),
+      description('The Kuwaiti Dinar (KWD), the official currency of Kuwait, used for transactions, pricing, and financial records involving Kuwaiti markets.'),
+      synonyms('Kuwaiti dinar',
+         'Kuwait dinar',
+         'KWD'),
+      target('kwd__sys'),
+      target_label('KWD')
+   ),
+   Vsmvalue kyd__v(
+      label('KYD'),
+      active(true),
+      description('The Cayman Islands Dollar (KYD), the official currency of the Cayman Islands, used for transactions, pricing, and financial records involving Cayman Islands markets.'),
+      synonyms('Cayman Islands dollar',
+         'Cayman dollar',
+         'KYD'),
+      target('kyd__sys'),
+      target_label('KYD')
+   ),
+   Vsmvalue kzt__v(
+      label('KZT'),
+      active(true),
+      description('The Kazakhstani Tenge (KZT), the official currency of Kazakhstan, used for transactions, pricing, and financial records involving Kazakhstani markets.'),
+      synonyms('Kazakhstani tenge',
+         'Kazakhstan tenge',
+         'KZT'),
+      target('kzt__sys'),
+      target_label('KZT')
+   ),
+   Vsmvalue lak__v(
+      label('LAK'),
+      active(true),
+      description('The Lao Kip (LAK), the official currency of Laos, used for transactions, pricing, and financial records involving Laotian markets.'),
+      synonyms('Lao kip',
+         'Laotian kip',
+         'LAK'),
+      target('lak__sys'),
+      target_label('LAK')
+   ),
+   Vsmvalue lbp__v(
+      label('LBP'),
+      active(true),
+      description('The Lebanese Pound (LBP), the official currency of Lebanon, used for transactions, pricing, and financial records involving Lebanese markets.'),
+      synonyms('Lebanese pound',
+         'Lebanon pound',
+         'LBP'),
+      target('lbp__sys'),
+      target_label('LBP')
+   ),
+   Vsmvalue lkr__v(
+      label('LKR'),
+      active(true),
+      description('The Sri Lankan Rupee (LKR), the official currency of Sri Lanka, used for transactions, pricing, and financial records involving Sri Lankan markets.'),
+      synonyms('Sri Lankan rupee',
+         'Ceylon rupee',
+         'LKR'),
+      target('lkr__sys'),
+      target_label('LKR')
+   ),
+   Vsmvalue lrd__v(
+      label('LRD'),
+      active(true),
+      description('The Liberian Dollar (LRD), the official currency of Liberia, used for transactions, pricing, and financial records involving Liberian markets.'),
+      synonyms('Liberian dollar',
+         'Liberia dollar',
+         'LRD'),
+      target('lrd__sys'),
+      target_label('LRD')
+   ),
+   Vsmvalue lsl__v(
+      label('LSL'),
+      active(true),
+      description('The Lesotho Loti (LSL), the official currency of Lesotho, used for transactions, pricing, and financial records involving Lesotho markets.'),
+      synonyms('Lesotho loti',
+         'loti',
+         'LSL'),
+      target('lsl__sys'),
+      target_label('LSL')
+   ),
+   Vsmvalue ltl__v(
+      label('LTL'),
+      active(true),
+      description('The Lithuanian Litas (LTL), the former official currency of Lithuania prior to its replacement by the Euro in 2015, used for legacy or historical financial records denominated in litas.'),
+      synonyms('Lithuanian litas',
+         'litas',
+         'LTL'),
+      target('ltl__sys'),
+      target_label('LTL')
+   ),
+   Vsmvalue luf__v(
+      label('LUF'),
+      active(true),
+      description('The Luxembourg Franc (LUF), the former official currency of Luxembourg prior to its replacement by the Euro in 2002, used for legacy or historical financial records denominated in Luxembourg francs.'),
+      synonyms('Luxembourg franc',
+         'Luxembourgish franc',
+         'LUF'),
+      target('luf__sys'),
+      target_label('LUF')
+   ),
+   Vsmvalue lvl__v(
+      label('LVL'),
+      active(true),
+      description('The Latvian Lats (LVL), the former official currency of Latvia prior to its replacement by the Euro in 2014, used for legacy or historical financial records denominated in lats.'),
+      synonyms('Latvian lats',
+         'lats',
+         'LVL'),
+      target('lvl__sys'),
+      target_label('LVL')
+   ),
+   Vsmvalue lyd__v(
+      label('LYD'),
+      active(true),
+      description('The Libyan Dinar (LYD), the official currency of Libya, used for transactions, pricing, and financial records involving Libyan markets.'),
+      synonyms('Libyan dinar',
+         'Libya dinar',
+         'LYD'),
+      target('lyd__sys'),
+      target_label('LYD')
+   ),
+   Vsmvalue mad__v(
+      label('MAD'),
+      active(true),
+      description('The Moroccan Dirham (MAD), the official currency of Morocco, used for transactions, pricing, and financial records involving Moroccan markets.'),
+      synonyms('Moroccan dirham',
+         'Morocco dirham',
+         'MAD'),
+      target('mad__sys'),
+      target_label('MAD')
+   ),
+   Vsmvalue mdl__v(
+      label('MDL'),
+      active(true),
+      description('The Moldovan Leu (MDL), the official currency of Moldova, used for transactions, pricing, and financial records involving Moldovan markets.'),
+      synonyms('Moldovan leu',
+         'Moldova leu',
+         'MDL'),
+      target('mdl__sys'),
+      target_label('MDL')
+   ),
+   Vsmvalue mga__v(
+      label('MGA'),
+      active(true),
+      description('The Malagasy Ariary (MGA), the official currency of Madagascar, used for transactions, pricing, and financial records involving Malagasy markets.'),
+      synonyms('Malagasy ariary',
+         'Madagascar ariary',
+         'MGA'),
+      target('mga__sys'),
+      target_label('MGA')
+   ),
+   Vsmvalue mgf__v(
+      label('MGF'),
+      active(true),
+      description('The Malagasy Franc (MGF), the former official currency of Madagascar prior to its replacement by the Ariary in 2005, used for legacy or historical financial records denominated in Malagasy francs.'),
+      synonyms('Malagasy franc',
+         'Madagascar franc',
+         'MGF'),
+      target('mgf__sys'),
+      target_label('MGF')
+   ),
+   Vsmvalue mkd__v(
+      label('MKD'),
+      active(true),
+      description('The Macedonian Denar (MKD), the official currency of North Macedonia, used for transactions, pricing, and financial records involving North Macedonian markets.'),
+      synonyms('Macedonian denar',
+         'North Macedonia denar',
+         'MKD'),
+      target('mkd__sys'),
+      target_label('MKD')
+   ),
+   Vsmvalue mmk__v(
+      label('MMK'),
+      active(true),
+      description('The Myanmar Kyat (MMK), the official currency of Myanmar (Burma), used for transactions, pricing, and financial records involving Myanmar markets.'),
+      synonyms('Myanmar kyat',
+         'Burmese kyat',
+         'MMK'),
+      target('mmk__sys'),
+      target_label('MMK')
+   ),
+   Vsmvalue mnt__v(
+      label('MNT'),
+      active(true),
+      description('The Mongolian Tögrög (MNT), the official currency of Mongolia, used for transactions, pricing, and financial records involving Mongolian markets.'),
+      synonyms('Mongolian tögrög',
+         'Mongolian tugrik',
+         'MNT'),
+      target('mnt__sys'),
+      target_label('MNT')
+   ),
+   Vsmvalue mop__v(
+      label('MOP'),
+      active(true),
+      description('The Macanese Pataca (MOP), the official currency of Macau, used for transactions, pricing, and financial records involving Macau markets.'),
+      synonyms('Macanese pataca',
+         'Macao pataca',
+         'MOP'),
+      target('mop__sys'),
+      target_label('MOP')
+   ),
+   Vsmvalue mro__v(
+      label('MRO'),
+      active(true),
+      description('The pre-2018 Mauritanian ouguiya (MRO), the former official currency of Mauritania before it was replaced by the MRU at a rate of 10:1.'),
+      synonyms('Mauritanian ouguiya',
+         'old ouguiya',
+         'MRO'),
+      target('mro__sys'),
+      target_label('MRO')
+   ),
+   Vsmvalue mru__v(
+      label('MRU'),
+      active(true),
+      description('The current official currency of Mauritania (MRU), introduced in 2018 to replace the old ouguiya (MRO) at a rate of 10 old to 1 new.'),
+      synonyms('Mauritanian ouguiya',
+         'new ouguiya',
+         'MRU'),
+      target('mru__sys'),
+      target_label('MRU')
+   ),
+   Vsmvalue mtl__v(
+      label('MTL'),
+      active(true),
+      description('The former official currency of Malta (MTL), used prior to Malta''s adoption of the euro (EUR) in 2008.'),
+      synonyms('Maltese lira',
+         'Maltese pound',
+         'MTL'),
+      target('mtl__sys'),
+      target_label('MTL')
+   ),
+   Vsmvalue mur__v(
+      label('MUR'),
+      active(true),
+      description('The official currency of Mauritius (MUR), used for all financial transactions on the island nation in the Indian Ocean.'),
+      synonyms('Mauritian rupee',
+         'Mauritius rupee',
+         'MUR'),
+      target('mur__sys'),
+      target_label('MUR')
+   ),
+   Vsmvalue mvr__v(
+      label('MVR'),
+      active(true),
+      description('The official currency of the Maldives (MVR), used for all commercial and financial transactions in the island nation.'),
+      synonyms('Maldivian rufiyaa',
+         'rufiyaa',
+         'MVR'),
+      target('mvr__sys'),
+      target_label('MVR')
+   ),
+   Vsmvalue mwk__v(
+      label('MWK'),
+      active(true),
+      description('The official currency of Malawi (MWK), used for all domestic financial and commercial transactions in the country.'),
+      synonyms('Malawian kwacha',
+         'kwacha',
+         'MWK'),
+      target('mwk__sys'),
+      target_label('MWK')
+   ),
+   Vsmvalue mxn__v(
+      label('MXN'),
+      active(true),
+      description('The official currency of Mexico (MXN), widely used in North American trade and one of the most traded currencies in Latin America.'),
+      synonyms('Mexican peso',
+         'peso',
+         'MXN'),
+      target('mxn__sys'),
+      target_label('MXN')
+   ),
+   Vsmvalue mxv__v(
+      label('MXV'),
+      active(true),
+      description('The Mexican Unidad de Inversión (MXV), a financial unit of account used in Mexico for inflation-indexed financial instruments and obligations.'),
+      synonyms('Mexican investment unit',
+         'UDI',
+         'MXV'),
+      target('mxv__sys'),
+      target_label('MXV')
+   ),
+   Vsmvalue myr__v(
+      label('MYR'),
+      active(true),
+      description('The official currency of Malaysia (MYR), used for all financial and commercial transactions in the country and a key currency in Southeast Asian trade.'),
+      synonyms('Malaysian ringgit',
+         'ringgit',
+         'MYR'),
+      target('myr__sys'),
+      target_label('MYR')
+   ),
+   Vsmvalue mzm__v(
+      label('MZM'),
+      active(true),
+      description('The former official currency of Mozambique (MZM), replaced by the new metical (MZN) in 2006 at a rate of 1000:1 as part of a currency reform.'),
+      synonyms('old Mozambican metical',
+         'former metical',
+         'MZM'),
+      target('mzm__sys'),
+      target_label('MZM')
+   ),
+   Vsmvalue mzn__v(
+      label('MZN'),
+      active(true),
+      description('The current official currency of Mozambique (MZN), introduced in 2006 to replace the old metical (MZM) and used for all domestic transactions.'),
+      synonyms('Mozambican metical',
+         'new metical',
+         'MZN'),
+      target('mzn__sys'),
+      target_label('MZN')
+   ),
+   Vsmvalue nad__v(
+      label('NAD'),
+      active(true),
+      description('The official currency of Namibia (NAD), pegged at parity with the South African rand and used alongside it for all transactions in Namibia.'),
+      synonyms('Namibian dollar',
+         'NAD'),
+      target('nad__sys'),
+      target_label('NAD')
+   ),
+   Vsmvalue ngn__v(
+      label('NGN'),
+      active(true),
+      description('The official currency of Nigeria (NGN), the most widely used currency in West Africa and central to the continent''s largest economy.'),
+      synonyms('Nigerian naira',
+         'naira',
+         'NGN'),
+      target('ngn__sys'),
+      target_label('NGN')
+   ),
+   Vsmvalue nio__v(
+      label('NIO'),
+      active(true),
+      description('The official currency of Nicaragua (NIO), used for all financial and commercial transactions within the country.'),
+      synonyms('Nicaraguan córdoba',
+         'córdoba',
+         'NIO'),
+      target('nio__sys'),
+      target_label('NIO')
+   ),
+   Vsmvalue nlg__v(
+      label('NLG'),
+      active(true),
+      description('The former official currency of the Netherlands (NLG), replaced by the euro (EUR) in 2002 when the Netherlands joined the eurozone.'),
+      synonyms('Dutch guilder',
+         'Netherlands guilder',
+         'florin',
+         'NLG'),
+      target('nlg__sys'),
+      target_label('NLG')
+   ),
+   Vsmvalue nok__v(
+      label('NOK'),
+      active(true),
+      description('The official currency of Norway (NOK), also used in Svalbard and Jan Mayen, and a key currency in Nordic and European financial markets.'),
+      synonyms('Norwegian krone',
+         'krone',
+         'NOK'),
+      target('nok__sys'),
+      target_label('NOK')
+   ),
+   Vsmvalue npr__v(
+      label('NPR'),
+      active(true),
+      description('The official currency of Nepal (NPR), pegged to the Indian rupee and used for all financial and commercial transactions in the country.'),
+      synonyms('Nepalese rupee',
+         'Nepal rupee',
+         'NPR'),
+      target('npr__sys'),
+      target_label('NPR')
+   ),
+   Vsmvalue nzd__v(
+      label('NZD'),
+      active(true),
+      description('The official currency of New Zealand (NZD), also used in the Cook Islands, Niue, and Tokelau, and a commonly traded currency in the Asia-Pacific region.'),
+      synonyms('New Zealand dollar',
+         'Kiwi dollar',
+         'NZD'),
+      target('nzd__sys'),
+      target_label('NZD')
+   ),
+   Vsmvalue omr__v(
+      label('OMR'),
+      active(true),
+      description('The official currency of Oman (OMR), one of the highest-valued currency units in the world, pegged to the US dollar.'),
+      synonyms('Omani rial',
+         'rial',
+         'OMR'),
+      target('omr__sys'),
+      target_label('OMR')
+   ),
+   Vsmvalue pab__v(
+      label('PAB'),
+      active(true),
+      description('The official currency of Panama (PAB), pegged at parity with the US dollar, which also circulates freely alongside it in Panama.'),
+      synonyms('Panamanian balboa',
+         'balboa',
+         'PAB'),
+      target('pab__sys'),
+      target_label('PAB')
+   ),
+   Vsmvalue pen__v(
+      label('PEN'),
+      active(true),
+      description('The official currency of Peru (PEN), used for all financial and commercial transactions in the country and a key currency in South American markets.'),
+      synonyms('Peruvian sol',
+         'sol',
+         'PEN'),
+      target('pen__sys'),
+      target_label('PEN')
+   ),
+   Vsmvalue pgk__v(
+      label('PGK'),
+      active(true),
+      description('The official currency of Papua New Guinea (PGK), used for all domestic financial and commercial transactions in the country.'),
+      synonyms('Papua New Guinea kina',
+         'kina',
+         'PGK'),
+      target('pgk__sys'),
+      target_label('PGK')
+   ),
+   Vsmvalue php__v(
+      label('PHP'),
+      active(true),
+      description('The official currency of the Philippines (PHP), widely used in Southeast Asian trade and remittance flows from the large Filipino diaspora.'),
+      synonyms('Philippine peso',
+         'Filipino peso',
+         'PHP'),
+      target('php__sys'),
+      target_label('PHP')
+   ),
+   Vsmvalue pkr__v(
+      label('PKR'),
+      active(true),
+      description('The official currency of Pakistan (PKR), used for all financial and commercial transactions in the country and a key currency in South Asian markets.'),
+      synonyms('Pakistani rupee',
+         'Pakistan rupee',
+         'PKR'),
+      target('pkr__sys'),
+      target_label('PKR')
+   ),
+   Vsmvalue pln__v(
+      label('PLN'),
+      active(true),
+      description('The official currency of Poland (PLN), the primary currency of one of the largest economies in Central Europe and a key currency in EU trade.'),
+      synonyms('Polish zloty',
+         'zloty',
+         'PLN'),
+      target('pln__sys'),
+      target_label('PLN')
+   ),
+   Vsmvalue pte__v(
+      label('PTE'),
+      active(true),
+      description('The former official currency of Portugal (PTE), replaced by the euro (EUR) in 2002 when Portugal joined the eurozone.'),
+      synonyms('Portuguese escudo',
+         'escudo',
+         'PTE'),
+      target('pte__sys'),
+      target_label('PTE')
+   ),
+   Vsmvalue pyg__v(
+      label('PYG'),
+      active(true),
+      description('The official currency of Paraguay (PYG), used for all financial and commercial transactions within the country.'),
+      synonyms('Paraguayan guaraní',
+         'guaraní',
+         'PYG'),
+      target('pyg__sys'),
+      target_label('PYG')
+   ),
+   Vsmvalue qar__v(
+      label('QAR'),
+      active(true),
+      description('The official currency of Qatar (QAR), pegged to the US dollar and widely used in Gulf region trade and energy sector transactions.'),
+      synonyms('Qatari riyal',
+         'riyal',
+         'QAR'),
+      target('qar__sys'),
+      target_label('QAR')
+   ),
+   Vsmvalue rol__v(
+      label('ROL'),
+      active(true),
+      description('The former official currency of Romania (ROL), replaced by the new Romanian leu (RON) in 2005 at a rate of 10,000:1 as part of a currency redenomination.'),
+      synonyms('old Romanian leu',
+         'former leu',
+         'ROL'),
+      target('rol__sys'),
+      target_label('ROL')
+   ),
+   Vsmvalue ron__v(
+      label('RON'),
+      active(true),
+      description('The current official currency of Romania (RON), introduced in 2005 to replace the old leu (ROL) and used for all financial transactions in the country.'),
+      synonyms('Romanian leu',
+         'new leu',
+         'RON'),
+      target('ron__sys'),
+      target_label('RON')
+   ),
+   Vsmvalue rsd__v(
+      label('RSD'),
+      active(true),
+      description('Applies when transactions are denominated in the Serbian Dinar, the official currency of Serbia.'),
+      synonyms('Serbian dinar',
+         'Serbia currency',
+         'dinar'),
+      target('rsd__sys'),
+      target_label('RSD')
+   ),
+   Vsmvalue rub__v(
+      label('RUB'),
+      active(true),
+      description('Applies when transactions are denominated in the Russian Ruble, the official currency of the Russian Federation.'),
+      synonyms('Russian ruble',
+         'Russia currency',
+         'rouble'),
+      target('rub__sys'),
+      target_label('RUB')
+   ),
+   Vsmvalue rur__v(
+      label('RUR'),
+      active(true),
+      description('Applies when referencing the legacy Russian Ruble (pre-1998 redenomination), used for historical financial records before the RUB was introduced.'),
+      synonyms('Russian ruble legacy',
+         'old Russian ruble',
+         'pre-1998 ruble'),
+      target('rur__sys'),
+      target_label('RUR')
+   ),
+   Vsmvalue rwf__v(
+      label('RWF'),
+      active(true),
+      description('Applies when transactions are denominated in the Rwandan Franc, the official currency of Rwanda.'),
+      synonyms('Rwandan franc',
+         'Rwanda currency',
+         'franc'),
+      target('rwf__sys'),
+      target_label('RWF')
+   ),
+   Vsmvalue sar__v(
+      label('SAR'),
+      active(true),
+      description('Applies when transactions are denominated in the Saudi Riyal, the official currency of Saudi Arabia.'),
+      synonyms('Saudi riyal',
+         'Saudi Arabia currency',
+         'riyal'),
+      target('sar__sys'),
+      target_label('SAR')
+   ),
+   Vsmvalue sbd__v(
+      label('SBD'),
+      active(true),
+      description('Applies when transactions are denominated in the Solomon Islands Dollar, the official currency of the Solomon Islands.'),
+      synonyms('Solomon Islands dollar',
+         'Solomon dollar'),
+      target('sbd__sys'),
+      target_label('SBD')
+   ),
+   Vsmvalue scr__v(
+      label('SCR'),
+      active(true),
+      description('Applies when transactions are denominated in the Seychellois Rupee, the official currency of the Seychelles.'),
+      synonyms('Seychellois rupee',
+         'Seychelles currency',
+         'rupee'),
+      target('scr__sys'),
+      target_label('SCR')
+   ),
+   Vsmvalue sdd__v(
+      label('SDD'),
+      active(true),
+      description('Applies when referencing the legacy Sudanese Dinar, a historical currency of Sudan replaced by the Sudanese Pound (SDG).'),
+      synonyms('Sudanese dinar legacy',
+         'old Sudanese dinar',
+         'Sudan dinar'),
+      target('sdd__sys'),
+      target_label('SDD')
+   ),
+   Vsmvalue sdg__v(
+      label('SDG'),
+      active(true),
+      description('Applies when transactions are denominated in the Sudanese Pound, the official currency of Sudan.'),
+      synonyms('Sudanese pound',
+         'Sudan currency',
+         'pound'),
+      target('sdg__sys'),
+      target_label('SDG')
+   ),
+   Vsmvalue sek__v(
+      label('SEK'),
+      active(true),
+      description('Applies when transactions are denominated in the Swedish Krona, the official currency of Sweden.'),
+      synonyms('Swedish krona',
+         'Sweden currency',
+         'krona'),
+      target('sek__sys'),
+      target_label('SEK')
+   ),
+   Vsmvalue sgd__v(
+      label('SGD'),
+      active(true),
+      description('Applies when transactions are denominated in the Singapore Dollar, the official currency of Singapore.'),
+      synonyms('Singapore dollar',
+         'Singapore currency',
+         'dollar'),
+      target('sgd__sys'),
+      target_label('SGD')
+   ),
+   Vsmvalue shp__v(
+      label('SHP'),
+      active(true),
+      description('Applies when transactions are denominated in the Saint Helena Pound, the official currency of Saint Helena, Ascension and Tristan da Cunha.'),
+      synonyms('Saint Helena pound',
+         'St Helena currency',
+         'pound'),
+      target('shp__sys'),
+      target_label('SHP')
+   ),
+   Vsmvalue sit__v(
+      label('SIT'),
+      active(true),
+      description('Applies when referencing the Slovenian Tolar, the historical currency of Slovenia before it adopted the Euro in 2007.'),
+      synonyms('Slovenian tolar',
+         'Slovenia legacy currency',
+         'tolar'),
+      target('sit__sys'),
+      target_label('SIT')
+   ),
+   Vsmvalue skk__v(
+      label('SKK'),
+      active(true),
+      description('Applies when referencing the Slovak Koruna, the historical currency of Slovakia before it adopted the Euro in 2009.'),
+      synonyms('Slovak koruna',
+         'Slovakia legacy currency',
+         'koruna'),
+      target('skk__sys'),
+      target_label('SKK')
+   ),
+   Vsmvalue sle__v(
+      label('SLE'),
+      active(true),
+      description('Applies when transactions are denominated in the new Sierra Leonean Leone (redenominated 2022), the official currency of Sierra Leone.'),
+      synonyms('Sierra Leone leone new',
+         'Sierra Leone currency redenominated'),
+      target('sle__sys'),
+      target_label('SLE')
+   ),
+   Vsmvalue sll__v(
+      label('SLL'),
+      active(true),
+      description('Applies when transactions are denominated in the Sierra Leonean Leone, the currency of Sierra Leone prior to the 2022 redenomination.'),
+      synonyms('Sierra Leonean leone',
+         'Sierra Leone currency',
+         'leone'),
+      target('sll__sys'),
+      target_label('SLL')
+   ),
+   Vsmvalue sos__v(
+      label('SOS'),
+      active(true),
+      description('Applies when transactions are denominated in the Somali Shilling, the official currency of Somalia.'),
+      synonyms('Somali shilling',
+         'Somalia currency',
+         'shilling'),
+      target('sos__sys'),
+      target_label('SOS')
+   ),
+   Vsmvalue srd__v(
+      label('SRD'),
+      active(true),
+      description('Applies when transactions are denominated in the Surinamese Dollar, the official currency of Suriname.'),
+      synonyms('Surinamese dollar',
+         'Suriname currency',
+         'dollar'),
+      target('srd__sys'),
+      target_label('SRD')
+   ),
+   Vsmvalue srg__v(
+      label('SRG'),
+      active(true),
+      description('Applies when referencing the Surinamese Guilder, the historical currency of Suriname replaced by the Surinamese Dollar in 2004.'),
+      synonyms('Surinamese guilder',
+         'Suriname legacy currency',
+         'guilder'),
+      target('srg__sys'),
+      target_label('SRG')
+   ),
+   Vsmvalue ssp__v(
+      label('SSP'),
+      active(true),
+      description('Applies when transactions are denominated in the South Sudanese Pound, the official currency of South Sudan.'),
+      synonyms('South Sudanese pound',
+         'South Sudan currency',
+         'pound'),
+      target('ssp__sys'),
+      target_label('SSP')
+   ),
+   Vsmvalue std__v(
+      label('STD'),
+      active(true),
+      description('Applies when referencing the legacy São Tomé and Príncipe Dobra, the historical currency replaced by the STN in 2018.'),
+      synonyms('São Tomé dobra legacy',
+         'Sao Tome old dobra',
+         'dobra'),
+      target('std__sys'),
+      target_label('STD')
+   ),
+   Vsmvalue stn__v(
+      label('STN'),
+      active(true),
+      description('Applies when transactions are denominated in the São Tomé and Príncipe Dobra (redenominated 2018), the official currency of São Tomé and Príncipe.'),
+      synonyms('São Tomé dobra',
+         'Sao Tome currency',
+         'dobra'),
+      target('stn__sys'),
+      target_label('STN')
+   ),
+   Vsmvalue svc__v(
+      label('SVC'),
+      active(true),
+      description('Applies when referencing the Salvadoran Colón, the historical currency of El Salvador before the US Dollar became legal tender in 2001.'),
+      synonyms('Salvadoran colón',
+         'El Salvador legacy currency',
+         'colón'),
+      target('svc__sys'),
+      target_label('SVC')
+   ),
+   Vsmvalue syp__v(
+      label('SYP'),
+      active(true),
+      description('Applies when transactions are denominated in the Syrian Pound, the official currency of Syria.'),
+      synonyms('Syrian pound',
+         'Syria currency',
+         'pound'),
+      target('syp__sys'),
+      target_label('SYP')
+   ),
+   Vsmvalue szl__v(
+      label('SZL'),
+      active(true),
+      description('Applies when transactions are denominated in the Swazi Lilangeni, the official currency of Eswatini (formerly Swaziland).'),
+      synonyms('Swazi lilangeni',
+         'Eswatini currency',
+         'lilangeni'),
+      target('szl__sys'),
+      target_label('SZL')
+   ),
+   Vsmvalue thb__v(
+      label('THB'),
+      active(true),
+      description('Applies when transactions are denominated in the Thai Baht, the official currency of Thailand.'),
+      synonyms('Thai baht',
+         'Thailand currency',
+         'baht'),
+      target('thb__sys'),
+      target_label('THB')
+   ),
+   Vsmvalue tjs__v(
+      label('TJS'),
+      active(true),
+      description('Applies when transactions are denominated in the Tajikistani Somoni, the official currency of Tajikistan.'),
+      synonyms('Tajikistani somoni',
+         'Tajikistan currency',
+         'somoni'),
+      target('tjs__sys'),
+      target_label('TJS')
+   ),
+   Vsmvalue tmm__v(
+      label('TMM'),
+      active(true),
+      description('Applies when referencing the legacy Turkmenistani Manat, the historical currency of Turkmenistan replaced by the TMT in 2009.'),
+      synonyms('Turkmenistani manat legacy',
+         'old Turkmen manat',
+         'manat'),
+      target('tmm__sys'),
+      target_label('TMM')
+   ),
+   Vsmvalue tmt__v(
+      label('TMT'),
+      active(true),
+      description('Applies when transactions are denominated in the Turkmenistani Manat, the official currency of Turkmenistan since 2009.'),
+      synonyms('Turkmenistani manat',
+         'Turkmenistan currency',
+         'manat'),
+      target('tmt__sys'),
+      target_label('TMT')
+   ),
+   Vsmvalue tnd__v(
+      label('TND'),
+      active(true),
+      description('Applies when transactions are denominated in the Tunisian Dinar, the official currency of Tunisia.'),
+      synonyms('Tunisian dinar',
+         'Tunisia currency',
+         'dinar'),
+      target('tnd__sys'),
+      target_label('TND')
+   ),
+   Vsmvalue top__v(
+      label('TOP'),
+      active(true),
+      description('Applies when transactions are denominated in the Tongan Paʻanga, the official currency of the Kingdom of Tonga.'),
+      synonyms('Tongan paʻanga',
+         'Tonga currency'),
+      target('top__sys'),
+      target_label('TOP')
+   ),
+   Vsmvalue tpe__v(
+      label('TPE'),
+      active(true),
+      description('Applies when referencing the legacy New Taiwan Dollar predecessor code used in older financial records or historical transactions.'),
+      synonyms('Taiwan old dollar',
+         'legacy Taiwan currency'),
+      target('tpe__sys'),
+      target_label('TPE')
+   ),
+   Vsmvalue trl__v(
+      label('TRL'),
+      active(true),
+      description('Applies when transactions reference the old Turkish Lira, the predecessor currency to the New Turkish Lira (TRY), used in historical financial records.'),
+      synonyms('Turkish old lira',
+         'legacy Turkish currency'),
+      target('trl__sys'),
+      target_label('TRL')
+   ),
+   Vsmvalue try__v(
+      label('TRY'),
+      active(true),
+      description('Applies when transactions are denominated in the Turkish Lira, the official currency of the Republic of Turkey.'),
+      synonyms('Turkish lira',
+         'Turkey currency',
+         'New Turkish Lira'),
+      target('try__sys'),
+      target_label('TRY')
+   ),
+   Vsmvalue ttd__v(
+      label('TTD'),
+      active(true),
+      description('Applies when transactions are denominated in the Trinidad and Tobago Dollar, the official currency of Trinidad and Tobago.'),
+      synonyms('Trinidad and Tobago dollar',
+         'TT dollar'),
+      target('ttd__sys'),
+      target_label('TTD')
+   ),
+   Vsmvalue twd__v(
+      label('TWD'),
+      active(true),
+      description('Applies when transactions are denominated in the New Taiwan Dollar, the official currency of Taiwan.'),
+      synonyms('New Taiwan dollar',
+         'Taiwan currency',
+         'NT dollar'),
+      target('twd__sys'),
+      target_label('TWD')
+   ),
+   Vsmvalue tzs__v(
+      label('TZS'),
+      active(true),
+      description('Applies when transactions are denominated in the Tanzanian Shilling, the official currency of Tanzania.'),
+      synonyms('Tanzanian shilling',
+         'Tanzania currency'),
+      target('tzs__sys'),
+      target_label('TZS')
+   ),
+   Vsmvalue uah__v(
+      label('UAH'),
+      active(true),
+      description('Applies when transactions are denominated in the Ukrainian Hryvnia, the official currency of Ukraine.'),
+      synonyms('Ukrainian hryvnia',
+         'Ukraine currency',
+         'hryvna'),
+      target('uah__sys'),
+      target_label('UAH')
+   ),
+   Vsmvalue ugx__v(
+      label('UGX'),
+      active(true),
+      description('Applies when transactions are denominated in the Ugandan Shilling, the official currency of Uganda.'),
+      synonyms('Ugandan shilling',
+         'Uganda currency'),
+      target('ugx__sys'),
+      target_label('UGX')
+   ),
+   Vsmvalue usd__v(
+      label('USD'),
+      active(true),
+      description('Applies when transactions are denominated in the United States Dollar, the world''s primary reserve currency and official currency of the United States.'),
+      synonyms('US dollar',
+         'United States dollar',
+         'American dollar',
+         'dollar'),
+      target('usd__sys'),
+      target_label('USD')
+   ),
+   Vsmvalue usn__v(
+      label('USN'),
+      active(true),
+      description('Applies when transactions use the US Dollar Next Day funds code, representing USD settlements scheduled for the following business day.'),
+      synonyms('US dollar next day',
+         'USD next day funds'),
+      target('usn__sys'),
+      target_label('USN')
+   ),
+   Vsmvalue uss__v(
+      label('USS'),
+      active(true),
+      description('Applies when transactions use the US Dollar Same Day funds code, representing USD settlements processed on the same business day.'),
+      synonyms('US dollar same day',
+         'USD same day funds'),
+      target('uss__sys'),
+      target_label('USS')
+   ),
+   Vsmvalue uyi__v(
+      label('UYI'),
+      active(true),
+      description('Applies when transactions reference the Uruguayan Peso en Unidades Indexadas, a unit of account used in Uruguay for inflation-indexed financial instruments.'),
+      synonyms('Uruguayan peso indexed unit',
+         'Uruguay indexed unit'),
+      target('uyi__sys'),
+      target_label('UYI')
+   ),
+   Vsmvalue uyu__v(
+      label('UYU'),
+      active(true),
+      description('Applies when transactions are denominated in the Uruguayan Peso, the official currency of Uruguay.'),
+      synonyms('Uruguayan peso',
+         'Uruguay currency'),
+      target('uyu__sys'),
+      target_label('UYU')
+   ),
+   Vsmvalue uyw__v(
+      label('UYW'),
+      active(true),
+      description('Applies when transactions reference the Unidad Previsional, Uruguay''s nominal wage index unit used for pension and social security calculations.'),
+      synonyms('Uruguayan nominal wage index unit',
+         'Uruguay wage unit'),
+      target('uyw__sys'),
+      target_label('UYW')
+   ),
+   Vsmvalue uzs__v(
+      label('UZS'),
+      active(true),
+      description('Applies when transactions are denominated in the Uzbekistani Som, the official currency of Uzbekistan.'),
+      synonyms('Uzbekistani som',
+         'Uzbekistan currency'),
+      target('uzs__sys'),
+      target_label('UZS')
+   ),
+   Vsmvalue veb__v(
+      label('VEB'),
+      active(true),
+      description('Applies when referencing the original Venezuelan Bolívar, a legacy currency code used in historical financial records prior to subsequent redenominations.'),
+      synonyms('Venezuelan bolívar legacy',
+         'old Venezuelan bolívar'),
+      target('veb__sys'),
+      target_label('VEB')
+   ),
+   Vsmvalue ved__v(
+      label('VED'),
+      active(true),
+      description('Applies when transactions are denominated in the Venezuelan Bolívar Digital, the most recent redenominated form of Venezuela''s official currency.'),
+      synonyms('Venezuelan digital bolívar',
+         'bolívar digital'),
+      target('ved__sys'),
+      target_label('VED')
+   ),
+   Vsmvalue vef__v(
+      label('VEF'),
+      active(true),
+      description('Applies when referencing the Venezuelan Bolívar Fuerte, a redenominated currency used in Venezuela between 2008 and 2018 before further redenomination.'),
+      synonyms('Venezuelan bolívar fuerte',
+         'strong bolívar'),
+      target('vef__sys'),
+      target_label('VEF')
+   ),
+   Vsmvalue ves__v(
+      label('VES'),
+      active(true),
+      description('Applies when transactions are denominated in the Venezuelan Bolívar Soberano, the redenominated official currency of Venezuela introduced in 2018.'),
+      synonyms('Venezuelan bolívar soberano',
+         'sovereign bolívar',
+         'Venezuela currency'),
+      target('ves__sys'),
+      target_label('VES')
+   ),
+   Vsmvalue vnd__v(
+      label('VND'),
+      active(true),
+      description('Applies when transactions are denominated in the Vietnamese Đồng, the official currency of Vietnam.'),
+      synonyms('Vietnamese dong',
+         'Vietnam currency'),
+      target('vnd__sys'),
+      target_label('VND')
+   ),
+   Vsmvalue vuv__v(
+      label('VUV'),
+      active(true),
+      description('Applies when transactions are denominated in the Vanuatu Vatu, the official currency of the Republic of Vanuatu.'),
+      synonyms('Vanuatu vatu',
+         'Vanuatu currency'),
+      target('vuv__sys'),
+      target_label('VUV')
+   ),
+   Vsmvalue wst__v(
+      label('WST'),
+      active(true),
+      description('Applies when transactions are denominated in the Samoan Tālā, the official currency of the Independent State of Samoa.'),
+      synonyms('Samoan tālā',
+         'Samoa currency'),
+      target('wst__sys'),
+      target_label('WST')
+   ),
+   Vsmvalue xaf__v(
+      label('XAF'),
+      active(true),
+      description('Applies when transactions are denominated in the Central African CFA Franc, the common currency used by six Central African Economic and Monetary Community member states.'),
+      synonyms('CFA franc BEAC',
+         'Central African CFA franc',
+         'Central Africa currency'),
+      target('xaf__sys'),
+      target_label('XAF')
+   ),
+   Vsmvalue xag__v(
+      label('XAG'),
+      active(true),
+      description('Applies when transactions are valued in silver as a commodity or precious metal, using the ISO standard code for silver.'),
+      synonyms('silver',
+         'silver commodity',
+         'precious metal silver'),
+      target('xag__sys'),
+      target_label('XAG')
+   ),
+   Vsmvalue xau__v(
+      label('XAU'),
+      active(true),
+      description('Applies when transactions are valued in gold as a commodity or precious metal, using the ISO standard code for gold.'),
+      synonyms('gold',
+         'gold commodity',
+         'precious metal gold'),
+      target('xau__sys'),
+      target_label('XAU')
+   ),
+   Vsmvalue xba__v(
+      label('XBA'),
+      active(true),
+      description('Applies when transactions reference the European Composite Unit (EURCO), a bond market unit used in European financial markets for composite currency calculations.'),
+      synonyms('European composite unit',
+         'EURCO',
+         'bond market unit'),
+      target('xba__sys'),
+      target_label('XBA')
+   ),
+   Vsmvalue xbb__v(
+      label('XBB'),
+      active(true),
+      description('Applies when transactions reference the European Monetary Unit (EMU-6), a bond market unit used in European financial markets.'),
+      synonyms('European monetary unit',
+         'EMU-6',
+         'bond market monetary unit'),
+      target('xbb__sys'),
+      target_label('XBB')
+   ),
+   Vsmvalue xbc__v(
+      label('XBC'),
+      active(true),
+      description('Applies when transactions reference the European Unit of Account 9 (EUA-9), a bond market unit used for European financial calculations.'),
+      synonyms('European unit of account 9',
+         'EUA-9',
+         'bond market account unit'),
+      target('xbc__sys'),
+      target_label('XBC')
+   ),
+   Vsmvalue xbd__v(
+      label('XBD'),
+      active(true),
+      description('Applies when transactions reference the European Unit of Account 17 (EUA-17), a bond market unit used for European financial calculations involving 17 currencies.'),
+      synonyms('European unit of account 17',
+         'EUA-17',
+         'bond market unit 17'),
+      target('xbd__sys'),
+      target_label('XBD')
+   ),
+   Vsmvalue xcd__v(
+      label('XCD'),
+      active(true),
+      description('Used for transactions denominated in the East Caribbean Dollar, the official currency shared by members of the Eastern Caribbean Currency Union including Antigua, Dominica, Grenada, and Saint Lucia.'),
+      synonyms('East Caribbean dollar',
+         'OECS currency',
+         'EC dollar'),
+      target('xcd__sys'),
+      target_label('XCD')
+   ),
+   Vsmvalue xdr__v(
+      label('XDR'),
+      active(true),
+      description('Used for transactions or valuations denominated in Special Drawing Rights, an international reserve asset created by the IMF and based on a basket of major world currencies.'),
+      synonyms('Special Drawing Rights',
+         'IMF reserve asset',
+         'SDR'),
+      target('xdr__sys'),
+      target_label('XDR')
+   ),
+   Vsmvalue xfo__v(
+      label('XFO'),
+      active(true),
+      description('Used for legacy international railway settlement transactions denominated in the Gold Franc (UIC), a historical unit used by the International Union of Railways.'),
+      synonyms('Gold franc',
+         'UIC franc',
+         'rail settlement franc'),
+      target('xfo__sys'),
+      target_label('XFO')
+   ),
+   Vsmvalue xfu__v(
+      label('XFU'),
+      active(true),
+      description('Used for legacy UIC CIF (Franc) denominated transactions, a historical unit employed in international rail freight cost calculations under the International Union of Railways.'),
+      synonyms('CIF franc',
+         'UIC CIF franc',
+         'railway CIF unit'),
+      target('xfu__sys'),
+      target_label('XFU')
+   ),
+   Vsmvalue xof__v(
+      label('XOF'),
+      active(true),
+      description('Used for transactions denominated in the West African CFA Franc, the official currency of eight francophone West African nations including Senegal, Côte d''Ivoire, and Mali.'),
+      synonyms('West African CFA franc',
+         'CFA franc BCEAO',
+         'UEMOA franc'),
+      target('xof__sys'),
+      target_label('XOF')
+   ),
+   Vsmvalue xpd__v(
+      label('XPD'),
+      active(true),
+      description('Used for transactions or contracts valued in Palladium, a precious metal traded as a commodity on international markets and priced per troy ounce.'),
+      synonyms('Palladium',
+         'palladium ounce',
+         'palladium commodity'),
+      target('xpd__sys'),
+      target_label('XPD')
+   ),
+   Vsmvalue xpf__v(
+      label('XPF'),
+      active(true),
+      description('Used for transactions denominated in the CFP Franc, the official currency of French Polynesia, New Caledonia, and Wallis and Futuna.'),
+      synonyms('CFP franc',
+         'Pacific franc',
+         'French Polynesia franc'),
+      target('xpf__sys'),
+      target_label('XPF')
+   ),
+   Vsmvalue xpt__v(
+      label('XPT'),
+      active(true),
+      description('Used for transactions or contracts valued in Platinum, a precious metal traded as a commodity on international markets and priced per troy ounce.'),
+      synonyms('Platinum',
+         'platinum ounce',
+         'platinum commodity'),
+      target('xpt__sys'),
+      target_label('XPT')
+   ),
+   Vsmvalue xsu__v(
+      label('XSU'),
+      active(true),
+      description('Used for transactions denominated in the Sucre, a virtual regional currency used for trade settlements among member states of the ALBA trading bloc in Latin America.'),
+      synonyms('Sucre',
+         'ALBA sucre',
+         'regional Latin American unit'),
+      target('xsu__sys'),
+      target_label('XSU')
+   ),
+   Vsmvalue xts__v(
+      label('XTS'),
+      active(true),
+      description('Reserved for testing purposes only; used in system or application testing scenarios where a currency code is required but no real monetary transaction is involved.'),
+      synonyms('test currency',
+         'currency testing code',
+         'reserved test code'),
+      target('xts__sys'),
+      target_label('XTS')
+   ),
+   Vsmvalue xua__v(
+      label('XUA'),
+      active(true),
+      description('Used for transactions denominated in the ADB Unit of Account, the accounting unit used by the African Development Bank for its financial reporting and loan agreements.'),
+      synonyms('ADB unit of account',
+         'African Development Bank unit',
+         'multilateral unit of account'),
+      target('xua__sys'),
+      target_label('XUA')
+   ),
+   Vsmvalue xxx__v(
+      label('XXX'),
+      active(true),
+      description('Used to indicate that a transaction has no currency or is non-monetary in nature, per the ISO 4217 standard designation for transactions where currency is not applicable.'),
+      synonyms('no currency',
+         'currency-less transaction',
+         'non-monetary'),
+      target('xxx__sys'),
+      target_label('XXX')
+   ),
+   Vsmvalue yer__v(
+      label('YER'),
+      active(true),
+      description('Used for transactions denominated in the Yemeni Rial, the official currency of the Republic of Yemen.'),
+      synonyms('Yemeni rial',
+         'Yemen currency',
+         'YER'),
+      target('yer__sys'),
+      target_label('YER')
+   ),
+   Vsmvalue yum__v(
+      label('YUM'),
+      active(true),
+      description('Used for legacy transactions denominated in the Yugoslav New Dinar, a historical currency of the Federal Republic of Yugoslavia that was replaced following the country''s dissolution.'),
+      synonyms('Yugoslav dinar',
+         'new Yugoslav dinar',
+         'Serbia legacy currency'),
+      target('yum__sys'),
+      target_label('YUM')
+   ),
+   Vsmvalue zar__v(
+      label('ZAR'),
+      active(true),
+      description('Used for transactions denominated in the South African Rand, the official currency of South Africa and a widely traded emerging market currency.'),
+      synonyms('South African rand',
+         'rand',
+         'ZAR'),
+      target('zar__sys'),
+      target_label('ZAR')
+   ),
+   Vsmvalue zmk__v(
+      label('ZMK'),
+      active(true),
+      description('Used for legacy transactions denominated in the old Zambian Kwacha (pre-2013), which was redenominated at a ratio of 1000:1 to create the new Zambian Kwacha (ZMW).'),
+      synonyms('Zambian kwacha old',
+         'legacy Zambian kwacha',
+         'pre-2013 kwacha'),
+      target('zmk__sys'),
+      target_label('ZMK')
+   ),
+   Vsmvalue zmw__v(
+      label('ZMW'),
+      active(true),
+      description('Used for transactions denominated in the Zambian Kwacha, the official currency of Zambia introduced in 2013 as a redenomination of the old kwacha.'),
+      synonyms('Zambian kwacha',
+         'new kwacha',
+         'ZMW'),
+      target('zmw__sys'),
+      target_label('ZMW')
+   ),
+   Vsmvalue zwd__v(
+      label('ZWD'),
+      active(true),
+      description('Used for legacy transactions denominated in the first Zimbabwe Dollar (ZWD), a historical currency that was demonetized due to hyperinflation and replaced by subsequent currency series.'),
+      synonyms('Zimbabwe dollar first',
+         'ZWD',
+         'legacy Zimbabwe dollar'),
+      target('zwd__sys'),
+      target_label('ZWD')
+   ),
+   Vsmvalue zwl__v(
+      label('ZWL'),
+      active(true),
+      description('Used for transactions denominated in the fourth Zimbabwe Dollar (ZWL), introduced in 2009 as part of Zimbabwe''s currency reforms following periods of extreme hyperinflation.'),
+      synonyms('Zimbabwe dollar fourth',
+         'ZWL',
+         'Zimbabwe dollar 2009'),
+      target('zwl__sys'),
+      target_label('ZWL')
+   ),
+   Vsmvalue zwn__v(
+      label('ZWN'),
+      active(true),
+      description('Used for legacy transactions denominated in the third Zimbabwe Dollar (ZWN), a short-lived currency introduced in 2008 during Zimbabwe''s hyperinflationary period.'),
+      synonyms('Zimbabwe dollar third',
+         'ZWN',
+         'Zimbabwe dollar 2008'),
+      target('zwn__sys'),
+      target_label('ZWN')
+   ),
+   Vsmvalue zwr__v(
+      label('ZWR'),
+      active(true),
+      description('Used for legacy transactions denominated in the second Zimbabwe Dollar (ZWR), introduced in 2008 as a redenomination of the first Zimbabwe Dollar during the country''s hyperinflationary crisis.'),
+      synonyms('Zimbabwe dollar second',
+         'ZWR',
+         'Zimbabwe dollar 2008 redenomination'),
+      target('zwr__sys'),
+      target_label('ZWR')
+   )
+);

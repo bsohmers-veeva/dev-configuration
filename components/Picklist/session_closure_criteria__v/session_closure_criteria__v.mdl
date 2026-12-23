@@ -1,0 +1,16 @@
+RECREATE Picklist session_closure_criteria__v (
+   label('Session Closure Criteria'),
+   active(true),
+   Picklistentry session_can_be_closed__v(
+      value('Session can be closed if there are incomplete Quizzes'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry session_cannot_be_closed__v(
+      value('Session cannot be closed if there are incomplete Quizzes'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout cont_improvement_sent_notification_deta__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Cont. Improvement Sent Notification Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

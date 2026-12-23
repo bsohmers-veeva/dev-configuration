@@ -1,0 +1,8 @@
+RECREATE Objectaction batch_disposition__v.secure_audit_trail__sys (
+   label('Audit Trail'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.SecureAuditTrail'),
+   active(true),
+   available_all_states(true)
+);

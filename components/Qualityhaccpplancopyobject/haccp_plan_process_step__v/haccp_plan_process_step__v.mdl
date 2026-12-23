@@ -1,0 +1,12 @@
+RECREATE Qualityhaccpplancopyobject haccp_plan_process_step__v (
+   label('HACCP Plan Process Step'),
+   active(true),
+   create_order(30),
+   create_stage(30),
+   join_field(),
+   join_reference_object(),
+   object('Object.haccp_plan_process_step__v'),
+   reference_field('Field.haccp_plan__v'),
+   reference_object('Object.haccp_plan__v'),
+   self_reference_field()
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist movement_type__v (
+   label('Movement Type'),
+   active(true),
+   Picklistentry sample_move__v(
+      value('Sample Move'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry location_move__v(
+      value('Location Move'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

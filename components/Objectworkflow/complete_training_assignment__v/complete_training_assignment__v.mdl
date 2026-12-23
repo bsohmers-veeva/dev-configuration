@@ -1,0 +1,54 @@
+RECREATE Objectworkflow complete_training_assignment__v (
+   label('Complete Training Assignment'),
+   active(true),
+   object_lifecycles('Objectlifecycle.training_assignment_lifecycle__v'),
+   document_content_lifecycle(),
+   record_content_lifecycle(),
+   description(),
+   auto_start(true),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('One'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep complete_training__c(
+      label('Complete Training'),
+      type('usertask'),
+      next_steps('Objectworkflowstep.state_change_completed__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.complete_training__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.complete_training__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep state_change_completed__c(
+      label('State Change = Completed'),
+      type('changestate'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.state_change_completed__c.step_detail.xml),
+      description()
+   )
+);

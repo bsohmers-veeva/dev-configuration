@@ -1,0 +1,11 @@
+RECREATE Docrelationshiptype apqr_reports__v (
+   label('APQR Reports'),
+   active(true),
+   single_use(false),
+   target_doctype('apqr__v.final_report__v'),
+   source_version_specific(false),
+   carry_forward_source_specific(false),
+   target_version_specific(false),
+   carry_forward_target_specific(false),
+   relationship_filter()
+);

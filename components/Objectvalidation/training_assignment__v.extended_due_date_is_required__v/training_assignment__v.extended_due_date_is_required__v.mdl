@@ -1,0 +1,8 @@
+RECREATE Objectvalidation training_assignment__v.extended_due_date_is_required__v (
+   label('Extended Due Date Duration Is Required'),
+   active(true),
+   expression('Or(Not(And(auto_update_due_date__v, isBlank(extended_due_date_duration__v))),isBlank(auto_update_due_date__v))'),
+   description('This validation rule ensures that if ‘Update Due Date?‘ is set to ‘Yes’, a value is also entered for ‘Extended Due Date Duration’.'),
+   error_message('Missing value for Extended Due Date Duration. Enter a value for the Extended Due Date Duration field to continue.'),
+   error_location('extended_due_date_duration__v')
+);

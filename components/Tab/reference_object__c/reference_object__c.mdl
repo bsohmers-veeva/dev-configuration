@@ -1,0 +1,15 @@
+RECREATE Tab reference_object__c (
+   active(false),
+   all_view_label('All Reference Object'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Reference Object'),
+   modal_create_record(false),
+   my_view_label('My Reference Object'),
+   object('refobj__c'),
+   order(2100),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Reference Object')
+);

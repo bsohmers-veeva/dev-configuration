@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_sync_entity_family_requirement_job__v (
+   label('VAL: Sync Entity Family Requirement'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Sync a Requirement, required for an Entity Family, with existing Entities in the Entity Family by creating all the necessary Requirement Entity Version and RTM placeholder records.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.SyncEntityFamilyRequirementJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

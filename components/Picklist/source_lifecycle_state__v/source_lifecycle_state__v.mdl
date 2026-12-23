@@ -1,0 +1,76 @@
+RECREATE Picklist source_lifecycle_state__v (
+   label('Source Lifecycle State'),
+   active(true),
+   Picklistentry active_state__v(
+      value('Active'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry inactive_state__v(
+      value('Inactive'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry archived_state__v(
+      value('Archived'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry cancelled_state__v(
+      value('Cancelled'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry candidate_state__v(
+      value('Candidate'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry closing_state__v(
+      value('Closing'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry in_migration_state__v(
+      value('In Migration'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry planning_state__v(
+      value('Planning'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry closed_state__v(
+      value('Closed'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry initiating_state__v(
+      value('Initiating'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry initiating_hold_state__v(
+      value('Initiating Hold'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry not_selected_state__v(
+      value('Not Selected'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry qualifying_hold_state__v(
+      value('Qualifying Hold'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry qualifying_state__v(
+      value('Qualifying'),
+      order(13),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

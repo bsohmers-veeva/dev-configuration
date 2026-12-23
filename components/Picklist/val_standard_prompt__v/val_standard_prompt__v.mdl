@@ -1,0 +1,31 @@
+RECREATE Picklist val_standard_prompt__v (
+   label('Standard Prompt'),
+   active(true),
+   Picklistentry procedure__v(
+      value('Procedure'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry expected_result__v(
+      value('Expected Result'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry actual_result__v(
+      value('Actual Result'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry attachments__v(
+      value('Attachments'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry verdict__v(
+      value('Verdict'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate missing_steady_doc_error__v (
+   label('Missing Steady State Document Error'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_sample_test__v'),
+   subject('Test(s) placed in Error state.'),
+   notification('${Custom.sampleTestLink} has been placed in an Error state. No steady state procedure document available.'),
+   email_body('${Custom.sampleTestLink} has been placed in an Error state. No steady state procedure document available.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

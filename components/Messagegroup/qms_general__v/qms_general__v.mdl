@@ -1,0 +1,346 @@
+RECREATE Messagegroup qms_general__v (
+   label('QMS General'),
+   active(true),
+   Message can_add_or_remove_documents__v(
+      label(),
+      active(true),
+      default_value('Allow user to Add/Remove Documents'),
+      system_managed(true)
+   ),
+   Message copy_attachments__v(
+      label(),
+      active(true),
+      default_value('Copy Attachments'),
+      system_managed(true)
+   ),
+   Message creat_prop_audit_formula_field_error__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audit Action Configuration Error: Formula Field(s) ${fieldLabels} of object [${objectLabel}] are not supported for record filtering.'),
+      system_managed(true)
+   ),
+   Message crt_action_invalid_type__v(
+      label(),
+      active(true),
+      default_value('The Create Record From Template action cannot be executed from ${objectTypeLabel} type ${objectLabel} records.'),
+      system_managed(true)
+   ),
+   Message crt_approved_lifecycle_state__v(
+      label(),
+      active(true),
+      default_value('The Create Record From Template action requires a Lifecycle State to be associated to the Approved Template Lifecycle State Type.'),
+      system_managed(true)
+   ),
+   Message crt_associated_object_label__v(
+      label(),
+      active(true),
+      default_value('Associate Record to the Following Object:'),
+      system_managed(true)
+   ),
+   Message crt_config_field_limit__v(
+      label(),
+      active(true),
+      default_value('Create Record From Template Action Configuration Error: No more than 5 match fields may be selected.'),
+      system_managed(true)
+   ),
+   Message crt_config_inactive_field__v(
+      label(),
+      active(true),
+      default_value('Create Record From Template Action Configuration Error: The field(s) ${fieldLabels} on object ${objectLabel} are inactive.'),
+      system_managed(true)
+   ),
+   Message crt_config_inactive_type__v(
+      label(),
+      active(true),
+      default_value('Create Record From Template Action Configuration Error: Object type ${objectTypeLabel} of object ${objectLabel} is inactive.'),
+      system_managed(true)
+   ),
+   Message crt_config_no_obj_field__v(
+      label(),
+      active(true),
+      default_value('Create Record From Template Action Configuration Error: The field(s) ${fieldLabels} are not available on object ${objectLabel}.'),
+      system_managed(true)
+   ),
+   Message crt_config_no_type__v(
+      label(),
+      active(true),
+      default_value('Create Record From Template Action Configuration Error: Object type ${objectTypeLabel} is not available object ${objectLabel}.'),
+      system_managed(true)
+   ),
+   Message crt_config_no_type_field__v(
+      label(),
+      active(true),
+      default_value('Create Record From Template Action Configuration Error: The field(s) ${fieldLabels} are not available on ${objectLabel} object type ${objectTypeLabel}.'),
+      system_managed(true)
+   ),
+   Message crt_dac_error__v(
+      label(),
+      active(true),
+      default_value('Create Record From Template action requires DAC to be enabled on ${targetObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message crt_match_on_fields_label__v(
+      label(),
+      active(true),
+      default_value('Match on the Following Fields:'),
+      system_managed(true)
+   ),
+   Message crt_no_create_object__v(
+      label(),
+      active(true),
+      default_value('The Create Record From Template action requires Create permission for ${objectLabel} records.'),
+      system_managed(true)
+   ),
+   Message crt_no_create_type__v(
+      label(),
+      active(true),
+      default_value('The Create Record From Template action requires Create permission for ${objectTypeLabel} type ${objectLabel} records.'),
+      system_managed(true)
+   ),
+   Message crt_no_match_fields_found__v(
+      label(),
+      active(true),
+      default_value('No Fields Found'),
+      system_managed(true)
+   ),
+   Message crt_no_object_type_found__v(
+      label(),
+      active(true),
+      default_value('No Object Type Found'),
+      system_managed(true)
+   ),
+   Message crt_no_read_match_field__v(
+      label(),
+      active(true),
+      default_value('The Create Record From Template action requires Read permission for field(s) ${fieldLabels} on ${objectLabel}.'),
+      system_managed(true)
+   ),
+   Message crt_no_read_object__v(
+      label(),
+      active(true),
+      default_value('The Create Record From Template action requires Read permission for ${objectLabel} records.'),
+      system_managed(true)
+   ),
+   Message crt_no_read_type__v(
+      label(),
+      active(true),
+      default_value('The Create Record From Template action requires Read permission for ${objectTypeLabel} type ${objectLabel} records.'),
+      system_managed(true)
+   ),
+   Message crt_no_template_records__v(
+      label(),
+      active(true),
+      default_value('There are no applicable ${objectLabel} records to process.'),
+      system_managed(true)
+   ),
+   Message crt_object_type_label__v(
+      label(),
+      active(true),
+      default_value('Object Type:'),
+      system_managed(true)
+   ),
+   Message crt_target_template_type_error__v(
+      label(),
+      active(true),
+      default_value('The ${targetObjectLabel} object is typed but the corresponding ${templateObjectLabel} object is not typed.'),
+      system_managed(true)
+   ),
+   Message crt_template_object_label__v(
+      label(),
+      active(true),
+      default_value('Template Object:'),
+      system_managed(true)
+   ),
+   Message dialog_empty_recipient_fields__v(
+      label(),
+      active(true),
+      default_value('The [{0}] fields contain no recipient. Please cancel this action and retry once a person has been added.'),
+      system_managed(true)
+   ),
+   Message dialog_recipients_consent_error__v(
+      label(),
+      active(true),
+      default_value('Recipients [{0}] must provide consent to contact.'),
+      system_managed(true)
+   ),
+   Message dialog_recipients_email_error__v(
+      label(),
+      active(true),
+      default_value('Recipients [{0}] must have an email address and requires updating.'),
+      system_managed(true)
+   ),
+   Message dialog_recipients_inactive__v(
+      label(),
+      active(true),
+      default_value('Recipients [{0}] are inactive.'),
+      system_managed(true)
+   ),
+   Message doc_field_ref_complaint_intake__v(
+      label(),
+      active(true),
+      default_value('Field on Document Referencing Complaint Intake'),
+      system_managed(true)
+   ),
+   Message doc_field_ref_this_object__v(
+      label(),
+      active(true),
+      default_value('Field on Document Referencing this Object'),
+      system_managed(true)
+   ),
+   Message doc_ref_field_on_object__v(
+      label(),
+      active(true),
+      default_value('Document Reference Field on this Object'),
+      system_managed(true)
+   ),
+   Message downloading_file_msg__v(
+      label(),
+      active(true),
+      default_value('Downloading File: ${fileName}'),
+      system_managed(true)
+   ),
+   Message ext_notif_action_dialog_max_documents__v(
+      label(),
+      active(true),
+      default_value('You may only add up to [10] total documents. Please remove documents.'),
+      system_managed(true)
+   ),
+   Message ext_notif_action_max_cc_recipients_error__v(
+      label(),
+      active(true),
+      default_value('The maximum of ${maxComplaintContactRecipients} complaint contacts for emailing has been exceeded. Please adjust contacts to continue. To skip contacts for emailing, you may delete, inactivate, or set Consent to Contact to No.'),
+      system_managed(true)
+   ),
+   Message ext_notif_action_recipients_email_error__v(
+      label(),
+      active(true),
+      default_value('Recipients [${personLabels}] must have an email address and requires updating.'),
+      system_managed(true)
+   ),
+   Message ext_notif_empty_primary_recipient_fields__v(
+      label(),
+      active(true),
+      default_value('The [${fields}] fields contain no recipient. Please cancel this action and retry once a person has been added.'),
+      system_managed(true)
+   ),
+   Message ext_notif_no_docs_referencing_record__v(
+      label(),
+      active(true),
+      default_value('No Documents exist that reference ${recordName} in the ${documentField} document field'),
+      system_managed(true)
+   ),
+   Message ext_notif_no_recipients_can_modify__v(
+      label(),
+      active(true),
+      default_value('This notification requires management to continue as there are no available recipients of this notification.'),
+      system_managed(true)
+   ),
+   Message ext_notif_recipients_banner_error__v(
+      label(),
+      active(true),
+      default_value('This notification requires management to continue.  Please remove any invalid recipients.'),
+      system_managed(true)
+   ),
+   Message ext_notif_recipients_consent_error__v(
+      label(),
+      active(true),
+      default_value('Recipients [${personLabels}] must provide consent to contact.'),
+      system_managed(true)
+   ),
+   Message ext_notif_recipients_inactive__v(
+      label(),
+      active(true),
+      default_value('Recipients [${personLabels}] are inactive.'),
+      system_managed(true)
+   ),
+   Message ext_notif_recipients_label__v(
+      label(),
+      active(true),
+      default_value('Recipients'),
+      system_managed(true)
+   ),
+   Message ext_notif_recipients_req_banner_error__v(
+      label(),
+      active(true),
+      default_value('This notification requires management to continue.  Please add recipients.'),
+      system_managed(true)
+   ),
+   Message ext_notif_recipients_required_error__v(
+      label(),
+      active(true),
+      default_value('Recipients are required for this notification.'),
+      system_managed(true)
+   ),
+   Message ext_notif_select_documents_button_label__v(
+      label(),
+      active(true),
+      default_value('+ Select Additional Documents'),
+      system_managed(true)
+   ),
+   Message fca_feature_flag_off_error_message__v(
+      label(),
+      active(true),
+      default_value('Field Corrective Action is not enabled on this vault, so you cannot create/modify records for this object. Please contact your vault administrator.'),
+      system_managed(true)
+   ),
+   Message field_read_only_managed_by_system__v(
+      label(),
+      active(true),
+      default_value('Field ${label} is read-only and managed by system actions.'),
+      system_managed(true)
+   ),
+   Message filtering_by_formula_fields_error__v(
+      label(),
+      active(true),
+      default_value('Formula Field(s) ${fieldLabels} of object [${objectLabel}] are not supported for record filtering.'),
+      system_managed(true)
+   ),
+   Message modify_validation_error_key__v(
+      label(),
+      active(true),
+      default_value('The following fields cannot be edited directly by an end user: [${fields}]. Record was created from a template record and ${allowModification} is set to no.'),
+      system_managed(true)
+   ),
+   Message no_lifecycle_state_configured__v(
+      label(),
+      active(true),
+      default_value('Unable to perform action as there is no lifecycle state configured for ${stateTypeName} lifecycle state type on ''${lifecycleLabel}'''),
+      system_managed(true)
+   ),
+   Message no_object_found__v(
+      label(),
+      active(true),
+      default_value('No Object Found'),
+      system_managed(true)
+   ),
+   Message related_event_type_missing__v(
+      label(),
+      active(true),
+      default_value('Required field [related_event_type__v] is missing a value. You may be missing the appropriate source and/or target fields on your Quality Relationship Automation configuration.'),
+      system_managed(true)
+   ),
+   Message ser_recipients_consent_error__v(
+      label(),
+      active(true),
+      default_value('Recipients [${recipients}] must provide consent to contact.'),
+      system_managed(true)
+   ),
+   Message ser_recipients_email_error__v(
+      label(),
+      active(true),
+      default_value('Recipients [${recipients}] must have an email address and requires updating.'),
+      system_managed(true)
+   ),
+   Message ser_recipients_inactive_error__v(
+      label(),
+      active(true),
+      default_value('Recipients [${recipients}] are inactive and cannot be emailed.'),
+      system_managed(true)
+   ),
+   Message showing_first_records__v(
+      label(),
+      active(true),
+      default_value('Showing first ${recordLimit} of ${recordTotal} records'),
+      system_managed(true)
+   )
+);

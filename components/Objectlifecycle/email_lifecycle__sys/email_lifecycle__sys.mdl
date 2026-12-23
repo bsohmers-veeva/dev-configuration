@@ -1,0 +1,132 @@
+RECREATE Objectlifecycle email_lifecycle__sys (
+   label('Email Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.new__sys'),
+   description('The Email Lifecycle tracks the processing status of emails received by Vault.'),
+   Objectlifecyclestate bounced__sys(
+      label('Bounced'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Vault did not run the Email Processor on this record.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate failure__sys(
+      label('Failure'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('The Email Processor to process this record failed.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive__sys(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate new__sys(
+      label('New'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Vault has not yet run the Email Processor to process this record.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate processed__sys(
+      label('Processed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('The Email Processor to process this record completed successfully.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.bounced__sys',
+         'Objectlifecyclestate.failure__sys',
+         'Objectlifecyclestate.inactive__sys',
+         'Objectlifecyclestate.new__sys',
+         'Objectlifecyclestate.processed__sys'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.failure__sys',
+         'Objectlifecyclestate.inactive__sys',
+         'Objectlifecyclestate.new__sys',
+         'Objectlifecyclestate.processed__sys'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.failure__sys',
+         'Objectlifecyclestate.inactive__sys',
+         'Objectlifecyclestate.new__sys',
+         'Objectlifecyclestate.processed__sys'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.bounced__sys',
+         'Objectlifecyclestate.failure__sys',
+         'Objectlifecyclestate.inactive__sys',
+         'Objectlifecyclestate.new__sys',
+         'Objectlifecyclestate.processed__sys'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.failure__sys',
+         'Objectlifecyclestate.inactive__sys',
+         'Objectlifecyclestate.new__sys',
+         'Objectlifecyclestate.processed__sys'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.failure__sys',
+         'Objectlifecyclestate.inactive__sys',
+         'Objectlifecyclestate.new__sys',
+         'Objectlifecyclestate.processed__sys'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.bounced__sys',
+         'Objectlifecyclestate.failure__sys',
+         'Objectlifecyclestate.inactive__sys',
+         'Objectlifecyclestate.new__sys',
+         'Objectlifecyclestate.processed__sys'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

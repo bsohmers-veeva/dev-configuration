@@ -1,0 +1,22 @@
+RECREATE Messagegroup user_defined_model_labels__sys (
+   label('User-Defined Model Labels'),
+   active(true),
+   Message include_attribute__sys(
+      label(),
+      active(true),
+      default_value('Include'),
+      system_managed(true)
+   ),
+   Message parent_attribute__sys(
+      label(),
+      active(true),
+      default_value('Parent'),
+      system_managed(true)
+   ),
+   Message plural_label__sys(
+      label(),
+      active(true),
+      default_value('User-Defined Models'),
+      system_managed(true)
+   )
+);

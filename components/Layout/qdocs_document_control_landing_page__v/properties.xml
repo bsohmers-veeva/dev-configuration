@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layoutProperties xmlns="https://www.veevavault.com/schema/vault-sdk/view-model" version="3">
+    <propertyDefinition name="showDocumentChangeControls" label="Show Document Change Controls Section">
+        <dataType type="Boolean" required="true"/>
+        <default value="true"/>
+    </propertyDefinition>
+    <propertyDefinition name="showPeriodicReviews" label="Show Periodic Reviews Section">
+        <dataType type="Boolean" required="true"/>
+        <default value="true"/>
+    </propertyDefinition>
+    <propertyDefinition name="showDocWithUpcomingPeriodicReview" label="Show Documents with Upcoming Periodic Reviews">
+        <dataType type="Boolean" required="true"/>
+        <default value="true"/>
+    </propertyDefinition>
+    <propertyDefinition name="showControlledCopies" label="Show Controlled Copies Section">
+        <dataType type="Boolean" required="true"/>
+        <default value="true"/>
+    </propertyDefinition>
+    <propertyDefinition name="documentChangeControlsNeedsImmediateAction" label="Document Change Controls Needs Immediate Action">
+        <dataType type="Number" required="true"/>
+        <default value="90"/>
+    </propertyDefinition>
+    <propertyDefinition name="documentChangeControlsNeedsAttentionLater" label="Document Change Controls Needs Attention Later">
+        <dataType type="Number" required="true"/>
+        <default value="60"/>
+    </propertyDefinition>
+    <propertyDefinition name="periodicReviewsNeedsImmediateAction" label="Periodic Reviews Needs Immediate Action">
+        <dataType type="Number" required="true"/>
+        <default value="90"/>
+    </propertyDefinition>
+    <propertyDefinition name="periodicReviewsNeedsAttentionLater" label="Periodic Reviews Needs Attention Later">
+        <dataType type="Number" required="true"/>
+        <default value="60"/>
+    </propertyDefinition>
+    <propertyDefinition name="upcomingPeriodicReviewsNeedsImmediateAction" label="Upcoming Periodic Reviews Needs Immediate Action">
+        <dataType type="Number" required="true"/>
+        <default value="0"/>
+    </propertyDefinition>
+    <propertyDefinition name="upcomingPeriodicReviewsNeedsAttentionLater" label="Upcoming Periodic Reviews Needs Attention Later">
+        <dataType type="Number" required="true"/>
+        <default value="30"/>
+    </propertyDefinition>
+    <propertyDefinition name="controlledCopiesNeedsImmediateAction" label="Controlled Copies Needs Immediate Action">
+        <dataType type="Number" required="true"/>
+        <default value="90"/>
+    </propertyDefinition>
+    <propertyDefinition name="controlledCopiesNeedsAttentionLater" label="Controlled Copies Needs Attention Later">
+        <dataType type="Number" required="true"/>
+        <default value="60"/>
+    </propertyDefinition>
+    <propertyDefinition name="configurationIsValid" label="Configuration Is Valid">
+        <dataType type="Boolean" required="true"/>
+        <default value="true"/>
+    </propertyDefinition>
+    <editor>
+        <control reference="document_control_homepage_control__v"/>
+    </editor>
+</layoutProperties>

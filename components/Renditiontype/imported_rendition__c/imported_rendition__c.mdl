@@ -1,0 +1,4 @@
+RECREATE Renditiontype imported_rendition__c (
+   label('Imported Rendition'),
+   active(true)
+);

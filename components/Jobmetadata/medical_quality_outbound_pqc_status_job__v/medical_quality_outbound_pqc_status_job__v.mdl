@@ -1,0 +1,14 @@
+RECREATE Jobmetadata medical_quality_outbound_pqc_status_job__v (
+   label('Medical/Quality Outbound PQC Status Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.connections.medical.job.MedicalQualityOutboundPQCStatusJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

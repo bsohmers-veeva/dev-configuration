@@ -1,0 +1,39 @@
+RECREATE Vsmentity quality_event_assessment_risk__v (
+   label('Quality Event - Assessment Risk'),
+   active(false),
+   description('Captures the risk associated with a quality event, representing the evaluated level of risk identified during the quality event review process. This object is used by quality teams to document and track risk ratings, severity determinations, and impact evaluations tied to specific quality events. It supports risk-based decision-making workflows, helping organizations prioritize responses and corrective actions based on assessed risk levels.'),
+   synonyms('QE risk assessment',
+      'quality event risk',
+      'event risk rating',
+      'assessment risk'),
+   target('Object.quality_event_assessment_risk__v'),
+   target_label('Quality Event - Assessment Risk'),
+   Vsmfield assessment_risk__v(
+      label('Assessment Risk'),
+      active(false),
+      description('Reference to the Risk record associated with this quality event risk entry. Use this field to identify which specific risk has been evaluated or linked to the quality event during the assessment process.'),
+      example_values(),
+      synonyms('risk',
+         'risk record',
+         'linked risk',
+         'associated risk'),
+      target('assessment_risk__v'),
+      target_label('Assessment Risk'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield quality_event__v(
+      label('Quality Event'),
+      active(false),
+      description('Reference to the parent Quality Event record that this assessment risk is associated with. Use this field to trace which quality event triggered the risk assessment or to filter all risks tied to a specific quality event.'),
+      example_values(),
+      synonyms('QE',
+         'event',
+         'linked event',
+         'associated quality event'),
+      target('quality_event__v'),
+      target_label('Quality Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

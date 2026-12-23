@@ -1,0 +1,12 @@
+RECREATE Jobmetadata study_training_matrix_conversion_job__v (
+   label('Study Training: V1 to V2 Matrix Conversion'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('A Job that will convert a Study''s Matrix from V1 to V2.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.beyondquality.studytraining.matrixconversion.job.StudyTrainingMatrixConversionJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

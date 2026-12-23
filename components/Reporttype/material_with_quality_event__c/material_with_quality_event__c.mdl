@@ -1,0 +1,9 @@
+RECREATE Reporttype material_with_quality_event__c (
+   label('Material with Quality Event'),
+   active(true),
+   description('Material with Quality Event'),
+   primary_object('quality_material__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

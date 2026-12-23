@@ -1,0 +1,8 @@
+RECREATE Pagelayout scn_detail_layout_full_view__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Supplier Change Notification Detail Page (Full View)'),
+   page_markup(@page_markup.xml)
+);

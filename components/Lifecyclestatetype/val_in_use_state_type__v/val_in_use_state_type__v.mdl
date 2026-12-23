@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype val_in_use_state_type__v (
+   label('In Use'),
+   active(true),
+   description('This state type identifies Entities and Entity Versions which are In Use within Validation Management.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

@@ -1,0 +1,15 @@
+RECREATE Layoutrule gmp_deviation_detail_page_layout__v.hide_scar__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('IsBlank(related_scar__v)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('related_scar__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide SCAR'),
+   order(200)
+);

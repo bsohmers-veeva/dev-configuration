@@ -1,0 +1,15 @@
+RECREATE Layoutrule material_lab_sample_detail_page_layout__c.hide_tests_generated__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('TRUE'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('tests_generated__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Tests Generated'),
+   order(200)
+);

@@ -1,0 +1,21 @@
+RECREATE Picklist tria_initiation_source__v (
+   label('TRIA Initiation Source'),
+   active(true),
+   Picklistentry document_change_control__v(
+      value('Document Change Control'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry document__v(
+      value('Document'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry content_set_update__v(
+      value('Content Set Update'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

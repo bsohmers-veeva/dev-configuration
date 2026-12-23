@@ -1,0 +1,11 @@
+RECREATE Vsmentity assessment_risk_history__v (
+   label('Assessment Risk History'),
+   active(true),
+   description('A historical record of assessment risks associated with a specific assessment over time. This object captures snapshots of risk levels, scores, or classifications as they change throughout the assessment lifecycle, enabling trend analysis and audit traceability. It is commonly used by compliance, quality, or risk management teams to track how risk profiles evolve across assessment reviews and to demonstrate regulatory due diligence.'),
+   synonyms('risk history',
+      'assessment risk log',
+      'risk audit trail',
+      'historical risk'),
+   target('Object.assessment_risk_history__v'),
+   target_label('Assessment Risk History')
+);

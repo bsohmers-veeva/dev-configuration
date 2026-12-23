@@ -1,0 +1,26 @@
+RECREATE Picklist device_class_mdr__v (
+   label('Device Class - MDR'),
+   active(true),
+   Picklistentry class_iii__v(
+      value('class III'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry class_iib__v(
+      value('class IIb'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry class_iia__v(
+      value('class IIa'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry class_i__v(
+      value('class I'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

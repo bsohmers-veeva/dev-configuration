@@ -1,0 +1,8 @@
+RECREATE Pagelayout classroom_training_requirement_layout__v (
+   active(false),
+   default_layout(false),
+   description('Template Layout for Classroom Training Requirement. Copy it to use as a starting point for your Layouts.'),
+   display_lifecycle_stages(false),
+   label('Classroom Training Requirement Template Layout'),
+   page_markup(@page_markup.xml)
+);

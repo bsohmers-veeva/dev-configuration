@@ -1,0 +1,35 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.lims_result_history__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="change_reason__v" />
+            <vault:field reference="change_signed_by__v" />
+            <vault:field reference="converted_number_result__v" />
+            <vault:field reference="date_result__v" />
+            <vault:field reference="datetime_result__v" />
+            <vault:field reference="decimal_places__v" />
+            <vault:field reference="formatted_result__v" />
+            <vault:field reference="lab_result__v" />
+            <vault:field reference="notation__v" />
+            <vault:field reference="picklist__v" />
+            <vault:field reference="picklist_result__v" />
+            <vault:field reference="result_comments__v" />
+            <vault:field reference="rounding_rule__v" />
+            <vault:field reference="significant_figures__v" />
+            <vault:field reference="text_result__v" />
+            <vault:field reference="unit_of_measure__v" />
+            <vault:field reference="version_created_by__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

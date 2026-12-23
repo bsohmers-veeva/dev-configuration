@@ -1,0 +1,16 @@
+RECREATE Ainotebook safety__v (
+   label('Safety'),
+   active(false),
+   allow_connections(true),
+   description('Use when the question is about drug or device safety assessment, surveillance, reporting, or risk management (not quality defects, manufacturing deviations, or CAPA processes). Covers: Clinical Safety Testing and Reporting, Post-Marketing Safety Surveillance, Post-Approval Studies, Pharmacovigilance System Master File, PSMF, Risk Management Plans, risk-minimization measures, adverse event reporting, safety profile analysis, potential risk identification, pharmacovigilance organization and responsibilities, pharmacovigilance procedures and activities, pharmacovigilance resources and systems, regulatory compliance for safety, ongoing product safety, safety and efficacy evaluation, post-approval commitments, signal detection, benefit-risk assessment.'),
+   notebook_type('LOCAL'),
+   runtime_code('Ainotebookmembershipeventhandler.com.veeva.vault.app.quality.ai.processnavigator.notebookingestion.notebook.ProcessHierarchyManagedNotebookRuntime'),
+   source_connection(),
+   source_notebook(),
+   system_managed(false),
+   Notebookfield doc_type__v(
+      label('Document Type'),
+      active(true),
+      docfield('Docfield.type__v')
+   )
+);

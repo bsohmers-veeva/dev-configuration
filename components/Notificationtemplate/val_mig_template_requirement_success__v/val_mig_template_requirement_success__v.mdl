@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_mig_template_requirement_success__v (
+   label('Val: Migr. Template Requirement Success'),
+   active(true),
+   description('The notification is sent to Vault Owners when the migration of template requirements success.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_template_requirement__v'),
+   subject('Notification: Migrate Template Requirement completed successfully'),
+   notification('Template Requirements have been successfully migrated.'),
+   email_body('<p>Dear ${recipientName},</p><p>Template Requirements have been successfully migrated.</p><p>More details can be found from the job log: ${Custom.ValJobId}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

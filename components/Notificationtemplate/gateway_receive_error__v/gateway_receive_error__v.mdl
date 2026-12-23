@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate gateway_receive_error__v (
+   label('Error from Inbound Gateway Transmission'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.transmission__v'),
+   subject('Error from Inbound Gateway Transmission'),
+   notification('Error on inbound transmission received from ${Custom.destination} for ${Custom.transmissionProfileName}. File "${Custom.filename}" ${Custom.errorReasons}. <p>See file contents below: ${Custom.fileContents}</p>'),
+   email_body('Error on inbound transmission received from ${Custom.destination} for ${Custom.transmissionProfileName}. File "${Custom.filename}" ${Custom.errorReasons}. <p>See file contents below: ${Custom.fileContents}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation controlled_copy_tr_complete_state__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.controlled_copy_trace_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.recall_confirmed_state__v'),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

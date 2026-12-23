@@ -1,0 +1,13 @@
+RECREATE Jobmetadata haccp_localization_migration_job__v (
+   label('HACCP Localization Data Migration'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('This job runs the Data Migration for HACCP Localization'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.haccp.localization.jobs.HaccpLocalizationMigrationJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

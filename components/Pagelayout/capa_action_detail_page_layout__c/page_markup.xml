@@ -1,0 +1,20 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.capa_action__qdm">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="action_type__qdm" />
+            <vault:field reference="date_closed__qdm" />
+            <vault:field reference="due_date__qdm" />
+            <vault:field reference="plan_approved__qdm" />
+            <vault:field reference="priority__qdm" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+</vault:page>

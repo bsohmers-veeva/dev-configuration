@@ -1,0 +1,8 @@
+RECREATE Vsmpage training_my_team_page__v (
+   label('Vault Training: My Team Page'),
+   active(false),
+   description('The My Team Page is a one-stop place for Managers to track and manage their direct team\''s training.'),
+   page(),
+   synonyms(),
+   tab('Tab.training_my_team_tab__v')
+);

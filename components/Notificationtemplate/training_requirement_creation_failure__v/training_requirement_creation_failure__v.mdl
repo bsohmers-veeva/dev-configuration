@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate training_requirement_creation_failure__v (
+   label('Training Requirement Creation Failure'),
+   active(true),
+   description('This notification is sent when a Training Job has completed with errors.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Training Requirement Not Created'),
+   notification('
+        <p> The Training Requirement for document ${Custom.docName} was not created for the following reason: ${Custom.errorMessage} </p>
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

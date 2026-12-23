@@ -1,0 +1,310 @@
+RECREATE Messagegroup ehs_intake__v (
+   label('EHS Event Intake'),
+   active(true),
+   Message attachment_file_too_large_error__v(
+      label(),
+      active(true),
+      default_value('This file is too large. Please upload a file smaller than 20MB.'),
+      system_managed(true)
+   ),
+   Message attachment_invalid_file_type_error__v(
+      label(),
+      active(true),
+      default_value('This file type cannot be uploaded. Please try again using a photo or video file.'),
+      system_managed(true)
+   ),
+   Message attachment_max_files_error__v(
+      label(),
+      active(true),
+      default_value('You can only upload up to 5 files. Please remove some to continue.'),
+      system_managed(true)
+   ),
+   Message attachment_upload_in_progress_error__v(
+      label(),
+      active(true),
+      default_value('Wait for file upload to complete, then click Submit.'),
+      system_managed(true)
+   ),
+   Message button_clear__v(
+      label(),
+      active(true),
+      default_value('Clear'),
+      system_managed(true)
+   ),
+   Message button_now__v(
+      label(),
+      active(true),
+      default_value('Now'),
+      system_managed(true)
+   ),
+   Message button_submit_another_report__v(
+      label(),
+      active(true),
+      default_value('Submit Another Report'),
+      system_managed(true)
+   ),
+   Message button_today__v(
+      label(),
+      active(true),
+      default_value('Today'),
+      system_managed(true)
+   ),
+   Message deactivate_ehs_event_qr_codes_limit__v(
+      label(),
+      active(true),
+      default_value('You can only select up to 100 records. Please remove some to continue.'),
+      system_managed(true)
+   ),
+   Message deactivate_ehs_event_qr_codes_title__v(
+      label(),
+      active(true),
+      default_value('Deactivate ${ehs_event_object_label} QR Codes'),
+      system_managed(true)
+   ),
+   Message ehs_event_copy_qr_code_link_url_button__v(
+      label(),
+      active(true),
+      default_value('Copy Link URL'),
+      system_managed(true)
+   ),
+   Message ehs_event_download_qr_code_button__v(
+      label(),
+      active(true),
+      default_value('Download'),
+      system_managed(true)
+   ),
+   Message ehs_event_last_generated_qr_code_label__v(
+      label(),
+      active(true),
+      default_value('Last Generated QR Code'),
+      system_managed(true)
+   ),
+   Message ehs_event_object_type__v(
+      label(),
+      active(true),
+      default_value('EHS Event Object Type'),
+      system_managed(true)
+   ),
+   Message ehs_event_qr_code_detail_section_title__v(
+      label(),
+      active(true),
+      default_value('EHS Event QR Code Details'),
+      system_managed(true)
+   ),
+   Message error_saving__v(
+      label(),
+      active(true),
+      default_value('Error Saving'),
+      system_managed(true)
+   ),
+   Message form_entry_help_content__v(
+      label(),
+      active(true),
+      default_value('Please fill out the information below to report a {objectTypeLabel}. Once submitted, it will be further reviewed and processed.'),
+      system_managed(false)
+   ),
+   Message header_logo__v(
+      label(),
+      active(true),
+      default_value('Header Logo'),
+      system_managed(true)
+   ),
+   Message header_logo_exceed_file_size_limit_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot save the record. The Header Logo file size cannot exceed ${maxFileSize}MB.'),
+      system_managed(true)
+   ),
+   Message header_logo_unsupported_file_type_error__v(
+      label(),
+      active(true),
+      default_value('Vault does not support the Header Logo file type. Upload a supported file type and try again.'),
+      system_managed(true)
+   ),
+   Message intake__v(
+      label(),
+      active(true),
+      default_value('Intake'),
+      system_managed(true)
+   ),
+   Message invalid_configuration__v(
+      label(),
+      active(true),
+      default_value('Invalid Configuration'),
+      system_managed(true)
+   ),
+   Message invalid_configuration_message__v(
+      label(),
+      active(true),
+      default_value('Page configuration is missing one or more required fields. Please contact your Admin for assistance before trying again.'),
+      system_managed(true)
+   ),
+   Message max_length_error__v(
+      label(),
+      active(true),
+      default_value('Please enter no more than {maxLength} characters.'),
+      system_managed(true)
+   ),
+   Message missing_configuration__v(
+      label(),
+      active(true),
+      default_value('Missing Configuration'),
+      system_managed(true)
+   ),
+   Message missing_configuration_message__v(
+      label(),
+      active(true),
+      default_value('Page configuration not found. Please contact your Admin for assistance before trying again.'),
+      system_managed(true)
+   ),
+   Message no_active_qr_code_exists__v(
+      label(),
+      active(true),
+      default_value('No active QR Code exists'),
+      system_managed(true)
+   ),
+   Message number_decimal_places_error__v(
+      label(),
+      active(true),
+      default_value('Please enter no more than {n} digits after the decimal.'),
+      system_managed(true)
+   ),
+   Message number_invalid_error__v(
+      label(),
+      active(true),
+      default_value('Please enter a valid number.'),
+      system_managed(true)
+   ),
+   Message number_max_error__v(
+      label(),
+      active(true),
+      default_value('Please enter a value less than or equal to {max}.'),
+      system_managed(true)
+   ),
+   Message number_min_error__v(
+      label(),
+      active(true),
+      default_value('Please enter a value greater than or equal to {min}.'),
+      system_managed(true)
+   ),
+   Message ot_selection_help_content__v(
+      label(),
+      active(true),
+      default_value('This system is used to report EHS events at your facility. Select the report type to begin.'),
+      system_managed(false)
+   ),
+   Message page_layout__v(
+      label(),
+      active(true),
+      default_value('Layout'),
+      system_managed(true)
+   ),
+   Message please_select_option__v(
+      label(),
+      active(true),
+      default_value('Please select an option then click Continue.'),
+      system_managed(true)
+   ),
+   Message qr_code_expiration__v(
+      label(),
+      active(true),
+      default_value('QR Code Expiration'),
+      system_managed(true)
+   ),
+   Message qr_intake_configuration__v(
+      label(),
+      active(true),
+      default_value('QR Intake Configuration'),
+      system_managed(true)
+   ),
+   Message qr_intake_configuration_help_content__v(
+      label(),
+      active(true),
+      default_value('Use this page to configure submission of EHS Events from a mobile-friendly intake form that makes it easy for any person witnessing an EHS Event to report it. QR codes can be configured for quick access to the mobile-friendly intake form.'),
+      system_managed(true)
+   ),
+   Message qr_intake_configuration_only_one_allowed__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to perform the action because the QR Intake Configuration must be unique. Please update the existing record.'),
+      system_managed(true)
+   ),
+   Message qr_intake_configuration_plural__v(
+      label(),
+      active(true),
+      default_value('QR Intake Configurations'),
+      system_managed(true)
+   ),
+   Message qr_intake_layout__v(
+      label(),
+      active(true),
+      default_value('QR Intake Layout'),
+      system_managed(true)
+   ),
+   Message qr_intake_layout_duplicate_object_type__v(
+      label(),
+      active(true),
+      default_value('Vault cannot save the new record. A QR Intake Layout configuration record already exists for the same object type. Please update the existing record.'),
+      system_managed(true)
+   ),
+   Message qr_intake_layout_inactive_layout_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot save the record. The layout is not active for the selected object type.'),
+      system_managed(true)
+   ),
+   Message qr_intake_layout_inactive_type_field__v(
+      label(),
+      active(true),
+      default_value('Vault cannot save the record. The EHS Event object field ${field_label} is not active for the selected object type.'),
+      system_managed(true)
+   ),
+   Message qr_intake_layout_plural__v(
+      label(),
+      active(true),
+      default_value('QR Intake Layouts'),
+      system_managed(true)
+   ),
+   Message record_save_failure_message__v(
+      label(),
+      active(true),
+      default_value('Vault cannot save the record. An unknown error has occurred. Please contact your Admin for assistance.'),
+      system_managed(true)
+   ),
+   Message report__v(
+      label(),
+      active(true),
+      default_value('Report'),
+      system_managed(true)
+   ),
+   Message submission_message__v(
+      label(),
+      active(true),
+      default_value('Thank you for submitting {ehsEventName}. The report will be further reviewed and processed.'),
+      system_managed(true)
+   ),
+   Message submission_title__v(
+      label(),
+      active(true),
+      default_value('{objectTypeLabel} Report Submitted'),
+      system_managed(true)
+   ),
+   Message too_many_requests__v(
+      label(),
+      active(true),
+      default_value('Too Many Requests'),
+      system_managed(true)
+   ),
+   Message too_many_requests_message__v(
+      label(),
+      active(true),
+      default_value('We have detected an unusually high number of intake form requests. Please close this window and wait 30 seconds before trying again.'),
+      system_managed(true)
+   ),
+   Message try_again__v(
+      label(),
+      active(true),
+      default_value('Try Again'),
+      system_managed(true)
+   )
+);

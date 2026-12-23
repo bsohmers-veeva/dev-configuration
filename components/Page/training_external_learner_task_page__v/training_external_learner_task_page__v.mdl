@@ -1,0 +1,14 @@
+RECREATE Page training_external_learner_task_page__v (
+   label('Veeva Training: External Learner Task Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('training_external_learner_task_page__v'),
+   description(),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.learnertaskpage.externalcore.ExternalLearnerTaskPageController'),
+   url_path_name('external-learner-task-page')
+);

@@ -1,0 +1,48 @@
+RECREATE Vsmpicklist exception_item_error_status__v (
+   label('User Exception Item Error Status'),
+   active(true),
+   description('Defines the allowable error status values for user exception items, indicating success, failure or completed with warning.'),
+   synonyms('exception error status',
+      'user exception error codes',
+      'exception item failure status',
+      'error state for exceptions',
+      'exception processing errors'),
+   target('Picklist.exception_item_error_status__sys'),
+   target_label('User Exception Item Error Status'),
+   Vsmvalue failed__v(
+      label('FAILED'),
+      active(true),
+      description('Indicates the exception item encountered a critical error during processing and could not be completed successfully.'),
+      synonyms('error',
+         'rejected',
+         'unsuccessful',
+         'broken',
+         'could not process'),
+      target('failed__sys'),
+      target_label('FAILED')
+   ),
+   Vsmvalue success__v(
+      label('SUCCESS'),
+      active(true),
+      description('Indicates the exception item was processed without any errors and no further action is required.'),
+      synonyms('completed',
+         'processed',
+         'no error',
+         'passed',
+         'resolved'),
+      target('success__sys'),
+      target_label('SUCCESS')
+   ),
+   Vsmvalue warning__v(
+      label('WARNING'),
+      active(true),
+      description('Indicates the exception item was processed but encountered a non-critical issue that may require review or follow-up action.'),
+      synonyms('caution',
+         'partial issue',
+         'needs review',
+         'alert',
+         'non-critical error'),
+      target('warning__sys'),
+      target_label('WARNING')
+   )
+);

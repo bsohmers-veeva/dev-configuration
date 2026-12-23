@@ -1,0 +1,40 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.complaint_contact__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="consent_to_contact__v" />
+            <vault:field reference="contact_type__v" />
+            <vault:field reference="email__v" />
+            <vault:field reference="fax__v" />
+            <vault:field reference="first_name__v" />
+            <vault:field reference="language__v" />
+            <vault:field reference="last_name__v" />
+            <vault:field reference="middle_name__v" />
+            <vault:field reference="phone__v" />
+            <vault:field reference="prefix__v" />
+            <vault:field reference="complaint_contact_organization__v" />
+            <vault:field reference="occupation__v" />
+            <vault:field reference="address_details__v" />
+            <vault:field reference="address1__v" />
+            <vault:field reference="address2__v" />
+            <vault:field reference="po_box__v" />
+            <vault:field reference="city__v" />
+            <vault:field reference="state_address__v" />
+            <vault:field reference="country__v" />
+            <vault:field reference="zip__v" />
+            <vault:field reference="zip_extension__v" />
+            <vault:field reference="postal_code__v" />
+            <vault:field reference="additional_address_info__v" />
+            <vault:field reference="preferred_contact_method__v" />
+            <vault:field reference="new_organization_name__v" />
+            <vault:field reference="complaint_intake__v" />
+            <vault:field reference="master_complaint_contact__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

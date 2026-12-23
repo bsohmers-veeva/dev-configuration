@@ -1,0 +1,6 @@
+RECREATE Picklist fmea_risk_assessment_sig_type__sys (
+   label('FMEA Risk Assessment Signature Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

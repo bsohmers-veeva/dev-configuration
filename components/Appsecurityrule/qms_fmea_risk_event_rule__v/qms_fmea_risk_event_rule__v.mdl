@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_fmea_risk_event_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_fmea_risk_event_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.fmea_risk_event__v'),
+      picklist(),
+      type('OBJECT')
+   )
+);

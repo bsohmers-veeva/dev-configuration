@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate set_related_object_permission_failure__v (
+   label('Set Related Object Permission - Failure'),
+   active(true),
+   description('The notification sent to a user after the Set Permission on Related Object action fails to process a record they own'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Set Permission on Related Object failure'),
+   notification('The Set Permission on Related Object action failed to process record(s) [${Custom.recordNames}] due to the following error(s):<ul>${Custom.actionErrorListItems}</ul>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

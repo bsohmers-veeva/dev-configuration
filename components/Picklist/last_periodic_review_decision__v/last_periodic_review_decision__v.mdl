@@ -1,0 +1,21 @@
+RECREATE Picklist last_periodic_review_decision__v (
+   label('Last Periodic Review Decision'),
+   active(false),
+   Picklistentry no_changes_required__v(
+      value('No Changes Required'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry revision_needed__v(
+      value('Revision Needed'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry retire__v(
+      value('Retire'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

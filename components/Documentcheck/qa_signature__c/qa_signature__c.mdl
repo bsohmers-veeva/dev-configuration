@@ -1,0 +1,8 @@
+RECREATE Documentcheck qa_signature__c (
+   label('QA Signature'),
+   active(true),
+   document_check_section('Documentchecksection.batch_record_check__c'),
+   help_text('Checks that QA signed off on manufacturing logs.'),
+   order(2),
+   pending_delete()
+);

@@ -1,0 +1,6 @@
+RECREATE Picklist root_cause_type__c (
+   label('Root Cause Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

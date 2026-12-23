@@ -1,0 +1,12 @@
+RECREATE Objectvalidation val_test_step_additional_prompt__v.allow_column_def_only_for_tables__v (
+   label('Allow Column Defs ONLY for Table types'),
+   active(true),
+   expression('Or(
+      is_column_definition__v != true,
+      test_step__vr.object_type__vr.api_name__v = "setup_step_table__v",
+      test_step__vr.object_type__vr.api_name__v = "execution_step_table__v"
+   )'),
+   description('Ensures that "Is Column Definition" can only be true if the parent step is a table type.'),
+   error_message('Is Column Definition can only be set to Yes if the prompt is part of a Table.'),
+   error_location('is_column_definition__v')
+);

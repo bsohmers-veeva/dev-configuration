@@ -1,0 +1,21 @@
+RECREATE Picklist curriculum_due_date_calculation__v (
+   label('Curriculum Due Date Calculation'),
+   active(true),
+   Picklistentry not_applicable__v(
+      value('Not Applicable'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry duration__v(
+      value('Duration'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry no_due_date__v(
+      value('No Due Date'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

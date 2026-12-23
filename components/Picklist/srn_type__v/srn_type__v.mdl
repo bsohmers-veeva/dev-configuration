@@ -1,0 +1,16 @@
+RECREATE Picklist srn_type__v (
+   label('SRN Type'),
+   active(true),
+   Picklistentry company_identification_number__v(
+      value('Company Identification Number'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry license_number__v(
+      value('License Number'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

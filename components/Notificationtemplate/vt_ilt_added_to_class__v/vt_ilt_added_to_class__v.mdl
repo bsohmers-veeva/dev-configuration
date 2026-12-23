@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate vt_ilt_added_to_class__v (
+   label('VT: Notify: Added to Class'),
+   active(true),
+   description('Created to message a Learner when they’ve been added to the Roster of a Published class, or when a Class they’re part of moves to the Published state.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.class_schedule__v'),
+   subject('You’ve been added to a Class for: ${Custom.className}'),
+   notification('<p>Class has been scheduled for ${Custom.className}.</p><p>Start Date: ${Object.start_date__v}  End Date: ${Object.end_date__v}</p><p>Sessions are as follows:</p>${Custom.sessionData}<p>You can access your Class here: ${Custom.taLink}</p><p>${Custom.iltCalendarLink}</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,125 @@
+RECREATE Objecttype learner_role__v.learner_role__v (
+   label('Learner Role'),
+   label_plural('Learner Roles'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield allow_dynamic_enrollment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dynamic_enrollment_configuration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield employee_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield job_level__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield job_title__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield learner_homepage_card_image__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield learner_homepage_card_image_unbound__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owning_department__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owning_organization__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owning_site__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield owning_sub_department__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield retirement_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield retirement_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield smartmatch_configuration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield smartmatch_enabled__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

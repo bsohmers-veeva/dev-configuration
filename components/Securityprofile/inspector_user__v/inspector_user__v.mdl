@@ -1,0 +1,6 @@
+RECREATE Securityprofile inspector_user__v (
+   label('Inspector User'),
+   active(true),
+   description('Security profile with base permissions to view Inspections and associated Inspection Requests. The system used this security profile when automatically creating users.'),
+   permission_sets('inspector_permissions__v')
+);

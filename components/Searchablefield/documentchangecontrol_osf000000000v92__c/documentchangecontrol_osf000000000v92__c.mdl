@@ -1,0 +1,7 @@
+RECREATE Searchablefield documentchangecontrol_osf000000000v92__c (
+   label(),
+   active(true),
+   field('Field.status__v'),
+   object('Object.document_change_control__v'),
+   required(true)
+);

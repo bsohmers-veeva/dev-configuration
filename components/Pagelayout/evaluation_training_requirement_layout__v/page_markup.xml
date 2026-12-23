@@ -1,0 +1,124 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.training_requirement__v.evaluation_training_requirement__v">
+    <vault:page label="Evaluation Training Requirement Overview" name="evaluation_tr_overview__c">
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="name__v" />
+                <vault:field reference="description__v" />
+                <vault:field reference="learning_objective__v" />
+                <vault:field reference="estimated_time_minutes__v" />
+                <vault:field reference="learner_homepage_card_image__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Evaluation Training Requirement Owners" name="evaluation_tr_owners__c">
+        <vault:section title="Ownership Details" name="ownership_details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="owning_organization__v" />
+                <vault:field reference="owning_site__v" />
+                <vault:field reference="owning_department__v" />
+                <vault:field reference="owning_sub_department__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Evaluation Training Requirement Struct." name="evaluation_tr_structure__c">
+        <vault:section title="Curricula" name="curricula__c">
+            <vault:relatedObject relationship="training_requirement_curriculums__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="curriculum__vr.name__v" width="200px" />
+                <vault:field reference="curriculum__vr.description__v" width="200px" />
+                <vault:field reference="curriculum__vr.state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Evaluation Training Requirement Options" name="evaluation_tr_options__c">
+        <vault:section title="Evaluation Checklist" name="evaluation_checklist__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="evaluation_design__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Duration" name="duration__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="duration__v" />
+                <vault:field reference="duration_unit__v" />
+                <vault:field reference="initial_duration__v" />
+                <vault:field reference="initial_duration_unit__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Quiz" name="quiz__c">
+            <vault:detailform type="One-Column">
+                <vault:control reference="training_impact_alert_quiz__v" name="training_impact_alert_quiz__c" />
+                <vault:field reference="require_quiz__v" />
+                <vault:field reference="quiz_design__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Recurrence" name="recurrence__c">
+            <vault:detailform type="One-Column">
+                <vault:control reference="training_impact_alert_recurrence__v" name="training_impact_alert_recurrence__c" />
+                <vault:field reference="is_recurring__v" />
+                <vault:field reference="recurrence_type__v" />
+                <vault:field reference="recurrence_based_on__v" />
+                <vault:field reference="recurrence__v" />
+                <vault:field reference="recurrence_unit__v" />
+                <vault:field reference="next_training_date_recurrence__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Self-Enrollment" name="self_enrollment__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="allow_self_enrollment__v" />
+                <vault:field reference="completion_credit_if_completed_via__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Evaluation Training Requirement Rules" name="evaluation_tr_rules__c">
+        <vault:section title="Substitute Training Rules" name="substitute_rule_section_control__c" reference="substitute_rule_section_control__v" />
+        <vault:section title="Prerequisite Training Rules" name="prerequisite_rule_section_control__c" reference="prerequisite_rule_section_control__v" />
+    </vault:page>
+    <vault:page label="Evaluation Training Assignment Mgmt." name="evaluation_ta_management__c">
+        <vault:section title="Training Assignments" name="training_assignments__c">
+            <vault:relatedObject relationship="training_assignments__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="object_type__v" width="200px" />
+                <vault:field reference="learner__v" width="200px" />
+                <vault:field reference="department__v" width="200px" />
+                <vault:field reference="due_date__v" width="200px" />
+                <vault:field reference="completion_date__v" width="200px" />
+                <vault:field reference="creation_source__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Direct Assignment Requests" name="direct_assignment_requests__c">
+            <vault:relatedObject relationship="direct_assignment_requests__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="due_date__v" width="200px" />
+                <vault:field reference="learner__v" width="200px" />
+                <vault:field reference="reason__v" width="200px" />
+                <vault:field reference="requested_by__v" width="200px" />
+                <vault:field reference="training_requirement__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Facilitated Training Requests" name="facilitated_training_requests__c">
+            <vault:relatedObject relationship="facilitated_training_requests__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="reason__v" width="200px" />
+                <vault:field reference="training_requirement__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="id" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="external_id__v" />
+                <vault:spacer />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

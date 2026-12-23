@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate generate_merged_pdf_document_success__v (
+   label('Generate Merged PDF Document Success'),
+   active(true),
+   description('Notification template notifying users that the merged PDF document was created successfully.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('The Generate Merged PDF Document action completed successfully'),
+   notification('The Generate Merged PDF Document action for ${docName} completed successfully.'),
+   email_body('${notificationMessage}'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

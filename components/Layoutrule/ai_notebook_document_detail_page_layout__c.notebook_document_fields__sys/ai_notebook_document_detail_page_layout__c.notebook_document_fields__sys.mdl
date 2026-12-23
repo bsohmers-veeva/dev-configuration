@@ -1,0 +1,15 @@
+RECREATE Layoutrule ai_notebook_document_detail_page_layout__c.notebook_document_fields__sys (
+   active(true),
+   description('Make document required and status read-only on the AI Notebook Document detail page'),
+   displayed_as_readonly_fields('status__v'),
+   displayed_as_required_fields('document__sys'),
+   expression('true'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections(),
+   hide_layout(false),
+   label('Notebook Document Fields'),
+   order(100)
+);

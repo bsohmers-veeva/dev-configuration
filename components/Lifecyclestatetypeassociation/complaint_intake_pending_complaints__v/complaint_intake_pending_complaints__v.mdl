@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation complaint_intake_pending_complaints__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.complaint_intake_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.pending_complaints_state__v'),
+   state_type('Lifecyclestatetype.pending_complaints_state_type__v')
+);

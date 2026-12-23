@@ -1,0 +1,15 @@
+RECREATE Notificationtemplate qms_proposed_audit_job_max_records__v (
+   label('QMS Create Proposed Audits Limit Warning'),
+   active(true),
+   description('Notification sent to the executing user of the Create Proposed Audits action when the job attempts to create more than the allowed number of propose audits per job.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Create Proposed Audits Job Exceeded Proposed Audits Per Job Limit'),
+   notification('
+       <p>The job you requested to Create Proposed Audits attempted to create ${Custom.numberOfOrganizationsMatched} Proposed Audit Records. This exceeds the allowed ${Custom.maxRecordsPerJob} organization records per job.</p>
+       <p>The job attempted to create the first ${Custom.maxRecordsPerJob} Proposed Audits Records. Please re-execute the action to create the remaining proposed audits.</p>
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,14 @@
+RECREATE Page study_training_my_study_team_page__v (
+   label('Veeva Study Training: My Study Team Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('study_training_my_study_team_page__v'),
+   description('This page provides visibility into the training status of Study team members.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.myteampage.page.MyTeamPageController'),
+   url_path_name('my-study-team')
+);

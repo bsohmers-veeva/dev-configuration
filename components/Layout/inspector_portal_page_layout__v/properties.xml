@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layoutProperties xmlns="https://www.veevavault.com/schema/vault-sdk/view-model" version="3">
+    <propertyDefinition name="titleField" label="Title Field" description="Field to display as a Title for Audits in the Inspector Portal page.">
+        <dataType type="Component" required="true">
+            <componentType value="Object.Field"/>
+        </dataType>
+        <editor>
+            <control reference="inspector_portal_title_editor_control__v">
+                <property name="objectName" value="Object.audit__qdm"/>
+            </control>
+        </editor>
+    </propertyDefinition>
+    <propertyDefinition name="summaryFields" label="Summary Fields" description="Fields to display to summarize Audits in the Inspector Portal page.">
+        <dataType type="Component" required="true" multiValue="List">
+            <componentType value="Object.Field"/>
+        </dataType>
+        <editor>
+            <control reference="inspector_portal_summary_editor_control__v">
+                <property name="objectName" value="Object.audit__qdm"/>
+            </control>
+        </editor>
+    </propertyDefinition>
+</layoutProperties>

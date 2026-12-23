@@ -1,0 +1,14 @@
+RECREATE Page qdocs_ext_collab_doc_download_page__v (
+   label('QualityDocs External Collaborator Document Download Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('qdocs_ext_collab_doc_download_page__v'),
+   description('The QualityDocs External Collaborator Document Download Page enables external collaborators participating in workflows to download documents they collaborate on.'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qualitydocs.externalcollaboration.page.QDocsExtCollabDocDownloadPageController'),
+   url_path_name('ext-collab-doc-download')
+);

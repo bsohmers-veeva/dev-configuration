@@ -1,0 +1,7 @@
+RECREATE Checklisttype internal_audit_checklisttype__v (
+   label('Internal Audit Checklist Type'),
+   active(true),
+   target_object('Object.audit__qdm'),
+   target_object_type('Objecttype.audit__qdm.internal_audit__qdm'),
+   version_controlled(false)
+);

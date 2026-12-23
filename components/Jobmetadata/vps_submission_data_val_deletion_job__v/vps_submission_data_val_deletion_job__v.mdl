@@ -1,0 +1,12 @@
+RECREATE Jobmetadata vps_submission_data_val_deletion_job__v (
+   label('VPS: Adverse Event Report Validation Deletion'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Deletes inactive Adverse Event Report Validation records older than 1 day.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.surveillance.submission.documentgeneration.datavalidation.jobs.SubmissionDataValidationDeletionJob'),
+   queue(),
+   single_instance_states('running'),
+   timeout_duration()
+);

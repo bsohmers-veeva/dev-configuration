@@ -1,0 +1,41 @@
+RECREATE Agent batch_release_test_agent__c (
+   label('Batch Release Test Agent'),
+   active(true),
+   agent_user('[agent]batch_release_test_agent__c'),
+   class('Agentclass.com.veeva.vault.system.agent.BaseObjectAgent'),
+   description('Test Agent'),
+   document_type(),
+   model_level('ADVANCED'),
+   object('Object.quality_batch__v'),
+   object_type('Objecttype.quality_batch__v.batch__c'),
+   objective('looks at input batch and output batch records and build a batch genealogy table.'),
+   supplemental_objective(),
+   Agentaction batch_genealogy_table__c(
+      label('Batch Genealogy Table'),
+      active(true),
+      api_access(false),
+      description('This will generate a batch genealogy table'),
+      hide_in_chat(),
+      instructions('The input batch section contains the batches that were used to make this batch and the output batch section contains the batches that were produced by this batch. Recursively look up all input batches and output batches and generate a table with all batches with their ${manufacture_date__v} and.${material__vr.name__v}'),
+      supplemental_instructions(),
+      support_chat(true),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   ),
+   Agentcontext batch__c(
+      label('Batch'),
+      active(true),
+      always_include(true),
+      context_configuration(@Agentcontext.batch__c.context_configuration.xml),
+      context_type('Aicontexttype.object_data__sys'),
+      description('Batch Data')
+   ),
+   Agentcontext genealogy_data__c(
+      label('Genealogy Data'),
+      active(true),
+      always_include(true),
+      context_configuration(@Agentcontext.genealogy_data__c.context_configuration.xml),
+      context_type('Aicontexttype.object_data__sys'),
+      description()
+   )
+);

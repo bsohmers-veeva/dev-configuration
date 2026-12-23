@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="task">
+        <vwf:label>Commit Changes</vwf:label>
+        <vwf:hideHomePageLink>false</vwf:hideHomePageLink>
+        <vwf:controls>
+            <vwf:control name="select_the_commit_changes_verdict_the__c" label="Select the 'Commit Changes' verdict, then supply a Change Reason and eSignature, to commit your changes." type="instructions">
+                <vwf:instructions>Select the 'Commit Changes' verdict, then supply a Change Reason and eSignature, to commit your changes.</vwf:instructions>
+            </vwf:control>
+            <vwf:control name="verdict_public_key__c" type="verdict">
+                <vwf:verdict label="Commit Changes" name="verdict_commit_changes__c">
+                    <vwf:comment label="Comments" required="false" />
+                    <vwf:esig name="esig_0__c" />
+                </vwf:verdict>
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+    <vwf:assignment participant="workflow_initiator__v" excludeowner="false" />
+    <vwf:assignmentType type="every" />
+    <vwf:notifications />
+    <vwf:reminders />
+    <vwf:recordWorkflowActions>
+        <vwf:recordWorkflowAction reference="Recordworkflowaction.com.veeva.vault.app.quality.lims.actions.LabResultChangeSvo" />
+    </vwf:recordWorkflowActions>
+    <vwf:completeWithoutViewing value="true" />
+    <vwf:taskRequirement requirement="required" />
+</vwf:stepdetails>

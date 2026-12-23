@@ -1,0 +1,10 @@
+RECREATE Qualitybatchroleassignment disposition_check_owner__v (
+   label('Disposition Check Owner'),
+   active(true),
+   assigned_lifecyclerole(),
+   eligible_lifecyclerole(),
+   object('Object.batch_disposition_check_task__v'),
+   objectlifecycle('Objectlifecycle.batch_disposition_check_task_lifecycle__v'),
+   single_user_role(true),
+   user_field('Field.assigned_to__v')
+);

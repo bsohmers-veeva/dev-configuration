@@ -1,0 +1,9 @@
+RECREATE Objectvalidation contact_information__v.contact_or_organization__v (
+   label('Contact or Organization'),
+   active(true),
+   expression('Or(Not(IsBlank(organization__vr.name__v)), Not(IsBlank(person__vr.name__v)))'),
+   description(),
+   error_message('At least one of Person or Organization is required.'),
+   error_location('person__v',
+      'organization__v')
+);

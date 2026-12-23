@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate scn_processing_failed__v (
+   label('Supplier Change Notification: Failed'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Supplier Change Notification: Processing Failed'),
+   notification('
+       <p>Unable to create Supplier Change Notification Record for Email Record <a href="${Custom.emailRecordLink}">${Custom.emailRecordName}</a> due to the following error:</p>
+       <p>${Custom.errorMessage}</p>
+       <p>To reprocess the email, please navigate to <a href="${Custom.emailRecordLink}">${Custom.emailRecordName}</a> and execute the action to reprocess.</p>
+   '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

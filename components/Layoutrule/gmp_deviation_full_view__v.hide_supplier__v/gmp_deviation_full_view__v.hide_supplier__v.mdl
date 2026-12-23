@@ -1,0 +1,15 @@
+RECREATE Layoutrule gmp_deviation_full_view__v.hide_supplier__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('internalexternal__v != ''external__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('supplier__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Supplier'),
+   order(400)
+);

@@ -1,0 +1,18 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.learner_role_dep_user_role_setup__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="learner_role__v" />
+            <vault:field reference="learner_role_dependency__v" />
+            <vault:field reference="learner_role_person__v" />
+            <vault:field reference="user_role_setup__v" />
+            <vault:field reference="user__v" />
+            <vault:field reference="user_role__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

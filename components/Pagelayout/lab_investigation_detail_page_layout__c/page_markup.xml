@@ -1,0 +1,76 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.lab_investigation__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="additional_lab_testing_summary__v" />
+            <vault:field reference="amendment_date__v" />
+            <vault:field reference="calculation_comment__v" />
+            <vault:field reference="cancellation_reason_justification__v" />
+            <vault:field reference="capa_plan_summary__v" />
+            <vault:field reference="collaborate_externally__v" />
+            <vault:field reference="comments__v" />
+            <vault:field reference="completed_lab_investigation__v" />
+            <vault:field reference="correct_calculations__v" />
+            <vault:field reference="correct_procedure__v" />
+            <vault:field reference="correct_raw_data__v" />
+            <vault:field reference="correct_sample1__v" />
+            <vault:field reference="date_closed__v" />
+            <vault:field reference="date_occurred__v" />
+            <vault:field reference="department__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="distributed_batch_impact__v" />
+            <vault:field reference="documentation_review_results__v" />
+            <vault:field reference="due_date__v" />
+            <vault:field reference="effectiveness_check_plan__v" />
+            <vault:field reference="existing_sample_retested__v" />
+            <vault:field reference="expiration_date_ok__v" />
+            <vault:field reference="external_collaborator__v" />
+            <vault:field reference="impact__v" />
+            <vault:field reference="impact_analysis__v" />
+            <vault:field reference="impacted_areas__v" />
+            <vault:field reference="incorrect_procedure__v" />
+            <vault:field reference="initial_investigation_results_summary__v" />
+            <vault:field reference="instrument_comment__v" />
+            <vault:field reference="instrument_performed_to_specification__v" />
+            <vault:field reference="lab_investigation_conclusion__v" />
+            <vault:field reference="method_number__v" />
+            <vault:field reference="original_due_date__v" />
+            <vault:field reference="owner__v" />
+            <vault:field reference="owning_facility__v" />
+            <vault:field reference="phase_2_investigation_results_summary__v" />
+            <vault:field reference="phase_ii_classification__v" />
+            <vault:field reference="previous_occurrence__v" />
+            <vault:field reference="priority__v" />
+            <vault:field reference="procedure_comment__v" />
+            <vault:field reference="product_type__v" />
+            <vault:field reference="record_check_result__v" />
+            <vault:field reference="related_issue_escalation__v" />
+            <vault:field reference="require_deviation__v" />
+            <vault:field reference="require_effectiveness_check__v" />
+            <vault:field reference="sample_comment__v" />
+            <vault:field reference="sample_type__v" />
+            <vault:field reference="sampling_procedures_review_completed__v" />
+            <vault:field reference="severity__v" />
+            <vault:field reference="times_in_initiated__v" />
+            <vault:field reference="title__v" />
+            <vault:field reference="trend_review__v" />
+            <vault:field reference="record_check_result_state__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+</vault:page>

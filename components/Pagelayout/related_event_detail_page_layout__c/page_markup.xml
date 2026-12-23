@@ -1,0 +1,21 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.related_event__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="related_complaint__v" />
+            <vault:field reference="related_event_type__v" />
+            <vault:field reference="related_quality_event__v" />
+            <vault:field reference="source_complaint__v" />
+            <vault:field reference="source_quality_event__v" />
+            <vault:field reference="qms_rec_rel_nature__v" />
+            <vault:field reference="recip_auto_error__v" />
+            <vault:field reference="reciprocal_link_id__v" />
+            <vault:field reference="record_check_result__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

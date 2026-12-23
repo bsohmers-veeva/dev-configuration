@@ -1,0 +1,21 @@
+RECREATE Picklist group_types__sys (
+   label('Group Types'),
+   active(true),
+   Picklistentry user_managed__sys(
+      value('User Managed'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry system_managed__sys(
+      value('System Managed'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry auto_managed__sys(
+      value('Auto Managed'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

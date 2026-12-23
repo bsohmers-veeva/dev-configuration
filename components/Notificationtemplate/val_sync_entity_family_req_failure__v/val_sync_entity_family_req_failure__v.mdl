@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_sync_entity_family_req_failure__v (
+   label('Val Sync Entity Family Req Failure'),
+   active(true),
+   description('The notification sent to a user after a Requirement that is required for some Entity Family failed to sync with Entities in that same Entity Family.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_requirement_svo__v'),
+   subject('The job to synchronize requirement ${Custom.ValTriggeringRequirementLink} across entity family ${Custom.ValEntityFamilyLink} failed.'),
+   notification('<p>The job to synchronize requirement ${Custom.ValTriggeringRequirementLink} across entity family ${Custom.ValEntityFamilyLink} failed.</p><p>${Custom.ValNewReqEntVerCount} requirement entity version records could not be created. <a href="${Custom.ValErrorLogDownloadLink}">Download</a> the error log file.</p>'),
+   email_body('<p>The job to synchronize requirement ${Custom.ValTriggeringRequirementLink} across entity family ${Custom.ValEntityFamilyLink} failed.</p><p>${Custom.ValNewReqEntVerCount} requirement entity version records could not be created. <a href="${Custom.ValErrorLogDownloadLink}">Download</a> the error log file.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

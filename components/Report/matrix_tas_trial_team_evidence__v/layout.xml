@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveFields>false</vrp:showInactiveFields>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="join_ref_3__v.person__sys.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="curriculum__v.curriculum__v.study__v" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="join_ref_1__v.assignment_detail__v.learner_role__v" type="documentProperty" index="2" columnWidth="211" />
+        <vrp:column key="join_ref_2__v.training_assignment__v.name__v" type="documentProperty" index="3" columnWidth="200" />
+        <vrp:column key="join_ref_2__v.training_assignment__v.object_type__v" type="documentProperty" index="4" columnWidth="292" />
+        <vrp:column key="join_ref_2__v.training_assignment__v.state__v" type="documentProperty" index="5" columnWidth="233" />
+        <vrp:column key="join_ref_2__v.training_assignment__v.assigned_date__v" type="documentProperty" index="6" columnWidth="232" />
+        <vrp:column key="join_ref_2__v.training_assignment__v.due_date__v" type="documentProperty" index="7" columnWidth="204" />
+        <vrp:column key="join_ref_2__v.training_assignment__v.completion_date__v" type="documentProperty" index="8" columnWidth="243" />
+        <vrp:column key="join_ref_2__v.training_assignment__v.completion_source__v" type="documentProperty" index="9" columnWidth="257" />
+        <vrp:column key="join_ref_4__v.training_content_set_doc__v___document__v.name__v" type="documentProperty" index="10" columnWidth="200" />
+        <vrp:column key="join_ref_4__v.training_content_set_doc__v___document__v.title__v" type="documentProperty" index="11" columnWidth="155" />
+        <vrp:column key="join_ref_4__v.training_content_set_doc__v___document__v.doc_version__v" type="documentProperty" index="12" columnWidth="155" />
+        <vrp:column key="join_ref_4__v.training_content_set_doc__v___document__v.document_number__v" type="documentProperty" index="14" columnWidth="200" />
+        <vrp:column key="join_ref_4__v.training_content_set_doc__v___document__v.source_document_name__v" type="documentProperty" index="15" columnWidth="228" />
+        <vrp:column key="join_ref_4__v.training_content_set_doc__v___document__v.source_document_number__v" type="documentProperty" index="16" columnWidth="183" />
+    </vrp:columns>
+</vrp:reportFormat>

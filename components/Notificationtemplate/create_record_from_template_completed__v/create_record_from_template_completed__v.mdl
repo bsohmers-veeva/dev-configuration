@@ -1,0 +1,21 @@
+RECREATE Notificationtemplate create_record_from_template_completed__v (
+   label('Create Record from Template Job Complete'),
+   active(true),
+   description('Notification sent after the Create Record from Template Job completes containing the results of the action.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Created Record From Template Job for ${Custom.objectName} Completed'),
+   notification('
+       <p>The Create Record from Template Job has completed:</p>
+       <ul>
+           <li>Created Records: ${Custom.recordsCreatedCount}</li>
+           <li>Skipped Records: ${Custom.recordsSkipped}</li>
+           <li>Failed Records: ${Custom.recordsFailed}</li>
+       </ul>
+       <p>Job Log can be accessed here: ${Custom.jobLog}</p>
+       The following records failed to create: ${Custom.recordFailures}
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

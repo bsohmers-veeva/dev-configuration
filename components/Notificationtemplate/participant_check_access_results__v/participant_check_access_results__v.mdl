@@ -1,0 +1,18 @@
+RECREATE Notificationtemplate participant_check_access_results__v (
+   label('Participant Check Access Results'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Participant Access Check Results'),
+   notification('<b><p>${total_access_violation_users__sys} users have insufficient document role membership</p></b>
+<p><b>Participant Group: ${participant_group__sys}</b><br/>
+<b>Application Roles: ${application_roles__sys}</b><br/>
+<ul>
+${user_access_violation_messages__sys}
+</ul>
+</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

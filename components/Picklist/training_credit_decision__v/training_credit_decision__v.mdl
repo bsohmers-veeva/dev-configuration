@@ -1,0 +1,16 @@
+RECREATE Picklist training_credit_decision__v (
+   label('Training Credit Decision'),
+   active(true),
+   Picklistentry grant_completion_credit__v(
+      value('Grant Completion Credit'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry do_not_grant_completion_credit__v(
+      value('Do not Grant Completion Credit'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

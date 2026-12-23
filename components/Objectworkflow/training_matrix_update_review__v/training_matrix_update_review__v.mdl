@@ -1,0 +1,87 @@
+RECREATE Objectworkflow training_matrix_update_review__v (
+   label('Training Matrix Update Review'),
+   active(true),
+   object_lifecycles('Objectlifecycle.training_matrix_update_lifecycle__v'),
+   document_content_lifecycle(),
+   record_content_lifecycle(),
+   description('Workflow used for the Training Matrix Update review process.'),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('One'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep change_state_accepted__c(
+      label('Change State: Accepted'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.notify_owner_matrix_review_complete__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_accepted__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_state_in_review__c(
+      label('Change State: In Review'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.review__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_in_review__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_state_rejected__c(
+      label('Change State: Rejected'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.notify_owner_matrix_review_complete__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_rejected__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep notify_owner_matrix_review_complete__c(
+      label('Notify Owner of Matrix Review Completion'),
+      type('notification'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.notify_owner_matrix_review_complete__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep review__c(
+      label('Review'),
+      type('usertask'),
+      next_steps('Objectworkflowstep.verdict_accept_or_reject__c'),
+      tags('Approved',
+         'Rejected'),
+      step_detail(@Objectworkflowstep.review__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.change_state_in_review__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep verdict_accept_or_reject__c(
+      label('Verdict: Accept or Reject'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.verdict_accept_or_reject__c.step_detail.xml),
+      description()
+   )
+);

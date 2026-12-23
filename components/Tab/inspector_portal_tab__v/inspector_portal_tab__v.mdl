@@ -1,0 +1,12 @@
+RECREATE Tab inspector_portal_tab__v (
+   active(false),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Inspector Portal'),
+   modal_create_record(false),
+   order(700),
+   page('Page.inspector_portal_page__v'),
+   parent(),
+   prevent_create(false),
+   url('https://${Vault.domain}/ui/#app/page/${Page.url_path_name}')
+);

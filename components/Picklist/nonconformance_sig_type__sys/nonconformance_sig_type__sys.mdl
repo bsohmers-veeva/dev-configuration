@@ -1,0 +1,6 @@
+RECREATE Picklist nonconformance_sig_type__sys (
+   label('Nonconformance Signature Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,28 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.quality_document_retention_schedule__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="last_initiated_by__sys" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+            <vault:field reference="error_not_started_reason__v" />
+            <vault:field reference="quality_retention_schedule__v" />
+            <vault:field reference="ready_for_archival__v" />
+            <vault:field reference="retention_end_date__v" />
+            <vault:field reference="retention_period_in_years__v" />
+            <vault:field reference="retention_start_date__v" />
+            <vault:field reference="target_document__v" />
+            <vault:field reference="targeted_for_archival__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

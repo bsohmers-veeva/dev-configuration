@@ -1,0 +1,21 @@
+RECREATE Picklist impacted_areas__v (
+   label('Impacted Areas'),
+   active(true),
+   Picklistentry regulatory__v(
+      value('Regulatory'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry additional_lots__v(
+      value('Additional Lots'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry validation__v(
+      value('Validation'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,14 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.study_site__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="study_country__v" />
+            <vault:field reference="study__v" />
+            <vault:field reference="organization__v" />
+            <vault:field reference="country__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

@@ -1,0 +1,15 @@
+RECREATE Notificationtemplate study_training_matrix_extract_failure__v (
+   label('Study Training Matrix Extract Failure'),
+   active(true),
+   description('Study Training Matrix Extract job failure template.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Study Training Matrix Extract completed with error'),
+   notification('
+       <p>Failed to extract matrix configuration: ${Custom.studyList}.</p>
+       <p>Job Log can be accessed <a href="${Custom.downloadUrl}">here</a></p>
+   '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

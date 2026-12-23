@@ -1,0 +1,15 @@
+RECREATE Layoutrule eff_check_detail_layout_full_view__v.hide_deviation__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('IsBlank(deviation__vr.name__v)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('deviation__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Deviation'),
+   order(900)
+);

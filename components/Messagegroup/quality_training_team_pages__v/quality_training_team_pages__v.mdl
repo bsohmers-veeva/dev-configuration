@@ -1,0 +1,544 @@
+RECREATE Messagegroup quality_training_team_pages__v (
+   label('Quality Training Team Pages'),
+   active(true),
+   Message action_to_be_completed__v(
+      label(),
+      active(true),
+      default_value('Action to be Completed'),
+      system_managed(true)
+   ),
+   Message add_designees__v(
+      label(),
+      active(true),
+      default_value('Add Designees'),
+      system_managed(true)
+   ),
+   Message add_direct_reports__v(
+      label(),
+      active(true),
+      default_value('Add Direct Reports'),
+      system_managed(true)
+   ),
+   Message add_info_for_documentation__v(
+      label(),
+      active(true),
+      default_value('Add additional information for documentation'),
+      system_managed(true)
+   ),
+   Message add_learner_roles__v(
+      label(),
+      active(true),
+      default_value('Add Learner Roles'),
+      system_managed(true)
+   ),
+   Message assignments_marked_as_completed__v(
+      label(),
+      active(true),
+      default_value('Your Training Assignments have been marked as completed'),
+      system_managed(true)
+   ),
+   Message btc_direct_assignment_reason__v(
+      label(),
+      active(true),
+      default_value('Created by system due to ${reason}'),
+      system_managed(true)
+   ),
+   Message clear_filters__v(
+      label(),
+      active(true),
+      default_value('Clear percentage filters to Add/Remove ${itemName}'),
+      system_managed(true)
+   ),
+   Message clone_learner_roles_to__v(
+      label(),
+      active(true),
+      default_value('Clone ${learnerName}''s Learner Roles to'),
+      system_managed(true)
+   ),
+   Message complete_ta_for_learner__v(
+      label(),
+      active(true),
+      default_value('${numOfTa} Training Assignments will be completed for ${numOfLearners} Learners'),
+      system_managed(true)
+   ),
+   Message completion_documentation__v(
+      label(),
+      active(true),
+      default_value('Completion Documentation'),
+      system_managed(true)
+   ),
+   Message create_person_into_circular_chain__v(
+      label(),
+      active(true),
+      default_value('${personLabel} ${personName} could not be created because their ${managerLabel} is in a circular chain of ${managerLabel} references: ${circularChain}'),
+      system_managed(true)
+   ),
+   Message curriculum_completion__v(
+      label(),
+      active(true),
+      default_value('Curriculum Completion'),
+      system_managed(true)
+   ),
+   Message curriculum_limit__v(
+      label(),
+      active(true),
+      default_value('Curriculum Limit'),
+      system_managed(true)
+   ),
+   Message designee_already_exists__v(
+      label(),
+      active(true),
+      default_value('Person is already a Training Designee for this Manager Position'),
+      system_managed(true)
+   ),
+   Message designee_limit__v(
+      label(),
+      active(true),
+      default_value('Limit of ${limit} Designees has been reached'),
+      system_managed(true)
+   ),
+   Message designees__v(
+      label(),
+      active(true),
+      default_value('Designees'),
+      system_managed(true)
+   ),
+   Message direct_assignment_will_be_created__v(
+      label(),
+      active(true),
+      default_value('Direct Assignment will be created'),
+      system_managed(true)
+   ),
+   Message direct_report_limit__v(
+      label(),
+      active(true),
+      default_value('Direct Report Limit'),
+      system_managed(true)
+   ),
+   Message direct_reports__v(
+      label(),
+      active(true),
+      default_value('Direct Reports'),
+      system_managed(true)
+   ),
+   Message direct_reports_count__v(
+      label(),
+      active(true),
+      default_value('${directReportCount} Direct Report(s)'),
+      system_managed(true)
+   ),
+   Message disable_ta_checkbox_cell__v(
+      label(),
+      active(true),
+      default_value('This Training Assignment is not possible to complete with this method.'),
+      system_managed(true)
+   ),
+   Message discard_unsaved_changes__v(
+      label(),
+      active(true),
+      default_value('Leaving this page will discard all unsaved changes.'),
+      system_managed(true)
+   ),
+   Message dynamic_enrollment_checkbox__v(
+      label(),
+      active(true),
+      default_value('Dynamically Enrolled Learner Roles cannot be edited'),
+      system_managed(true)
+   ),
+   Message eligible_learners__v(
+      label(),
+      active(true),
+      default_value('Eligible Learners'),
+      system_managed(true)
+   ),
+   Message exceeds_limit_message__v(
+      label(),
+      active(true),
+      default_value('There are more than ${itemCount} ${item} for the selected Direct Reports. Only the first ${itemCount} ${item} will be displayed.'),
+      system_managed(true)
+   ),
+   Message hundred_file_limit__v(
+      label(),
+      active(true),
+      default_value('Up to 100 files can be selected'),
+      system_managed(true)
+   ),
+   Message hundred_file_limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('You have exceeded the 100 file limit'),
+      system_managed(true)
+   ),
+   Message indirect_reports_count__v(
+      label(),
+      active(true),
+      default_value('${indirectReportCount} in Organization'),
+      system_managed(true)
+   ),
+   Message individual__v(
+      label(),
+      active(true),
+      default_value('Individual'),
+      system_managed(true)
+   ),
+   Message individual_training_assignments__v(
+      label(),
+      active(true),
+      default_value('Individual Training Assignments'),
+      system_managed(true)
+   ),
+   Message ineligible_learners__v(
+      label(),
+      active(true),
+      default_value('Ineligible Learners'),
+      system_managed(true)
+   ),
+   Message learner_role_limit__v(
+      label(),
+      active(true),
+      default_value('Learner Role Limit'),
+      system_managed(true)
+   ),
+   Message learner_training_completions_error__v(
+      label(),
+      active(true),
+      default_value('${learnerName}: Failed to mark completion for ${numErrors} Training Requirement(s)'),
+      system_managed(true)
+   ),
+   Message manage_learner_training__v(
+      label(),
+      active(true),
+      default_value('Manage Learner Training'),
+      system_managed(true)
+   ),
+   Message mark_completions_reach_learner_limit__v(
+      label(),
+      active(true),
+      default_value('Up to ${learnersLimit} Learners can be processed in a single Bulk Completion. Deselect Learners to continue.'),
+      system_managed(true)
+   ),
+   Message mark_training_as_completed__v(
+      label(),
+      active(true),
+      default_value('Mark Training as Completed'),
+      system_managed(true)
+   ),
+   Message mark_training_completions__v(
+      label(),
+      active(true),
+      default_value('Mark Training Completions'),
+      system_managed(true)
+   ),
+   Message mark_training_completions_disabled__v(
+      label(),
+      active(true),
+      default_value('Select Learners before Marking Training Completions'),
+      system_managed(true)
+   ),
+   Message no_eligible_learners__v(
+      label(),
+      active(true),
+      default_value('You Have No Eligible Learners'),
+      system_managed(true)
+   ),
+   Message no_eligible_nudge__v(
+      label(),
+      active(true),
+      default_value('There are no eligible learners to nudge.'),
+      system_managed(true)
+   ),
+   Message no_ineligible_learners__v(
+      label(),
+      active(true),
+      default_value('You Have No Ineligible Learners'),
+      system_managed(true)
+   ),
+   Message nudge_confirmation_managers_omitted__v(
+      label(),
+      active(true),
+      default_value('This action will send a nudge to the selected learners.'),
+      system_managed(true)
+   ),
+   Message nudge_confirmation_message__v(
+      label(),
+      active(true),
+      default_value('This action will send a nudge to the selected teams. Managers will receive a separate notification that reports have received it.'),
+      system_managed(true)
+   ),
+   Message nudge_confirmation_message_learners__v(
+      label(),
+      active(true),
+      default_value('This action will send a nudge to the selected learners. Managers will receive a separate notification that reports have received it.'),
+      system_managed(true)
+   ),
+   Message nudge_exceeds_limit__v(
+      label(),
+      active(true),
+      default_value('This nudge exceeds the limit of ${limit} recipients. This action will only nudge your direct reports. Managers will be informed of their reports'' open assignments.'),
+      system_managed(true)
+   ),
+   Message nudge_learner_recipients_count__v(
+      label(),
+      active(true),
+      default_value('${learnersCount} learner(s) will be notified'),
+      system_managed(true)
+   ),
+   Message nudge_learner_recipients_count_filtered__v(
+      label(),
+      active(true),
+      default_value('Up to ${learnersCount} learner(s) will be notified'),
+      system_managed(true)
+   ),
+   Message nudge_people_no_users__v(
+      label(),
+      active(true),
+      default_value('People who do not have Users will not be notified.'),
+      system_managed(true)
+   ),
+   Message nudge_people_no_users_count__v(
+      label(),
+      active(true),
+      default_value('${count} person(s) do not have Users and will not be notified.'),
+      system_managed(true)
+   ),
+   Message nudge_people_no_users_count_filtered__v(
+      label(),
+      active(true),
+      default_value('Up to ${count} person(s) do not have Users and will not be notified.'),
+      system_managed(true)
+   ),
+   Message nudge_queued_successfully__v(
+      label(),
+      active(true),
+      default_value('Nudge has been queued successfully.'),
+      system_managed(true)
+   ),
+   Message nudge_recipients_count__v(
+      label(),
+      active(true),
+      default_value('${learnersCount} learner(s) and ${managersCount} manager(s) will be notified'),
+      system_managed(true)
+   ),
+   Message nudge_recipients_count_filtered__v(
+      label(),
+      active(true),
+      default_value('Up to ${learnersCount} learner(s) and ${managersCount} manager(s) will be notified'),
+      system_managed(true)
+   ),
+   Message nudge_send_error__v(
+      label(),
+      active(true),
+      default_value('An error occurred when trying to send a Nudge.'),
+      system_managed(true)
+   ),
+   Message nudge_summary_learner_msg_no_filter__v(
+      label(),
+      active(true),
+      default_value('The following nudge message will be sent to all learners who are listed below.'),
+      system_managed(true)
+   ),
+   Message nudge_summary_learner_msg_one_filter__v(
+      label(),
+      active(true),
+      default_value('The following nudge message will be sent to all learners with ${dueDateFilter} training, who are listed below.'),
+      system_managed(true)
+   ),
+   Message nudge_summary_learner_msg_three_filters__v(
+      label(),
+      active(true),
+      default_value('The following nudge message will be sent to all learners with ${dueDateFilter1}, ${dueDateFilter2}, and ${dueDateFilter3} training, who are listed below.'),
+      system_managed(true)
+   ),
+   Message nudge_summary_learner_msg_two_filters__v(
+      label(),
+      active(true),
+      default_value('The following nudge message will be sent to all learners with ${dueDateFilter1} and ${dueDateFilter2} training, who are listed below.'),
+      system_managed(true)
+   ),
+   Message nudge_summary_manager_msg_no_filter__v(
+      label(),
+      active(true),
+      default_value('Managers of nudged learners will be notified with a summary message.'),
+      system_managed(true)
+   ),
+   Message nudge_summary_manager_msg_one_filter__v(
+      label(),
+      active(true),
+      default_value('Managers of nudged learners with ${dueDateFilter} training will be notified with a summary message.'),
+      system_managed(true)
+   ),
+   Message nudge_summary_manager_msg_three_filters__v(
+      label(),
+      active(true),
+      default_value('Managers of nudged learners with ${dueDateFilter1}, ${dueDateFilter2}, and ${dueDateFilter3} training will be notified with a summary message.'),
+      system_managed(true)
+   ),
+   Message nudge_summary_manager_msg_two_filters__v(
+      label(),
+      active(true),
+      default_value('Managers of nudged learners with ${dueDateFilter1} and ${dueDateFilter2} training will be notified with a summary message.'),
+      system_managed(true)
+   ),
+   Message nudge_summary_title_no_filter__v(
+      label(),
+      active(true),
+      default_value('Nudge Learners'),
+      system_managed(true)
+   ),
+   Message nudge_summary_title_one_filter__v(
+      label(),
+      active(true),
+      default_value('Nudge Learners with ${dueDateFilter} Training'),
+      system_managed(true)
+   ),
+   Message nudge_summary_title_three_filters__v(
+      label(),
+      active(true),
+      default_value('Nudge Learners with ${dueDateFilter1}, ${dueDateFilter2}, and ${dueDateFilter3} Training'),
+      system_managed(true)
+   ),
+   Message nudge_summary_title_two_filters__v(
+      label(),
+      active(true),
+      default_value('Nudge Learners with ${dueDateFilter1} and ${dueDateFilter2} Training'),
+      system_managed(true)
+   ),
+   Message org_view_team_label__v(
+      label(),
+      active(true),
+      default_value('${name}''s Team'),
+      system_managed(true)
+   ),
+   Message reach_training_assignments_limit__v(
+      label(),
+      active(true),
+      default_value('The limit of ${taLimit} Training Assignments has been reached.'),
+      system_managed(true)
+   ),
+   Message reach_training_requirements_limit__v(
+      label(),
+      active(true),
+      default_value('The limit of ${trLimit} Training Requirements has been reached'),
+      system_managed(true)
+   ),
+   Message remove_learners_confirmation__v(
+      label(),
+      active(true),
+      default_value('Removing a Learner will remove any changes you requested for the Learner.'),
+      system_managed(true)
+   ),
+   Message reports__v(
+      label(),
+      active(true),
+      default_value('Reports'),
+      system_managed(true)
+   ),
+   Message select_all_will_reach_ta_limit__v(
+      label(),
+      active(true),
+      default_value('Selecting all Training Assignments will exceed the limit.'),
+      system_managed(true)
+   ),
+   Message select_ta_to_complete__v(
+      label(),
+      active(true),
+      default_value('Select Training Assignments to be completed'),
+      system_managed(true)
+   ),
+   Message select_tr_to_complete__v(
+      label(),
+      active(true),
+      default_value('Select Training Requirements to be completed'),
+      system_managed(true)
+   ),
+   Message select_training_requirements__v(
+      label(),
+      active(true),
+      default_value('Select Training Requirements'),
+      system_managed(true)
+   ),
+   Message senior_leader__v(
+      label(),
+      active(true),
+      default_value('Senior Leader'),
+      system_managed(true)
+   ),
+   Message show_entire_organization__v(
+      label(),
+      active(true),
+      default_value('Show Entire Organization'),
+      system_managed(true)
+   ),
+   Message tcr_exceed_max_selected_learners__v(
+      label(),
+      active(true),
+      default_value('Only ${learnerCount} learners can be compared at once'),
+      system_managed(true)
+   ),
+   Message tcr_no_selected_learners__v(
+      label(),
+      active(true),
+      default_value('Select Learners for Training Change Request'),
+      system_managed(true)
+   ),
+   Message team__v(
+      label(),
+      active(true),
+      default_value('Team'),
+      system_managed(true)
+   ),
+   Message team_leader__v(
+      label(),
+      active(true),
+      default_value('Team Leader'),
+      system_managed(true)
+   ),
+   Message team_training_assignments__v(
+      label(),
+      active(true),
+      default_value('Team Training Assignments'),
+      system_managed(true)
+   ),
+   Message training_assignment_be_completed__v(
+      label(),
+      active(true),
+      default_value('Training Assignment will be completed'),
+      system_managed(true)
+   ),
+   Message training_change_request__v(
+      label(),
+      active(true),
+      default_value('Training Change Request'),
+      system_managed(true)
+   ),
+   Message training_designees__v(
+      label(),
+      active(true),
+      default_value('Training Designees'),
+      system_managed(true)
+   ),
+   Message update_person_existing_circular_chain__v(
+      label(),
+      active(true),
+      default_value('${personLabel} ${personName} could not be updated because their ${managerLabel} is in a circular chain of ${managerLabel} references: ${circularChain}'),
+      system_managed(true)
+   ),
+   Message update_person_new_circular_chain__v(
+      label(),
+      active(true),
+      default_value('${personLabel} ${personName} could not be updated to have ${managerLabel} ${managerId} because the update results in a circular chain: ${circularChain}'),
+      system_managed(true)
+   ),
+   Message view_as__v(
+      label(),
+      active(true),
+      default_value('View as'),
+      system_managed(true)
+   ),
+   Message view_training_change_requests__v(
+      label(),
+      active(true),
+      default_value('View Training Change Requests'),
+      system_managed(true)
+   )
+);

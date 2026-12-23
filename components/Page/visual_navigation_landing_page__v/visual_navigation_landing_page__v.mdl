@@ -1,0 +1,14 @@
+RECREATE Page visual_navigation_landing_page__v (
+   label('Visual Navigation Landing Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('visual_navigation_landing_page__v'),
+   description('This page is the landing page to display the Visual Hierarchies that have been configured by the Hierarchy administrator.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qualitydocs.visuallyguidednavigation.page.controller.VisualNavigationLandingPageController'),
+   url_path_name('visualnav-landing-page')
+);

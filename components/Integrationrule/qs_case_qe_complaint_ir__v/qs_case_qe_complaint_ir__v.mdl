@@ -1,0 +1,73 @@
+RECREATE Integrationrule qs_case_qe_complaint_ir__v (
+   label('Safety QE Complaint Integration Rule'),
+   active(false),
+   connection('quality_safety_connection__v'),
+   integration_point('qs_pqc_iip__v'),
+   primary_query_object('inbox_item__v'),
+   Fieldrule safety_case_id__v(
+      label('Safety Case ID'),
+      active(false),
+      query_object('inbox_item__v'),
+      query_field('case_version__vr.id'),
+      target_object('Object.quality_event__qdm'),
+      target_object_field('Field.safety_case_id__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_text__sys'),
+      target_field_lookup()
+   ),
+   Fieldrule safety_case_number__v(
+      label('Safety Case Number'),
+      active(false),
+      query_object('inbox_item__v'),
+      query_field('case_number__vr.name__v'),
+      target_object('Object.quality_event__qdm'),
+      target_object_field('Field.safety_case_number__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_text__sys'),
+      target_field_lookup()
+   ),
+   Fieldrule safety_case_state__v(
+      label('Safety Case State'),
+      active(false),
+      query_object('inbox_item__v'),
+      query_field('case_version__vr.state__v'),
+      target_object('Object.quality_event__qdm'),
+      target_object_field('Field.safety_case_state__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_text__sys'),
+      target_field_lookup()
+   ),
+   Fieldrule safety_inbox_item_status__v(
+      label('Safety Inbox Item Status'),
+      active(false),
+      query_object('inbox_item__v'),
+      query_field('state__v'),
+      target_object('Object.quality_event__qdm'),
+      target_object_field('Field.safety_inbox_item_status__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_text__sys'),
+      target_field_lookup()
+   ),
+   Queryobjectrule records_to_transfer__v(
+      label('Records To Transfer'),
+      active(false),
+      filter_clause([modified_date__v > '{{LASTRUNDATE}}' AND intake_method__v='vault_quality_safety_connection__v']),
+      query_object('inbox_item__v')
+   )
+);

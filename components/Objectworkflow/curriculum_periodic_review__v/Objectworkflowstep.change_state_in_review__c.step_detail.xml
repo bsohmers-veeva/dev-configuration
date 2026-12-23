@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:rules>
+        <vwf:rule key="cpr-state-in-review">
+            <actions>
+                <action type="workflowContentAction.base.changeContentRecordLifecycleSt">
+                    <lifecycle>curriculum_periodic_review_lifecycle__v</lifecycle>
+                    <lifecycleState>in_review_state__v</lifecycleState>
+                </action>
+            </actions>
+        </vwf:rule>
+    </vwf:rules>
+</vwf:stepdetails>

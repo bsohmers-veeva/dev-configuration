@@ -1,0 +1,26 @@
+RECREATE Picklist completion_status__v (
+   label('SCORM Completion Status'),
+   active(true),
+   Picklistentry completed__v(
+      value('Completed'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry incomplete__v(
+      value('Incomplete'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry not_attempted__v(
+      value('Not Attempted'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry unknown__v(
+      value('Unknown'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

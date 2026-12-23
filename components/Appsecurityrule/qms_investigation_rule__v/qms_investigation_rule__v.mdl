@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_investigation_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_investigation_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.investigation__qdm'),
+      picklist(),
+      type('OBJECT')
+   )
+);

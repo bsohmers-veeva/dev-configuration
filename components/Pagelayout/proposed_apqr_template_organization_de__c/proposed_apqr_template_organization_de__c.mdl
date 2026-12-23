@@ -1,0 +1,8 @@
+RECREATE Pagelayout proposed_apqr_template_organization_de__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Proposed APQR Template - Organization Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

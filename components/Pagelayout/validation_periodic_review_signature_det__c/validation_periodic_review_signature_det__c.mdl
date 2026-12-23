@@ -1,0 +1,8 @@
+RECREATE Pagelayout validation_periodic_review_signature_det__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Validation Periodic Review Signature Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

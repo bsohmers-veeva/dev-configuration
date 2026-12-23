@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_product_return_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_product_return_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.product_return__v'),
+      picklist(),
+      type('OBJECT')
+   )
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout medtech_complaint_qe_medtech_capa_de__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('MedTech Complaint (QE) - MedTech CAPA Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist val_entity_family_setting__v (
+   label('Entity Family Setting'),
+   active(true),
+   Picklistentry required_for_the_entity_family__v(
+      value('Required for the entity family'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry optional_for_the_entity_family__v(
+      value('Optional for the entity family'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

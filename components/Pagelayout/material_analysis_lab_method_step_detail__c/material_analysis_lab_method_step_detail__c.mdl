@@ -1,0 +1,8 @@
+RECREATE Pagelayout material_analysis_lab_method_step_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Material Analysis Lab Method Step Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

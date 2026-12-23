@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation study_material_lif_closed__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.study_material_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.closed_state__c'),
+   state_type('Lifecyclestatetype.closed__v')
+);

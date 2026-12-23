@@ -1,0 +1,12 @@
+RECREATE Jobmetadata generate_material_genealogy_job__v (
+   label('Generate Material Genealogy'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('A job to generate Material Genealogy for a given material.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.batchrelease.materialgenealogy.job.GenerateMaterialGenealogyJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

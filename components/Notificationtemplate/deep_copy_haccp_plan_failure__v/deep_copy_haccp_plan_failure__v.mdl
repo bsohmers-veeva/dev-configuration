@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate deep_copy_haccp_plan_failure__v (
+   label('Deep Copy HACCP Plan Failure'),
+   active(true),
+   description('Notification template notifying user that the deep copy of the HACCP Plan failed.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Error creating HACCP plan'),
+   notification('Vault encountered an error when creating a HACCP Plan. Contact a System Administrator to check the job logs for more details.'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

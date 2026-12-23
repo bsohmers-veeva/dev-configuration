@@ -1,0 +1,7 @@
+RECREATE Integrationrule qms_rim_submission_activity_update__v (
+   label('QMS RIM: Submission Activity Update'),
+   active(true),
+   connection('qms_to_rim__v'),
+   integration_point('country_filing_updated__v'),
+   primary_query_object()
+);

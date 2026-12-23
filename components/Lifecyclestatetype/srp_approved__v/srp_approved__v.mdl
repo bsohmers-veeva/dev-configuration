@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype srp_approved__v (
+   label('Approved'),
+   active(true),
+   description(),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.summary_report_profile_lifecycle__v'),
+   state_required(true)
+);

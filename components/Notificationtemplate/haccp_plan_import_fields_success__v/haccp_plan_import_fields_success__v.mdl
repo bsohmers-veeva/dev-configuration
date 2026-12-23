@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate haccp_plan_import_fields_success__v (
+   label('Import Translatable Fields Success'),
+   active(true),
+   description('Notification template notifying user that the Import Translatable Fields Job of the HACCP Plan succeeded.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Successfully imported translatable fields (${Custom.haccpPlanId})'),
+   notification('Vault successfully imported translatable fields for ${Custom.haccpPlanObjectLabel} record <a href="${Custom.recordUrl}">${Custom.recordName}</a>.'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata process_nav_nb_membership_sync_job__v (
+   label('Quality AI: Process Navigator Notebook Membership Sync'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Applies one phase (delete or add) of a Process Navigator Notebook Ingestion sync, chained via job group id; started only by the Process Navigator Notebook Ingestion job, never scheduled directly.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.ai.processnavigator.notebookingestion.job.ProcessNavigatorNotebookMembershipSyncJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

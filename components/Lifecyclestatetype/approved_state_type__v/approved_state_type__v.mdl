@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype approved_state_type__v (
+   label('Approved'),
+   active(true),
+   description(),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.periodic_report_template_lifecycle__v'),
+   state_required(true)
+);

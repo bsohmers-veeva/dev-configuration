@@ -1,0 +1,125 @@
+RECREATE Objecttype training_rule__v.base__v (
+   label('Base Training Rule'),
+   label_plural('Base Training Rules'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield label__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield priority__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_training_requirement__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield rule_conditions__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield rule_conditions_internal__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield training_requirement__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_requirement_curriculum__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_rule_duration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield training_rule_set__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield training_rule_substitution_type__v(
+      source('standard'),
+      required(false)
+   )
+);

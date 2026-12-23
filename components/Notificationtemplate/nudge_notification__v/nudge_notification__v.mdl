@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate nudge_notification__v (
+   label('VT: Notify: Nudge'),
+   active(true),
+   description('Template used to send a nudge to a user from training homepages.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.nudge_detail__v'),
+   subject('${Custom.subject}'),
+   notification('<p>${Custom.message}</p><p><br><br></p><p>Access your training here: ${Custom.lhpLink}</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

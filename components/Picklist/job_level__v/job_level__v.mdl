@@ -1,0 +1,6 @@
+RECREATE Picklist job_level__v (
+   label('Job Level'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

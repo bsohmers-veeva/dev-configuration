@@ -1,0 +1,14 @@
+RECREATE Page audit_room_page__v (
+   label('Audit Room'),
+   active(true),
+   client_distribution(),
+   default_client_code('audit_room_page__v'),
+   description('Audit Room'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.qms.auditroom.page.controller.AuditRoomPageController'),
+   url_path_name('audit-room')
+);

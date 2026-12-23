@@ -1,0 +1,12 @@
+RECREATE Jobmetadata pop_lot_disp_input_qe_job__v (
+   label('Populate Lot Disposition Input'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This updates the Quality Events linked to a Lot Disposition Input.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.lotdisposition.job.PopulateLotDispositionInputQEJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,348 @@
+RECREATE Objecttype user__sys.base__v (
+   label('Base User'),
+   label_plural('Base Users'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield activation_date__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield alias__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield annotation_replies__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield company__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield domain_admin__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield email__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield favorite_doc_new_comment__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield favorite_doc_new_content__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield favorite_doc_new_status__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield favorite_documents__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield fax__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield federated_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield first_name__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield holiday_schedule__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hospital__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hospital_location__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield image__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inactivation_date__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield label_set__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield landing_tab__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield language__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_login__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_name__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield layout_profile__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_qualitybatchrelease__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_qualityehshealthandsafety__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_qualityhaccp__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_qualitylims__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_qualityqdocs__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_qualityqms__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_qualitystationmanager__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_qualitystudytraining__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_qualitysurveillance__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_qualitytraining__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_qualityvalidation__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_type__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield locale__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield location__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield locked_user__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield managed_by_qms_automation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield managed_by_training__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manager__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield middle_name__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield mobile_phone__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield office_phone__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield organization_location__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield original_user__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield preferred_currency__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield preferred_tab_col__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield prefix__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_announcement_emails__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield salesforce_username__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield security_policy__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield security_profile__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield send_as_link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield send_welcome_email__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield shared_views__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield suffix__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield summary_email_interval__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield system_availability_emails__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield system_owned_user__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield tasks__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield third_party__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield timezone__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typefield title__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield user_mentions__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield user_record_control_profile__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield username__sys(
+      source('standard'),
+      required(true)
+   ),
+   Typeaction convert_security_policy__sys(
+      action('user__sys.convert_security_policy__sys')
+   ),
+   Typeaction force_question_reset__sys(
+      action('user__sys.force_question_reset__sys')
+   ),
+   Typeaction login_as__sys(
+      action('user__sys.login_as__sys')
+   ),
+   Typeaction resend_welcome_email__sys(
+      action('user__sys.resend_welcome_email__sys')
+   ),
+   Typeaction reset_password__sys(
+      action('user__sys.reset_password__sys')
+   )
+);

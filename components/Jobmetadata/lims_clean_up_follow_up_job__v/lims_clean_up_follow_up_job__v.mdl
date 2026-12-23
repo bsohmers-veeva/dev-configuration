@@ -1,0 +1,12 @@
+RECREATE Jobmetadata lims_clean_up_follow_up_job__v (
+   label('LIMS Clean Up Follow-up Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Job used to clean up remaining LIMS fields on shared objects from Quality Vaults after initial LIMS Clean Up'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.lims.features.job.LimsCleanUpFollowUpJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

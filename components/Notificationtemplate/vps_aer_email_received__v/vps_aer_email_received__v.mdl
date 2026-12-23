@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate vps_aer_email_received__v (
+   label('Adverse Event Report: Reply Received'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.adverse_event_report__v'),
+   subject('Adverse Event Report: Reply received regarding ${Custom.aer_record_name}'),
+   notification('<p>A new reply <a href="${Custom.email_record_link}">${Custom.email_record_name}</a> was received regarding <a href="${Custom.aer_record_link}">${Custom.aer_record_name}</a></p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

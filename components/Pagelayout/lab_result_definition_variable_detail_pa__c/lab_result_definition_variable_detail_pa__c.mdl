@@ -1,0 +1,8 @@
+RECREATE Pagelayout lab_result_definition_variable_detail_pa__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Lab Result Definition Variable Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

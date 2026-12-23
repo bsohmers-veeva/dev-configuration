@@ -1,0 +1,12 @@
+RECREATE Jobmetadata create_assessment_risk_events_job__v (
+   label('Create Assessment Risk Events'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Creates Assessment Risk Events from the Selected Template Risks.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.riskmanagement.job.CreateAssessmentRiskEventsFromTemplatesJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

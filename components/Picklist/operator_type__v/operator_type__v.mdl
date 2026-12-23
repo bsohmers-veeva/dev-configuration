@@ -1,0 +1,41 @@
+RECREATE Picklist operator_type__v (
+   label('Operator of Device'),
+   active(true),
+   Picklistentry health_professional__v(
+      value('Health Professional'),
+      order(0),
+      active(false)
+   ),
+   Picklistentry patient__v(
+      value('Patient'),
+      order(1),
+      active(false)
+   ),
+   Picklistentry healthcare_professional__v(
+      value('Healthcare professional'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry patient_consumer_lay_user__v(
+      value('Patient / Consumer / Lay user'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry na__v(
+      value('N/A (TGA)'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry patient_lay_user__v(
+      value('Patient/Lay user'),
+      order(6),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

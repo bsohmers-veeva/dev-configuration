@@ -1,0 +1,16 @@
+RECREATE Picklist edl_matching_field__v (
+   label('EDL Matching Field'),
+   active(true),
+   Picklistentry name__c(
+      value('name__v'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry doc_type_details__c(
+      value('type__v,subtype__v,classification__v'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

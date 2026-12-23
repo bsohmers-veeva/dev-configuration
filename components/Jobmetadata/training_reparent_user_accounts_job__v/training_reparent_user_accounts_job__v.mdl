@@ -1,0 +1,12 @@
+RECREATE Jobmetadata training_reparent_user_accounts_job__v (
+   label('Training: Reparent User Accounts'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('A Job that will reparent user accounts'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.api.job.ReparentUserAccountsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

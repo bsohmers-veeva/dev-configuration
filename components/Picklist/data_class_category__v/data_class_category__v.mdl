@@ -1,0 +1,36 @@
+RECREATE Picklist data_class_category__v (
+   label('Data Class Category'),
+   active(true),
+   Picklistentry ftir_spectroscopy_category__v(
+      value('FTIR Spectroscopy'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry hplc_category__v(
+      value('HPLC'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry gc_category__v(
+      value('GC'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry lcms_category__v(
+      value('LCMS'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry weight_category__v(
+      value('Weight'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry volume_category__v(
+      value('Volume'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

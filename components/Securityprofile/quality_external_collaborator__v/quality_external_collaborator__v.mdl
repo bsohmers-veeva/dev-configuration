@@ -1,0 +1,6 @@
+RECREATE Securityprofile quality_external_collaborator__v (
+   label('Quality External Collaborator'),
+   active(true),
+   description('System provided security profile that is used by Quality Automation to grant the appropriate rights to users automatically created for External Collaboration.'),
+   permission_sets()
+);

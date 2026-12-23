@@ -1,0 +1,141 @@
+RECREATE Objecttype external_collaborator_assignment__v.base__v (
+   label('Base External Collaborator Assignment'),
+   label_plural('Base External Collaborator Assignments'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield assignment_activity__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield audit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield capa_action__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_action__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_control__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield effectiveness_check__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield finding__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_hazard_evaluation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield impact_assessment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inspection_request__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield investigation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield nonconformance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield organization__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield qualification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quality_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield scar__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield supplier_change_notification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield target_document__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield target_document_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield user__v(
+      source('standard'),
+      required(true)
+   )
+);

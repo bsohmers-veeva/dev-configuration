@@ -1,0 +1,16 @@
+RECREATE Picklist entity_run_status__sys (
+   label('Entity Run Status'),
+   active(true),
+   Picklistentry success__sys(
+      value('Success'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry failure__sys(
+      value('Failure'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

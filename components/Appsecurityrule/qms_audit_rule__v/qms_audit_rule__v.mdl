@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_audit_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_audit_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.audit__qdm'),
+      picklist(),
+      type('OBJECT')
+   )
+);

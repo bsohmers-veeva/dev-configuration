@@ -1,0 +1,201 @@
+RECREATE Objecttype record_check_result__v.base__v (
+   label('Base Record Check Result'),
+   label_plural('Base Record Check Results'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield allow_match_term_override__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield applied_filters__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_control__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield check_type__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield complaint__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complaint_intake__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completed_by_user__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield completed_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield confirmed_matches__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield continuous_improvement__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield default_filters__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield discarded_by_user__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield discarded_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield fields_searched__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield filters__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield finding__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initiated_by_user__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield insights_last_modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield insights_last_update_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lab_investigation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_query_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield matching_search_terms__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medtech_capa__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield nonconformance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield preserve_prior_results__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quality_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quality_incident__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_check_configuration_id__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield record_check_configuration_name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield suggested_terms__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield supplier_change_notification__v(
+      source('standard'),
+      required(false)
+   )
+);

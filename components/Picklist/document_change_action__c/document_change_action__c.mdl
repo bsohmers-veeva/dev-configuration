@@ -1,0 +1,16 @@
+RECREATE Picklist document_change_action__c (
+   label('Document Change Action'),
+   active(true),
+   Picklistentry change__c(
+      value('Change'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry obsolete__c(
+      value('Obsolete'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata st_extract_training_matrix_job__v (
+   label('Study Training: Extract Training Matrix'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('A Job that will extract the Study Training Matrix to an Excel file. Triggered by the Extract User Action.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.beyondquality.studytraining.ui.systemaidedmatrix.configexportimport.job.ExtractTrainingMatrixJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

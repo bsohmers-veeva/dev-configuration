@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate create_aer_success__v (
+   label('Successfully Created AER'),
+   active(true),
+   description('The notification sent to a user after a user successfully creates a Adverse Event Report from a Medtech Complaint'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.quality_event__qdm'),
+   subject('Quality Event ${Custom.qualityEventName} Succeeded to Create a Adverse Event Report'),
+   notification('<p>Please note that Quality Event ${Custom.qualityEventRecordLink} succeeded in creating a Adverse Event Report ${Custom.AdverseEventReportRecordLink}.</p>'),
+   email_body('<p>Please note that Quality Event ${Custom.qualityEventRecordLink} succeeded in creating a Adverse Event Report ${Custom.AdverseEventReportRecordLink}.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

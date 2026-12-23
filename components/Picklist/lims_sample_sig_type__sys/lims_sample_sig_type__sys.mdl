@@ -1,0 +1,6 @@
+RECREATE Picklist lims_sample_sig_type__sys (
+   label('Material Lab Sample Signature Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

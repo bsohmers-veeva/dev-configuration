@@ -1,0 +1,12 @@
+RECREATE Jobmetadata dynamic_enrollment_evaluation_job__v (
+   label('Dynamic Enrollment Evaluation'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Associates Learner Roles to Persons by evaluating updates to Person or Learner Role.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.dynamicenrollment.job.DynamicEnrollmentEvaluationAsyncJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

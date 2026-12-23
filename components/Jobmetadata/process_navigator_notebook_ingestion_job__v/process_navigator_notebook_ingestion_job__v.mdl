@@ -1,0 +1,12 @@
+RECREATE Jobmetadata process_navigator_notebook_ingestion_job__v (
+   label('Quality AI: Process Navigator Notebook Ingestion'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Computes AI Notebook document-membership changes needed to keep notebooks in sync with Process Navigator document hierarchies and hands the plan off to the membership sync worker job to apply.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.ai.processnavigator.notebookingestion.job.ProcessNavigatorNotebookIngestionJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

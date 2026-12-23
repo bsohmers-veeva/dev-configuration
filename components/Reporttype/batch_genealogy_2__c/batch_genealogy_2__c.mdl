@@ -1,0 +1,9 @@
+RECREATE Reporttype batch_genealogy_2__c (
+   label('Batch Genealogy 2'),
+   active(true),
+   description(),
+   primary_object('batch_genealogy_with_input_batch__c.batch_genealogy__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="and">
+        <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.training_assignment__v.object_type__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>External Training Assignment</value>
+            </expression>
+        </expression>
+        <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="boolean">
+                <value>Object.training_assignment__v.person_is_not_a_vault_user__v</value>
+            </expression>
+            <expression operator="value" type="boolean">
+                <value>false</value>
+            </expression>
+        </expression>
+        <expression operator="ne" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.training_assignment__v.due_date_timing__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>offset__v</value>
+            </expression>
+        </expression>
+        <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.training_assignment__v.training_requirement_transfer_type__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>site_gcp_collection__v</value>
+            </expression>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.runWorkflow" objectWorkflow="Objectworkflow.vt_gcp_certification_complete__v" />
+    </actions>
+</rule>

@@ -1,0 +1,8 @@
+RECREATE Pagelayout pmda_form_8_detail_page_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('PMDA Form 8 Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

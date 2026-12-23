@@ -1,0 +1,22 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.quality_job_status__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="action_name__v" />
+            <vault:field reference="jobid__v" />
+            <vault:field reference="source_object__v" />
+            <vault:field reference="source_object_name__v" />
+            <vault:field reference="source_record_name__v" />
+            <vault:field reference="source_record_id__v" />
+            <vault:field reference="failure_reason__v" />
+            <vault:field reference="job_request_time__v" />
+            <vault:field reference="job_start_time__v" />
+            <vault:field reference="job_end_time__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

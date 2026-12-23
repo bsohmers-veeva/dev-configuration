@@ -1,0 +1,10 @@
+RECREATE Layout training_history_tab_layout__v (
+   label('History Tab Layout'),
+   active(true),
+   description(),
+   layout_markup(@layout_markup.xml),
+   page('Page.training_my_learning_page__v'),
+   properties(@properties.xml),
+   url_path_name('history-tab-layout'),
+   validator_code()
+);

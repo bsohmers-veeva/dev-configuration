@@ -1,0 +1,19 @@
+RECREATE Notificationtemplate ext_notification_bounced__v (
+   label('External Notification Bounced'),
+   active(true),
+   description('Notification template notifying users when an external notification has bounced.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('External Notification Email – Delivery Failure'),
+   notification('
+        <p>Delivery of <a href="${Custom.recordLink}">${Custom.recordName}</a> was not successful.</p>
+        <p>Response Details</p>
+        <ul>
+            <li>Email Bounce Time: ${Custom.bounceTime}</li>
+            <li>Email Bounce Reason: ${Custom.bounceReason}</li>
+        </ul>
+    '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

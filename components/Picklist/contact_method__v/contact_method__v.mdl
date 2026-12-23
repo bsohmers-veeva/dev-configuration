@@ -1,0 +1,31 @@
+RECREATE Picklist contact_method__v (
+   label('Contact Method'),
+   active(true),
+   Picklistentry email__v(
+      value('Email'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry fax__v(
+      value('Fax'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry mail__v(
+      value('Mail'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry phone__v(
+      value('Phone'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry website__v(
+      value('Website'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

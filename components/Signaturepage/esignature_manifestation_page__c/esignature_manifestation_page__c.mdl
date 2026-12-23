@@ -1,0 +1,21 @@
+RECREATE Signaturepage esignature_manifestation_page__c (
+   label('eSignature Manifestation Page'),
+   active(true),
+   advanced_mode(false),
+   file(),
+   footer_01(),
+   footer_02(),
+   footer_richtext(),
+   header_01('Document Approvals'),
+   header_02('Approved Date: ${approvedDate_q}'),
+   header_richtext('<p style="text-align: center;"><span style="font-family: Times New Roman,serif;font-size: 11pt;">Document Approvals</span></p><p style="text-align: center;"><span style="font-family: Times New Roman,serif;font-size: 11pt;">Approved Date: ${approvedDate_q}</span></p>'),
+   location('end__v'),
+   schema_version(),
+   signature_block_01('${workflow_step_name__v}
+Verdict:  ${signature_verdict__v}'),
+   signature_block_02('${signee_name__v}, ${signee_title__v}
+(${signee_username__v})
+${signature_capacity__v}
+${signature_date__v}'),
+   signature_block_richtext('<table style="width: 100%;"><tbody><tr><td style="width: 50.000%;text-align: left;"><span style="font-family: Times New Roman,serif;font-size: 11pt;">${workflow_step_name__v}</span><br><span style="font-family: Times New Roman,serif;font-size: 11pt;">Verdict:  ${signature_verdict__v}</span></td><td style="width: 50.000%;text-align: left;"><span style="font-family: Times New Roman,serif;font-size: 11pt;">${signee_name__v}, ${signee_title__v}</span><br><span style="font-family: Times New Roman,serif;font-size: 11pt;">(${signee_username__v})</span><br><span style="font-family: Times New Roman,serif;font-size: 11pt;">${signature_capacity__v}</span><br><span style="font-family: Times New Roman,serif;font-size: 11pt;">${signature_date__v}</span></td></tr></tbody></table>')
+);

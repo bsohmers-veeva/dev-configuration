@@ -1,0 +1,8 @@
+RECREATE Objectaction study__v.matrix_conversion_action__v (
+   label('Matrix Conversion'),
+   description('Converts a Study from V1 to V2 of the Training Matrix'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.training.beyondquality.studytraining.matrixconversion.actions.MatrixConversionAction'),
+   active(true),
+   available_all_states(true)
+);

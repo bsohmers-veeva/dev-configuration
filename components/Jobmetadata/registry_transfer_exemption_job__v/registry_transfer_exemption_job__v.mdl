@@ -1,0 +1,12 @@
+RECREATE Jobmetadata registry_transfer_exemption_job__v (
+   label('Registry Transfer Exemption Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Job that will evaluate any system created Training Assignments with a Transfer Type for a previous completion and eligibility for a system Exemption Request.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.gcpcertificationtransfer.job.TransferTypeExemptionAsyncJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

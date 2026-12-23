@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate test_generation_failure__v (
+   label('Lab Test Generation Error'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.lims_sample__v'),
+   subject('Test(s) not generated'),
+   notification('The tests for ${Custom.sampleRecordLink} could not be generated. Reason: ${Custom.errorReason}'),
+   email_body('The tests for ${Custom.sampleRecordLink} could not be generated. Reason: ${Custom.errorReason}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

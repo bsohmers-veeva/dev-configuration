@@ -1,0 +1,48 @@
+RECREATE Vsmentity product_change_control__v (
+   label('Product - Change Control'),
+   active(true),
+   description('Maps core product master data (product__v) with the quality management layer to isolate exactly which therapeutic assets, formulations, or SKUs are altered by a modification. In the semantic layer, it enables VQL queries to evaluate cross product risk profiles, aggregate historical change frequencies at the product-line level, and route automated impact assessments based on product portfolio ownership.'),
+   synonyms('change control',
+      'PCC',
+      'product change request'),
+   target('Object.product_change_control__v'),
+   target_label('Product - Change Control'),
+   Vsmfield change_control__v(
+      label('Change Control'),
+      active(true),
+      description('Reference to the Change Control record associated with this product-change control relationship. Use this field to identify which change control process or approval workflow is governing changes to the linked product.'),
+      example_values(),
+      synonyms('CC'),
+      target('change_control__v'),
+      target_label('Change Control'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield product__v(
+      label('Product'),
+      active(true),
+      description('Reference to the Product record linked to this change control entry. Use this field to filter or group change control activities by a specific product.'),
+      example_values(),
+      synonyms('product',
+         'item',
+         'drug product'),
+      target('product__v'),
+      target_label('Product'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield product_variant__v(
+      label('Product Variant'),
+      active(true),
+      description('Reference to a specific Product Variant (e.g., a particular strength, dosage form, or packaging configuration) associated with this change control. Use this field when a change control applies to a specific variant rather than the entire product.'),
+      example_values(),
+      synonyms('variant',
+         'SKU',
+         'product version',
+         'formulation'),
+      target('product_variant__v'),
+      target_label('Product Variant'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

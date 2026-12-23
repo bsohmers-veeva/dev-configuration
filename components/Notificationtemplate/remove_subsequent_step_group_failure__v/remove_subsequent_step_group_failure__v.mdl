@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate remove_subsequent_step_group_failure__v (
+   label('Remove Subsequent Steps/Groups Failure'),
+   active(true),
+   description('This email notification is sent when the subsequent steps or groups are not removed successfully'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.process_hazard_analysis__v'),
+   subject('Notification: Error removing ${Custom.subsequentStepOrGroupSectionLabel}'),
+   notification('
+        <p>Vault encountered an error while removing ${Custom.subsequentStepOrGroupSectionLabel} from ${Custom.phaRecordName} in the HACCP Plan <a href="${Custom.haccpPlanRecordUrl}">${Custom.haccpPlanRecordName}</a>. Please contact your system administrator to review the job logs for details.</p>
+   '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="LIFECYCLE_ENTRY_CRITERIA_FIELD">
+            <expression operator="isNotBlank">
+                <expression operator="field" type="string">
+                    <value>Object.val_test_step_svo__v.source_test_script_step_dry_run__v</value>
+                </expression>
+            </expression>
+        </action>
+    </actions>
+</rule>

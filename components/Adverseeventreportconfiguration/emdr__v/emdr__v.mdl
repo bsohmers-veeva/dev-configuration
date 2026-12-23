@@ -1,0 +1,8 @@
+RECREATE Adverseeventreportconfiguration emdr__v (
+   label('eMDR'),
+   active(true),
+   aer_type('Objecttype.adverse_event_report__v.emdr__v'),
+   block_transitive_field_edits(false),
+   description(),
+   use_rpa()
+);

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.batch_disposition_check__v.completion_date__v</targetField>
+            <expression>null</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.batch_disposition_check__v.decision__v</targetField>
+            <expression>null</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.batch_disposition_check__v.justification__v</targetField>
+            <expression>null</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+    </actions>
+</rule>

@@ -1,0 +1,21 @@
+RECREATE Picklist object_role_assignment_type__sys (
+   label('Object Role Assignment Type'),
+   active(true),
+   Picklistentry manual_assignment__sys(
+      value('Manual Assignment'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry custom_sharing_rule__sys(
+      value('Custom Sharing Rule'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry matching_sharing_rule__sys(
+      value('Matching Sharing Rule'),
+      order(2),
+      active(true)
+   ),
+   system_managed(true),
+   order_type('order_asc__sys')
+);

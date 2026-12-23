@@ -1,0 +1,16 @@
+RECREATE Picklist step_connection_type__v (
+   label('Step Connection Type'),
+   active(true),
+   Picklistentry optional__v(
+      value('Optional'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry required__v(
+      value('Required'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

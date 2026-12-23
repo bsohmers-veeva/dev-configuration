@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.batch_disposition_check_task__v.disposition__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.batch_disposition_check_task_lifecycle__v.canceled_state__v</targetLifecycle>
+            <direction>INBOUND</direction>
+        </action>
+    </actions>
+</rule>

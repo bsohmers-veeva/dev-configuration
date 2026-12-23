@@ -1,0 +1,76 @@
+RECREATE Messagegroup ai_notebook__sys (
+   label('AI Notebook Messages'),
+   active(true),
+   Message ai_notebook__sys(
+      label(),
+      active(true),
+      default_value('AI Notebook'),
+      system_managed(true)
+   ),
+   Message ai_notebook_plural__sys(
+      label(),
+      active(true),
+      default_value('AI Notebooks'),
+      system_managed(true)
+   ),
+   Message allow_connections__sys(
+      label(),
+      active(true),
+      default_value('Allow Connections'),
+      system_managed(true)
+   ),
+   Message api_name__sys(
+      label(),
+      active(true),
+      default_value('API Name'),
+      system_managed(true)
+   ),
+   Message description__sys(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message name__sys(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message notebook_field__sys(
+      label(),
+      active(true),
+      default_value('Notebook Field'),
+      system_managed(true)
+   ),
+   Message notebook_field_plural__sys(
+      label(),
+      active(true),
+      default_value('Notebook Fields'),
+      system_managed(true)
+   ),
+   Message source_connection__sys(
+      label(),
+      active(true),
+      default_value('Source Connection'),
+      system_managed(true)
+   ),
+   Message source_notebook__sys(
+      label(),
+      active(true),
+      default_value('Source Notebook'),
+      system_managed(true)
+   ),
+   Message system_managed__sys(
+      label(),
+      active(true),
+      default_value('System Managed'),
+      system_managed(true)
+   ),
+   Message type__sys(
+      label(),
+      active(true),
+      default_value('Type'),
+      system_managed(true)
+   )
+);

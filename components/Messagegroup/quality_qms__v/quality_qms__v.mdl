@@ -1,0 +1,2915 @@
+RECREATE Messagegroup quality_qms__v (
+   label('Quality QMS'),
+   active(true),
+   Message add_criteria__v(
+      label(),
+      active(true),
+      default_value('Add Related Object Match Criteria'),
+      system_managed(true)
+   ),
+   Message add_distribution_group__v(
+      label(),
+      active(true),
+      default_value('Add Distribution Group'),
+      system_managed(true)
+   ),
+   Message add_item__v(
+      label(),
+      active(true),
+      default_value('Add Item'),
+      system_managed(true)
+   ),
+   Message add_new_tree__v(
+      label(),
+      active(true),
+      default_value('Add New Tree'),
+      system_managed(true)
+   ),
+   Message add_notification_template__v(
+      label(),
+      active(true),
+      default_value('Add Notification Template'),
+      system_managed(true)
+   ),
+   Message add_row__v(
+      label(),
+      active(true),
+      default_value('Row'),
+      system_managed(true)
+   ),
+   Message add_row_disabled_help_text__v(
+      label(),
+      active(true),
+      default_value('Scroll to the bottom to create new Risks'),
+      system_managed(true)
+   ),
+   Message add_row_help_text_1__v(
+      label(),
+      active(true),
+      default_value('Press the ''+ Row'' button, or press the ''Enter'' key to make a new line'),
+      system_managed(true)
+   ),
+   Message add_row_help_text_2__v(
+      label(),
+      active(true),
+      default_value('Use the arrow keys to move focus'),
+      system_managed(true)
+   ),
+   Message add_verdict_button__v(
+      label(),
+      active(true),
+      default_value('Add Verdict'),
+      system_managed(true)
+   ),
+   Message allow_download__v(
+      label(),
+      active(true),
+      default_value('Allow Download'),
+      system_managed(true)
+   ),
+   Message allow_preview_email_label__v(
+      label(),
+      active(true),
+      default_value('Allow user to preview email?'),
+      system_managed(true)
+   ),
+   Message already_modified_error__v(
+      label(),
+      active(true),
+      default_value('This record has been updated. Make a note of your changes, then refresh the page and enter your changes again.'),
+      system_managed(true)
+   ),
+   Message answer__v(
+      label(),
+      active(true),
+      default_value('Answer'),
+      system_managed(true)
+   ),
+   Message application_roles__v(
+      label(),
+      active(true),
+      default_value('Application Roles'),
+      system_managed(true)
+   ),
+   Message applied_filters__v(
+      label(),
+      active(true),
+      default_value('Applied Filters:'),
+      system_managed(true)
+   ),
+   Message applying_state_transitions_end_log__v(
+      label(),
+      active(true),
+      default_value('End State Transitions'),
+      system_managed(true)
+   ),
+   Message applying_state_transitions_failure_log__v(
+      label(),
+      active(true),
+      default_value('Failure to complete State Transitions'),
+      system_managed(true)
+   ),
+   Message applying_state_transitions_start_log__v(
+      label(),
+      active(true),
+      default_value('Begin State Transitions'),
+      system_managed(true)
+   ),
+   Message apqr_error_saving_child_records__v(
+      label(),
+      active(true),
+      default_value('Failed to create ${targetObject} for ${sourceObject} [${sourceObjectName}]: ${errorMsg}'),
+      system_managed(true)
+   ),
+   Message apqr_read_permission_error__v(
+      label(),
+      active(true),
+      default_value('Failed to create ${targetObject}: User does not have sufficient privileges to perform the action'),
+      system_managed(true)
+   ),
+   Message button_add_from_template__v(
+      label(),
+      active(true),
+      default_value('Add from Template'),
+      system_managed(true)
+   ),
+   Message button_copy_row__v(
+      label(),
+      active(true),
+      default_value('Copy Row
+'),
+      system_managed(true)
+   ),
+   Message button_delete_row__v(
+      label(),
+      active(true),
+      default_value('Delete Row'),
+      system_managed(true)
+   ),
+   Message can_add_or_remove__v(
+      label(),
+      active(true),
+      default_value('Allow user to Add/Remove Recipients'),
+      system_managed(true)
+   ),
+   Message category__v(
+      label(),
+      active(true),
+      default_value('Category'),
+      system_managed(true)
+   ),
+   Message cause_type__v(
+      label(),
+      active(true),
+      default_value('Cause Type'),
+      system_managed(true)
+   ),
+   Message child_parent_diff_rcas_error__v(
+      label(),
+      active(true),
+      default_value('Child and Parent Root Cause Analysis Items must have the same Root Cause Analysis ID.'),
+      system_managed(true)
+   ),
+   Message collapse_item__v(
+      label(),
+      active(true),
+      default_value('Collapse Item'),
+      system_managed(true)
+   ),
+   Message collapse_tree__v(
+      label(),
+      active(true),
+      default_value('Collapse Tree'),
+      system_managed(true)
+   ),
+   Message comparison_fields__v(
+      label(),
+      active(true),
+      default_value('Comparison Fields'),
+      system_managed(true)
+   ),
+   Message comparison_fields_help_text__v(
+      label(),
+      active(true),
+      default_value('These are the fields that are searched for match terms'),
+      system_managed(true)
+   ),
+   Message comparison_settings__v(
+      label(),
+      active(true),
+      default_value('Comparison Settings'),
+      system_managed(true)
+   ),
+   Message comparison_view_label__v(
+      label(),
+      active(true),
+      default_value('Compare'),
+      system_managed(true)
+   ),
+   Message comparisons__v(
+      label(),
+      active(true),
+      default_value('Comparisons'),
+      system_managed(true)
+   ),
+   Message component_label__v(
+      label(),
+      active(true),
+      default_value('Component Label'),
+      system_managed(true)
+   ),
+   Message component_name__v(
+      label(),
+      active(true),
+      default_value('Component Name'),
+      system_managed(true)
+   ),
+   Message config_event_action_not_allowed__v(
+      label(),
+      active(true),
+      default_value('The Create Related Record action may not be used as an Event Action.'),
+      system_managed(true)
+   ),
+   Message create_from_templateprocessstep_err__v(
+      label(),
+      active(true),
+      default_value('Failed to create new ${assessmentProcessStepLabel} for ${templateProcessStepLabel} [${templateProcessStepId}]: ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_actn_confirm_desc__v(
+      label(),
+      active(true),
+      default_value('Selecting Continue will create Proposed Audits to associate to this Audit Program. Are you sure you want to proceed?'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_actn_dlg_ttl__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audits
+'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_actn_notif_err_cpy_dtyp__v(
+      label(),
+      active(true),
+      default_value('No compatible source field of the same data type for the Required Proposed Audit Field [${requiredAuditFieldLabel} (${requiredAuditFieldName})] could be found
+'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_actn_notif_err_cpy_src__v(
+      label(),
+      active(true),
+      default_value('No active compatible source field for the Required Proposed Audit Field [${requiredAuditFieldLabel} (${requiredAuditFieldName})] could be found
+'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_actn_notif_err_cpy_typ__v(
+      label(),
+      active(true),
+      default_value('Required Proposed Audit field [${requiredAuditFieldLabel} (${requiredAuditFieldName})] does not have a data type supported by the create proposed audits action for copying'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_actn_notif_failure_label__v(
+      label(),
+      active(true),
+      default_value('The following organization records failed to be processed:
+'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_actn_prompt_desctext__v(
+      label(),
+      active(true),
+      default_value('If desired, select values for the following fields and then select Continue to create Proposed Audits to associate to this Audit Program
+'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_adt_type_actn_cfg_lbl__v(
+      label(),
+      active(true),
+      default_value('Proposed Audit Type
+'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_as_date_actn_cfg_lbl__v(
+      label(),
+      active(true),
+      default_value('Associated Organization Date Field
+'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_dup_state_actn_cfg_lbl__v(
+      label(),
+      active(true),
+      default_value('Allowed Lifecycle States for Duplicate Proposed Audit Creation
+'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_dup_state_help_text__v(
+      label(),
+      active(true),
+      default_value('Proposed Audits will not be created for Organizations with an existing associated Proposed Audit record unless all existing records are in one of the states defined in this field
+'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_opt_fld_actn_cfg_lbl__v(
+      label(),
+      active(true),
+      default_value('Optional Organization Fields
+'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_org_obj_actn_cfg_lbl__v(
+      label(),
+      active(true),
+      default_value('Organizational Object'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_org_types_actn_cfg_lbl__v(
+      label(),
+      active(true),
+      default_value('Organization Type(s)
+'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_req_states_actn_cfg_lbl__v(
+      label(),
+      active(true),
+      default_value('Required Organization Lifecycle State(s)
+'),
+      system_managed(true)
+   ),
+   Message create_prop_adt_risk_lvl_actn_cfg_lbl__v(
+      label(),
+      active(true),
+      default_value('Included Organization Risk Classifications
+'),
+      system_managed(true)
+   ),
+   Message create_record_check__v(
+      label(),
+      active(true),
+      default_value('Create Quality Record Check'),
+      system_managed(true)
+   ),
+   Message create_rule__v(
+      label(),
+      active(true),
+      default_value('Create Rule'),
+      system_managed(true)
+   ),
+   Message create_templateprocessstep_exist_err__v(
+      label(),
+      active(true),
+      default_value('Failed to create new ${assessmentProcessStepLabel} for [${templateProcessStepIds}] as there are already existing ${templateProcessStepLabel}'),
+      system_managed(true)
+   ),
+   Message creating_related_qe_end_job_log__v(
+      label(),
+      active(true),
+      default_value('Creating Related Quality Events - Complete'),
+      system_managed(true)
+   ),
+   Message creating_related_qe_start_job_log__v(
+      label(),
+      active(true),
+      default_value('Creating Related Quality Events'),
+      system_managed(true)
+   ),
+   Message crr_help__v(
+      label(),
+      active(true),
+      default_value('Use this page to add or modify Related Record Configurations within this Vault.'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_actn_cmplt_bnnr__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audits Action executed successfully, you will receive a notification when the action completes'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_actn_notif_err_cpy_src_miss__v(
+      label(),
+      active(true),
+      default_value('No compatible source field for the Required Proposed Audit Field [${requiredAuditFieldLabel} (${requiredAuditFieldName})] could be found
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_actn_notif_err_cpy_txt_sz__v(
+      label(),
+      active(true),
+      default_value('Compatible source field for the Required Proposed Audit Field [${requiredAuditFieldLabel} (${requiredAuditFieldName})] has a greater text capacity than the target field'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_adm_fld_dtyp_err__v(
+      label(),
+      active(true),
+      default_value('The Field(s) ${fieldLabels} on object [${objectLabel}] are not one of the supported data types ${supportedDataTypes}.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_adm_fld_inactiv__v(
+      label(),
+      active(true),
+      default_value('The Field(s) ${fieldLabels} on the object [${objectLabel}] are inactive.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_adm_fld_not_on_obj__v(
+      label(),
+      active(true),
+      default_value('The Field(s) ${fieldNames} are not available on the object [${objectLabel}].
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_adm_fld_not_on_typs__v(
+      label(),
+      active(true),
+      default_value('The Field(s) ${fieldLabels} are not available on the selected [${objectLabel}] object types ${objectTypeLabels}.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_adm_obj_dac_dsbld__v(
+      label(),
+      active(true),
+      default_value('Object [${objectLabel}] must have Sharing Settings enabled.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_adm_opt_fld_max__v(
+      label(),
+      active(true),
+      default_value('The number of optional filter fields for Create Proposed Audits action configurations cannot exceed [${maxOptionalFields}]; there are currently [${optionalFieldCount}] optional fields.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_adm_rsk_invld__v(
+      label(),
+      active(true),
+      default_value('The Risk Classification Picklist Values ${picklistValueNames} do not map to valid values on the Risk Classification Picklist.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_adm_typ_invld__v(
+      label(),
+      active(true),
+      default_value('Object type(s) ${objectTypeNames} do not map to valid object types of [${objectLabel}].
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_err_adm_inactive_type__v(
+      label(),
+      active(true),
+      default_value('Object type(s) ${objectTypeLabels} of object [${objectLabel}] are inactive.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_err_adm_lc_msng__v(
+      label(),
+      active(true),
+      default_value('Object [${objectLabel}] must have a lifecycle configured.'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_err_adm_lc_state_invld__v(
+      label(),
+      active(true),
+      default_value('Lifecycle State(s) ${stateNames} do not map to valid lifecycle states of the lifecycle for object [${objectLabel}].
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_err_adm_rqd_fld_msng__v(
+      label(),
+      active(true),
+      default_value('Required action configuration parameter is blank.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_err_usr_fld_cpy__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audit Action Configuration Error: The selected proposed audit type has required field values which cannot be automatically populated by field values from the selected Organization type(s): ${fieldCopyErrors}.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_err_usr_inactive_type__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audit Action Configuration Error: Object type(s) ${objectTypeLabels} of object [${objectLabel}] are inactive.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_err_usr_lc_msng__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audit Action Configuration Error: Object [${objectLabel}] must have a lifecycle configured.'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_err_usr_lc_state_invld__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audit Action Configuration Error: Lifecycle State(s) ${stateNames} do not map to valid lifecycle states of the lifecycle for object [${objectLabel}].
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_err_usr_rqd_fld_msng__v(
+      label(),
+      active(true),
+      default_value('Missing required action configuration parameter value [${actionParameterName}].
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_perm_err_create_type__v(
+      label(),
+      active(true),
+      default_value('Insufficient Permission Error: The Create Proposed Audit action configuration requires [Create] Permission for [${objectTypeLabel}] type [${objectLabel}] records.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_perm_err_read_obj__v(
+      label(),
+      active(true),
+      default_value('Insufficient Permission Error: The Create Proposed Audit action configuration requires [Read] Permission for [${objectLabel}] records.'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_perm_err_read_type__v(
+      label(),
+      active(true),
+      default_value('Insufficient Permission Error: The Create Proposed Audit action configuration requires [Read] Permission for [${objectTypeLabel}] type [${objectLabel}] records.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_usr_fld_dtyp_err__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audit Action Configuration Error: The Field(s) ${fieldLabels} on object [${objectLabel}] are not one of the supported data types ${supportedDataTypes}.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_usr_fld_inactiv__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audit Action Configuration Error: The Field(s) ${fieldLabels} on the object [${objectLabel}] are inactive.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_usr_fld_not_on_obj__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audit Action Configuration Error: The Field(s) ${fieldNames} are not available on the object [${objectLabel}].
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_usr_fld_not_on_typs__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audit Action Configuration Error: The Field(s) ${fieldLabels} are not available on the selected [${objectLabel}] object types ${objectTypeLabels}.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_usr_obj_dac_dsbld__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audit Action Configuration Error: Object [${objectLabel}] must have Sharing Settings enabled.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_usr_opt_fld_max__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audit Action Configuration Error: The number of optional filter fields for Create Proposed Audits action configurations cannot exceed [${maxOptionalFields}]; there are currently [${optionalFieldCount}] optional fields.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_usr_pcklst_vls_invld__v(
+      label(),
+      active(true),
+      default_value('The Picklist Value(s) ${picklistValueNames} do not map to valid values on the [${fieldLabel}] Field Picklist.
+'),
+      system_managed(true)
+   ),
+   Message crt_prp_adt_usr_typ_invld__v(
+      label(),
+      active(true),
+      default_value('Create Proposed Audit Action Configuration Error: Object type(s) ${objectTypeNames} do not map to valid object types of [${objectLabel}].
+'),
+      system_managed(true)
+   ),
+   Message current_deviation__v(
+      label(),
+      active(true),
+      default_value('Current Deviation'),
+      system_managed(true)
+   ),
+   Message current_object_type__v(
+      label(),
+      active(true),
+      default_value('Current ${targetObjectTypeLabel}'),
+      system_managed(true)
+   ),
+   Message date_col_header__v(
+      label(),
+      active(true),
+      default_value('Date'),
+      system_managed(true)
+   ),
+   Message date_comparison_field__v(
+      label(),
+      active(true),
+      default_value('Date Comparison Field'),
+      system_managed(true)
+   ),
+   Message date_comparison_timeframe__v(
+      label(),
+      active(true),
+      default_value('Date Comparison Timeframe'),
+      system_managed(true)
+   ),
+   Message dates__v(
+      label(),
+      active(true),
+      default_value('Dates'),
+      system_managed(true)
+   ),
+   Message delete_item__v(
+      label(),
+      active(true),
+      default_value('Delete Item'),
+      system_managed(true)
+   ),
+   Message delete_item_from_locked_rca_err__v(
+      label(),
+      active(true),
+      default_value('This Root Cause Analysis Item record cannot be deleted as the parent Root Cause Analysis is in the Complete State.'),
+      system_managed(true)
+   ),
+   Message deleting_link_entry_job_log__v(
+      label(),
+      active(true),
+      default_value('Deleting ${linkingRecordName} which was generated by ${resultName}'),
+      system_managed(true)
+   ),
+   Message deleting_prior_rel_end_job_log__v(
+      label(),
+      active(true),
+      default_value('Deleting Prior Relationships - Complete'),
+      system_managed(true)
+   ),
+   Message deleting_prior_rel_start_job_log__v(
+      label(),
+      active(true),
+      default_value('Previous Record Check Result Exists - Deleting Prior Relationships'),
+      system_managed(true)
+   ),
+   Message description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message destination_lifecycle_state_column__v(
+      label(),
+      active(true),
+      default_value('Destination Lifecycle State'),
+      system_managed(true)
+   ),
+   Message details__v(
+      label(),
+      active(true),
+      default_value('Details'),
+      system_managed(true)
+   ),
+   Message disable_reason_object_field_inactive__v(
+      label(),
+      active(true),
+      default_value('The selected field is inactive.
+'),
+      system_managed(true)
+   ),
+   Message disallow_qe_when_sa_in_use__v(
+      label(),
+      active(true),
+      default_value('Cannot create Quality Event Complaint when Standalone Complaint is in use.'),
+      system_managed(true)
+   ),
+   Message disallow_sa_when_qe_in_use__v(
+      label(),
+      active(true),
+      default_value('Cannot create Standalone Complaint when Quality Event Complaint is in use.'),
+      system_managed(true)
+   ),
+   Message display_fields__v(
+      label(),
+      active(true),
+      default_value('Display Fields'),
+      system_managed(true)
+   ),
+   Message display_fields_help_text__v(
+      label(),
+      active(true),
+      default_value('These are fields that are not used as match fields or filter fields but are added as display only fields'),
+      system_managed(true)
+   ),
+   Message display_fields_size_error__v(
+      label(),
+      active(true),
+      default_value('Select at most {0} fields to display.'),
+      system_managed(true)
+   ),
+   Message distribution_group_assignment_error__v(
+      label(),
+      active(true),
+      default_value('There was an error assigning members to the distribution groups.'),
+      system_managed(true)
+   ),
+   Message distribution_group_min_greater_than_max__v(
+      label(),
+      active(true),
+      default_value('Minimum recipients cannot be greater than maximum recipients.'),
+      system_managed(true)
+   ),
+   Message distribution_groups__v(
+      label(),
+      active(true),
+      default_value('Distribution Groups'),
+      system_managed(true)
+   ),
+   Message do_not_include_header_footer__v(
+      label(),
+      active(true),
+      default_value('Do Not Include Headers and Footers
+'),
+      system_managed(true)
+   ),
+   Message document_fields__v(
+      label(),
+      active(true),
+      default_value('Document Field'),
+      system_managed(true)
+   ),
+   Message document_link_field__v(
+      label(),
+      active(true),
+      default_value('Field to Place External Link to Document Package'),
+      system_managed(true)
+   ),
+   Message download_option_both__v(
+      label(),
+      active(true),
+      default_value('Both'),
+      system_managed(true)
+   ),
+   Message download_option_none__v(
+      label(),
+      active(true),
+      default_value('None'),
+      system_managed(true)
+   ),
+   Message download_option_pdf__v(
+      label(),
+      active(true),
+      default_value('PDF'),
+      system_managed(true)
+   ),
+   Message download_option_source__v(
+      label(),
+      active(true),
+      default_value('Source'),
+      system_managed(true)
+   ),
+   Message dstrb_fltr_add_button_label__v(
+      label(),
+      active(true),
+      default_value('Add Filter Field'),
+      system_managed(true)
+   ),
+   Message dstrb_fltr_add_remove_btn__v(
+      label(),
+      active(true),
+      default_value('Remove Match Person Row'),
+      system_managed(true)
+   ),
+   Message dstrb_fltr_add_row_btn__v(
+      label(),
+      active(true),
+      default_value('Add Match Person Row'),
+      system_managed(true)
+   ),
+   Message dstrb_fltr_editor_label__v(
+      label(),
+      active(true),
+      default_value('Match Persons on the Following Fields
+'),
+      system_managed(true)
+   ),
+   Message dstrb_fltr_extrn_notif_en_obj_label__v(
+      label(),
+      active(true),
+      default_value('External Notification Enabled Object
+'),
+      system_managed(true)
+   ),
+   Message dstrb_fltr_prsn_fld_label__v(
+      label(),
+      active(true),
+      default_value('Person Field
+'),
+      system_managed(true)
+   ),
+   Message dupe_detection_missing_verdict_mapping__v(
+      label(),
+      active(true),
+      default_value('Could not find Picklist Value Mapping ${picklistValueMapName} referenced by the current Quality Record Check verdict mapping'),
+      system_managed(true)
+   ),
+   Message dupe_detection_rcr_missing_qrc__v(
+      label(),
+      active(true),
+      default_value('Could not find Quality Record Check for Record Check Result ${recordCheckResultId}'),
+      system_managed(true)
+   ),
+   Message dupe_detection_summary_confirm_text__v(
+      label(),
+      active(true),
+      default_value('Confirmation'),
+      system_managed(true)
+   ),
+   Message dupe_detection_summary_matches_title__v(
+      label(),
+      active(true),
+      default_value('Record Check Matches'),
+      system_managed(true)
+   ),
+   Message dupe_detection_summary_no_results__v(
+      label(),
+      active(true),
+      default_value('No records with verdicts other than ''Original'' or ''Unrelated'' were selected.'),
+      system_managed(true)
+   ),
+   Message dupe_detection_summary_original_title__v(
+      label(),
+      active(true),
+      default_value('Original'),
+      system_managed(true)
+   ),
+   Message dupe_detection_summary_text__v(
+      label(),
+      active(true),
+      default_value('Please review this summary page and click on Complete when you are done with your review. The lifecycle state of record check matches will be updated to the lifecycle state displayed below.'),
+      system_managed(true)
+   ),
+   Message duplicate_check__v(
+      label(),
+      active(true),
+      default_value('Duplicate Check'),
+      system_managed(true)
+   ),
+   Message duplicate_check_rule__v(
+      label(),
+      active(true),
+      default_value('Duplicate Check Rule'),
+      system_managed(true)
+   ),
+   Message duplicate_check_rules__v(
+      label(),
+      active(true),
+      default_value('Duplicate Check Rules'),
+      system_managed(true)
+   ),
+   Message duplicate_check_verdicts__v(
+      label(),
+      active(true),
+      default_value('Duplicate Check Verdicts'),
+      system_managed(true)
+   ),
+   Message duplicate_dist_group_filter_error__v(
+      label(),
+      active(true),
+      default_value('The selected person field duplicates another filter.'),
+      system_managed(true)
+   ),
+   Message duplicate_match_terms_error__v(
+      label(),
+      active(true),
+      default_value('Duplicate terms not allowed. Please remove duplicate term.'),
+      system_managed(true)
+   ),
+   Message edit_distribution_group__v(
+      label(),
+      active(true),
+      default_value('Edit Distribution Group
+'),
+      system_managed(true)
+   ),
+   Message edit_notification_template__v(
+      label(),
+      active(true),
+      default_value('Edit Notification Template
+'),
+      system_managed(true)
+   ),
+   Message email_configuration__v(
+      label(),
+      active(true),
+      default_value('Email Configuration'),
+      system_managed(true)
+   ),
+   Message entry_action_picklist__v(
+      label(),
+      active(true),
+      default_value('Create Related Record Configurations'),
+      system_managed(true)
+   ),
+   Message error_saving_child_records__v(
+      label(),
+      active(true),
+      default_value('Encountered ${numFailures} failure(s) when saving child records:'),
+      system_managed(true)
+   ),
+   Message error_saving_parent_record__v(
+      label(),
+      active(true),
+      default_value('Failed to create ${parentObjectName}: ${errorMsg}'),
+      system_managed(true)
+   ),
+   Message event_action_not_allowed__v(
+      label(),
+      active(true),
+      default_value('The Create Related Record action may not be used as an Event Action. Remove Create Related Record from the event actions of lifecycle ${objectLifecycleName} to continue.
+'),
+      system_managed(true)
+   ),
+   Message exact_match_fields__v(
+      label(),
+      active(true),
+      default_value('Exact Match Fields'),
+      system_managed(true)
+   ),
+   Message exceeds_max_items_error__v(
+      label(),
+      active(true),
+      default_value('A Root Cause Analysis tree can only have a maximum of 20 items per tree.'),
+      system_managed(true)
+   ),
+   Message exceeds_max_trees_error__v(
+      label(),
+      active(true),
+      default_value('A Root Cause Analysis can only have a maximum of 10 trees'),
+      system_managed(true)
+   ),
+   Message expand_root_cause_analysis_item__v(
+      label(),
+      active(true),
+      default_value('Expand root cause analysis item'),
+      system_managed(true)
+   ),
+   Message expand_tree__v(
+      label(),
+      active(true),
+      default_value('Expand Tree'),
+      system_managed(true)
+   ),
+   Message expiry_period__v(
+      label(),
+      active(true),
+      default_value('Expiry Period (days)'),
+      system_managed(true)
+   ),
+   Message ext_collab_has_active_tasks_error__v(
+      label(),
+      active(true),
+      default_value('The current external collaborator user still has active tasks and cannot be removed. To remove this user, you must either cancel their active tasks or reassign a different user to the external collaborator role.'),
+      system_managed(true)
+   ),
+   Message ext_notif_action_error__v(
+      label(),
+      active(true),
+      default_value('This notification requires management to continue. Please cancel this action and retry this action once complete.'),
+      system_managed(true)
+   ),
+   Message ext_notif_action_notif_error__v(
+      label(),
+      active(true),
+      default_value('Unable to find an active external notification matching name ${notificationName}.'),
+      system_managed(true)
+   ),
+   Message ext_notif_action_notif_template_error__v(
+      label(),
+      active(true),
+      default_value('Unable to find an active external notification template matching name ${notificationTemplateName}.'),
+      system_managed(true)
+   ),
+   Message ext_notif_action_recipient_error__v(
+      label(),
+      active(true),
+      default_value('Recipient [{0}] person must have an email address and requires updating.'),
+      system_managed(true)
+   ),
+   Message ext_notif_action_reply_to_error__v(
+      label(),
+      active(true),
+      default_value('Reply To person must have an email address and requires updating.'),
+      system_managed(true)
+   ),
+   Message ext_notif_action_too_many_recipients__v(
+      label(),
+      active(true),
+      default_value('An external notification cannot be sent to more than ${maxRecipients} people.'),
+      system_managed(true)
+   ),
+   Message ext_notif_action_type_error__v(
+      label(),
+      active(true),
+      default_value('The external notification ${notificationName} requires an object type of ${notificationObjectType} but is being executed on an record of type ${recordObjectType}.'),
+      system_managed(true)
+   ),
+   Message ext_notif_additional_recipients_label__v(
+      label(),
+      active(true),
+      default_value('Additional Recipients'),
+      system_managed(true)
+   ),
+   Message ext_notif_at_least_one_template__v(
+      label(),
+      active(true),
+      default_value('Action configuration must have at least 1 external notification template.'),
+      system_managed(true)
+   ),
+   Message ext_notif_configuration_label__v(
+      label(),
+      active(true),
+      default_value('External Notification Configuration'),
+      system_managed(true)
+   ),
+   Message ext_notif_dialog_header__v(
+      label(),
+      active(true),
+      default_value('Send ${objectLabel} Response'),
+      system_managed(true)
+   ),
+   Message ext_notif_dist_membership_max_error__v(
+      label(),
+      active(true),
+      default_value('Failed to create memberships for Distribution Group [${distGroupLabel}]: Attempted to assign ${distGroupMemberCount} members to a Distribution Group which supports a maximum of ${distGroupMax} members.
+'),
+      system_managed(true)
+   ),
+   Message ext_notif_dist_membership_min_error__v(
+      label(),
+      active(true),
+      default_value('Failed to create memberships for Distribution Group [${distGroupLabel}]: Attempted to assign ${distGroupMemberCount} members to a Distribution Group which requires ${distGroupMin} members.'),
+      system_managed(true)
+   ),
+   Message ext_notif_email_assignment_error__v(
+      label(),
+      active(true),
+      default_value('The following people do not have email addresses and cannot be assigned to the {0} distribution group [ {1} ].'),
+      system_managed(true)
+   ),
+   Message ext_notif_empty_recipient_field__v(
+      label(),
+      active(true),
+      default_value('The [${field}] field contains no recipient. Please cancel this action and retry once a person has been added.'),
+      system_managed(true)
+   ),
+   Message ext_notif_from_inactive__v(
+      label(),
+      active(true),
+      default_value('From person is inactive.'),
+      system_managed(true)
+   ),
+   Message ext_notif_from_inactive_domain__v(
+      label(),
+      active(true),
+      default_value('From person email address domain [${emailDomain}] is not a verified active outbound email domain.'),
+      system_managed(true)
+   ),
+   Message ext_notif_from_label__v(
+      label(),
+      active(true),
+      default_value('From'),
+      system_managed(true)
+   ),
+   Message ext_notif_from_no_email__v(
+      label(),
+      active(true),
+      default_value('From person must have an outbound email domain and requires updating.'),
+      system_managed(true)
+   ),
+   Message ext_notif_from_not_validated__v(
+      label(),
+      active(true),
+      default_value('From person must have a validated outbound email address and requires updating.'),
+      system_managed(true)
+   ),
+   Message ext_notif_from_type_error__v(
+      label(),
+      active(true),
+      default_value('From person must be of supported object type [from_email_address__v].'),
+      system_managed(true)
+   ),
+   Message ext_notif_no_available_recipients__v(
+      label(),
+      active(true),
+      default_value('This notification requires management to continue as there are no available recipients of this notification. Please cancel this action and retry this action once complete.'),
+      system_managed(true)
+   ),
+   Message ext_notif_no_notif_configured__v(
+      label(),
+      active(true),
+      default_value('There is no external notification configured for this object type.'),
+      system_managed(true)
+   ),
+   Message ext_notif_no_notification__v(
+      label(),
+      active(true),
+      default_value('There is no external notification named ${notificationName}.'),
+      system_managed(true)
+   ),
+   Message ext_notif_no_notification_template__v(
+      label(),
+      active(true),
+      default_value('There is no external notification template named ${templateName}.'),
+      system_managed(true)
+   ),
+   Message ext_notif_no_recipient__v(
+      label(),
+      active(true),
+      default_value('Field [${fieldName}] contains no recipient. Unable to send external notification.'),
+      system_managed(true)
+   ),
+   Message ext_notif_no_recipients__v(
+      label(),
+      active(true),
+      default_value('Unable to send external notification, there are no recipients configured.'),
+      system_managed(true)
+   ),
+   Message ext_notif_notification_not_active__v(
+      label(),
+      active(true),
+      default_value('The external notification ${notificationName} is not active.'),
+      system_managed(true)
+   ),
+   Message ext_notif_object_not_supported__v(
+      label(),
+      active(true),
+      default_value('External notifications are not supported for this object.'),
+      system_managed(true)
+   ),
+   Message ext_notif_recipient_inactive__v(
+      label(),
+      active(true),
+      default_value('Recipient ${field} person is inactive.'),
+      system_managed(true)
+   ),
+   Message ext_notif_recipient_label__v(
+      label(),
+      active(true),
+      default_value('Recipient'),
+      system_managed(true)
+   ),
+   Message ext_notif_recipient_no_email__v(
+      label(),
+      active(true),
+      default_value('Recipient [${field}] person must have an email address and requires updating.'),
+      system_managed(true)
+   ),
+   Message ext_notif_recipients_no_permissions__v(
+      label(),
+      active(true),
+      default_value('Insufficient permissions to view the data in this section.'),
+      system_managed(true)
+   ),
+   Message ext_notif_reply_to_inactive__v(
+      label(),
+      active(true),
+      default_value('Reply To person is inactive.'),
+      system_managed(true)
+   ),
+   Message ext_notif_reply_to_label__v(
+      label(),
+      active(true),
+      default_value('Reply To'),
+      system_managed(true)
+   ),
+   Message ext_notif_reply_to_type_error__v(
+      label(),
+      active(true),
+      default_value('Enable Reply To on the person record must be set to Yes to use as a valid Reply To address.'),
+      system_managed(true)
+   ),
+   Message ext_notif_select_template__v(
+      label(),
+      active(true),
+      default_value('Select Notification Template'),
+      system_managed(true)
+   ),
+   Message ext_notif_status_assignment_error__v(
+      label(),
+      active(true),
+      default_value('The following people are not active and cannot be assigned to the {0} distribution group [ {1} ].'),
+      system_managed(true)
+   ),
+   Message ext_notif_template_label__v(
+      label(),
+      active(true),
+      default_value('External Notification Template'),
+      system_managed(true)
+   ),
+   Message ext_notif_template_not_active__v(
+      label(),
+      active(true),
+      default_value('The external notification template named ${templateName} is not active.'),
+      system_managed(true)
+   ),
+   Message ext_notif_user_dialog_banner__v(
+      label(),
+      active(true),
+      default_value('Please select a template and review inputs.'),
+      system_managed(true)
+   ),
+   Message ext_notif_users_documents_label__v(
+      label(),
+      active(true),
+      default_value('Documents to Send'),
+      system_managed(true)
+   ),
+   Message ext_notif_users_roles_label__v(
+      label(),
+      active(true),
+      default_value('Users associated to the following roles'),
+      system_managed(true)
+   ),
+   Message external_notifications__v(
+      label(),
+      active(true),
+      default_value('Quality External Notifications'),
+      system_managed(true)
+   ),
+   Message failed_to_create_link_entry_job_log__v(
+      label(),
+      active(true),
+      default_value('Failure to create Related Quality Event for Record ${matchRecordName}: ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message failed_to_delete_link_entry_job_log__v(
+      label(),
+      active(true),
+      default_value('Failure to delete Related Quality Event ${linkingRecordName}: ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message field_disabled_error_message__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to create related records since the following field is disabled: ${field_name}.'),
+      system_managed(true)
+   ),
+   Message field_inactive_error_message__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to create related records since the following field is inactive: ${field_name}.'),
+      system_managed(true)
+   ),
+   Message field_is_required__v(
+      label(),
+      active(true),
+      default_value('Required'),
+      system_managed(true)
+   ),
+   Message field_label__v(
+      label(),
+      active(true),
+      default_value('Label'),
+      system_managed(true)
+   ),
+   Message field_name__v(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message fields__v(
+      label(),
+      active(true),
+      default_value('Fields'),
+      system_managed(true)
+   ),
+   Message fields_to_display__v(
+      label(),
+      active(true),
+      default_value('Fields to Display'),
+      system_managed(true)
+   ),
+   Message filter_fields__v(
+      label(),
+      active(true),
+      default_value('Filter Fields'),
+      system_managed(true)
+   ),
+   Message filter_fields_help_text__v(
+      label(),
+      active(true),
+      default_value('These are the match fields that must match'),
+      system_managed(true)
+   ),
+   Message forwarded_email_cc__v(
+      label(),
+      active(true),
+      default_value('Cc'),
+      system_managed(true)
+   ),
+   Message forwarded_email_from__v(
+      label(),
+      active(true),
+      default_value('From'),
+      system_managed(true)
+   ),
+   Message forwarded_email_to__v(
+      label(),
+      active(true),
+      default_value('To'),
+      system_managed(true)
+   ),
+   Message fvm_add_mapped_value__v(
+      label(),
+      active(true),
+      default_value('Add Mapped Value'),
+      system_managed(true)
+   ),
+   Message fvm_derive_from__v(
+      label(),
+      active(true),
+      default_value('Derive From'),
+      system_managed(true)
+   ),
+   Message fvm_error__v(
+      label(),
+      active(true),
+      default_value('Each field value mapping must have a selected Target Field and Value.'),
+      system_managed(true)
+   ),
+   Message fvm_field_value_mappings__v(
+      label(),
+      active(true),
+      default_value('Field Value Mappings'),
+      system_managed(true)
+   ),
+   Message fvm_help__v(
+      label(),
+      active(true),
+      default_value('This section allows you to configure source to destination field mappings when creating a related record. Required fields that do not have a default value configured are displayed by default.'),
+      system_managed(true)
+   ),
+   Message fvm_source_object__v(
+      label(),
+      active(true),
+      default_value('Source Object'),
+      system_managed(true)
+   ),
+   Message fvm_target_field__v(
+      label(),
+      active(true),
+      default_value('Target Field'),
+      system_managed(true)
+   ),
+   Message fvm_value__v(
+      label(),
+      active(true),
+      default_value('Value'),
+      system_managed(true)
+   ),
+   Message gen_merge_pdf_async_banner__v(
+      label(),
+      active(true),
+      default_value('Merged PDF is being generated. You will receive a notification once it is finished.'),
+      system_managed(true)
+   ),
+   Message gen_merge_pdf_async_warning__v(
+      label(),
+      active(true),
+      default_value('Merged PDF will be generated asynchronously. You will receive a notification once it is finished.'),
+      system_managed(true)
+   ),
+   Message gen_merge_pdf_dialog_banner__v(
+      label(),
+      active(true),
+      default_value('Please make a selection.'),
+      system_managed(true)
+   ),
+   Message gen_merge_pdf_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Generate Merged PDF Document'),
+      system_managed(true)
+   ),
+   Message gen_merge_pdf_doc_not_steady_state__v(
+      label(),
+      active(true),
+      default_value('The Generate Merged PDF Document user action detected documents [${documentNames}] are not in a steady state. Please choose which documents to include in the merged document.'),
+      system_managed(true)
+   ),
+   Message gen_merge_pdf_empty_binder__v(
+      label(),
+      active(true),
+      default_value('The Generate Merged PDF Document user action requires that the APQR Binder is not empty.'),
+      system_managed(true)
+   ),
+   Message gen_merge_pdf_invalid_doc_type__v(
+      label(),
+      active(true),
+      default_value('The Generate Merged PDF Document user action is only available for binders of the APQR Binder document type.'),
+      system_managed(true)
+   ),
+   Message gen_merge_pdf_merge_all_button__v(
+      label(),
+      active(true),
+      default_value('All documents'),
+      system_managed(true)
+   ),
+   Message gen_merge_pdf_merge_steady_button__v(
+      label(),
+      active(true),
+      default_value('Steady state documents only'),
+      system_managed(true)
+   ),
+   Message gen_merge_pdf_missing_doc_rel_perm__v(
+      label(),
+      active(true),
+      default_value('The Generate Merged PDF Document user action requires the user to have permission to edit document relationships.'),
+      system_managed(true)
+   ),
+   Message gen_merge_pdf_missing_doc_view_perm__v(
+      label(),
+      active(true),
+      default_value('The Generate Merged PDF Document user action requires the user to have read permission to all documents within the binder. User does not have permission to view documents [${documentNames}].'),
+      system_managed(true)
+   ),
+   Message gen_merge_pdf_nested_binder__v(
+      label(),
+      active(true),
+      default_value('The Generate Merged PDF Document user action does not support nested binders.'),
+      system_managed(true)
+   ),
+   Message gen_merge_pdf_no_rendition__v(
+      label(),
+      active(true),
+      default_value('The Generate Merged PDF Document user action requires that all documents have a viewable rendition in PDF format. Documents [${documentNames}] are missing viewable pdf renditions.'),
+      system_managed(true)
+   ),
+   Message generating_results__v(
+      label(),
+      active(true),
+      default_value('Generating check results. Please wait.'),
+      system_managed(true)
+   ),
+   Message grid_view_label__v(
+      label(),
+      active(true),
+      default_value('Grid'),
+      system_managed(true)
+   ),
+   Message import_from_template_risk__v(
+      label(),
+      active(true),
+      default_value('Import Risks from ${objectLabel}'),
+      system_managed(true)
+   ),
+   Message inbound_reference_field__v(
+      label(),
+      active(true),
+      default_value('Inbound Reference Field'),
+      system_managed(true)
+   ),
+   Message include_app_roles__v(
+      label(),
+      active(true),
+      default_value('Include users associated to application roles on object lifecycle'),
+      system_managed(true)
+   ),
+   Message include_documents__v(
+      label(),
+      active(true),
+      default_value('Include Documents in Notification'),
+      system_managed(true)
+   ),
+   Message included_distribution_groups__v(
+      label(),
+      active(true),
+      default_value('Included Distribution Groups'),
+      system_managed(true)
+   ),
+   Message inconsistent_verdicts_err__v(
+      label(),
+      active(true),
+      default_value('The following records match multiple rules but were assigned differing verdicts. In order to proceed please ensure that the verdicts match under each rule: ${matchedRecordNames}'),
+      system_managed(true)
+   ),
+   Message insert_item_in_locked_rca_err__v(
+      label(),
+      active(true),
+      default_value('This Root Cause Analysis Item record cannot be inserted as the parent Root Cause Analysis is in the Complete State.'),
+      system_managed(true)
+   ),
+   Message invalid_email__v(
+      label(),
+      active(true),
+      default_value('${invalidEmail} in ${field} is not a valid email address.'),
+      system_managed(true)
+   ),
+   Message is_original_verdict__v(
+      label(),
+      active(true),
+      default_value('Original'),
+      system_managed(true)
+   ),
+   Message is_unrelated_verdict__v(
+      label(),
+      active(true),
+      default_value('is unrelated'),
+      system_managed(true)
+   ),
+   Message item_has_no_rca_id_error__v(
+      label(),
+      active(true),
+      default_value('This Root Cause Analysis Item must have a Root Cause Analysis ID.'),
+      system_managed(true)
+   ),
+   Message item_with_id__v(
+      label(),
+      active(true),
+      default_value('Item {0}'),
+      system_managed(true)
+   ),
+   Message item_with_id_invalid__v(
+      label(),
+      active(true),
+      default_value('Why Item {0} is invalid'),
+      system_managed(true)
+   ),
+   Message item_with_id_invalid_simple__v(
+      label(),
+      active(true),
+      default_value('Item {0} is invalid'),
+      system_managed(true)
+   ),
+   Message justification__v(
+      label(),
+      active(true),
+      default_value('Justification'),
+      system_managed(true)
+   ),
+   Message last_saved_at__v(
+      label(),
+      active(true),
+      default_value('Last Saved At'),
+      system_managed(true)
+   ),
+   Message lifecycle_states_to_include__v(
+      label(),
+      active(true),
+      default_value('Lifecycle States To Include'),
+      system_managed(true)
+   ),
+   Message lifecycles__v(
+      label(),
+      active(true),
+      default_value('Lifecycles'),
+      system_managed(true)
+   ),
+   Message linking_records_entry_job_log__v(
+      label(),
+      active(true),
+      default_value('Record ${matchRecordName}: Linking ${relatedRecordName} to ${currentRecordName} as ${verdict}'),
+      system_managed(true)
+   ),
+   Message locked_rca_error__v(
+      label(),
+      active(true),
+      default_value('This Root Cause Analysis record cannot be modified in the complete state.'),
+      system_managed(true)
+   ),
+   Message locked_root_cause_error__v(
+      label(),
+      active(true),
+      default_value('Root Cause objects created from Root Cause Analysis objects cannot be manually updated.'),
+      system_managed(true)
+   ),
+   Message lot_disp_error_saving_records__v(
+      label(),
+      active(true),
+      default_value('Failed to create ${targetObject}: ${errorMsg}'),
+      system_managed(true)
+   ),
+   Message lot_disp_inactive_brt_record__v(
+      label(),
+      active(true),
+      default_value('Batch Release Template record is inactive'),
+      system_managed(true)
+   ),
+   Message lot_disp_input_error_saving_records__v(
+      label(),
+      active(true),
+      default_value('Failed to create ${targetObject} for ${sourceObject} [${sourceObjectName}]: ${errorMsg}'),
+      system_managed(true)
+   ),
+   Message lot_disp_invalid_batch_release_template__v(
+      label(),
+      active(true),
+      default_value('Batch Release Template field is not populated'),
+      system_managed(true)
+   ),
+   Message lot_disp_invalid_permissions__v(
+      label(),
+      active(true),
+      default_value('Failed to create ${targetObject}: User does not have sufficient privileges to perform the action'),
+      system_managed(true)
+   ),
+   Message manage_recipients__v(
+      label(),
+      active(true),
+      default_value('Manage Recipients
+'),
+      system_managed(true)
+   ),
+   Message match__v(
+      label(),
+      active(true),
+      default_value('% Match'),
+      system_managed(true)
+   ),
+   Message match_criteria__v(
+      label(),
+      active(true),
+      default_value('Match criteria'),
+      system_managed(true)
+   ),
+   Message match_criteria_section__v(
+      label(),
+      active(true),
+      default_value('Match Criteria'),
+      system_managed(true)
+   ),
+   Message match_fields_selector_size_error__v(
+      label(),
+      active(true),
+      default_value('Select at most ${maxFields} fields to match.'),
+      system_managed(true)
+   ),
+   Message match_fields_total_size_error__v(
+      label(),
+      active(true),
+      default_value('The total number of selected fields to match across all match fields on the rule cannot exceed ${maxFields}.'),
+      system_managed(true)
+   ),
+   Message matching_object_type__v(
+      label(),
+      active(true),
+      default_value('Matching ${targetObjectTypeLabel}'),
+      system_managed(true)
+   ),
+   Message max_attachments_warning__v(
+      label(),
+      active(true),
+      default_value('The following files could not be attached because the maximum number of attachments (${maxNumAttachments}) has been exceeded: ${unattachedFiles} You can delete existing attachments and add up to ${maxNumAttachments} attachments manually by navigating to the Attachments section of ${scnRecordNameLink}.'),
+      system_managed(true)
+   ),
+   Message max_items_for_tree_created__v(
+      label(),
+      active(true),
+      default_value('Maximum number of items for this tree created'),
+      system_managed(true)
+   ),
+   Message max_match_term_length_error__v(
+      label(),
+      active(true),
+      default_value('Term length cannot exceed 40 characters.'),
+      system_managed(true)
+   ),
+   Message max_match_terms_error__v(
+      label(),
+      active(true),
+      default_value('Maximum of 25 search terms allowed.'),
+      system_managed(true)
+   ),
+   Message max_trees_created__v(
+      label(),
+      active(true),
+      default_value('Maximum number of trees created'),
+      system_managed(true)
+   ),
+   Message maximum_recipients__v(
+      label(),
+      active(true),
+      default_value('Maximum Recipients'),
+      system_managed(true)
+   ),
+   Message minimum_recipients__v(
+      label(),
+      active(true),
+      default_value('Minimum Recipients'),
+      system_managed(true)
+   ),
+   Message missing_original_error_log__v(
+      label(),
+      active(true),
+      default_value('Error: Duplicate Check requires an Original record, but none given'),
+      system_managed(true)
+   ),
+   Message new_external_notification__v(
+      label(),
+      active(true),
+      default_value('New Quality External Notification'),
+      system_managed(true)
+   ),
+   Message new_related_record_setup__v(
+      label(),
+      active(true),
+      default_value('New Related Record Configuration'),
+      system_managed(true)
+   ),
+   Message next_set__v(
+      label(),
+      active(true),
+      default_value('Next Set'),
+      system_managed(true)
+   ),
+   Message no_data_found__v(
+      label(),
+      active(true),
+      default_value('No data found'),
+      system_managed(true)
+   ),
+   Message no_duplicates_found__v(
+      label(),
+      active(true),
+      default_value('No duplicates found.'),
+      system_managed(true)
+   ),
+   Message no_duplicates_likely_original__v(
+      label(),
+      active(true),
+      default_value('No duplicates found. This record is likely an original.'),
+      system_managed(true)
+   ),
+   Message no_external_notifications_found__v(
+      label(),
+      active(true),
+      default_value('No Active External Notifications found
+'),
+      system_managed(true)
+   ),
+   Message no_matches_returned__v(
+      label(),
+      active(true),
+      default_value('No Matches Returned'),
+      system_managed(true)
+   ),
+   Message no_state_transition_log__v(
+      label(),
+      active(true),
+      default_value('Verdict [${verdict}] has been configured with no destination state. The following records will not have a state transition: ${records}'),
+      system_managed(true)
+   ),
+   Message no_suggested_match_terms__v(
+      label(),
+      active(true),
+      default_value('No interesting terms were identified by the record check.'),
+      system_managed(true)
+   ),
+   Message non_numeric_level_code__v(
+      label(),
+      active(true),
+      default_value('The Level Code of the Parent Root Cause Analysis Item must be a numeric value.'),
+      system_managed(true)
+   ),
+   Message notification_templates__v(
+      label(),
+      active(true),
+      default_value('Notification Templates'),
+      system_managed(true)
+   ),
+   Message only_single_relationship_field_allowed__v(
+      label(),
+      active(true),
+      default_value('Only one source and one related relationship field may be selected. Fields ${fields} were all selected.'),
+      system_managed(true)
+   ),
+   Message outbound_reference__v(
+      label(),
+      active(true),
+      default_value('Outbound Reference Field'),
+      system_managed(true)
+   ),
+   Message page_will_refresh_message__v(
+      label(),
+      active(true),
+      default_value('This page will now refresh
+'),
+      system_managed(true)
+   ),
+   Message parent_item_is_not_determined_error__v(
+      label(),
+      active(true),
+      default_value('This Root Cause Analysis Item is marked Not Determined. To add a child item, ensure the Root Cause field is not selected.'),
+      system_managed(true)
+   ),
+   Message parent_item_is_root_cause_error__v(
+      label(),
+      active(true),
+      default_value('This Root Cause Analysis Item is marked as a Root Cause. To add a child item, ensure the Root Cause field is not selected.'),
+      system_managed(true)
+   ),
+   Message picklist_value_column__v(
+      label(),
+      active(true),
+      default_value('Picklist Value'),
+      system_managed(true)
+   ),
+   Message pop_lot_disp_action_priv__v(
+      label(),
+      active(true),
+      default_value('User does not have sufficient privileges to create ${targetObject}.'),
+      system_managed(true)
+   ),
+   Message pop_lot_disp_inbound_object_field__v(
+      label(),
+      active(true),
+      default_value('Batch / Lot Field on Inbound Object'),
+      system_managed(true)
+   ),
+   Message pop_lot_disp_lot_disp_lookup_field__v(
+      label(),
+      active(true),
+      default_value('Lookup Quality Events based on the following field'),
+      system_managed(true)
+   ),
+   Message pop_lot_disp_must_have_field__v(
+      label(),
+      active(true),
+      default_value('The inbound object must have a Batch Field to match on.'),
+      system_managed(true)
+   ),
+   Message pop_lot_disp_no_lot_disp__v(
+      label(),
+      active(true),
+      default_value('Cannot find a lot disposition for ${lotDispositionId}.'),
+      system_managed(true)
+   ),
+   Message pop_lot_disp_no_lot_field_found__v(
+      label(),
+      active(true),
+      default_value('No Batch Field Found'),
+      system_managed(true)
+   ),
+   Message pop_lot_disp_no_parameter__v(
+      label(),
+      active(true),
+      default_value('There is no parameter for ${parameterName} Lot Disposition Inputs cannot be populated.'),
+      system_managed(true)
+   ),
+   Message pop_lot_disp_qe_inbound_object__v(
+      label(),
+      active(true),
+      default_value('Inbound Object to Quality Event'),
+      system_managed(true)
+   ),
+   Message pop_lot_disp_quality_event_types__v(
+      label(),
+      active(true),
+      default_value('Quality Event Object Types'),
+      system_managed(true)
+   ),
+   Message populated_by_action__v(
+      label(),
+      active(true),
+      default_value('Populated by Distribution Group Management action
+'),
+      system_managed(true)
+   ),
+   Message prevent_manual_update__v(
+      label(),
+      active(true),
+      default_value('Prevent users from adding persons to distribution group
+'),
+      system_managed(true)
+   ),
+   Message previous_set__v(
+      label(),
+      active(true),
+      default_value('Previous Set'),
+      system_managed(true)
+   ),
+   Message problem__v(
+      label(),
+      active(true),
+      default_value('Problem'),
+      system_managed(true)
+   ),
+   Message process_step__v(
+      label(),
+      active(true),
+      default_value('Process Step'),
+      system_managed(true)
+   ),
+   Message processing_result_end_job_log__v(
+      label(),
+      active(true),
+      default_value('Processing Result ${resultName} - Complete'),
+      system_managed(true)
+   ),
+   Message processing_result_start_job_log__v(
+      label(),
+      active(true),
+      default_value('Processing Result ${resultName}'),
+      system_managed(true)
+   ),
+   Message push_risks_to_register_limit__v(
+      label(),
+      active(true),
+      default_value('Please select up to 5 Risk Registers'),
+      system_managed(true)
+   ),
+   Message qms_not_enabled_error__v(
+      label(),
+      active(true),
+      default_value('Quality QMS is not enabled on this vault.'),
+      system_managed(true)
+   ),
+   Message qms_rim_update_rim_change_details_error__v(
+      label(),
+      active(true),
+      default_value('The fields ${fieldNames} must be populated before running the action.'),
+      system_managed(true)
+   ),
+   Message rc_review_summary_text_preserve_prior__v(
+      label(),
+      active(true),
+      default_value('This is a summary of recurrence check: ${resultName}. A prior check has already been completed on this ${objectType} and you have decided to preserve the prior results. Clicking Complete will relate ${numRelations} records to ${objectType}: ${recordName} and the prior results will not be modified.'),
+      system_managed(true)
+   ),
+   Message rc_review_summary_text_supersede_prior__v(
+      label(),
+      active(true),
+      default_value('This is a summary of recurrence check: ${resultName}. A prior check has already been completed on this ${objectType} and you have decided to supersede the prior results. Clicking Complete will relate ${numRelations} records to ${objectType}: ${recordName} and the prior results will be removed.'),
+      system_managed(true)
+   ),
+   Message rec_check_insufficient_perms_error__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to view this page. You need the following permissions to view this page:'),
+      system_managed(true)
+   ),
+   Message rec_check_is_original_field_perm__v(
+      label(),
+      active(true),
+      default_value('Is Original - Read and Edit permission'),
+      system_managed(true)
+   ),
+   Message rec_check_is_unrel_field_perm__v(
+      label(),
+      active(true),
+      default_value('Is Unrelated - Read and Edit permission'),
+      system_managed(true)
+   ),
+   Message rec_check_justification_field_perm__v(
+      label(),
+      active(true),
+      default_value('Justification - Read and Edit permission'),
+      system_managed(true)
+   ),
+   Message rec_check_qe_deviation_perm__v(
+      label(),
+      active(true),
+      default_value('Quality Event Object (Deviation object type) - Read permission'),
+      system_managed(true)
+   ),
+   Message rec_check_qe_perm__v(
+      label(),
+      active(true),
+      default_value('Quality Event Object (${targetObjectTypeLabel} object type) - Read permission'),
+      system_managed(true)
+   ),
+   Message rec_check_rcmr_deviation_perm__v(
+      label(),
+      active(true),
+      default_value('Record Check Match Record Object (Deviation object type) - Read and Edit permission'),
+      system_managed(true)
+   ),
+   Message rec_check_rcmr_perm__v(
+      label(),
+      active(true),
+      default_value('Record Check Match Record Object (${rcmrObjectTypeLabel} object type) - Read and Edit permission'),
+      system_managed(true)
+   ),
+   Message rec_check_rcmr_perms_header__v(
+      label(),
+      active(true),
+      default_value('Record Check Match Record Field Permissions:'),
+      system_managed(true)
+   ),
+   Message rec_check_rcr_deviation_perm__v(
+      label(),
+      active(true),
+      default_value('Record Check Result Object (Deviation object type) - Read and Edit permission'),
+      system_managed(true)
+   ),
+   Message rec_check_rcr_perm__v(
+      label(),
+      active(true),
+      default_value('Record Check Result Object (${rcrObjectTypeLabel} object type) - Read and Edit permission'),
+      system_managed(true)
+   ),
+   Message rec_check_rel_obj_col_title__v(
+      label(),
+      active(true),
+      default_value('Related Object'),
+      system_managed(true)
+   ),
+   Message rec_check_rel_obj_dlg_cmp_title__v(
+      label(),
+      active(true),
+      default_value('Related Object Comparison'),
+      system_managed(true)
+   ),
+   Message rec_check_rel_obj_dlg_current__v(
+      label(),
+      active(true),
+      default_value('Current ${targetObjectTypeLabel}'),
+      system_managed(true)
+   ),
+   Message rec_check_rel_obj_dlg_sync_btn__v(
+      label(),
+      active(true),
+      default_value('Synchronize Column Changes'),
+      system_managed(true)
+   ),
+   Message rec_check_rel_obj_dlg_view_title__v(
+      label(),
+      active(true),
+      default_value('Related Object'),
+      system_managed(true)
+   ),
+   Message rec_check_related_objects__v(
+      label(),
+      active(true),
+      default_value('Related Objects'),
+      system_managed(true)
+   ),
+   Message rec_check_relationship_field_perm__v(
+      label(),
+      active(true),
+      default_value('Relationship - Read and Edit permission'),
+      system_managed(true)
+   ),
+   Message rec_check_rqe_field_perm__v(
+      label(),
+      active(true),
+      default_value('Related Quality Event - Read permission'),
+      system_managed(true)
+   ),
+   Message rec_check_rule_detail_perm__v(
+      label(),
+      active(true),
+      default_value('Record Check Rule Detail Object (${ruleDetailObjectTypeLabel} object type) - Read and Edit permission'),
+      system_managed(true)
+   ),
+   Message rec_check_sim_score_field_perm__v(
+      label(),
+      active(true),
+      default_value('Similarity Score - Read permission'),
+      system_managed(true)
+   ),
+   Message recipient__v(
+      label(),
+      active(true),
+      default_value('Recipient'),
+      system_managed(true)
+   ),
+   Message recipients_over_maximum_error_text__v(
+      label(),
+      active(true),
+      default_value('This group exceeds the maximum of {0} members.
+'),
+      system_managed(true)
+   ),
+   Message recipients_under_minimum_error_text__v(
+      label(),
+      active(true),
+      default_value('This group requires {0} members.
+'),
+      system_managed(true)
+   ),
+   Message record_check_applied_rule__v(
+      label(),
+      active(true),
+      default_value('Applied Rule:'),
+      system_managed(true)
+   ),
+   Message record_check_completed_check_error__v(
+      label(),
+      active(true),
+      default_value('Record Check Match Records whose Record Check Result is completed cannot be updated.'),
+      system_managed(true)
+   ),
+   Message record_check_configuration_page__v(
+      label(),
+      active(true),
+      default_value('Record Checks: Duplicate Check'),
+      system_managed(true)
+   ),
+   Message record_check_date_comparison__v(
+      label(),
+      active(true),
+      default_value('Date Comparison'),
+      system_managed(true)
+   ),
+   Message record_check_date_comparison_range_label__v(
+      label(),
+      active(true),
+      default_value('${dateFieldLabel} within ${dateQuantity} ${dateUnitLabel}(s)'),
+      system_managed(true)
+   ),
+   Message record_check_invalid_verdict__v(
+      label(),
+      active(true),
+      default_value('Invalid verdict "${selectedVerdict}" provided. Supported verdicts are: ${supportedVerdicts}'),
+      system_managed(true)
+   ),
+   Message record_check_lifecycle_states__v(
+      label(),
+      active(true),
+      default_value('Lifecycle States'),
+      system_managed(true)
+   ),
+   Message record_check_next_rule__v(
+      label(),
+      active(true),
+      default_value('Next Rule'),
+      system_managed(true)
+   ),
+   Message record_check_previous_rule__v(
+      label(),
+      active(true),
+      default_value('Previous Rule'),
+      system_managed(true)
+   ),
+   Message record_check_type__v(
+      label(),
+      active(true),
+      default_value('Check Type'),
+      system_managed(true)
+   ),
+   Message recurrence_check_criteria__v(
+      label(),
+      active(true),
+      default_value('RECURRENCE CHECK CRITERIA'),
+      system_managed(true)
+   ),
+   Message recurrence_check_summary__v(
+      label(),
+      active(true),
+      default_value('RECURRENCE CHECK SUMMARY'),
+      system_managed(true)
+   ),
+   Message related_event_type_mismatch__v(
+      label(),
+      active(true),
+      default_value('Field ${mismatchedRelationshipField} may not be selected because Related Event Type is ${relatedEventType}.'),
+      system_managed(true)
+   ),
+   Message related_object__v(
+      label(),
+      active(true),
+      default_value('Related Object'),
+      system_managed(true)
+   ),
+   Message related_object_fields_help_text__v(
+      label(),
+      active(true),
+      default_value('This section displays the related object records that are used in the record check configuration'),
+      system_managed(true)
+   ),
+   Message related_object_match_criteria__v(
+      label(),
+      active(true),
+      default_value('Related Object Match Criteria'),
+      system_managed(true)
+   ),
+   Message related_object_type__v(
+      label(),
+      active(true),
+      default_value('Related Object Type'),
+      system_managed(true)
+   ),
+   Message related_record_no_configs_error__v(
+      label(),
+      active(true),
+      default_value('The Create Related Record entry action does not have any associated related record configurations and was skipped.'),
+      system_managed(true)
+   ),
+   Message related_record_setup_deleted_error__v(
+      label(),
+      active(true),
+      default_value('Relatedrecordsetup ${related_record_setup_name} does not exist.'),
+      system_managed(true)
+   ),
+   Message related_record_setups__v(
+      label(),
+      active(true),
+      default_value('Related Record Configurations'),
+      system_managed(true)
+   ),
+   Message relationship_col_header__v(
+      label(),
+      active(true),
+      default_value('Relationship'),
+      system_managed(true)
+   ),
+   Message relationship_configuration_field__v(
+      label(),
+      active(true),
+      default_value('Relationship Configuration'),
+      system_managed(true)
+   ),
+   Message required_fields_not_present__v(
+      label(),
+      active(true),
+      default_value('[%s] has required fields %s that do not have a corresponding field to be populated from.'),
+      system_managed(true)
+   ),
+   Message reused_rule_label_error__v(
+      label(),
+      active(true),
+      default_value('Another rule with this label already exists.'),
+      system_managed(true)
+   ),
+   Message review_button_help_text__v(
+      label(),
+      active(true),
+      default_value('You must select a relationship and provide justification for all required items before you can complete the check'),
+      system_managed(true)
+   ),
+   Message review_button_no_original_help_text__v(
+      label(),
+      active(true),
+      default_value('At least one record must be identified as an Original'),
+      system_managed(true)
+   ),
+   Message review_summary__v(
+      label(),
+      active(true),
+      default_value('Review Summary'),
+      system_managed(true)
+   ),
+   Message review_summary_text_no_prior__v(
+      label(),
+      active(true),
+      default_value('This is a summary of recurrence check: ${resultName}. Clicking Complete will relate ${numRelations} records to ${objectType}: ${recordName}.'),
+      system_managed(true)
+   ),
+   Message review_summary_text_preserve_prior__v(
+      label(),
+      active(true),
+      default_value('This is a summary of recurrence check: ${resultName}. A prior check has already been completed on this deviation and you have decided to preserve the prior results. Clicking Complete will relate ${numRelations} records to ${objectType}: ${recordName} and the prior results will not be modified.'),
+      system_managed(true)
+   ),
+   Message review_summary_text_supersede_prior__v(
+      label(),
+      active(true),
+      default_value('This is a summary of recurrence check: ${resultName}. A prior check has already been completed on this deviation and you have decided to supersede the prior results. Clicking Complete will relate ${numRelations} records to ${objectType}: ${recordName} and the prior results will be removed.'),
+      system_managed(true)
+   ),
+   Message review_text_deviation_no_prior__v(
+      label(),
+      active(true),
+      default_value('This is a summary of recurrence check: ${resultName}. Clicking Complete will relate ${numRelations} records to Deviation: ${recordName}.'),
+      system_managed(true)
+   ),
+   Message review_text_deviation_preserve_prior__v(
+      label(),
+      active(true),
+      default_value('This is a summary of recurrence check: ${resultName}. A prior check has already been completed on this deviation and you have decided to preserve the prior results. Clicking Complete will relate ${numRelations} records to Deviation: ${recordName} and the prior results will not be modified.'),
+      system_managed(true)
+   ),
+   Message review_text_deviation_supersede_prior__v(
+      label(),
+      active(true),
+      default_value('This is a summary of recurrence check: ${resultName}. A prior check has already been completed on this deviation and you have decided to supersede the prior results. Clicking Complete will relate ${numRelations} records to Deviation: ${recordName} and the prior results will be removed.'),
+      system_managed(true)
+   ),
+   Message risk_auto_calculated_label__v(
+      label(),
+      active(true),
+      default_value('Autocalculated'),
+      system_managed(true)
+   ),
+   Message risk_builder__v(
+      label(),
+      active(true),
+      default_value('Risk Builder'),
+      system_managed(true)
+   ),
+   Message risk_dimension_limit_error__v(
+      label(),
+      active(true),
+      default_value('You cannot have more than ${limit} ${dimensionObjectLabel} records per Risk Matrix.'),
+      system_managed(true)
+   ),
+   Message risk_level_assignment_dialog_body__v(
+      label(),
+      active(true),
+      default_value('Changing the ${fieldLabel} to ''${picklistValueLabel}'' will override the already assigned ${pluralObjectLabel}. Do you wish to continue?'),
+      system_managed(true)
+   ),
+   Message risk_level_assignment_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Before you change ${fieldLabel}'),
+      system_managed(true)
+   ),
+   Message root_cause__v(
+      label(),
+      active(true),
+      default_value('Root Cause'),
+      system_managed(true)
+   ),
+   Message root_cause_item_has_child_error__v(
+      label(),
+      active(true),
+      default_value('This Root Cause Analysis Item is a parent item and cannot be marked as a Root Cause. To make this item a Root Cause, delete the child items.'),
+      system_managed(true)
+   ),
+   Message root_cause_not_determined_incomplete__v(
+      label(),
+      active(true),
+      default_value('This Root Cause Analysis Item is marked as Not Determined. It must have a justification.'),
+      system_managed(true)
+   ),
+   Message root_cause_yes_incomplete__v(
+      label(),
+      active(true),
+      default_value('This Root Cause Analysis Item is marked as a Root Cause. It must have the category, subcategory, cause type, and all custom fields populated.'),
+      system_managed(true)
+   ),
+   Message run_record_check__v(
+      label(),
+      active(true),
+      default_value('Run Record Check'),
+      system_managed(true)
+   ),
+   Message save_recipients_insufficient_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permission to edit distribution groups. Contact your Vault administrator to obtain the correct permissions.
+'),
+      system_managed(true)
+   ),
+   Message scn_email_proc_ins_privileges_error__v(
+      label(),
+      active(true),
+      default_value('Insufficient privileges. The Email Processor User requires read permissions on the Email, Person, and Organization objects and create permission on the Supplier Change Notification object.'),
+      system_managed(true)
+   ),
+   Message scn_inactive_organization_warning__v(
+      label(),
+      active(true),
+      default_value('Could not set Supplier to ${orgNameLink} because it is Inactive.'),
+      system_managed(true)
+   ),
+   Message scn_supplier_contact_ins_priv_warning__v(
+      label(),
+      active(true),
+      default_value('Could not set Supplier Contact due to insufficient privileges on the Person object record.'),
+      system_managed(true)
+   ),
+   Message scn_supplier_ins_priv_warning__v(
+      label(),
+      active(true),
+      default_value('Could not set Supplier due to insufficient privileges on the Organization object record.'),
+      system_managed(true)
+   ),
+   Message select_categories_header__v(
+      label(),
+      active(true),
+      default_value('Select QRM Risk Categories'),
+      system_managed(true)
+   ),
+   Message select_categories_placeholder__v(
+      label(),
+      active(true),
+      default_value('Please select one or more categories'),
+      system_managed(true)
+   ),
+   Message select_cause_type__v(
+      label(),
+      active(true),
+      default_value('Select cause type'),
+      system_managed(true)
+   ),
+   Message select_relationship__v(
+      label(),
+      active(true),
+      default_value('Select relationship'),
+      system_managed(true)
+   ),
+   Message select_risk_category_object__v(
+      label(),
+      active(true),
+      default_value('Select ${objectLabel}'),
+      system_managed(true)
+   ),
+   Message select_root_cause__v(
+      label(),
+      active(true),
+      default_value('Select root cause'),
+      system_managed(true)
+   ),
+   Message select_template_risk_object__v(
+      label(),
+      active(true),
+      default_value('Select ${objectLabel}'),
+      system_managed(true)
+   ),
+   Message select_zoom_level__v(
+      label(),
+      active(true),
+      default_value('Select zoom level'),
+      system_managed(true)
+   ),
+   Message server_error_prevented_loading__v(
+      label(),
+      active(true),
+      default_value('A server error prevented the root cause analysis tool from loading'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_assign_to_roles__v(
+      label(),
+      active(true),
+      default_value('Assign Permissions to Lifecycle Role
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_err_evnt_actn__v(
+      label(),
+      active(true),
+      default_value('The Set Permissions on Related Object Action may not be used as an Event Action.'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_err_del_from_role__v(
+      label(),
+      active(true),
+      default_value('Lifecycle Role(s) [${appRoleKeys}] no longer exist.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_err_del_to_role__v(
+      label(),
+      active(true),
+      default_value('${appRoleKey} no longer exists.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_err_from_inc__v(
+      label(),
+      active(true),
+      default_value('Lifecycle Role(s) [${appRoleNames}] are inactive.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_err_obj_typ_del__v(
+      label(),
+      active(true),
+      default_value('${objectTypeKey} no longer exists.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_err_obj_typ_inac__v(
+      label(),
+      active(true),
+      default_value('${objectTypeName} is inactive.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_err_ref_obj_dac__v(
+      label(),
+      active(true),
+      default_value('${objectName} does not have Sharing Settings enabled.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_err_to_inc_role__v(
+      label(),
+      active(true),
+      default_value('Lifecycle Role ${appRoleName} is inactive.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_err_to_no_lc__v(
+      label(),
+      active(true),
+      default_value('Lifecycle Role ${appRoleName} is not available on the lifecycle of the related object.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_field_inactive__v(
+      label(),
+      active(true),
+      default_value('Field ${referenceFieldName} is Inactive.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_field_invalid__v(
+      label(),
+      active(true),
+      default_value('Field ${referenceFieldName} is not a valid Object reference field.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_field_obj_inact__v(
+      label(),
+      active(true),
+      default_value('${objectName} is inactive.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_from_no_lc__v(
+      label(),
+      active(true),
+      default_value('The From Application Role(s) [${appRoleNames}] do not belong to this lifecycle.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_ref_field_delete__v(
+      label(),
+      active(true),
+      default_value('Field ${referenceFieldKey} is not available.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_fld_to_qt_mngd__v(
+      label(),
+      active(true),
+      default_value('Lifecycle role ${appRoleName} is associated to an active Quality Team Role.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_no_assignments__v(
+      label(),
+      active(true),
+      default_value('There are no users assigned to Lifecycle Role(s) [${applicationRoleNames}] so the Set Permissions on Related Object action for ${executingRecordName} did not complete successfully.'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_object_type_mismatch__v(
+      label(),
+      active(true),
+      default_value('The record referenced in ${outboundFieldName} is not the appropriate object type so the Set Permissions on Related Object action for ${executingRecordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_outbound_field_label__v(
+      label(),
+      active(true),
+      default_value('Outbound Reference Field
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_ref_field_blank__v(
+      label(),
+      active(true),
+      default_value('Field ${outboundFieldName} is blank so the Set Permissions on Related Object action for ${executingRecordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_dac_disabled__v(
+      label(),
+      active(true),
+      default_value('This object does not have Sharing Settings enabled so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_del_from_role__v(
+      label(),
+      active(true),
+      default_value('Lifecycle Role(s) [${appRoleKeys}] no longer exist so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_del_to_role__v(
+      label(),
+      active(true),
+      default_value('${appRoleKey} no longer exists so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_from_inc__v(
+      label(),
+      active(true),
+      default_value('Lifecycle Role(s) [${appRoleNames}] are inactive so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_from_missing__v(
+      label(),
+      active(true),
+      default_value('Assign From Lifecycle Role(s) are missing from the action configuration so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_no_obj_type__v(
+      label(),
+      active(true),
+      default_value('An object type has not been defined for ${objectName} so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_no_ref_field__v(
+      label(),
+      active(true),
+      default_value('Outbound reference field is missing from the action configuration so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_no_to_role__v(
+      label(),
+      active(true),
+      default_value('Assign To Lifecycle Role is missing from the action configuration so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_non_typ_obj__v(
+      label(),
+      active(true),
+      default_value('${objectName} does not support object types so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_obj_typ_del__v(
+      label(),
+      active(true),
+      default_value('${objectTypeKey} no longer exists so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_obj_typ_inac__v(
+      label(),
+      active(true),
+      default_value('${objectTypeName} is inactive so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_ref_obj_dac__v(
+      label(),
+      active(true),
+      default_value('${objectName} does not have Sharing Settings enabled so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_sys_lc__v(
+      label(),
+      active(true),
+      default_value('This object is using an unsupported system lifecycle so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_to_inc_role__v(
+      label(),
+      active(true),
+      default_value('Lifecycle Role ${appRoleName} is inactive so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_to_no_lc__v(
+      label(),
+      active(true),
+      default_value('Lifecycle Role ${appRoleName} is not available on the lifecycle of the related object so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_err_to_owner__v(
+      label(),
+      active(true),
+      default_value('Changes to the Owner Role sharing settings are not supported so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_field_inactive__v(
+      label(),
+      active(true),
+      default_value('Field ${referenceFieldName} is Inactive so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_field_invalid__v(
+      label(),
+      active(true),
+      default_value('Field ${referenceFieldName} is not a valid Object reference field so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_field_obj_inact__v(
+      label(),
+      active(true),
+      default_value('${objectName} is inactive so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_from_no_lc__v(
+      label(),
+      active(true),
+      default_value('The From Application Role(s) [${appRoleNames}] are not available on the lifecycle used by this record so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_ref_field_delete__v(
+      label(),
+      active(true),
+      default_value('Field ${referenceFieldKey} is not available so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message set_rel_obj_perm_usr_to_qt_mngd__v(
+      label(),
+      active(true),
+      default_value('Lifecycle role ${appRoleName} is associated to an active Quality Team Role so the Set Permissions on Related Object Action for ${recordName} did not complete successfully.
+'),
+      system_managed(true)
+   ),
+   Message sim_score_col_header__v(
+      label(),
+      active(true),
+      default_value('Match %'),
+      system_managed(true)
+   ),
+   Message similar_match_fields__v(
+      label(),
+      active(true),
+      default_value('Similar Match Fields'),
+      system_managed(true)
+   ),
+   Message source_object__v(
+      label(),
+      active(true),
+      default_value('Source Object'),
+      system_managed(true)
+   ),
+   Message source_object_type__v(
+      label(),
+      active(true),
+      default_value('Source Object Type'),
+      system_managed(true)
+   ),
+   Message state_no_transition_log__v(
+      label(),
+      active(true),
+      default_value('State transition not applicable to record ${records}'),
+      system_managed(true)
+   ),
+   Message state_transition_log__v(
+      label(),
+      active(true),
+      default_value('Mapping of verdict [${verdict}] to state [${state}] applying to records: ${records}'),
+      system_managed(true)
+   ),
+   Message status__v(
+      label(),
+      active(true),
+      default_value('Status'),
+      system_managed(true)
+   ),
+   Message subcategory__v(
+      label(),
+      active(true),
+      default_value('Subcategory'),
+      system_managed(true)
+   ),
+   Message suggested_match_terms__v(
+      label(),
+      active(true),
+      default_value('Suggested Match Terms'),
+      system_managed(true)
+   ),
+   Message summary_page__v(
+      label(),
+      active(true),
+      default_value('Summary Page'),
+      system_managed(true)
+   ),
+   Message supersede_result_end_job_log__v(
+      label(),
+      active(true),
+      default_value('Updating Record Check Results to a Superseded State - Complete'),
+      system_managed(true)
+   ),
+   Message supersede_result_start_job_log__v(
+      label(),
+      active(true),
+      default_value('Updating Record Check Results to a Superseded State'),
+      system_managed(true)
+   ),
+   Message text_match__v(
+      label(),
+      active(true),
+      default_value('Text Match'),
+      system_managed(true)
+   ),
+   Message text_matching_fields__v(
+      label(),
+      active(true),
+      default_value('Text Matching Fields'),
+      system_managed(true)
+   ),
+   Message text_matching_terms__v(
+      label(),
+      active(true),
+      default_value('Text Matching Terms'),
+      system_managed(true)
+   ),
+   Message this_item_is_invalid__v(
+      label(),
+      active(true),
+      default_value('This item is invalid'),
+      system_managed(true)
+   ),
+   Message tier_display_label__v(
+      label(),
+      active(true),
+      default_value('Display'),
+      system_managed(true)
+   ),
+   Message tier_score_label_edit__v(
+      label(),
+      active(true),
+      default_value('Minimum Similarity Score (%)'),
+      system_managed(true)
+   ),
+   Message tier_score_label_view__v(
+      label(),
+      active(true),
+      default_value('${similarityScore}% Minimum Similarity Score'),
+      system_managed(true)
+   ),
+   Message tier_select_label__v(
+      label(),
+      active(true),
+      default_value('Tier ${tierNumber}'),
+      system_managed(true)
+   ),
+   Message too_many_configs__v(
+      label(),
+      active(true),
+      default_value('Entry action cannot reference more than 5 configurations.'),
+      system_managed(true)
+   ),
+   Message unable_to_complete_record_check__v(
+      label(),
+      active(true),
+      default_value('Unable to complete record check. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message unable_to_generate_match_records__v(
+      label(),
+      active(true),
+      default_value('Unable to generate results. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message unmapped_verdict_error_log__v(
+      label(),
+      active(true),
+      default_value('Error: Verdict [${verdict}] does not map to a valid, active lifecycle state. Records assigned this verdict: ${records}'),
+      system_managed(true)
+   ),
+   Message unmet_entry_criteria_error_log__v(
+      label(),
+      active(true),
+      default_value('Error: Record ${record}, with verdict [${verdict}], cannot be transitioned to [${state}] state of [${lifecycle}] lifecycle. It is likely that either the Entry Criteria for the state are unmet, or you do not have permission to do this. Error message: ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message updated_item_in_locked_rca_err__v(
+      label(),
+      active(true),
+      default_value('This Root Cause Analysis Item record cannot be updated as the parent Root Cause Analysis is in the Complete State.'),
+      system_managed(true)
+   ),
+   Message verdicts_not_supported__v(
+      label(),
+      active(true),
+      default_value('Verdicts are not supported for Record Check Match Records governed by Quality Record Check ${qrcLabel}.'),
+      system_managed(true)
+   ),
+   Message why__v(
+      label(),
+      active(true),
+      default_value('Why'),
+      system_managed(true)
+   ),
+   Message why_must_use_tool__v(
+      label(),
+      active(true),
+      default_value('Why Root Cause Analysis Items must be edited through the Root Cause Analysis Tool.'),
+      system_managed(true)
+   ),
+   Message why_question_mark__v(
+      label(),
+      active(true),
+      default_value('Why?'),
+      system_managed(true)
+   )
+);

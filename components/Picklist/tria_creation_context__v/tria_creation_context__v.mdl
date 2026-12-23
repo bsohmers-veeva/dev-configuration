@@ -1,0 +1,16 @@
+RECREATE Picklist tria_creation_context__v (
+   label('TRIA Creation Context'),
+   active(true),
+   Picklistentry obsolescence__v(
+      value('Obsolescence'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry document_update__v(
+      value('Document Update'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist substitute_due_date_based_on__v (
+   label('Substitute Due Date based on'),
+   active(true),
+   Picklistentry primary_training_assignment_due_date__v(
+      value('Primary Training Assignment Due Date (Earliest if multiple)'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry substitute_training_requirement_duration__v(
+      value('Substitute Training Requirement Duration'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

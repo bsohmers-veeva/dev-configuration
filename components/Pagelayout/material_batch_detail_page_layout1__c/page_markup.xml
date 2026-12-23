@@ -1,0 +1,64 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.quality_batch__v.batch__c">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="material__v" />
+            <vault:field reference="quantity__v" />
+            <vault:field reference="manufacture_date__v" />
+            <vault:field reference="expiration_date__v" />
+            <vault:field reference="country__v" />
+            <vault:field reference="organization__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Input Batches" name="related_batches1__c">
+        <vault:relatedObject relationship="related_batches__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="batch_relationship__v" width="200px" />
+            <vault:field reference="primary_batch__v" width="200px" />
+            <vault:field reference="related_batch__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Output Batches" name="related_batches__c">
+        <vault:relatedObject relationship="related_batches1__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="batch_relationship__v" width="200px" />
+            <vault:field reference="primary_batch__v" width="200px" />
+            <vault:field reference="related_batch__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Batch Dispositions" name="batch_dispositions__c">
+        <vault:relatedObject relationship="batch_disposition__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="batch__v" width="200px" />
+            <vault:field reference="title__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Quality Event" name="quality_event_batches__c">
+        <vault:relatedObject relationship="quality_event_batches__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="quality_batch__v" width="200px" />
+            <vault:field reference="quality_event__v" width="200px" />
+            <vault:field reference="quality_event__vr.name__v" width="200px" />
+            <vault:field reference="quality_event__vr.object_type__v" width="200px" />
+            <vault:field reference="quality_event__vr.awareness_date__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.date_closed__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.date_occurred__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.date_of_event__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.due_date__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.impact__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.justification__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.priority__qdm" width="200px" />
+            <vault:field reference="quality_event__vr.response_due_date__qdm" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Documents" name="documents__c">
+        <vault:relatedDocument referenceField="quality_batch__v" preventDocumentAdd="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="document_number__v" width="200px" />
+            <vault:field reference="type__v" width="200px" />
+            <vault:field reference="subtype__v" width="200px" />
+            <vault:field reference="classification__v" width="200px" />
+            <vault:field reference="status__v" width="200px" />
+        </vault:relatedDocument>
+    </vault:section>
+</vault:page>

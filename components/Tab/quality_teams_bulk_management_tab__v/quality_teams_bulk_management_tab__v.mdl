@@ -1,0 +1,10 @@
+RECREATE Tab quality_teams_bulk_management_tab__v (
+   active(false),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Quality Teams Management'),
+   order(400),
+   page('Page.quality_event_bulk_management_page__v'),
+   parent(),
+   url('https://${Vault.domain}/ui/#app/page/${Page.url_path_name}')
+);

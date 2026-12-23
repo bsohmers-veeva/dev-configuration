@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate document_retention_job_partial_success__v (
+   label('Document Retention Job Partial Success'),
+   active(true),
+   description('Notification sent to configured recipients when the Document Retention Job completes successfully but some records could not be processed.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Document Retention Job Completed - Some Records Not Processed'),
+   notification('<p>Document Retention Job has completed successfully. Some records could not be processed. Please review the error_not_started_reason__v field on the affected records and the job log.</p>'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

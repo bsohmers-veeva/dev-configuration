@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.batch_disposition__v.share_disposition__c">
+            <lcActionLabelXmlIdentifier>Share</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

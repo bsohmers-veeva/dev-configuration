@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate capture_assessment_history_failure__v (
+   label('Capture Assessment History Failure'),
+   active(true),
+   description('This notification is sent to a user when their request to Capture Assessment History has failed.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Capture Assessment History Failed'),
+   notification('<p>The job to Capture Assessment History has failed for Assessment(s) ${Custom.assessmentNames}. <p>Error Log: <a href="${Custom.errorLogLink}">Download</a></p>'),
+   email_body('<p>The job to Capture Assessment History has failed for Assessment(s) ${Custom.assessmentNames}. <p>Error Log: <a href="${Custom.errorLogLink}">Download</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

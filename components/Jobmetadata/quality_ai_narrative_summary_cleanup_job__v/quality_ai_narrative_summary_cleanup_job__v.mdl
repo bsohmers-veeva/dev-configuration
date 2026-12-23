@@ -1,0 +1,12 @@
+RECREATE Jobmetadata quality_ai_narrative_summary_cleanup_job__v (
+   label('Quality AI: Cleanup Narrative Summary Results'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('A Job that will delete all expired and deleted narrative summary results.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.ai.qms.narrativesummary.job.NarrativeSummaryResultCleanupJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

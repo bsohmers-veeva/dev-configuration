@@ -1,0 +1,21 @@
+RECREATE Job create_ai_chat_fast_prompts__v (
+   active(true),
+   active_after_clone(true),
+   auto_complete_workflow_step(false),
+   day_of_month(0),
+   hourly_interval(1),
+   label('Create AI Chat Fast Prompts'),
+   month_repeat_type(),
+   owner('user:User.System'),
+   priority('normal'),
+   repeat_on_days(),
+   schedule('hourly'),
+   time('00:00'),
+   timezone('UTC'),
+   trigger_date(),
+   type('create_ai_chat_fast_prompts__v'),
+   usages(),
+   use_vault_time(false),
+   week_day(),
+   week_number(0)
+);

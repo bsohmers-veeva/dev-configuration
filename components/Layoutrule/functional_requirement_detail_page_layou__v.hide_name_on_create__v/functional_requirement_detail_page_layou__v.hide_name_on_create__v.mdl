@@ -1,0 +1,15 @@
+RECREATE Layoutrule functional_requirement_detail_page_layou__v.hide_name_on_create__v (
+   active(true),
+   description('Hide Name field upon create so for users to not enter value manually.'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('IsBlank(created_date__v)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('name__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Name on Create'),
+   order(100)
+);

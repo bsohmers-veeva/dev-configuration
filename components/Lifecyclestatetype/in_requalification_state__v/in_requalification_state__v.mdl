@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype in_requalification_state__v (
+   label('In Requalification State'),
+   active(true),
+   description(),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

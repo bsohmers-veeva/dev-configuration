@@ -1,0 +1,6 @@
+RECREATE Picklist property_damage_type__v (
+   label('Property Damage Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

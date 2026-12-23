@@ -1,0 +1,8 @@
+RECREATE Pagelayout training_assignment_signature_detail_pag__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Training Assignment Signature Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

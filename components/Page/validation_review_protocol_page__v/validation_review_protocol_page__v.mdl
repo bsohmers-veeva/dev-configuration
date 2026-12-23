@@ -1,0 +1,14 @@
+RECREATE Page validation_review_protocol_page__v (
+   label('Validation Review Executed Protocol'),
+   active(true),
+   client_distribution(),
+   default_client_code('validation_review_protocol_page__v'),
+   description('The Test Protocol page is where a test can be performed on a particular Test Protocol.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.val.ui.controller.TestProtocolReviewPageController'),
+   url_path_name('validation-review-protocol-execution')
+);

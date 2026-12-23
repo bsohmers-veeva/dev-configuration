@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="read_and_understand.ru_task_recipient__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="read_and_understand.ru_task_document_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="read_and_understand.ru_task_document_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="read_and_understand.ru_task_major_version__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="read_and_understand.ru_task_minor_version__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="read_and_understand.ru_task_status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="read_and_understand.ru_task_assign_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="read_and_understand.ru_task_due_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="read_and_understand.ru_task_completion_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="read_and_understand.REPORT_ACTION_COLUMN" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="read_and_understand.ru_task_recipient__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="read_and_understand.ru_task_status__v" />
+    </vrp:group>
+    <vrp:order />
+</vrp:query>

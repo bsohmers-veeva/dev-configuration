@@ -1,0 +1,15 @@
+RECREATE Notificationtemplate qms_record_check_run_warning__v (
+   label('Run Recurrence Record Check: Warning'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Recurrence Record Check run with warning'),
+   notification('
+       <p>The Quality Record Check ${Custom.recordCheckName} with target Object ${Custom.warningObjectType} executed on Record ID: ${Custom.objectRecordId} ran with warnings:</p>
+       <p>${Custom.warningMessage}</p>
+   '),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,19 @@
+RECREATE Qualityhaccpplancopyobject hppsc_position__v (
+   label('HPPSC Position'),
+   active(true),
+   create_order(81),
+   create_stage(81),
+   join_field(),
+   join_reference_object(),
+   object('Object.hppsc_position__v'),
+   reference_field('Field.haccp_plan_process_step_connection__v'),
+   reference_object('Object.haccp_plan_process_step_connection__v'),
+   self_reference_field(),
+   Qualityhaccpplancopyobjectfield haccp_plan_process_step__v(
+      label('HACCP Plan Process Step'),
+      active(true),
+      copy_behaviour('SWAP_VALUE'),
+      field('haccp_plan_process_step__v'),
+      reference_object('Object.haccp_plan_process_step__v')
+   )
+);

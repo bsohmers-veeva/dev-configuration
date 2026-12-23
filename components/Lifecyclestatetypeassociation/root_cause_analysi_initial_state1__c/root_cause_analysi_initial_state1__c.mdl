@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation root_cause_analysi_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.root_cause_analysis_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.initiated__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

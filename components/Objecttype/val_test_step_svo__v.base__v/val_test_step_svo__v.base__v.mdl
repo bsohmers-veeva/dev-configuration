@@ -1,0 +1,203 @@
+RECREATE Objecttype val_test_step_svo__v.base__v (
+   label('Base Test Step'),
+   label_plural('Base Test Steps'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield actual_results__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield actual_results_fit_to_width__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield actual_results_setting__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield attachment_setting__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield author__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comment_allowed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complete__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_time_completed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_time_witnessed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield executor__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield expected_result_fit_to_width__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield expected_result_setting__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield expected_results__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield original_date_time_completed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pass_fail_not_applicable__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_fit_to_width__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_setting__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield result_label__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield row_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_test_script_step_dry_run__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_test_step_dry_run__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield step__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield step_title__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield test_script__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield test_step_table__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield validation_inventory_item__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield verdict_setting__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield witness__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield witness_required__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction create_reassign_test_step_executor__v(
+      action('val_test_step_svo__v.create_reassign_test_step_executor__v')
+   ),
+   Typeaction create_reassign_test_step_rows__v(
+      action('val_test_step_svo__v.create_reassign_test_step_rows__v')
+   )
+);

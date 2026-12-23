@@ -1,0 +1,12 @@
+RECREATE Jobmetadata batch_release_drop_unused_objects_job__v (
+   label('Batch Release: Drop unused Objects'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job is used to drop the unused objects and fields present in batch release application'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.batchrelease.core.job.DropUnusedObjectsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

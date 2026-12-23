@@ -1,0 +1,302 @@
+RECREATE Objecttype complaint_intake__v.medtech_complaint_intake__v (
+   label('MedTech Complaint Intake'),
+   label_plural('MedTech Complaint Intakes'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield adverse_event_outcomes__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ae_classification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ae_description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield age__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield age_category__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield age_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield age_unknown__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield associated_known_complaint__v(
+      source('standard'),
+      required(false),
+      relationship_criteria([object_type__vr.api_name__v = 'medtech_known_complaint__v'])
+   ),
+   Typefield associated_known_complaintqe__v(
+      source('standard'),
+      required(false),
+      relationship_criteria([object_type__vr.api_name__v = 'medtech_known_complaint__v'])
+   ),
+   Typefield communication_language__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complainant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complainant_contact_information__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complainant_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_of_birth__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_of_death__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_of_event_to__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_of_event_unknown__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ethnicity__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield field_correction_required__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield from__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield gender__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield gender_other__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield healthcare_facility_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield height__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield height_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield height_unknown__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield immediate_action_taken__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield incident_healthcare_facility__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield incident_location__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield incident_location_other__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_contact_method__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield initial_report_date__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield initial_reporter__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_reporter_details__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield initial_reporter_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield material__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield mfg_narrative__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield multiple_devices__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield non_reportable_explanation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield number_of_patients__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield other_history__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield patient_consequences__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield patient_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield patient_initials__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield patient_initials_unknown__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield patient_sex__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield race__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reply_to__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reporter_contact_info__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reporter_occupation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reporter_organization__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield symptom_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield title__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield uf_importer_awareness_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield weight__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield weight_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield weight_unknown__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction promote_to_complaint__v(
+      action('complaint_intake__v.promote_to_complaint__v')
+   )
+);

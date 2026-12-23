@@ -1,0 +1,12 @@
+RECREATE Jobmetadata async_evaluate_rule_sets__v (
+   label('Evaluate Training Rule Sets'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Evaluates Training Rules Sets and determines if Rule Sets are applicable for Learners'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.substitute.job.EvaluateTrainingRuleSetsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

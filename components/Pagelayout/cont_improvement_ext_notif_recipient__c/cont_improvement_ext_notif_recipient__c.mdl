@@ -1,0 +1,8 @@
+RECREATE Pagelayout cont_improvement_ext_notif_recipient__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Cont. Improvement - Ext Notif Recipient Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

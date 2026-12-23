@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_3__v.person__sys.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="curriculum__v.curriculum__v.study__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.assignment_detail__v.learner_role__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.training_assignment__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.training_assignment__v.object_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.training_assignment__v.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.training_assignment__v.assigned_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.training_assignment__v.due_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.training_assignment__v.completion_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.training_assignment__v.completion_source__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_4__v.training_content_set_doc__v___document__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_4__v.training_content_set_doc__v___document__v.title__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_4__v.training_content_set_doc__v___document__v.doc_version__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_4__v.training_content_set_doc__v___document__v.document_creation_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_4__v.training_content_set_doc__v___document__v.document_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_4__v.training_content_set_doc__v___document__v.source_document_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_4__v.training_content_set_doc__v___document__v.source_document_number__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="curriculum__v.curriculum__v.study__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="IN" leftValue="join_ref_3__v.person__sys.source_object_type__v" rightValue="investigator__v;;;site_staff__v" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="join_ref_3__v.person__sys.name__v" groupBySortOn="join_ref_3__v.person__sys.name__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="join_ref_3__v.person__sys.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

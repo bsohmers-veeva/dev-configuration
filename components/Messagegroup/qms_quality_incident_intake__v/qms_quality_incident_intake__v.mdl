@@ -1,0 +1,262 @@
+RECREATE Messagegroup qms_quality_incident_intake__v (
+   label('QMS Quality Incident Intake'),
+   active(true),
+   Message attachment_too_large_error__v(
+      label(),
+      active(true),
+      default_value('File could not be attached due to the following error: Attachments cannot exceed 20 MB in size.'),
+      system_managed(true)
+   ),
+   Message attachment_upload_error__v(
+      label(),
+      active(true),
+      default_value('There was an error uploading 1 or more attachments. Please try again'),
+      system_managed(true)
+   ),
+   Message available_fields_to_display__v(
+      label(),
+      active(true),
+      default_value('Available Fields to Display'),
+      system_managed(true)
+   ),
+   Message button_copy_link_url__v(
+      label(),
+      active(true),
+      default_value('Copy Link URL'),
+      system_managed(true)
+   ),
+   Message cannot_overwrite_attachment_error__v(
+      label(),
+      active(true),
+      default_value('One or more attachments have the same name. Please remove one of the duplicate attachments.'),
+      system_managed(true)
+   ),
+   Message create_quality_incident__v(
+      label(),
+      active(true),
+      default_value('Create ${qualityIncidentLabel}'),
+      system_managed(true)
+   ),
+   Message date_earlier_than_min__v(
+      label(),
+      active(true),
+      default_value('Please enter a date on or later than ${date}.'),
+      system_managed(true)
+   ),
+   Message date_later_than_min__v(
+      label(),
+      active(true),
+      default_value('Please enter a date on or earlier than ${date}.'),
+      system_managed(true)
+   ),
+   Message description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message error_please_try_again__v(
+      label(),
+      active(true),
+      default_value('Something went wrong. Please try again.'),
+      system_managed(true)
+   ),
+   Message field_to_display__v(
+      label(),
+      active(true),
+      default_value('Fields to Display'),
+      system_managed(true)
+   ),
+   Message fields_to_display_no_read_access__v(
+      label(),
+      active(true),
+      default_value('You do not have read privileges to one or more fields.'),
+      system_managed(true)
+   ),
+   Message fill_out_form_instructions__v(
+      label(),
+      active(true),
+      default_value('Please fill out the the information below to report a ${qualityIncidentLabel}. Once submitted, it will be further reviewed and processed.'),
+      system_managed(true)
+   ),
+   Message generate_qr_code__v(
+      label(),
+      active(true),
+      default_value('Generate QR Code'),
+      system_managed(true)
+   ),
+   Message inactive_fields_removed_warning__v(
+      label(),
+      active(true),
+      default_value('The field(s) [${inactiveFieldLabels}] were removed from the Selected Fields to Display due to being inactive.'),
+      system_managed(true)
+   ),
+   Message inactive_layout_configuration__v(
+      label(),
+      active(true),
+      default_value('The Quality Incident Intake Layout is inactive. Please work with your Vault Administrator to address your configuration.'),
+      system_managed(true)
+   ),
+   Message inactive_qicd__v(
+      label(),
+      active(true),
+      default_value('The form can not be displayed because the Quality Incident Configuration [${recordName}] is inactive.'),
+      system_managed(true)
+   ),
+   Message invalid_configuration_data_id_error__v(
+      label(),
+      active(true),
+      default_value('Quality Incident Intake Configuration Data Record with ID [${recordId}] must be a valid active Configuration.'),
+      system_managed(true)
+   ),
+   Message invalid_number__v(
+      label(),
+      active(true),
+      default_value('Please enter a valid number.'),
+      system_managed(true)
+   ),
+   Message max_attachments_reached__v(
+      label(),
+      active(true),
+      default_value('A maximum of ${maxAttachmentsCount} attachments is allowed'),
+      system_managed(true)
+   ),
+   Message max_fields_to_display_error__v(
+      label(),
+      active(true),
+      default_value('The number of Fields to Display per Quality Incident Intake cannot exceed (${max}).'),
+      system_managed(true)
+   ),
+   Message no_create_perm_on_quality_incident__v(
+      label(),
+      active(true),
+      default_value('User does not have create permission to the ${qualityIncidentLabel}.'),
+      system_managed(true)
+   ),
+   Message no_read_perm_on_qicd__v(
+      label(),
+      active(true),
+      default_value('User does not have read permission to the ${qicdLabel}.'),
+      system_managed(true)
+   ),
+   Message no_read_perm_on_quality_incident__v(
+      label(),
+      active(true),
+      default_value('User does not have read permission to the ${qualityIncidentLabel}.'),
+      system_managed(true)
+   ),
+   Message pdf_configuration_title_key__v(
+      label(),
+      active(true),
+      default_value('Configuration'),
+      system_managed(true)
+   ),
+   Message pdf_generated_on__v(
+      label(),
+      active(true),
+      default_value('Generated On'),
+      system_managed(true)
+   ),
+   Message post_submission_message__v(
+      label(),
+      active(true),
+      default_value('Thank you for submitting ${qualityIncidentName}. The incident will be further reviewed and processed.'),
+      system_managed(true)
+   ),
+   Message qr_code_file_generate_error__v(
+      label(),
+      active(true),
+      default_value('There was an error Generating the PDF File for this QR code. Please try again later.'),
+      system_managed(true)
+   ),
+   Message quality_incident_intake_layout_label__v(
+      label(),
+      active(true),
+      default_value('Quality Incident Intake Layout'),
+      system_managed(true)
+   ),
+   Message quality_incident_intake_layout_plabel__v(
+      label(),
+      active(true),
+      default_value('Quality Incident Intake Layouts'),
+      system_managed(true)
+   ),
+   Message quality_incident_layout_inactive__v(
+      label(),
+      active(true),
+      default_value('The selected layout configuration ${configName} is inactive.'),
+      system_managed(true)
+   ),
+   Message quality_incident_layout_not_exist__v(
+      label(),
+      active(true),
+      default_value('The selected layout configuration ${configName} does not exist.'),
+      system_managed(true)
+   ),
+   Message quality_incident_submitted__v(
+      label(),
+      active(true),
+      default_value('${qualityIncidentLabel} Submitted'),
+      system_managed(true)
+   ),
+   Message req_fields_to_display_missing_error__v(
+      label(),
+      active(true),
+      default_value('The required field(s) [${requiredFieldLabels}] must be selected as Fields to Display.'),
+      system_managed(true)
+   ),
+   Message scale_exceeds_max__v(
+      label(),
+      active(true),
+      default_value('Please enter no more than ${scale} digits after the decimal.'),
+      system_managed(true)
+   ),
+   Message search_fields__v(
+      label(),
+      active(true),
+      default_value('Search Fields'),
+      system_managed(true)
+   ),
+   Message selected_fields_to_display__v(
+      label(),
+      active(true),
+      default_value('Selected Fields to Display'),
+      system_managed(true)
+   ),
+   Message submit__v(
+      label(),
+      active(true),
+      default_value('Submit'),
+      system_managed(true)
+   ),
+   Message submit_another_incident__v(
+      label(),
+      active(true),
+      default_value('Submit Another Incident'),
+      system_managed(true)
+   ),
+   Message text_too_long__v(
+      label(),
+      active(true),
+      default_value('Please enter no more than ${maxLength} characters.'),
+      system_managed(true)
+   ),
+   Message upload_attachments__v(
+      label(),
+      active(true),
+      default_value('Upload'),
+      system_managed(true)
+   ),
+   Message value_less_than_min__v(
+      label(),
+      active(true),
+      default_value('Please enter a value greater than or equal to ${minValue}.'),
+      system_managed(true)
+   ),
+   Message value_more_than_max__v(
+      label(),
+      active(true),
+      default_value('Please enter a value less than or equal to ${maxValue}.'),
+      system_managed(true)
+   )
+);

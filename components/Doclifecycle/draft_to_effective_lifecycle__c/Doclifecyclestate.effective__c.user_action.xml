@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="read_understand__vs" label="Start Read &amp; Understood" publicKey="start_read_understood__vs" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="periodic_review__vs" label="Start Periodic Review" publicKey="start_periodic_review__vs" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="withdraw_approval__vs" label="Start Obsolescence Approval" publicKey="start_withdraw__vs" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="in">
+            <expression operator="field" type="string">
+                <value>Document.owning_facility__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Global</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="ControlledCopy" copyNumberFormatKey="CC-${docNumber}-${docMajor}-${docMinor}-${####}" overlayKeys="Overlaytemplate.draft_to_effective_controlled_copy__c" includeSignaturePage="true" audienceDetailsFieldType="FREE_TEXT" reasonJustificationFieldType="FREE_TEXT" allowMultipleCopies="false" label="Download Controlled Copy" publicKey="download_controlled_copy__vs" />
+            </action>
+        </actions>
+    </rule>
+</rules>

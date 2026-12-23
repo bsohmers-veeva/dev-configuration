@@ -1,0 +1,16 @@
+RECREATE Picklist lhp_default_group_by_picklist__v (
+   label('Default Group By'),
+   active(true),
+   Picklistentry curriculum__v(
+      value('Curriculum'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry learner_role__v(
+      value('Learner Role'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

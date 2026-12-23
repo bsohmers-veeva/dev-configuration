@@ -1,0 +1,112 @@
+RECREATE Messagegroup qms_extract_entity_config__v (
+   label('QMS Extract Entity Configuration'),
+   active(true),
+   Message admin_ui_list_view_help__v(
+      label(),
+      active(true),
+      default_value('Utilize the Extract Entity Configuration to configure an action to scan an uploaded attachment on an object to look for instances of a specific entity, and when found, associate that entity to the selected object.'),
+      system_managed(true)
+   ),
+   Message config_event_action_not_allowed__v(
+      label(),
+      active(true),
+      default_value('The Extract Entities From Attachments action cannot be used as an Event Action.'),
+      system_managed(true)
+   ),
+   Message config_inactive_field_or_object_type__v(
+      label(),
+      active(true),
+      default_value('[${actionLabel}] cannot be executed as the Extract Entity Configuration [${configRecordName}] references an inactive field or object type.'),
+      system_managed(true)
+   ),
+   Message extract_entity_config_deleted_error_msg__v(
+      label(),
+      active(true),
+      default_value('[${actionLabel}] cannot be executed as the Extract Entity Configuration [${configRecordName}] is deleted or inactivated.'),
+      system_managed(true)
+   ),
+   Message extract_entity_config_label__v(
+      label(),
+      active(true),
+      default_value('Extract Entity Configuration'),
+      system_managed(true)
+   ),
+   Message extract_entity_config_plabel__v(
+      label(),
+      active(true),
+      default_value('Extract Entity Configurations'),
+      system_managed(true)
+   ),
+   Message extract_entity_configuration_label__v(
+      label(),
+      active(true),
+      default_value('Extract Entity Configuration'),
+      system_managed(true)
+   ),
+   Message job_not_completed_error_msg__v(
+      label(),
+      active(true),
+      default_value('[${actionLabel}] action cannot be executed while the job is already in progress.'),
+      system_managed(true)
+   ),
+   Message match_field__v(
+      label(),
+      active(true),
+      default_value('Match Field'),
+      system_managed(true)
+   ),
+   Message match_object__v(
+      label(),
+      active(true),
+      default_value('Match Object'),
+      system_managed(true)
+   ),
+   Message match_object_type__v(
+      label(),
+      active(true),
+      default_value('Match Object Type'),
+      system_managed(true)
+   ),
+   Message no_extract_entity_config_found__v(
+      label(),
+      active(true),
+      default_value('No Extract Entity Configuration Found'),
+      system_managed(true)
+   ),
+   Message no_related_join_object_found__v(
+      label(),
+      active(true),
+      default_value('No Related Join Object Found'),
+      system_managed(true)
+   ),
+   Message no_related_join_object_found_error_msg__v(
+      label(),
+      active(true),
+      default_value('Configuration cannot be saved as no related join object found.'),
+      system_managed(true)
+   ),
+   Message no_supplier_on_scn_error_msg__v(
+      label(),
+      active(true),
+      default_value('Cannot perform the action [${actionLabel}] as the supplier field is not populated on the record'),
+      system_managed(true)
+   ),
+   Message no_typefield_error_msg__v(
+      label(),
+      active(true),
+      default_value('Cannot perform the action [${actionLabel}] as the match field is not a typefield on the Match Object Type.'),
+      system_managed(true)
+   ),
+   Message post_execution_action_notification_msg__v(
+      label(),
+      active(true),
+      default_value('Extracting entities from attachment. You will receive a notification when the action is complete.'),
+      system_managed(true)
+   ),
+   Message related_join_object__v(
+      label(),
+      active(true),
+      default_value('Related Object to Populate'),
+      system_managed(true)
+   )
+);

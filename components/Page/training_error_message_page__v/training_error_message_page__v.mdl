@@ -1,0 +1,14 @@
+RECREATE Page training_error_message_page__v (
+   label('Veeva Training: Error Message Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('training_error_message_page__v'),
+   description('Shows user-facing error messages.'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.common.page.TrainingErrorPageController'),
+   url_path_name('training-error-message-page')
+);

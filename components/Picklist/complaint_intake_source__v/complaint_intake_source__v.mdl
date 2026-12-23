@@ -1,0 +1,16 @@
+RECREATE Picklist complaint_intake_source__v (
+   label('Complaint Intake Source'),
+   active(true),
+   Picklistentry safety__v(
+      value('Safety'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry medical__v(
+      value('Medical'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

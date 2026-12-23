@@ -1,0 +1,11 @@
+RECREATE Pagelink val_test_protocol_page_redirect__v (
+   label('VAL: Test Protocol Redirect'),
+   description('Redirects the Test Protocol record to the appropriate Test Protocol user interface based on lifecycle state and a task assignment.'),
+   url('https://{{Vault.domain}}/ui/#app/page/{{Page.url_path_name}}?recordId={{Object.id}}&objectName={{Metadata.name}}'),
+   mode('View'),
+   page_type('Object'),
+   object('Object.val_test_protocol_svo__v'),
+   active(false),
+   disable_type_select(false),
+   page('Page.val_navigation_redirect_page__v')
+);

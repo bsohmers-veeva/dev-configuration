@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="batch_genealogy__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="batch_genealogy__v.batch__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="batch_genealogy__v.input_batch__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="batch_genealogy__v___batch__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="batch_genealogy__v___batch__v.manufacture_date__v" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="batch_genealogy__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

@@ -1,0 +1,21 @@
+RECREATE Picklist exception_item_error_status__sys (
+   label('User Exception Item Error Status'),
+   active(true),
+   Picklistentry success__sys(
+      value('SUCCESS'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry failed__sys(
+      value('FAILED'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry warning__sys(
+      value('WARNING'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

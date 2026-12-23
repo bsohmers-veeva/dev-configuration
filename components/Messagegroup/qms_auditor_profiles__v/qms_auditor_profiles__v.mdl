@@ -1,0 +1,130 @@
+RECREATE Messagegroup qms_auditor_profiles__v (
+   label('QMS Auditor Profiles'),
+   active(true),
+   Message config_event_action_not_allowed__v(
+      label(),
+      active(true),
+      default_value('The ${actionType} User Role Setup Record Action cannot be used as an Event Action.'),
+      system_managed(true)
+   ),
+   Message cursr_match_fields__v(
+      label(),
+      active(true),
+      default_value('Matching Fields'),
+      system_managed(true)
+   ),
+   Message cursr_no_match_fields_found__v(
+      label(),
+      active(true),
+      default_value('No matching fields found'),
+      system_managed(true)
+   ),
+   Message cursr_no_urs_rf_found__v(
+      label(),
+      active(true),
+      default_value('No User Role Setup object reference field found'),
+      system_managed(true)
+   ),
+   Message cursr_user_role_setup_field__v(
+      label(),
+      active(true),
+      default_value('User Role Setup Object Reference Field'),
+      system_managed(true)
+   ),
+   Message edit_urs_reference_field_error__v(
+      label(),
+      active(true),
+      default_value('The following fields cannot be edited since they are User Role Setup object references that are managed by the system: [${fields}].'),
+      system_managed(true)
+   ),
+   Message empty_urs_record_err__v(
+      label(),
+      active(true),
+      default_value('Could not create User Role Setup record. At least one matching field must be populated on the Role Qualification Status record to proceed.'),
+      system_managed(true)
+   ),
+   Message invalid_matching_fields__v(
+      label(),
+      active(true),
+      default_value('The matching field(s) on this action configuration is no longer valid. You may want to reconfigure the action.'),
+      system_managed(true)
+   ),
+   Message invalid_matching_fields_detailed__v(
+      label(),
+      active(true),
+      default_value('The matching field [${fieldName}] on the "Create User Role Setup Record" action configuration is no longer valid.  Please reconfigure the action or the field to proceed.'),
+      system_managed(true)
+   ),
+   Message invalid_record_name__v(
+      label(),
+      active(true),
+      default_value('User [${userId}] does not have read access to ${objectLabel} [${recordName}] or does not map to a valid ${objectLabel}.'),
+      system_managed(true)
+   ),
+   Message invalid_urs_object__v(
+      label(),
+      active(true),
+      default_value('The associated User Role Setup Object is no longer valid. You may want to reconfigure this action'),
+      system_managed(true)
+   ),
+   Message match_field_error_on_save__v(
+      label(),
+      active(true),
+      default_value('At least one Matching Field is required for the Create User Role Setup Action configuration. You may not be able to configure this parameter because there are no valid matching fields on this User Role Setup object.'),
+      system_managed(true)
+   ),
+   Message no_assigned_auditor_roles__v(
+      label(),
+      active(true),
+      default_value('No assigned auditor roles'),
+      system_managed(true)
+   ),
+   Message no_required_criteria__v(
+      label(),
+      active(true),
+      default_value('No required qualification criteria'),
+      system_managed(true)
+   ),
+   Message no_urs_ref_field_err__v(
+      label(),
+      active(true),
+      default_value('Invalid Configuration: The ${fieldName} field no longer exists on the Role Qualification Status record'),
+      system_managed(true)
+   ),
+   Message no_urs_selected__v(
+      label(),
+      active(true),
+      default_value('A User Role Setup object has not been configured for this action. You may want to reconfigure this action.'),
+      system_managed(true)
+   ),
+   Message role_exists_error__v(
+      label(),
+      active(true),
+      default_value('Auditor Role [${roleName}] is already associated to Auditor Profile [${profileName}].'),
+      system_managed(true)
+   ),
+   Message save_auditor_roles_success__v(
+      label(),
+      active(true),
+      default_value('Successfully saved Auditor Roles.'),
+      system_managed(true)
+   ),
+   Message showing_first_auditor_roles__v(
+      label(),
+      active(true),
+      default_value('Showing first ${recordLimit} of ${recordTotal} Auditor Role records'),
+      system_managed(true)
+   ),
+   Message showing_first_auditor_roles_trunc__v(
+      label(),
+      active(true),
+      default_value('Showing first ${recordLimit} of ${recordTotal} Auditor Role records (Last Record Truncated)'),
+      system_managed(true)
+   ),
+   Message urs_error_on_save__v(
+      label(),
+      active(true),
+      default_value('User Role Setup Field is required for the ${actionType} User Role Setup Action configuration. You may not be able to configure this parameter because there are no valid User Role Setup field references on this object.'),
+      system_managed(true)
+   )
+);

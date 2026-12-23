@@ -1,0 +1,18 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.device_risk_classification__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="issuing_agency__v" />
+            <vault:field reference="product__v" />
+            <vault:field reference="country_region__v" />
+            <vault:field reference="device_class_1__v" />
+            <vault:field reference="device_class_2__v" />
+            <vault:field reference="device_class_3__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

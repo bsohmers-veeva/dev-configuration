@@ -1,0 +1,14 @@
+RECREATE Page training_job_status_page__v (
+   label('Training Job Status'),
+   active(true),
+   client_distribution(),
+   default_client_code('training_job_status_page__v'),
+   description('This page shows the status of Training jobs.'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.training.adminjobstatus.page.TrainingJobStatusAdminPageController'),
+   url_path_name('training-job-status')
+);

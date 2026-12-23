@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation qualification_to_c_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.qualification_to_complete_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.planned_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

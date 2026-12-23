@@ -1,0 +1,21 @@
+RECREATE Picklist checklist_answer_type__sys (
+   label('Checklist Answer Type'),
+   active(true),
+   Picklistentry drop_down_list__sys(
+      value('Drop Down List'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry radio__sys(
+      value('Radio'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry checkbox__sys(
+      value('Checkbox'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist qualified_material_decision__v (
+   label('Qualified Material Decision'),
+   active(true),
+   Picklistentry approved__v(
+      value('Approved'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry not_approved__v(
+      value('Not Approved'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

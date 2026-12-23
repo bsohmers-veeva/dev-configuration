@@ -1,0 +1,58 @@
+RECREATE Vsmpicklist exception_message_error_type__v (
+   label('User Exception Message Error Type'),
+   active(true),
+   description('Classifies the type of error associated with a user exception message, enabling consistent categorization and handling of error conditions for Vault Connections.'),
+   synonyms('error type',
+      'exception error category',
+      'user error classification',
+      'error message type',
+      'exception category'),
+   target('Picklist.exception_message_error_type__sys'),
+   target_label('User Exception Message Error Type'),
+   Vsmvalue connection_error__v(
+      label('CONNECTION_ERROR'),
+      active(true),
+      description('Indicates a failure to establish or maintain a connection to an external system or service during processing.'),
+      synonyms('connectivity issue',
+         'network error',
+         'integration failure',
+         'communication error',
+         'timeout'),
+      target('connection_error__sys'),
+      target_label('CONNECTION_ERROR')
+   ),
+   Vsmvalue item_processing_error__v(
+      label('ITEM_PROCESSING_ERROR'),
+      active(true),
+      description('Indicates an error occurred while processing a specific item or record within a larger message or batch operation.'),
+      synonyms('item failure',
+         'record processing error',
+         'line item error',
+         'individual item failure'),
+      target('item_processing_error__sys'),
+      target_label('ITEM_PROCESSING_ERROR')
+   ),
+   Vsmvalue message_processing_error__v(
+      label('MESSAGE_PROCESSING_ERROR'),
+      active(true),
+      description('Indicates an error occurred while processing an overall message or transaction, preventing it from completing successfully.'),
+      synonyms('message failure',
+         'processing failure',
+         'message handling error',
+         'message error'),
+      target('message_processing_error__sys'),
+      target_label('MESSAGE_PROCESSING_ERROR')
+   ),
+   Vsmvalue warning__v(
+      label('WARNING'),
+      active(true),
+      description('Indicates a non-fatal condition that requires attention but did not prevent the operation from completing.'),
+      synonyms('alert',
+         'caution',
+         'non-critical issue',
+         'advisory',
+         'soft error'),
+      target('warning__sys'),
+      target_label('WARNING')
+   )
+);

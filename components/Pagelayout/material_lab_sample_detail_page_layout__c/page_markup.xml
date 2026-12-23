@@ -1,0 +1,48 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.lims_sample_old__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="batch__v" />
+            <vault:field reference="protocol__v" />
+            <vault:field reference="based_on__v" />
+            <vault:field reference="sample_instructions__v" />
+            <vault:field reference="sample_order__v" />
+            <vault:field reference="sample_type__v" />
+            <vault:field reference="current_location__v" />
+            <vault:field reference="in_protocol__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="due_date__v" />
+            <vault:field reference="expiration_date__v" />
+            <vault:field reference="out_of_specification__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="prev_out_of_specification__v" />
+            <vault:field reference="out_of_control__v" />
+            <vault:field reference="revisions__v" />
+            <vault:field reference="override__v" />
+            <vault:field reference="additions__v" />
+            <vault:field reference="testing_complete_date__v" />
+            <vault:field reference="quantity__v" />
+            <vault:field reference="received_date__v" />
+            <vault:field reference="unit_of_measure__v" />
+            <vault:field reference="sampling_point__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Signatures" name="signatures__v">
+        <vault:relatedObject relationship="esig__sysr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="signature_name__sys" width="200px" />
+            <vault:field reference="signature_meaning__sys" width="200px" />
+            <vault:field reference="signature_status__sys" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+</vault:page>

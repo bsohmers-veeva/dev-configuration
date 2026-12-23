@@ -1,0 +1,12 @@
+RECREATE Jobmetadata tria_execution_date_migration_job__v (
+   label('TRIA Execution Date Migration Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Sets Execution date on TRIA records based on Workflow completion or Last modified date.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.triaexecutiondate.job.TRIAExecutionDateMigrationJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

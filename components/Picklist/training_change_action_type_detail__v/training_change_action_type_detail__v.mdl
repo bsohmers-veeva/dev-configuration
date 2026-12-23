@@ -1,0 +1,46 @@
+RECREATE Picklist training_change_action_type_detail__v (
+   label('Training Change Action Type Detail'),
+   active(true),
+   Picklistentry training_requirement__v(
+      value('Training Requirement'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry curriculum__v(
+      value('Curriculum'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry learner_role__v(
+      value('Learner Role'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry training_requirement_curriculum__v(
+      value('Training Requirement-Curriculum'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry curriculum_learner_role__v(
+      value('Curriculum-Learner Role'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry learner_role_person__v(
+      value('Learner Role-Person'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry training_assignment__v(
+      value('Training Assignment'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry retraining_request_user_input__v(
+      value('Retraining Request User Input'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

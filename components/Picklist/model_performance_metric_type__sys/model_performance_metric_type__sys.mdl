@@ -1,0 +1,21 @@
+RECREATE Picklist model_performance_metric_type__sys (
+   label('Model Performance Metric Type'),
+   active(true),
+   Picklistentry classification_performance__sys(
+      value('Classification Performance'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry global_weighted_average__sys(
+      value('Global Weighted Average'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry global_nonweighted_average__sys(
+      value('Global Non-Weighted Average'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

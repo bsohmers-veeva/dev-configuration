@@ -1,0 +1,21 @@
+RECREATE Picklist artifact_type__v (
+   label('Artifact Type'),
+   active(true),
+   Picklistentry record_snapshot__v(
+      value('Record Snapshot'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry record_audit_trail__v(
+      value('Record Audit Trail'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry record_attachments__v(
+      value('Record Attachments'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

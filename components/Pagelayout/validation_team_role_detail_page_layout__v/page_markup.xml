@@ -1,0 +1,33 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.val_team_role__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="description__v" />
+            <vault:control reference="val_app_team_constraining_role_control__v" name="val_app_team_constraining_role_control__c" label="Constraining Application Role" helpContent="Application role to constrain validation team user role." />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Role Dependencies" name="role_dependencies__c">
+        <vault:relatedObject relationship="role_dependencies__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="application_role__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="validation_team_role__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Validation Team Assignments" name="validation_team_assignments__c">
+        <vault:relatedObject relationship="validation_team_assignments__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="user__v" width="200px" />
+            <vault:field reference="validation_inventory_item__v" width="200px" />
+            <vault:field reference="validation_team_role__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Details" name="system_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

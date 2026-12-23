@@ -1,0 +1,21 @@
+RECREATE Picklist audit_method__v (
+   label('Audit Method'),
+   active(true),
+   Picklistentry onsite__v(
+      value('On-Site'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry remote__v(
+      value('Remote'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry questionnaire__v(
+      value('Questionnaire'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

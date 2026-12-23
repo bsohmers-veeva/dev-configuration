@@ -1,0 +1,16 @@
+RECREATE Picklist risk_level_assignment__v (
+   label('Risk Level Assignment'),
+   active(true),
+   Picklistentry manual__v(
+      value('Manual'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry based_on_risk_thresholds_quant__v(
+      value('Based on Risk Thresholds (Quant)'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

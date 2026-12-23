@@ -1,0 +1,8 @@
+RECREATE Objectaction station_device__v.remove_station_device__v (
+   label('Remove Station Device'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.qualitydocs.stationmanager.actions.RemoveStationDeviceAction'),
+   active(false),
+   available_all_states(true)
+);

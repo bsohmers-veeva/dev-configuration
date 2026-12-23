@@ -1,0 +1,8 @@
+RECREATE Pagelayout qms_rim_transaction_log_detail_page_layo__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('QMS-RIM Transaction Log Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

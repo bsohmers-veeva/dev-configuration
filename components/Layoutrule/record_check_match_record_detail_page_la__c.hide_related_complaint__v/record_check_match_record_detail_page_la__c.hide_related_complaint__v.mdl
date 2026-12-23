@@ -1,0 +1,15 @@
+RECREATE Layoutrule record_check_match_record_detail_page_la__c.hide_related_complaint__v (
+   active(true),
+   description('Hide Related Complaint field when it is unneeded.'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('IsBlank(related_complaint__v)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('related_complaint__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Related Complaint'),
+   order(200)
+);

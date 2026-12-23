@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_entity_autocreate_failure__v (
+   label('Val Entity Auto Creation Failure'),
+   active(true),
+   description('The notification sent to a user after an unsuccessful auto-creation of the first entity for an Inventory item.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_inventory_item__v'),
+   subject('Val Entity Creation for ${Custom.ValTriggeringInventoryName} was unsuccessful.'),
+   notification('<p>Please note that an error occurred while attempting to create the initial Entity for ${Custom.ValTriggeringInventoryLink}</p> <p>For the complete list of the errors, please refer to the notification sent to your email.</p>'),
+   email_body('<p>Please note that an error occurred while attempting to create the initial Entity for ${Custom.ValTriggeringInventoryLink}</p> <p>${Custom.ValInitialEntityCreateErrorMsgSummary}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,23 @@
+RECREATE Vsmentity risk_factor_category__v (
+   label('Risk Factor Category'),
+   active(true),
+   description('Categorization taxonomy for classifying different types of risk factors in a supplier risk management workflows. Risk Factor Categories provide a structured way to group and organize individual risk factors by their nature or domain, such as quality, compliance, financial health, geopolitics, and business continuity.'),
+   synonyms('risk category',
+      'supplier risk category'),
+   target('Object.risk_factor_category__v'),
+   target_label('Risk Factor Category'),
+   Vsmfield weightage__v(
+      label('Weight'),
+      active(true),
+      description('Numeric value representing the relative importance or contribution of this risk factor category to the overall risk assessment. Higher values indicate greater influence on the total risk score. Use this field for weighted risk calculations, risk scoring models, and prioritization of risk categories.'),
+      example_values(),
+      synonyms('weight',
+         'importance score',
+         'risk weight',
+         'category weight'),
+      target('weightage__v'),
+      target_label('Weightage'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype related_batch_with_batch2__c (
+   label('Related Batch with Batch2'),
+   active(true),
+   description('Related Batch with Primary Batch'),
+   primary_object('quality_related_batch__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

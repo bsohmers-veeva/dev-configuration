@@ -1,0 +1,21 @@
+RECREATE Picklist val_attachment_setting__v (
+   label('Attachment Setting'),
+   active(true),
+   Picklistentry attachments_allowed__v(
+      value('Attachments Allowed'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry attachments_required__v(
+      value('Attachments Required'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry attachments_disabled__v(
+      value('Attachments Disabled'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

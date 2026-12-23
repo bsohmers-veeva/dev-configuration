@@ -1,0 +1,58 @@
+RECREATE Integrationrule qual_lims_quality_event_ir__v (
+   label('Quality Event Object - LIMS Lab Investigation'),
+   active(true),
+   connection('quality_to_lims__v'),
+   integration_point('quality_lims_qe_lab_investigation_iip__v'),
+   primary_query_object('lims_lab_investigation_request__v'),
+   Fieldrule lab_investigation_type__v(
+      label('Lab Investigation Type'),
+      active(true),
+      query_object('lims_lab_investigation_request__v'),
+      query_field('lab_investigation_type__v'),
+      target_object('Object.quality_event__qdm'),
+      target_object_field('Field.lab_investigation_type__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_picklist__sys'),
+      target_field_lookup()
+   ),
+   Fieldrule link__v(
+      label('Link ID'),
+      active(true),
+      query_object('lims_lab_investigation_request__v'),
+      query_field('global_id__sys'),
+      target_object('Object.quality_event__qdm'),
+      target_object_field('Field.link__sys'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_text__sys'),
+      target_field_lookup()
+   ),
+   Fieldrule title__v(
+      label('Title'),
+      active(true),
+      query_object('lims_lab_investigation_request__v'),
+      query_field('name__v'),
+      target_object('Object.quality_event__qdm'),
+      target_object_field('Field.title__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_text__sys'),
+      target_field_lookup()
+   ),
+   Queryobjectrule active_lab_investigation_requests__v(
+      label('Active Lab Investigation Requests'),
+      active(true),
+      filter_clause([send_to_quality_system__v = true AND source_record_deleted__v != true]),
+      query_object('lims_lab_investigation_request__v')
+   )
+);

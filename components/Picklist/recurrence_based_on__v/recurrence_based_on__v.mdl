@@ -1,0 +1,21 @@
+RECREATE Picklist recurrence_based_on__v (
+   label('Recurrence Based On'),
+   active(true),
+   Picklistentry assigned_date__v(
+      value('Assigned Date'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry completion_date__v(
+      value('Completion Date'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry evidence_completion_date__v(
+      value('Evidence Completion Date'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

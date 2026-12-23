@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate insights_app_page_job_success__v (
+   label('Gather Insights Complete'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.record_check_result__v'),
+   subject('Record Check Gather Insights is complete'),
+   notification('Gather Insights for ${Custom.rcrNameLink} is complete. ${Custom.successMessage}'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

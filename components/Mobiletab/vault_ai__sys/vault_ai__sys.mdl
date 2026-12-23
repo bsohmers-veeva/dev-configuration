@@ -1,0 +1,9 @@
+RECREATE Mobiletab vault_ai__sys (
+   label('Vault AI'),
+   active(false),
+   icon('vv_ai'),
+   minimum_app_version(),
+   mobile_label('Vault AI'),
+   order(1),
+   page()
+);

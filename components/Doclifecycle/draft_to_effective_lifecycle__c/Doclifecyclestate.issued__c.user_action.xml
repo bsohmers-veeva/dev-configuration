@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="read_understand__vs" label="Start Read &amp; Understood" publicKey="start_read_understood__vs" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="make_effective_set_next_periodic_revie__vs" label="Make Effective" publicKey="make_effective__vs" />
+            </action>
+        </actions>
+    </rule>
+</rules>

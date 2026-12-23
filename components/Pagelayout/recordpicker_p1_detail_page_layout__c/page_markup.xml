@@ -1,0 +1,19 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.recordpicker_p1__c">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="recordPicker" name="recordpicker__c">
+        <vault:relatedObject relationship="recordpicker__cr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="199px" />
+            <vault:field reference="p2__c" width="199px" />
+            <vault:field reference="p2__cr.name__v" width="199px" />
+        </vault:relatedObject>
+    </vault:section>
+</vault:page>

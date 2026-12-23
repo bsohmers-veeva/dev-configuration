@@ -1,0 +1,74 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.val_requirement_svo__v.functional_requirement__v">
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="requirement_id__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="requirement_category__v" />
+            <vault:field reference="requirement_source__v" />
+            <vault:field reference="requirement_source_details__v" />
+            <vault:control reference="val_app_requirement_user_control__v" name="requirement_owner__c" label="Requirement Owner" helpContent="Populate list of users from Validation Team members for: requirement_owner__v">
+                <vault:bind property="fieldNameToControl" value="requirement_owner__v" />
+            </vault:control>
+            <vault:field reference="name__v" />
+            <vault:field reference="validation_inventory_item__v" />
+            <vault:field reference="entity_version__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="effective_date__v" />
+            <vault:field reference="obsolete_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Version History" name="version_history__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="requirement_version__v" />
+            <vault:field reference="previous_requirement_version__v" />
+            <vault:field reference="original_requirement_definition__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Risk Profile" name="func_req_risk_profile__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="requirement_risk_assessment__v" />
+            <vault:field reference="requirement_risk_justification__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Related Requirements" name="related_validation_requirements__c" helpContent="Requirements which are flagged as being supported by, supporting, or otherwise related to this one are listed here.">
+        <vault:relatedObject relationship="related_val_requirement_source_svo__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="source_requirement__v" width="200px" />
+            <vault:field reference="requirement_relationship__v" width="200px" />
+            <vault:field reference="target_requirement__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Validation Entities" name="validation_entities__c" helpContent="Entities that this requirement applies to.">
+        <vault:relatedObject relationship="val_requirement_entity_versions_svo__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="validation_entity__vr.name__v" width="200px" />
+            <vault:field reference="validation_entity__vr.entity_description__v" width="200px" />
+            <vault:field reference="validation_entity__vr.intended_use__v" width="200px" />
+            <vault:field reference="validation_entity__vr.validation_status__v" width="200px" />
+            <vault:field reference="validation_entity__vr.production_use_status__v" width="200px" />
+            <vault:field reference="validation_entity__vr.asset_number__v" width="200px" />
+            <vault:field reference="validation_entity__vr.state__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Linked Tests" name="requirements_traceability_matrix__c" helpContent="Displays test records where the requirement has been challenged or will be challenged.">
+        <vault:relatedObject relationship="requirements_traceability_matrix_svo__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="requirement__v" width="200px" />
+            <vault:field reference="test_script__v" width="200px" />
+            <vault:field reference="test_step__v" width="200px" />
+            <vault:field reference="pass_fail_not_applicable__v" width="200px" />
+            <vault:field reference="test_complete__v" width="200px" />
+            <vault:field reference="validation_entity__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Details" name="func_req_system_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

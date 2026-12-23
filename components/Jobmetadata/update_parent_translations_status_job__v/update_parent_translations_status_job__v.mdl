@@ -1,0 +1,12 @@
+RECREATE Jobmetadata update_parent_translations_status_job__v (
+   label('Update Parent Translations Status'),
+   active(true),
+   chunk_size(5),
+   continue_on_error(true),
+   description('This job updates the status of parent translation records individually for parent master data records whose status has changed.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.haccp.localization.jobs.UpdateParentTranslationsStatusJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

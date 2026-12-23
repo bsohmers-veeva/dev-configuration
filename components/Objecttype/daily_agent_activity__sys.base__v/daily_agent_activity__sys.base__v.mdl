@@ -1,0 +1,129 @@
+RECREATE Objecttype daily_agent_activity__sys.base__v (
+   label('Base Daily Agent Activity'),
+   label_plural('Base Daily Agent Activities'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield agent_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield agent_instances__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield agent_label__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield aggregation_date__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield connection_api_name__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield connection_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield connection_label__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_type_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_type_label__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_versions__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield documents__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield input_tokens__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_label__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_records__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type_label__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield output_tokens__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield total_tokens__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unique_owners__sys(
+      source('standard'),
+      required(false)
+   )
+);

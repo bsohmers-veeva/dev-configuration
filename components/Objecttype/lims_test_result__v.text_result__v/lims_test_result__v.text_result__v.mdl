@@ -1,0 +1,142 @@
+RECREATE Objecttype lims_test_result__v.text_result__v (
+   label('Text Result'),
+   label_plural('Text Results'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield committed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complete__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield data_entry_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield formatted_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield invalid__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lims_data_class__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield order__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield recalculation_required__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield requires_authorization__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield revisions__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sample__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield save_errors__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spec_execution__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield test__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_definition__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_definition_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield test_step__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield text_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction lims_invalidate_result__v(
+      action('lims_test_result__v.lims_invalidate_result__v')
+   ),
+   Typeaction lims_revalidate_result__v(
+      action('lims_test_result__v.lims_revalidate_result__v')
+   ),
+   Typeaction lims_view_result_changes__v(
+      action('lims_test_result__v.lims_view_result_changes__v')
+   )
+);

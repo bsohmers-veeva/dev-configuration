@@ -1,0 +1,15 @@
+RECREATE Tab change_controls__c (
+   active(false),
+   all_view_label('All Change Controls'),
+   doctype('document_change_control__v'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Change Controls'),
+   modal_create_record(false),
+   my_view_label('My Change Controls'),
+   order(1100),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Change Controls')
+);

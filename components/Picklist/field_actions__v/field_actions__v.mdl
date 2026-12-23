@@ -1,0 +1,36 @@
+RECREATE Picklist field_actions__v (
+   label('Field Actions'),
+   active(true),
+   Picklistentry recall_field_correction__v(
+      value('Recall; Field Correction'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry recall_removal__v(
+      value('Recall; Removal'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry safety_alert__v(
+      value('Safety Alert'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry market_withdrawal__v(
+      value('Market Withdrawal'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry shiphold__v(
+      value('Ship/Hold'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

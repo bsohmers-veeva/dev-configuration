@@ -1,0 +1,12 @@
+RECREATE Vsmentity audit_finding__v (
+   label('Audit - Finding'),
+   active(true),
+   description('Represents individual findings or observations identified during an audit. Audit findings document nonconformances, recommendations or opportunities for improvement discovered during audit activities. T'),
+   synonyms('audit finding',
+      'finding',
+      'audit observation',
+      'observation',
+      'opportunity for improvement'),
+   target('Object.audit_finding__v'),
+   target_label('Audit - Finding')
+);

@@ -1,0 +1,16 @@
+RECREATE Ainotebook regulatory__v (
+   label('Regulatory'),
+   active(false),
+   allow_connections(true),
+   description('Use when the question is about regulatory strategy, submissions, Health Authority interactions, labeling, or promotional material review (not manufacturing quality, clinical operations, or pharmacovigilance safety reporting). Covers: Regulatory Affairs, global program submission strategy, Regulatory Operations, submission document authoring, review and approval, submission compilation, submission publishing, dispatch to Health Authorities, Transfer of Regulatory Obligations, CRO third-party regulatory requirements, Health Authority interactions, commitments, Health Authority questions and correspondence, Publication and Promotional Material Review, medical legal regulatory MLR approvals, Global Labeling Management, core label, local label management, submission standards, application types, label updates, regulatory commitments, global content planning, report level content planning.'),
+   notebook_type('LOCAL'),
+   runtime_code('Ainotebookmembershipeventhandler.com.veeva.vault.app.quality.ai.processnavigator.notebookingestion.notebook.ProcessHierarchyManagedNotebookRuntime'),
+   source_connection(),
+   source_notebook(),
+   system_managed(false),
+   Notebookfield doc_type__v(
+      label('Document Type'),
+      active(true),
+      docfield('Docfield.type__v')
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata start_learner_ta_workflows__v (
+   label('Start Learner Training Assignment Workflows'),
+   active(true),
+   chunk_size(50),
+   continue_on_error(true),
+   description('Starts the corresponding workflow for Training Assignments that were created without a workflow'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.curriculumprerequisite.job.AsyncStartLearnerTrainingAssignmentWorkflowsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

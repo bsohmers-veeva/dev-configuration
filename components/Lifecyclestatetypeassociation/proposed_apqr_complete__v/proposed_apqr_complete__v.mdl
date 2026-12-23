@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation proposed_apqr_complete__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.proposed_apqr_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.completed_state__v'),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

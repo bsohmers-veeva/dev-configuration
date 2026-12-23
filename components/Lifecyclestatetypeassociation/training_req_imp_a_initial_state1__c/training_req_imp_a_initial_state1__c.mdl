@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation training_req_imp_a_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.training_req_imp_assessment_lc__v'),
+   object_lifecycle_state('Objectlifecyclestate.pending_role_assignments_state__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

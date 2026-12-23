@@ -1,0 +1,46 @@
+RECREATE Picklist rim_disposition__v (
+   label('RIM Disposition'),
+   active(true),
+   Picklistentry approved__c(
+      value('Approved'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry not_approved__c(
+      value('Not Approved'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry not_applicable__v(
+      value('Not applicable'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry no_action__v(
+      value('No Regulatory Action Required to Implement'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry prior_approval_required__v(
+      value('Prior Approval Required to Implement'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry implement_then_file__v(
+      value('Implement then file'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry previously_implemented__v(
+      value('Previously implemented'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry partially_approved__c(
+      value('Partially Approved'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

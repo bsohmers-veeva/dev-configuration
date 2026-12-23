@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_script_svo__v.val_delete_post_app_comments__v (
+   label('Delete Post-Approval Comments'),
+   description('Delete Post-Approval Comments.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.script.DeletePostApprovalCommentsAction'),
+   active(true),
+   available_all_states(false)
+);

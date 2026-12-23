@@ -1,0 +1,16 @@
+RECREATE Picklist training_requirement_creation_source__v (
+   label('Record Creation Source'),
+   active(true),
+   Picklistentry system_automation__v(
+      value('Matrix Automation'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry document_entry_action__v(
+      value('Document Entry Action'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

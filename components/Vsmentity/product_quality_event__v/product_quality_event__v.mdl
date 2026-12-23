@@ -1,0 +1,12 @@
+RECREATE Vsmentity product_quality_event__v (
+   label('Product-Quality Event'),
+   active(false),
+   description('Records of quality-related events associated with specific products and corresponding batch information.'),
+   synonyms('PQE',
+      'quality event',
+      'product quality issue',
+      'QE',
+      'impacted product'),
+   target('Object.product_quality_event__qdm'),
+   target_label('Product-Quality Event')
+);

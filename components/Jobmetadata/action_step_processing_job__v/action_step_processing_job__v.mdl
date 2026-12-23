@@ -1,0 +1,12 @@
+RECREATE Jobmetadata action_step_processing_job__v (
+   label('Action Step Processing'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Transitions Actions into the Action Start State'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.actionpaths.job.ActionStepProcessingJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

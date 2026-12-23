@@ -1,0 +1,12 @@
+RECREATE Jobmetadata qs_inbound_inbox_item_message_job__v (
+   label('Quality/Safety Inbound Inbox Item Message Job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.connections.safety.job.QualitySafetyInboundInboxItemMessageJob'),
+   queue(),
+   single_instance_states('scheduled'),
+   timeout_duration()
+);

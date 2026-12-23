@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation transmission_lifec_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.transmission_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.pending__v'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

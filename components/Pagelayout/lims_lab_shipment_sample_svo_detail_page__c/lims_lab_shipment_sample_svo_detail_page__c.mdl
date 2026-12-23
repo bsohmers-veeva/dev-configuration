@@ -1,0 +1,8 @@
+RECREATE Pagelayout lims_lab_shipment_sample_svo_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Lab Shipment Sample Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

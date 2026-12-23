@@ -1,0 +1,8 @@
+RECREATE Vsmpage training_my_learning_page__v (
+   label('Vault Training Learner Homepage: My Learning Page'),
+   active(true),
+   description('The My Learning Page is a one-stop place for Learners to consume and interact with Training records. This page allows users to view open and completed Training Assignments and details about those Training Assignments.'),
+   page(),
+   synonyms(),
+   tab('Tab.training_my_learning_tab__v')
+);

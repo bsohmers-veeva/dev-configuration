@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype in_progress__v (
+   label('In Progress'),
+   active(true),
+   description('This state type will be assigned to the object record when work has started'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.root_cause_analysis_lifecycle__v'),
+   state_required(true)
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata qms_process_fca_lots__v (
+   label('QMS: Process Field Corrective Action Lots'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('This job creates Product Tracking records for each Lot - Consignee affected by a Field Corrective Action, and creates Product Return/Containment records for each Consignee'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qms.fieldcorrectiveaction.job.ProcessFieldCorrectiveActionLots'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

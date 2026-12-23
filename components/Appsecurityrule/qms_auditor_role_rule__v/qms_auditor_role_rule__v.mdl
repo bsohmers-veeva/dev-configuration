@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_auditor_role_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_auditor_role_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.auditor_role__v'),
+      picklist(),
+      type('OBJECT')
+   )
+);

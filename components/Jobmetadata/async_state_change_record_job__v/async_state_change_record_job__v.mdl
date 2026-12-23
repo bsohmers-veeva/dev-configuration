@@ -1,0 +1,12 @@
+RECREATE Jobmetadata async_state_change_record_job__v (
+   label('Change Record State'),
+   active(true),
+   chunk_size(50),
+   continue_on_error(true),
+   description('Changes the record state based on business logic'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.common.job.AsyncStateChangeRecordJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

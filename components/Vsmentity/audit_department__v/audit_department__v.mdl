@@ -1,0 +1,10 @@
+RECREATE Vsmentity audit_department__v (
+   label('Audit-Department'),
+   active(true),
+   description('Represents the association between an audit and a department within the organization. This object is used to track which departments are in scope for or involved in a given audit engagement.'),
+   synonyms('audit department',
+      'department audit',
+      'audit dept'),
+   target('Object.audit_department__v'),
+   target_label('Audit-Department')
+);

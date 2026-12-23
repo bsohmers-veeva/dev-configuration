@@ -1,0 +1,8 @@
+RECREATE Objectvalidation training_assignment__v.max_attempts_with_quiz_locked__v (
+   label('Max Attempts with Quiz Locked?'),
+   active(true),
+   expression('Or(Not(And(quiz_locked__v, Not(max_attempts_required__v))),isBlank(quiz_locked__v))'),
+   description('This validation rule ensures that ‘Max Attempts is Required?‘ is not able to be set to ‘No’ while the Quiz is locked.'),
+   error_message('You must unlock the quiz to change the  ‘Max Attempts is Required?’ field to ‘No’.'),
+   error_location('quiz_locked__v')
+);

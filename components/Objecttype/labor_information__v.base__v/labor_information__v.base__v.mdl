@@ -1,0 +1,77 @@
+RECREATE Objecttype labor_information__v.base__v (
+   label('Base Labor Information'),
+   label_plural('Base Labor Information'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield contractor_labor_hours__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield employee_labor_hours__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield facility__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield number_of_contractors__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield number_of_employees__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield period_end__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield period_start__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

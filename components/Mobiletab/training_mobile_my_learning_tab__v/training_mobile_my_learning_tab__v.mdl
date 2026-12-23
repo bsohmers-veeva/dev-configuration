@@ -1,0 +1,9 @@
+RECREATE Mobiletab training_mobile_my_learning_tab__v (
+   label('My Learning'),
+   active(true),
+   icon('vv_training'),
+   minimum_app_version('22.3.2'),
+   mobile_label('My Learning'),
+   order(6),
+   page('Page.training_my_learning_page__v')
+);

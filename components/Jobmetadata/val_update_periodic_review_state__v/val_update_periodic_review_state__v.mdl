@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_update_periodic_review_state__v (
+   label('VAL: Update Periodic Review State to In Progress'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Job will transition periodic reviews which are in a state associated with the Upcoming Periodic Review state type to the state associated with the In Progress Periodic Review state type'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.periodicreview.UpdatePeriodicReviewStateJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

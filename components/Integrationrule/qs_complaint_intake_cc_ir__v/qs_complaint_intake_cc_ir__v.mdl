@@ -1,0 +1,37 @@
+RECREATE Integrationrule qs_complaint_intake_cc_ir__v (
+   label('Complaint Intake Case Contact Integration Rule'),
+   active(true),
+   connection('quality_safety_connection__v'),
+   integration_point('qs_pqc_iip__v'),
+   primary_query_object('case_contact__v'),
+   Fieldrule initial_reporter_details__v(
+      label('Initial Reporter'),
+      active(true),
+      query_object('case_contact__v'),
+      query_field('title_value__v'),
+      target_object('Object.complaint_intake__v'),
+      target_object_field('Field.initial_reporter_details__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_text__sys'),
+      target_field_lookup()
+   ),
+   Fieldrule reporter_type__v(
+      label('Reporter Type'),
+      active(true),
+      query_object('case_contact__v'),
+      query_field('qualification__vr.api_name__v'),
+      target_object('Object.complaint_intake__v'),
+      target_object_field('Field.reporter_type__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type('vobject_picklist__sys'),
+      target_field_lookup()
+   )
+);

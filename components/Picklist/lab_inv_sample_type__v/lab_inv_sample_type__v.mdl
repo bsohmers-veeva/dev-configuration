@@ -1,0 +1,16 @@
+RECREATE Picklist lab_inv_sample_type__v (
+   label('Sample Type'),
+   active(true),
+   Picklistentry commercial__v(
+      value('Commercial'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry development__v(
+      value('Development'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

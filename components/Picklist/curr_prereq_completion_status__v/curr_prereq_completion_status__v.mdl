@@ -1,0 +1,21 @@
+RECREATE Picklist curr_prereq_completion_status__v (
+   label('Curr Prereq Completion Status'),
+   active(true),
+   Picklistentry complete__v(
+      value('Complete'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry incomplete__v(
+      value('Incomplete'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry override__v(
+      value('Override'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,153 @@
+RECREATE Objecttype inspection_supporting_data__v.base__v (
+   label('Base Inspection Supporting Data'),
+   label_plural('Base Inspection Supporting Data'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield adverse_event_report__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield apqr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield audit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_action__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_control__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_control_impact_assessment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield complaint__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield continuous_improvement__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deviation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inspection__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inspection_request__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield investigation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lab_investigation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield material__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medtech_capa__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield mt_complaint_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield nonconformance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield qmr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield qms_scar__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield qualification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quality_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quality_incident__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield scn_impact_assessment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield supplier_change_notification__v(
+      source('standard'),
+      required(false)
+   )
+);

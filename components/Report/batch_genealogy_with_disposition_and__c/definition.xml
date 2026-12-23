@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="batch_genealogy_with_batch__c.batch_genealogy__v.input_batch__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="batch_genealogy_with_batch__c.batch_genealogy__v___batch__v.manufacture_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.batch_disposition__v___batch__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.batch_disposition__v___batch__v.decision__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.batch_disposition__v___batch__v.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.quality_event_batches__v___quality_event__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.quality_event_batches__v___quality_event__v.object_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.quality_event_batches__v___quality_event__v.severity__qdm" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="batch_genealogy_with_batch__c.batch_genealogy__v.batch__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order />
+</vrp:query>

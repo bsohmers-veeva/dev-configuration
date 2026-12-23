@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_spec_execution_sample_action__v.generate_lab_tests__v (
+   label('Generate Lab Tests'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.runtimegeneration.datageneration.actions.GenerateLabTests'),
+   active(true),
+   available_all_states(false)
+);

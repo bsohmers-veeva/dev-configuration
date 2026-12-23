@@ -1,0 +1,6 @@
+RECREATE Picklist environmental_incident_type__v (
+   label('Environmental Incident Type'),
+   active(true),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

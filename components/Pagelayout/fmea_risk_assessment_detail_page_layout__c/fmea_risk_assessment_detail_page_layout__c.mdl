@@ -1,0 +1,8 @@
+RECREATE Pagelayout fmea_risk_assessment_detail_page_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('FMEA Risk Assessment Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

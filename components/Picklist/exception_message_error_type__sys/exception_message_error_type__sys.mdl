@@ -1,0 +1,26 @@
+RECREATE Picklist exception_message_error_type__sys (
+   label('User Exception Message Error Type'),
+   active(true),
+   Picklistentry message_processing_error__sys(
+      value('MESSAGE_PROCESSING_ERROR'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry item_processing_error__sys(
+      value('ITEM_PROCESSING_ERROR'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry connection_error__sys(
+      value('CONNECTION_ERROR'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry warning__sys(
+      value('WARNING'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

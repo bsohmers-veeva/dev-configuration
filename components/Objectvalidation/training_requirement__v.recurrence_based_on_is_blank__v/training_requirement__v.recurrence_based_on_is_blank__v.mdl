@@ -1,0 +1,9 @@
+RECREATE Objectvalidation training_requirement__v.recurrence_based_on_is_blank__v (
+   label('Recurrence Based On must be blank'),
+   active(true),
+   expression('Not(And(recurrence_type__v=''absolute__v'',Not(isBlank(recurrence_based_on__v))))'),
+   description('This validation rule ensures that if Recurrence Type is set to absolute__v, Recurrence Based On is null.'),
+   error_message('Recurrence Based On cannot have a value if Recurrence Type is Absolute. Update Recurrence Based On to continue.'),
+   error_location('recurrence_type__v',
+      'recurrence_based_on__v')
+);

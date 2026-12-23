@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype val_available_for_use__v (
+   label('Available for Use'),
+   active(true),
+   description('This state type is used by template requirements and template requirement sets and shall be utilized to define the state when the template requirements and template requirement sets are available to use to instantiate validation requirements.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(false)
+);

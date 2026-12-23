@@ -1,0 +1,36 @@
+RECREATE Picklist report_run_type__sys (
+   label('Report Run Type'),
+   active(true),
+   Picklistentry click_and_run__sys(
+      value('Click and Run'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry flash_report__sys(
+      value('Flash Report'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry run_in_background__sys(
+      value('Run-in-Background'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry dashboard__sys(
+      value('Dashboard'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry ad_hoc__sys(
+      value('Ad-hoc'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry export__sys(
+      value('Export'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

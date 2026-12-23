@@ -1,0 +1,21 @@
+RECREATE Picklist preliminary_assessment__v (
+   label('Preliminary Assessment'),
+   active(true),
+   Picklistentry obvious_error__v(
+      value('Obvious Error'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry no_assignable_cause_identified__v(
+      value('No Lab Assignable Cause Identified'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry lab_assignable_cause_identified__v(
+      value('Lab Assignable Cause Identified'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

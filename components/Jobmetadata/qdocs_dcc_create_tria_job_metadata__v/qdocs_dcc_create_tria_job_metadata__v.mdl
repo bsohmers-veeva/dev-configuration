@@ -1,0 +1,12 @@
+RECREATE Jobmetadata qdocs_dcc_create_tria_job_metadata__v (
+   label('QualityDocs DCC Create TRIA Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job creates TRIAs for a DCC with a large number of documents.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qualitydocs.mdcc.createtria.job.CreateTRIAJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

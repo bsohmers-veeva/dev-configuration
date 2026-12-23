@@ -1,0 +1,21 @@
+RECREATE Picklist val_pr_team_role__v (
+   label('Periodic Review Team Role'),
+   active(true),
+   Picklistentry periodic_review_owner__v(
+      value('Periodic Review Owner'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry periodic_review_contributor__v(
+      value('Periodic Review Contributor'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry periodic_review_approver__v(
+      value('Periodic Review Approver'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

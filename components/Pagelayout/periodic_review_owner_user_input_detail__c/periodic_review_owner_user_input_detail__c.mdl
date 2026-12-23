@@ -1,0 +1,8 @@
+RECREATE Pagelayout periodic_review_owner_user_input_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Periodic Review Owner User Input Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

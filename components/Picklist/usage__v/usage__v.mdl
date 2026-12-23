@@ -1,0 +1,51 @@
+RECREATE Picklist usage__v (
+   label('Usage'),
+   active(true),
+   Picklistentry initial_use__v(
+      value('Initial use (FDA, EU)'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry reuse__v(
+      value('Reuse (FDA)'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry unknown__v(
+      value('Unknown (FDA)'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry reuse_of_a_single_use_medical_device__v(
+      value('Reuse of a single use medical device (EU, TGA)'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry reuse_of_a_reusable_medical_device__v(
+      value('Reuse of a reusable medical device (EU, TGA)'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry reservicedrefurbishedfully_refurbishe__v(
+      value('Re-serviced/refurbished/fully refurbished (EU, TGA)'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry problem_noted_prior_use__v(
+      value('Problem noted prior use (EU)'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other (EU)'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry single_use__v(
+      value('Single Use (TGA)'),
+      order(8),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="PropertyMeetsRuleCondition">
+                    <expression operator="isNotBlank">
+                        <expression operator="field" type="boolean">
+                            <value>Document.part_of_periodic_review__c</value>
+                        </expression>
+                    </expression>
+                </EntryCriterion>
+            </action>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="RelationshipExists" property="target_of_change__v" />
+            </action>
+        </actions>
+    </rule>
+</rules>

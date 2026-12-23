@@ -1,0 +1,8 @@
+RECREATE Objectvalidation val_team_assignment__v.required_user__v (
+   label('Required User'),
+   active(true),
+   expression('Not(isBlank(user__v))'),
+   description('This validation rule ensures that the User field is filled.'),
+   error_message('You must select a User.'),
+   error_location('user__v')
+);

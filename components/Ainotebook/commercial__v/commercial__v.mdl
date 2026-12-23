@@ -1,0 +1,16 @@
+RECREATE Ainotebook commercial__v (
+   label('Commercial'),
+   active(false),
+   allow_connections(true),
+   description('Use when the question is about commercial content processes, SOPs, work instructions, roles, and system steps for creating, approving, managing, distributing, and retiring commercial content and the assets, agencies, and systems used. Answers procedural, "how to", "what are the rules/steps" questions. Covers: Digital Asset Management (DAM), metadata and taxonomy, naming conventions, tag and classify, manage versions, create derivative content, and request access; Rights Management, usage rights, channel and duration restrictions, track and renew rights expiration, and withdraw out-of-rights assets; Content Distribution, how to publish to channels, run multichannel and CLM distribution, submit for localization, set and manage expiration and withdrawal dates, archive content; Commission and produce video, Agency onboarding, scope statements of work, provision access, assign and accept deliverables, training; Develop, substantiate and reuse claims, content planning and campaign operations.'),
+   notebook_type('LOCAL'),
+   runtime_code('Ainotebookmembershipeventhandler.com.veeva.vault.app.quality.ai.processnavigator.notebookingestion.notebook.ProcessHierarchyManagedNotebookRuntime'),
+   source_connection(),
+   source_notebook(),
+   system_managed(false),
+   Notebookfield doc_type__v(
+      label('Document Type'),
+      active(true),
+      docfield('Docfield.type__v')
+   )
+);

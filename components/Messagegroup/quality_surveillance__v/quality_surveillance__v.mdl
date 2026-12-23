@@ -1,0 +1,1462 @@
+RECREATE Messagegroup quality_surveillance__v (
+   label('Quality Surveillance'),
+   active(true),
+   Message action_completion_notif_recipients__v(
+      label(),
+      active(true),
+      default_value('Action Completion Notification Recipients'),
+      system_managed(true)
+   ),
+   Message active_reportability_assessment__v(
+      label(),
+      active(true),
+      default_value('Unable to create record as there is an existing active Reportability Assessment record: ${recordId}'),
+      system_managed(true)
+   ),
+   Message add_component_code_other__v(
+      label(),
+      active(true),
+      default_value('Add Component Code'),
+      system_managed(true)
+   ),
+   Message add_component_codes__v(
+      label(),
+      active(true),
+      default_value('Add Component Codes'),
+      system_managed(true)
+   ),
+   Message add_device_problem_code_other__v(
+      label(),
+      active(true),
+      default_value('Add Device Problem Code'),
+      system_managed(true)
+   ),
+   Message add_device_problem_codes_lvl_1__v(
+      label(),
+      active(true),
+      default_value('Add Device Problem Codes (Level 1)'),
+      system_managed(true)
+   ),
+   Message add_device_problem_codes_lvl_2__v(
+      label(),
+      active(true),
+      default_value('Add Device Problem Codes (Level 2)'),
+      system_managed(true)
+   ),
+   Message add_health_damage_code_other__v(
+      label(),
+      active(true),
+      default_value('Add Health Damage Code'),
+      system_managed(true)
+   ),
+   Message add_health_damage_codes_lvl_1__v(
+      label(),
+      active(true),
+      default_value('Add Health Damage Codes (Level 1)'),
+      system_managed(true)
+   ),
+   Message add_health_damage_codes_lvl_2__v(
+      label(),
+      active(true),
+      default_value('Add Health Damage Codes (Level 2)'),
+      system_managed(true)
+   ),
+   Message add_investigation_conclusion_code_lvl_1__v(
+      label(),
+      active(true),
+      default_value('Add Investigation Conclusion Code (Level 1)'),
+      system_managed(true)
+   ),
+   Message add_investigation_conclusion_code_lvl_2__v(
+      label(),
+      active(true),
+      default_value('Add Investigation Conclusion Code (Level 2)'),
+      system_managed(true)
+   ),
+   Message add_investigation_finding_code_lvl_1__v(
+      label(),
+      active(true),
+      default_value('Add Investigation Finding Code (Level 1)'),
+      system_managed(true)
+   ),
+   Message add_investigation_finding_code_lvl_2__v(
+      label(),
+      active(true),
+      default_value('Add Investigation Finding Code (Level 2)'),
+      system_managed(true)
+   ),
+   Message add_investigation_finding_code_lvl_3__v(
+      label(),
+      active(true),
+      default_value('Add Investigation Finding Code (Level 3)'),
+      system_managed(true)
+   ),
+   Message add_type_of_investigation_code__v(
+      label(),
+      active(true),
+      default_value('Add Type of Investigation Code'),
+      system_managed(true)
+   ),
+   Message adverse_event_codes__v(
+      label(),
+      active(true),
+      default_value('Adverse Event Codes'),
+      system_managed(true)
+   ),
+   Message aer_config_additional_options__v(
+      label(),
+      active(true),
+      default_value('Additional Options'),
+      system_managed(true)
+   ),
+   Message aer_config_aer_type__v(
+      label(),
+      active(true),
+      default_value('Adverse Event Report Type'),
+      system_managed(true)
+   ),
+   Message aer_config_aer_type_must_be_unique__v(
+      label(),
+      active(true),
+      default_value('An active configuration already exists for ${aerTypeFieldLabel}: ${aerTypeLabel}'),
+      system_managed(true)
+   ),
+   Message aer_config_block_transitive_edits__v(
+      label(),
+      active(true),
+      default_value('Do Not allow Bi-directional Data Exchange for All fields'),
+      system_managed(true)
+   ),
+   Message aer_config_description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message aer_config_label__v(
+      label(),
+      active(true),
+      default_value('VPS: Adverse Event Report Configuration'),
+      system_managed(true)
+   ),
+   Message aer_config_label_plural__v(
+      label(),
+      active(true),
+      default_value('VPS: Adverse Event Report Configurations'),
+      system_managed(true)
+   ),
+   Message aer_config_use_rpa__v(
+      label(),
+      active(true),
+      default_value('Use Regional Product Attributes'),
+      system_managed(true)
+   ),
+   Message aer_in_completed_state__v(
+      label(),
+      active(true),
+      default_value('Cannot create new Reportability Assessment as there is one or more AER in ${lifecycleStateLabel}'),
+      system_managed(true)
+   ),
+   Message aer_toggle_label__v(
+      label(),
+      active(true),
+      default_value('Show Changes Only'),
+      system_managed(true)
+   ),
+   Message age__v(
+      label(),
+      active(true),
+      default_value('Age'),
+      system_managed(true)
+   ),
+   Message age_category__v(
+      label(),
+      active(true),
+      default_value('Age Category'),
+      system_managed(true)
+   ),
+   Message age_unit__v(
+      label(),
+      active(true),
+      default_value('Age Unit'),
+      system_managed(true)
+   ),
+   Message age_unknown__v(
+      label(),
+      active(true),
+      default_value('Age Unknown?'),
+      system_managed(true)
+   ),
+   Message approval_certification_notif_number__v(
+      label(),
+      active(true),
+      default_value('Approval/Certification/Notification Number'),
+      system_managed(true)
+   ),
+   Message assessment_not_closed__v(
+      label(),
+      active(true),
+      default_value('Unable to proceed as the Reportability Assessment has not reached the Closed state. Please verify workflow configuration.'),
+      system_managed(true)
+   ),
+   Message assessment_status__v(
+      label(),
+      active(true),
+      default_value('Assessment Status'),
+      system_managed(true)
+   ),
+   Message body_weight__v(
+      label(),
+      active(true),
+      default_value('Body Weight'),
+      system_managed(true)
+   ),
+   Message body_weight_unit__v(
+      label(),
+      active(true),
+      default_value('Body Weight Unit'),
+      system_managed(true)
+   ),
+   Message body_weight_unknown__v(
+      label(),
+      active(true),
+      default_value('Body Weight Unknown?'),
+      system_managed(true)
+   ),
+   Message brand_name__v(
+      label(),
+      active(true),
+      default_value('Brand Name'),
+      system_managed(true)
+   ),
+   Message case_identifier__v(
+      label(),
+      active(true),
+      default_value('Case Identifier'),
+      system_managed(true)
+   ),
+   Message change_doc_state_classification__v(
+      label(),
+      active(true),
+      default_value('Classification'),
+      system_managed(true)
+   ),
+   Message change_doc_state_document_lifecycle__v(
+      label(),
+      active(true),
+      default_value('Document Lifecycle'),
+      system_managed(true)
+   ),
+   Message change_doc_state_document_sub_type__v(
+      label(),
+      active(true),
+      default_value('Document Sub Type'),
+      system_managed(true)
+   ),
+   Message change_doc_state_document_type__v(
+      label(),
+      active(true),
+      default_value('Document Type'),
+      system_managed(true)
+   ),
+   Message change_doc_state_lifecycle_state__v(
+      label(),
+      active(true),
+      default_value('Lifecycle State'),
+      system_managed(true)
+   ),
+   Message char_length_range_message__v(
+      label(),
+      active(true),
+      default_value('The field value ${fieldValue} must have a length between ${minLength} and ${maxLength} characters.'),
+      system_managed(true)
+   ),
+   Message code_type__v(
+      label(),
+      active(true),
+      default_value('Code Type'),
+      system_managed(true)
+   ),
+   Message company_name__v(
+      label(),
+      active(true),
+      default_value('Company Name'),
+      system_managed(true)
+   ),
+   Message component_codes__v(
+      label(),
+      active(true),
+      default_value('Component Codes'),
+      system_managed(true)
+   ),
+   Message component_def__v(
+      label(),
+      active(true),
+      default_value('Defective Parts'),
+      system_managed(true)
+   ),
+   Message conclusion__v(
+      label(),
+      active(true),
+      default_value('Conclusion'),
+      system_managed(true)
+   ),
+   Message conclusion_def__v(
+      label(),
+      active(true),
+      default_value('Conclusion Terminology'),
+      system_managed(true)
+   ),
+   Message concomitant_medical_equipment__v(
+      label(),
+      active(true),
+      default_value('Concomitant Medical Equipment'),
+      system_managed(true)
+   ),
+   Message concomitant_product_unknown__v(
+      label(),
+      active(true),
+      default_value('Concomitant Product Unknown?'),
+      system_managed(true)
+   ),
+   Message conditionally_required_field__v(
+      label(),
+      active(true),
+      default_value('This field can only have a value if ${fieldLabel} is one of (${listOfAcceptedValues}).'),
+      system_managed(true)
+   ),
+   Message conflicting_reporting_requirements__v(
+      label(),
+      active(true),
+      default_value('${country}-${severity} Value Pair Field: Another record with ${fieldLabel} - ''${picklistValueLabel}'' already exists.'),
+      system_managed(true)
+   ),
+   Message contact_person__v(
+      label(),
+      active(true),
+      default_value('Contact Person'),
+      system_managed(true)
+   ),
+   Message contact_person_details__v(
+      label(),
+      active(true),
+      default_value('Contact Person Details'),
+      system_managed(true)
+   ),
+   Message control_number_reporting_classification__v(
+      label(),
+      active(true),
+      default_value('Control Number - Reporting Classification'),
+      system_managed(true)
+   ),
+   Message control_number_year__v(
+      label(),
+      active(true),
+      default_value('Control Number - Year'),
+      system_managed(true)
+   ),
+   Message current_status_of_med_devices__v(
+      label(),
+      active(true),
+      default_value('Current Status of Medical Devices'),
+      system_managed(true)
+   ),
+   Message current_status_of_med_devices_details__v(
+      label(),
+      active(true),
+      default_value('Current Status of Medical Devices - Details of Unrecovered items'),
+      system_managed(true)
+   ),
+   Message custom_code__v(
+      label(),
+      active(true),
+      default_value('Custom Code'),
+      system_managed(true)
+   ),
+   Message date_of_event__v(
+      label(),
+      active(true),
+      default_value('Date of Event'),
+      system_managed(true)
+   ),
+   Message date_of_event_unknown__v(
+      label(),
+      active(true),
+      default_value('Date of Event Unknown?'),
+      system_managed(true)
+   ),
+   Message date_of_information_acquisition__v(
+      label(),
+      active(true),
+      default_value('Date of Information Acquisition'),
+      system_managed(true)
+   ),
+   Message definition__v(
+      label(),
+      active(true),
+      default_value('Definition'),
+      system_managed(true)
+   ),
+   Message delete_investigation_code_confirmation__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete Investigation Codes?'),
+      system_managed(true)
+   ),
+   Message department__v(
+      label(),
+      active(true),
+      default_value('Department'),
+      system_managed(true)
+   ),
+   Message destination_state_on_error__v(
+      label(),
+      active(true),
+      default_value('Destination State on Error'),
+      system_managed(true)
+   ),
+   Message destination_state_on_success__v(
+      label(),
+      active(true),
+      default_value('Destination State on Success'),
+      system_managed(true)
+   ),
+   Message detailed_information__v(
+      label(),
+      active(true),
+      default_value('Detailed Information'),
+      system_managed(true)
+   ),
+   Message device_classification_1__v(
+      label(),
+      active(true),
+      default_value('Classification 1'),
+      system_managed(true)
+   ),
+   Message device_classification_2__v(
+      label(),
+      active(true),
+      default_value('Classification 2'),
+      system_managed(true)
+   ),
+   Message device_classification_3__v(
+      label(),
+      active(true),
+      default_value('Classification 3'),
+      system_managed(true)
+   ),
+   Message device_problem__v(
+      label(),
+      active(true),
+      default_value('Device Problem?'),
+      system_managed(true)
+   ),
+   Message device_problem_code__v(
+      label(),
+      active(true),
+      default_value('Device Problem Code'),
+      system_managed(true)
+   ),
+   Message device_problem_code_def__v(
+      label(),
+      active(true),
+      default_value('Device Problem Code - JMDN Term'),
+      system_managed(true)
+   ),
+   Message device_problem_code_rel__v(
+      label(),
+      active(true),
+      default_value('Device Problem Code - Relation'),
+      system_managed(true)
+   ),
+   Message edit_investigation_conclusion_lvl_1__v(
+      label(),
+      active(true),
+      default_value('Edit Investigation Conclusion Code (Level 1)'),
+      system_managed(true)
+   ),
+   Message edit_investigation_conclusion_lvl_2__v(
+      label(),
+      active(true),
+      default_value('Edit Investigation Conclusion Code (Level 2)'),
+      system_managed(true)
+   ),
+   Message edit_investigation_finding_lvl_1__v(
+      label(),
+      active(true),
+      default_value('Edit Investigation Finding Code (Level 1)'),
+      system_managed(true)
+   ),
+   Message edit_investigation_finding_lvl_2__v(
+      label(),
+      active(true),
+      default_value('Edit Investigation Finding Code (Level 2)'),
+      system_managed(true)
+   ),
+   Message edit_investigation_finding_lvl_3__v(
+      label(),
+      active(true),
+      default_value('Edit Investigation Finding Code (Level 3)'),
+      system_managed(true)
+   ),
+   Message edit_record_directly__v(
+      label(),
+      active(true),
+      default_value('Edit Record Directly'),
+      system_managed(true)
+   ),
+   Message edit_type_of_investigation__v(
+      label(),
+      active(true),
+      default_value('Edit Type of Investigation Code'),
+      system_managed(true)
+   ),
+   Message email__v(
+      label(),
+      active(true),
+      default_value('Email'),
+      system_managed(true)
+   ),
+   Message enter_code__v(
+      label(),
+      active(true),
+      default_value('Enter Code'),
+      system_managed(true)
+   ),
+   Message existing_rae_record__v(
+      label(),
+      active(true),
+      default_value('Unable to execute ''Determine Reportability'' action since there is at least one existing Reportability Assessment Effects record for this Reportability Assessment record. You can create a new Assessment on the ${qualityEventName}.'),
+      system_managed(true)
+   ),
+   Message fail_mfg_rpt_num_gen_job_dispatch__v(
+      label(),
+      active(true),
+      default_value('There was an error while generating the XML document, please try again.'),
+      system_managed(true)
+   ),
+   Message fear_of__v(
+      label(),
+      active(true),
+      default_value('Fear Of'),
+      system_managed(true)
+   ),
+   Message field_label_column_header__v(
+      label(),
+      active(true),
+      default_value('Field Label'),
+      system_managed(true)
+   ),
+   Message field_name_column_header__v(
+      label(),
+      active(true),
+      default_value('Field Name'),
+      system_managed(true)
+   ),
+   Message fragment_1_days_due_change__v(
+      label(),
+      active(true),
+      default_value('The ${daysDue} for the complaint (${qualityEventName}) changed from ''${oldDaysDue}'' to ''${newDaysDue}'''),
+      system_managed(true)
+   ),
+   Message fragment_1_not_reportable__v(
+      label(),
+      active(true),
+      default_value('The Complaint (${qualityEventName}) was deemed Not Reportable for ${country}'),
+      system_managed(true)
+   ),
+   Message fragment_1_reportable__v(
+      label(),
+      active(true),
+      default_value('The Complaint (${qualityEventName}) was deemed Reportable for ${country}'),
+      system_managed(true)
+   ),
+   Message fragment_1_severity_change__v(
+      label(),
+      active(true),
+      default_value('The ${severityOutcome} for the Complaint (${qualityEventName}) changed from ''${oldSeverity}'' to ''${newSeverity}'''),
+      system_managed(true)
+   ),
+   Message fragment_2_aer_created__v(
+      label(),
+      active(true),
+      default_value('Adverse Event Report (${AdverseEventReportName}) was created'),
+      system_managed(true)
+   ),
+   Message fragment_2_aer_moved_to_cancelled__v(
+      label(),
+      active(true),
+      default_value('Adverse Event Report (${AdverseEventReportName}) was moved to ''${cancelledState}'' state'),
+      system_managed(true)
+   ),
+   Message fragment_2_aer_moved_to_draft__v(
+      label(),
+      active(true),
+      default_value('Adverse Event Report (${AdverseEventReportName}) was moved to ''${initialState}'' state and ${fieldLabel} was changed.'),
+      system_managed(true)
+   ),
+   Message fragment_2_aer_moved_to_pending__v(
+      label(),
+      active(true),
+      default_value('As Adverse Event Report (${AdverseEventReportName}) is in ''${completedState}'' state, the change will be applied when it will be moved out of this state.'),
+      system_managed(true)
+   ),
+   Message fragment_2_follow_up_generated__v(
+      label(),
+      active(true),
+      default_value('Adverse Event Report (${AdverseEventReportName}) was generated as a follow up of ${originalAdverseEventReportName}'),
+      system_managed(true)
+   ),
+   Message fragment_2_no_further_action__v(
+      label(),
+      active(true),
+      default_value('No further action was required'),
+      system_managed(true)
+   ),
+   Message future_response__v(
+      label(),
+      active(true),
+      default_value('Future Response'),
+      system_managed(true)
+   ),
+   Message future_response_details__v(
+      label(),
+      active(true),
+      default_value('Future Response Details'),
+      system_managed(true)
+   ),
+   Message gen_already_running__v(
+      label(),
+      active(true),
+      default_value('Another document is currently being generated for this Adverse Event Report, please try again later'),
+      system_managed(true)
+   ),
+   Message gen_failed__v(
+      label(),
+      active(true),
+      default_value('Failed to generate ${fieldLabel} for ${targetRecord}'),
+      system_managed(true)
+   ),
+   Message gen_incorrect_related_record_config__v(
+      label(),
+      active(true),
+      default_value('Failed to generate ${fieldLabel} for ${targetRecord} because the ${relatedLabel} is incorrectly configured on ${relatedRecord}'),
+      system_managed(true)
+   ),
+   Message gen_no_record_on_related_record__v(
+      label(),
+      active(true),
+      default_value('Failed to generate ${fieldLabel} for ${targetRecord} because the ${relatedLabel} was not set for ${relatedRecord}'),
+      system_managed(true)
+   ),
+   Message general_name_code__v(
+      label(),
+      active(true),
+      default_value('General Name Code'),
+      system_managed(true)
+   ),
+   Message generic_glossary__v(
+      label(),
+      active(true),
+      default_value('Generic Glossary'),
+      system_managed(true)
+   ),
+   Message generic_name__v(
+      label(),
+      active(true),
+      default_value('Generic Name'),
+      system_managed(true)
+   ),
+   Message generic_name_code__v(
+      label(),
+      active(true),
+      default_value('Generic Name - JMDN Code'),
+      system_managed(true)
+   ),
+   Message health_damage__v(
+      label(),
+      active(true),
+      default_value('Health Damage?'),
+      system_managed(true)
+   ),
+   Message health_damage_code__v(
+      label(),
+      active(true),
+      default_value('Health Damage Code'),
+      system_managed(true)
+   ),
+   Message health_damage_code_def__v(
+      label(),
+      active(true),
+      default_value('Health Damage Code - JMDN Term'),
+      system_managed(true)
+   ),
+   Message health_damage_code_rel__v(
+      label(),
+      active(true),
+      default_value('Health Damage Code - Relation'),
+      system_managed(true)
+   ),
+   Message height__v(
+      label(),
+      active(true),
+      default_value('Height'),
+      system_managed(true)
+   ),
+   Message height_unit__v(
+      label(),
+      active(true),
+      default_value('Height Unit'),
+      system_managed(true)
+   ),
+   Message height_unknown__v(
+      label(),
+      active(true),
+      default_value('Height Unknown?'),
+      system_managed(true)
+   ),
+   Message inactive_aer_type__v(
+      label(),
+      active(true),
+      default_value('Unable to create Adverse Event Report for ''${country}'' as Object Type ''${aerType}'' is Inactive'),
+      system_managed(true)
+   ),
+   Message invalid_data_message__v(
+      label(),
+      active(true),
+      default_value('Invalid data.'),
+      system_managed(true)
+   ),
+   Message investigation_codes__v(
+      label(),
+      active(true),
+      default_value('Investigation Codes'),
+      system_managed(true)
+   ),
+   Message investigation_conclusion_code__v(
+      label(),
+      active(true),
+      default_value('Investigation Conclusion Code'),
+      system_managed(true)
+   ),
+   Message investigation_conclusions__v(
+      label(),
+      active(true),
+      default_value('Investigation Conclusions Code'),
+      system_managed(true)
+   ),
+   Message investigation_finding_code__v(
+      label(),
+      active(true),
+      default_value('Investigation Finding Code'),
+      system_managed(true)
+   ),
+   Message investigation_findings__v(
+      label(),
+      active(true),
+      default_value('Investigation Findings Code'),
+      system_managed(true)
+   ),
+   Message investigation_type__v(
+      label(),
+      active(true),
+      default_value('Type of Investigation Code'),
+      system_managed(true)
+   ),
+   Message jmdn_code__v(
+      label(),
+      active(true),
+      default_value('JMDN Code'),
+      system_managed(true)
+   ),
+   Message join_object_read_mode_msg__v(
+      label(),
+      active(true),
+      default_value('Switch to Edit Mode to Add or Update Records'),
+      system_managed(true)
+   ),
+   Message known_unknown__v(
+      label(),
+      active(true),
+      default_value('Known / Unknown'),
+      system_managed(true)
+   ),
+   Message mapped_value_column_header__v(
+      label(),
+      active(true),
+      default_value('Mapped Value'),
+      system_managed(true)
+   ),
+   Message max_length_reason__v(
+      label(),
+      active(true),
+      default_value('Maximum allowed characters exceed ${maxLength}'),
+      system_managed(true)
+   ),
+   Message max_length_with_field_value__v(
+      label(),
+      active(true),
+      default_value('[${fieldValue}] - Field cannot contain more than ${maxCharacters} characters.'),
+      system_managed(true)
+   ),
+   Message medical_device_usage_status__v(
+      label(),
+      active(true),
+      default_value('Medical Device Usage Status'),
+      system_managed(true)
+   ),
+   Message misconfigured_entry_action__v(
+      label(),
+      active(true),
+      default_value('The Configured Entry Action: ${actionLabel} is not allowed for Object Type: ${objectType}.'),
+      system_managed(true)
+   ),
+   Message missing_aer_lifecycle__v(
+      label(),
+      active(true),
+      default_value('Adverse Event Report Lifecycle is not configured. Unable to proceed.'),
+      system_managed(true)
+   ),
+   Message missing_complaint__v(
+      label(),
+      active(true),
+      default_value('Unable to update Adverse Event Report as there is no value for complaint.'),
+      system_managed(true)
+   ),
+   Message missing_mt_complaint_country__v(
+      label(),
+      active(true),
+      default_value('Unable to proceed with reportability decision as the medtech complaint does not have a country value.'),
+      system_managed(true)
+   ),
+   Message missing_mt_complaint_date_of_awareness__v(
+      label(),
+      active(true),
+      default_value('Unable to proceed with reportability decision as the medtech complaint does not have a value for date of awareness.'),
+      system_managed(true)
+   ),
+   Message multiple_active_reportable_events__v(
+      label(),
+      active(true),
+      default_value('There is already an active ${AdverseEventReportType} Adverse Event Report for the Medtech Complaint ${qualityEventName}'),
+      system_managed(true)
+   ),
+   Message name_of_contact_person__v(
+      label(),
+      active(true),
+      default_value('Name of Contact Person'),
+      system_managed(true)
+   ),
+   Message no_lifecycle_state_configured__v(
+      label(),
+      active(true),
+      default_value('Unable to perform action as there is no lifecycle state configured for ${lifecycleStateType} lifecycle state type on ''${lifecycleName}'''),
+      system_managed(true)
+   ),
+   Message number_field_greater_than__v(
+      label(),
+      active(true),
+      default_value('Please enter a value greater than or equal to ${number}'),
+      system_managed(true)
+   ),
+   Message number_field_less_than__v(
+      label(),
+      active(true),
+      default_value('Please enter a value less than or equal to ${number}'),
+      system_managed(true)
+   ),
+   Message number_field_too_many_decimals__v(
+      label(),
+      active(true),
+      default_value('Please enter no more than ${number} digits after the decimal'),
+      system_managed(true)
+   ),
+   Message number_of_reports__v(
+      label(),
+      active(true),
+      default_value('Number of Reports'),
+      system_managed(true)
+   ),
+   Message number_of_uses__v(
+      label(),
+      active(true),
+      default_value('Number of Uses'),
+      system_managed(true)
+   ),
+   Message object_label_column_header__v(
+      label(),
+      active(true),
+      default_value('Object Label'),
+      system_managed(true)
+   ),
+   Message object_name_column_header__v(
+      label(),
+      active(true),
+      default_value('Object Name'),
+      system_managed(true)
+   ),
+   Message original_value_column_header__v(
+      label(),
+      active(true),
+      default_value('Original Value'),
+      system_managed(true)
+   ),
+   Message other__v(
+      label(),
+      active(true),
+      default_value('Other'),
+      system_managed(true)
+   ),
+   Message our_response_so_far__v(
+      label(),
+      active(true),
+      default_value('Our response so far'),
+      system_managed(true)
+   ),
+   Message outcome__v(
+      label(),
+      active(true),
+      default_value('Outcome'),
+      system_managed(true)
+   ),
+   Message outcome_other__v(
+      label(),
+      active(true),
+      default_value('Outcome - Other'),
+      system_managed(true)
+   ),
+   Message part_where_defect_occurred__v(
+      label(),
+      active(true),
+      default_value('The part where the defect occurred'),
+      system_managed(true)
+   ),
+   Message patient_abbreviation__v(
+      label(),
+      active(true),
+      default_value('Patient Abbreviation'),
+      system_managed(true)
+   ),
+   Message patient_abbreviation_unknown__v(
+      label(),
+      active(true),
+      default_value('Patient Abbreviation Unknown?'),
+      system_managed(true)
+   ),
+   Message period_of_use__v(
+      label(),
+      active(true),
+      default_value('Period of Use'),
+      system_managed(true)
+   ),
+   Message period_of_use_unit__v(
+      label(),
+      active(true),
+      default_value('Period of Use - Unit'),
+      system_managed(true)
+   ),
+   Message phone_validation_international__v(
+      label(),
+      active(true),
+      default_value('+CCC(XXXXXX)NNNNNNNNNNxEEEEE, where ''C'' is the 1–3 digit country code, ''X'' is the 0-6 digit area code, ''N'' is the 4-10 digit number, and ''E'' is the (optional) extension.'),
+      system_managed(true)
+   ),
+   Message phone_validation_north_america__v(
+      label(),
+      active(true),
+      default_value('+1(XXX)NNN-NNNNxEEEEE, where ''X'' is the 3 digit area code, ''N'' is the 7 digit number and ''E'' is the (optional) extension.'),
+      system_managed(true)
+   ),
+   Message phone_validation_prefix__v(
+      label(),
+      active(true),
+      default_value('Phone Number must follow the format:'),
+      system_managed(true)
+   ),
+   Message place_of_occurrence__v(
+      label(),
+      active(true),
+      default_value('Place of Occurrence'),
+      system_managed(true)
+   ),
+   Message previous_report_reference_number__v(
+      label(),
+      active(true),
+      default_value('Previous Report Reference Number'),
+      system_managed(true)
+   ),
+   Message previous_report_year__v(
+      label(),
+      active(true),
+      default_value('Previous Report Year'),
+      system_managed(true)
+   ),
+   Message process_reportability_job_banner__v(
+      label(),
+      active(true),
+      default_value('Reportability for ${reportabilityAssessmentName} is being processed. You will receive a notification once it is finished.'),
+      system_managed(true)
+   ),
+   Message product_categorization__v(
+      label(),
+      active(true),
+      default_value('Product Categorization'),
+      system_managed(true)
+   ),
+   Message product_specific_glossary__v(
+      label(),
+      active(true),
+      default_value('Product Specific Glossary'),
+      system_managed(true)
+   ),
+   Message rae_badge_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Verify Reportability Assessment Effect'),
+      system_managed(true)
+   ),
+   Message rae_badge_tooltip__v(
+      label(),
+      active(true),
+      default_value('Verify'),
+      system_managed(true)
+   ),
+   Message rdt_description_label__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message rdt_label__v(
+      label(),
+      active(true),
+      default_value('Reportability Decision Tree'),
+      system_managed(true)
+   ),
+   Message rdt_label_plural__v(
+      label(),
+      active(true),
+      default_value('Reportability Decision Trees'),
+      system_managed(true)
+   ),
+   Message rdt_max_qualifiers_reached__v(
+      label(),
+      active(true),
+      default_value('Reportability Decision Tree cannot contain more than 1 Qualifier'),
+      system_managed(true)
+   ),
+   Message rdt_qualifier_description_label__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message rdt_qualifier_label__v(
+      label(),
+      active(true),
+      default_value('Decision Tree Qualifier'),
+      system_managed(true)
+   ),
+   Message rdt_qualifier_label_plural__v(
+      label(),
+      active(true),
+      default_value('Decision Tree Qualifiers'),
+      system_managed(true)
+   ),
+   Message rdt_qualifier_object_label__v(
+      label(),
+      active(true),
+      default_value('Match Object'),
+      system_managed(true)
+   ),
+   Message rdt_qualifier_objectfield_label__v(
+      label(),
+      active(true),
+      default_value('Match Field'),
+      system_managed(true)
+   ),
+   Message rdt_qualifier_picklistvalue_label__v(
+      label(),
+      active(true),
+      default_value('Match Field Value'),
+      system_managed(true)
+   ),
+   Message rdt_reportabilityassessmenttype_label__v(
+      label(),
+      active(true),
+      default_value('Reportability Assessment Type'),
+      system_managed(true)
+   ),
+   Message reason_column_header__v(
+      label(),
+      active(true),
+      default_value('Reason'),
+      system_managed(true)
+   ),
+   Message reason_for_status__v(
+      label(),
+      active(true),
+      default_value('Reason for Status'),
+      system_managed(true)
+   ),
+   Message recipient_name__v(
+      label(),
+      active(true),
+      default_value('Recipient Name'),
+      system_managed(true)
+   ),
+   Message recipient_title__v(
+      label(),
+      active(true),
+      default_value('Recipient Title'),
+      system_managed(true)
+   ),
+   Message regional_brand_name__v(
+      label(),
+      active(true),
+      default_value('Regional Brand Name'),
+      system_managed(true)
+   ),
+   Message regional_generic_name__v(
+      label(),
+      active(true),
+      default_value('Regional Generic Name'),
+      system_managed(true)
+   ),
+   Message remarks__v(
+      label(),
+      active(true),
+      default_value('Remarks'),
+      system_managed(true)
+   ),
+   Message rep_assessment_all__v(
+      label(),
+      active(true),
+      default_value('The Complaint ${complaintName} was deemed Reportable for ${complaintReportableCountries} and was deemed Not Reportable for ${complaintNotReportableCountries}.'),
+      system_managed(true)
+   ),
+   Message rep_assessment_deemed__v(
+      label(),
+      active(true),
+      default_value('The Complaint ${complaintName} was deemed Reportable for ${complaintReportableCountries}.'),
+      system_managed(true)
+   ),
+   Message rep_assessment_not_deemed__v(
+      label(),
+      active(true),
+      default_value('The Complaint ${complaintName} was deemed Not Reportable for ${complaintNotReportableCountries}.'),
+      system_managed(true)
+   ),
+   Message report_date__v(
+      label(),
+      active(true),
+      default_value('Report Date'),
+      system_managed(true)
+   ),
+   Message report_deadline__v(
+      label(),
+      active(true),
+      default_value('Report Deadline'),
+      system_managed(true)
+   ),
+   Message report_reference_number__v(
+      label(),
+      active(true),
+      default_value('Report Reference Number'),
+      system_managed(true)
+   ),
+   Message report_sequence_number__v(
+      label(),
+      active(true),
+      default_value('Report Sequence Number'),
+      system_managed(true)
+   ),
+   Message reporting_category__v(
+      label(),
+      active(true),
+      default_value('Reporting Category'),
+      system_managed(true)
+   ),
+   Message research_method__v(
+      label(),
+      active(true),
+      default_value('Research Method'),
+      system_managed(true)
+   ),
+   Message section_column_header__v(
+      label(),
+      active(true),
+      default_value('Section'),
+      system_managed(true)
+   ),
+   Message select_from_glossary__v(
+      label(),
+      active(true),
+      default_value('Select from Glossary'),
+      system_managed(true)
+   ),
+   Message select_glossary__v(
+      label(),
+      active(true),
+      default_value('Select Glossary'),
+      system_managed(true)
+   ),
+   Message sender__v(
+      label(),
+      active(true),
+      default_value('Sender'),
+      system_managed(true)
+   ),
+   Message sender_address__v(
+      label(),
+      active(true),
+      default_value('Sender Address'),
+      system_managed(true)
+   ),
+   Message sender_identifier__v(
+      label(),
+      active(true),
+      default_value('Sender Identifier'),
+      system_managed(true)
+   ),
+   Message sender_name__v(
+      label(),
+      active(true),
+      default_value('Sender Name'),
+      system_managed(true)
+   ),
+   Message sender_title__v(
+      label(),
+      active(true),
+      default_value('Sender Title'),
+      system_managed(true)
+   ),
+   Message sex__v(
+      label(),
+      active(true),
+      default_value('Sex'),
+      system_managed(true)
+   ),
+   Message standalone_validation_banner_failed__v(
+      label(),
+      active(true),
+      default_value('Validation Failed! For the complete list of the errors, please refer to the notification sent to your email.'),
+      system_managed(true)
+   ),
+   Message standalone_validation_banner_succeeded__v(
+      label(),
+      active(true),
+      default_value('Validation was Successful!'),
+      system_managed(true)
+   ),
+   Message status__v(
+      label(),
+      active(true),
+      default_value('Status'),
+      system_managed(true)
+   ),
+   Message status_of_patients_at_time_occurrence__v(
+      label(),
+      active(true),
+      default_value('Status of patients, etc. at the time of occurrence of malfunction, etc.'),
+      system_managed(true)
+   ),
+   Message submission_doc_gen_banner__v(
+      label(),
+      active(true),
+      default_value('Generating Adverse Event Report Document(s). You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message survey_method_def__v(
+      label(),
+      active(true),
+      default_value('Survey Method Terminology'),
+      system_managed(true)
+   ),
+   Message survey_result_def__v(
+      label(),
+      active(true),
+      default_value('Survey Result Terminology'),
+      system_managed(true)
+   ),
+   Message survey_results__v(
+      label(),
+      active(true),
+      default_value('Survey Results'),
+      system_managed(true)
+   ),
+   Message survey_results_details__v(
+      label(),
+      active(true),
+      default_value('Survey Results - Details'),
+      system_managed(true)
+   ),
+   Message suspect_of__v(
+      label(),
+      active(true),
+      default_value('Suspect Of'),
+      system_managed(true)
+   ),
+   Message telephone_number__v(
+      label(),
+      active(true),
+      default_value('Telephone Number'),
+      system_managed(true)
+   ),
+   Message telephone_number_area_code__v(
+      label(),
+      active(true),
+      default_value('Telephone Number - Area Code'),
+      system_managed(true)
+   ),
+   Message telephone_number_city_code__v(
+      label(),
+      active(true),
+      default_value('Telephone Number - City Code'),
+      system_managed(true)
+   ),
+   Message telephone_number_subscriber__v(
+      label(),
+      active(true),
+      default_value('Telephone Number - Subscriber Code'),
+      system_managed(true)
+   ),
+   Message treatment_taken_for_patients_etc__v(
+      label(),
+      active(true),
+      default_value('Treatments taken for patients, etc.'),
+      system_managed(true)
+   ),
+   Message truncation_icon_message__v(
+      label(),
+      active(true),
+      default_value('This field will be truncated on Generated Documents'),
+      system_managed(true)
+   ),
+   Message truncation_notification_message__v(
+      label(),
+      active(true),
+      default_value('Please note that following fields have been truncated. For the complete list, please refer to the notification sent to your email.'),
+      system_managed(true)
+   ),
+   Message type_of_investigation_code__v(
+      label(),
+      active(true),
+      default_value('Type of Investigation Code'),
+      system_managed(true)
+   ),
+   Message type_of_report__v(
+      label(),
+      active(true),
+      default_value('Type of Report'),
+      system_managed(true)
+   ),
+   Message unable_to_cancel_reportable_event__v(
+      label(),
+      active(true),
+      default_value('Unable to move Adverse Event Report to Cancelled State.'),
+      system_managed(true)
+   ),
+   Message unable_to_create_followup__v(
+      label(),
+      active(true),
+      default_value('Unable to create follow-up Adverse Event Report for record ${recordName}.'),
+      system_managed(true)
+   ),
+   Message unable_to_update_aer_to_state_type__v(
+      label(),
+      active(true),
+      default_value('Unable to move Adverse Event Report to ${stateType}.'),
+      system_managed(true)
+   ),
+   Message unexpected_job_error__v(
+      label(),
+      active(true),
+      default_value('Unexpected error occurred. Contact your Vault Admin and then try again.'),
+      system_managed(true)
+   ),
+   Message validation_age__v(
+      label(),
+      active(true),
+      default_value('If Age Unit is Entered, Age cannot be blank'),
+      system_managed(true)
+   ),
+   Message validation_age_unit__v(
+      label(),
+      active(true),
+      default_value('If Age is Entered, Age Unit cannot be blank'),
+      system_managed(true)
+   ),
+   Message validation_at_least_one_required__v(
+      label(),
+      active(true),
+      default_value('At least one ${fieldLabel} is required'),
+      system_managed(true)
+   ),
+   Message validation_device_problem_code__v(
+      label(),
+      active(true),
+      default_value('At least one Device Problem Code is required'),
+      system_managed(true)
+   ),
+   Message validation_explant_date__v(
+      label(),
+      active(true),
+      default_value('Explant Date must be equal to or greater than Implant Date'),
+      system_managed(true)
+   ),
+   Message validation_patient_problem_code__v(
+      label(),
+      active(true),
+      default_value('At least one Health Effect Clinical Code is required'),
+      system_managed(true)
+   ),
+   Message validation_picklist_invalid__v(
+      label(),
+      active(true),
+      default_value('Picklist value is invalid'),
+      system_managed(true)
+   ),
+   Message validation_required__v(
+      label(),
+      active(true),
+      default_value('${fieldLabel} field must have value(s)'),
+      system_managed(true)
+   ),
+   Message validation_similar_incidents_a_no_c_yes__v(
+      label(),
+      active(true),
+      default_value('If 4.3.1 a Identification of Similar Incidents using Annex C? is Yes, then 4.3.1 a Identification of Similar Incidents using Annex A? must be Yes'),
+      system_managed(true)
+   ),
+   Message validation_similar_incidents_all_yes__v(
+      label(),
+      active(true),
+      default_value('If 4.3.1 a Identification of Similar Incidents using non-IMDRF Codes? is Yes, then 4.3.1 a Identification of Similar Incidents using Annex A? must be No'),
+      system_managed(true)
+   ),
+   Message validation_similar_incidents_none__v(
+      label(),
+      active(true),
+      default_value('At least one of 4.3.1a Identification of Similar Incidents using Annex A? Or 4.3.1 a Identification of Similar Incidents using non-IMDRF Codes? Must be Yes'),
+      system_managed(true)
+   ),
+   Message validation_two_related_fields__v(
+      label(),
+      active(true),
+      default_value('If ${populatedFieldLabel} is Entered, ${emptyFieldLabel} cannot be blank'),
+      system_managed(true)
+   ),
+   Message vmsr_multiple_srp_justification__v(
+      label(),
+      active(true),
+      default_value('The ${reportableObjectName} ${reportableRecordName} was deemed reportable with multiple matching ${profileObjectName} : User Review Required'),
+      system_managed(true)
+   ),
+   Message vmsr_one_srp_justification__v(
+      label(),
+      active(true),
+      default_value('The ${reportableObjectName} ${reportableRecordName} was deemed reportable as per ${profileObjectName} : ${profileRecordName}'),
+      system_managed(true)
+   )
+);

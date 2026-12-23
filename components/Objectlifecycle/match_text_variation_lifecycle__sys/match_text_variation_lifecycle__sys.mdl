@@ -1,0 +1,145 @@
+RECREATE Objectlifecycle match_text_variation_lifecycle__sys (
+   label('Match Text Variation Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.draft_state__sys'),
+   description(),
+   Objectlifecyclestate approved_state__sys(
+      label('Approved'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate draft_state__sys(
+      label('Draft'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_review_state__sys(
+      label('In Review'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate withdrawn_state__sys(
+      label('Withdrawn'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateuseraction approved_state__sys.change_state_to_draft_useraction1__sys(
+      label('Change State to Draft'),
+      rule(@Objectlifecyclestateuseraction.approved_state__sys.change_state_to_draft_useraction1__sys.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction approved_state__sys.change_state_to_withdrawn_useraction__sys(
+      label('Change State to Withdrawn'),
+      rule(@Objectlifecyclestateuseraction.approved_state__sys.change_state_to_withdrawn_useraction__sys.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction draft_state__sys.change_state_to_in_review_useraction__sys(
+      label('Change State to In Review'),
+      rule(@Objectlifecyclestateuseraction.draft_state__sys.change_state_to_in_review_useraction__sys.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction in_review_state__sys.change_state_to_draft_useraction__sys(
+      label('Change State to Draft'),
+      rule(@Objectlifecyclestateuseraction.in_review_state__sys.change_state_to_draft_useraction__sys.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction in_review_state__sys.change_state_to_approved_useraction__sys(
+      label('Change State to Approved'),
+      rule(@Objectlifecyclestateuseraction.in_review_state__sys.change_state_to_approved_useraction__sys.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction withdrawn_state__sys.change_state_to_draft_useraction2__sys(
+      label('Change State to Draft'),
+      rule(@Objectlifecyclestateuseraction.withdrawn_state__sys.change_state_to_draft_useraction2__sys.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__v(
+      states('Objectlifecyclestate.approved_state__sys',
+         'Objectlifecyclestate.draft_state__sys',
+         'Objectlifecyclestate.in_review_state__sys',
+         'Objectlifecyclestate.withdrawn_state__sys'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__v(
+      states('Objectlifecyclestate.approved_state__sys',
+         'Objectlifecyclestate.draft_state__sys',
+         'Objectlifecyclestate.in_review_state__sys',
+         'Objectlifecyclestate.withdrawn_state__sys'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__v(
+      states('Objectlifecyclestate.draft_state__sys',
+         'Objectlifecyclestate.in_review_state__sys'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__v(
+      states('Objectlifecyclestate.approved_state__sys',
+         'Objectlifecyclestate.draft_state__sys',
+         'Objectlifecyclestate.in_review_state__sys',
+         'Objectlifecyclestate.withdrawn_state__sys'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__v(
+      states('Objectlifecyclestate.approved_state__sys',
+         'Objectlifecyclestate.draft_state__sys',
+         'Objectlifecyclestate.in_review_state__sys',
+         'Objectlifecyclestate.withdrawn_state__sys'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__v(
+      states('Objectlifecyclestate.draft_state__sys',
+         'Objectlifecyclestate.in_review_state__sys'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__v(
+      states('Objectlifecyclestate.approved_state__sys',
+         'Objectlifecyclestate.draft_state__sys',
+         'Objectlifecyclestate.in_review_state__sys',
+         'Objectlifecyclestate.withdrawn_state__sys'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist in_merge__sys (
+   label('In Merge'),
+   active(true),
+   Picklistentry duplicate__sys(
+      value('Duplicate'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry main__sys(
+      value('Main'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

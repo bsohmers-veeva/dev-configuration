@@ -1,0 +1,12 @@
+RECREATE Qualityhaccpplancopyobject pha_subsequent_step__v (
+   label('PHA - Subsequent Step'),
+   active(true),
+   create_order(110),
+   create_stage(110),
+   join_field('Field.haccp_plan_process_step__v'),
+   join_reference_object('Object.haccp_plan_process_step__v'),
+   object('Object.pha_subsequent_step__v'),
+   reference_field('Field.process_hazard_analysis__v'),
+   reference_object('Object.process_hazard_analysis__v'),
+   self_reference_field()
+);

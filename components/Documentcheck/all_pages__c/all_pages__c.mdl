@@ -1,0 +1,8 @@
+RECREATE Documentcheck all_pages__c (
+   label('All Pages'),
+   active(true),
+   document_check_section('Documentchecksection.batch_record_check__c'),
+   help_text('This ensures all pages are included.'),
+   order(0),
+   pending_delete()
+);

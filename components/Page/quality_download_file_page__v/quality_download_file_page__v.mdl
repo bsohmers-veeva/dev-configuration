@@ -1,0 +1,14 @@
+RECREATE Page quality_download_file_page__v (
+   label('Quality File Download'),
+   active(true),
+   client_distribution(),
+   default_client_code('quality_file_download_page__v'),
+   description(),
+   disable_chrome(true),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.common.filedownload.page.QualityDownloadFilePageController'),
+   url_path_name('quality-file-download')
+);

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation complaint_intake_followup_requested__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.complaint_intake_followup_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.requested__v'),
+   state_type('Lifecyclestatetype.requested_state_type__v')
+);

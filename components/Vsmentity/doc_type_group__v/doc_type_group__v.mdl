@@ -1,0 +1,37 @@
+RECREATE Vsmentity doc_type_group__v (
+   label('Document Type Group'),
+   active(true),
+   description('A grouping for document types within Vault, used as a matching criteria for Dynamic Access Control for Documents. This allows for access to be controlled based on Document Types, Subtypes, or Classifications.'),
+   synonyms('doc type group',
+      'document category group',
+      'type group',
+      'content group'),
+   target('Object.doc_type_group__v'),
+   target_label('Document Type Group'),
+   Vsmfield description__v(
+      label('Description'),
+      active(true),
+      description('Free-text description providing additional context or explanation for the Document Type Group. Use this field to understand the purpose or scope of a group when the name alone is not sufficient.'),
+      example_values(),
+      synonyms('details',
+         'summary',
+         'notes'),
+      target('description__v'),
+      target_label('Description'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield name__v(
+      label('Name'),
+      active(true),
+      description('The display name of the Document Type Group, used to categorize and organize related document types within Vault. Use this field to search for or filter specific groupings of document types.'),
+      example_values(),
+      synonyms('group name',
+         'type group',
+         'label'),
+      target('name__v'),
+      target_label('Name'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

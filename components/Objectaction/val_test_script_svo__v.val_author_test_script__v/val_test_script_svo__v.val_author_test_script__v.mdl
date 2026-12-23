@@ -1,0 +1,8 @@
+RECREATE Objectaction val_test_script_svo__v.val_author_test_script__v (
+   label('Author Test'),
+   description('Authoring of TestScript'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.AuthorTestScriptSvoAction'),
+   active(true),
+   available_all_states(false)
+);

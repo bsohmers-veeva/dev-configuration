@@ -1,0 +1,31 @@
+RECREATE Picklist preventive_control_type__v (
+   label('Preventive Control Type'),
+   active(true),
+   Picklistentry process_control__v(
+      value('Process Control'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry sanitation_control__v(
+      value('Sanitation Control'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry supply_chain_applied_control__v(
+      value('Supply Chain Applied Control'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry allergen_control__v(
+      value('Allergen Control'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry recall_plan__v(
+      value('Recall Plan'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

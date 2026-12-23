@@ -1,0 +1,6 @@
+RECREATE Rolepermissionset rolepermset16879225357331950__v (
+   label('QualityDocs External Collaborator'),
+   active(true),
+   application_role('qdocs_extcollab__v'),
+   permission_sets('Permissionset.qdocs_external_collaborator__v')
+);

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation qual_doc_ret_sched_completed__v (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.quality_doc_retention_schedule_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.completed__v'),
+   state_type('Lifecyclestatetype.completed__v')
+);

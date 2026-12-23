@@ -1,0 +1,109 @@
+RECREATE Objecttype redaction__sys.base__v (
+   label('Base Redaction'),
+   label_plural('Base Redactions'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield original_document__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield original_document_unbound__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield purpose__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield redacted_document__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield redacted_document_unbound__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield redaction_fingerprint__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield redaction_owner__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_content_fingerprint__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_document_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_steady_state_version__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

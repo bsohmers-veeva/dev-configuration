@@ -1,0 +1,12 @@
+RECREATE Jobmetadata power_delete_assignment_job__v (
+   label('Power Delete Training Assignment record'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Deletes Training Assignment and related records'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.core.job.PowerDeleteTrainingAssignmentJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

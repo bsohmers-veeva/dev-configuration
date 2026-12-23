@@ -1,0 +1,736 @@
+RECREATE Messagegroup haccp__v (
+   label('HACCP Message'),
+   active(true),
+   Message add_pha_type_of_hpps_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot complete the action. You cannot create hazard analysis records for ${diagram_connector_label}.'),
+      system_managed(true)
+   ),
+   Message app_controls_not_supported_error__v(
+      label(),
+      active(true),
+      default_value('App controls are not supported on this object.'),
+      system_managed(true)
+   ),
+   Message ccp_multiple_hazard_analysis_error__v(
+      label(),
+      active(true),
+      default_value('Ingredient Hazard Analysis and Process Hazard Analysis cannot be selected at the same time.'),
+      system_managed(true)
+   ),
+   Message ccp_no_haccp_found_error__v(
+      label(),
+      active(true),
+      default_value('Cannot find HACCP Plan from Ingredient Hazard Analysis or Process Hazard Analysis of the CCP-Hazard Analysis.'),
+      system_managed(true)
+   ),
+   Message ccp_no_hazard_analysis_error__v(
+      label(),
+      active(true),
+      default_value('There should be a value for either Ingredient Hazard Analysis or Process Hazard Analysis.'),
+      system_managed(true)
+   ),
+   Message change_type_of_hpps_with_pha_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot complete the action. Delete the related hazard analysis record and try again.'),
+      system_managed(true)
+   ),
+   Message copy_behaviour__v(
+      label(),
+      active(true),
+      default_value('Copy Behaviour'),
+      system_managed(true)
+   ),
+   Message create_delete_outside_hfd_error__v(
+      label(),
+      active(true),
+      default_value('The ${target_object_label} record can only be created or deleted from the HACCP Flow Diagram within the ${object_label} section.'),
+      system_managed(true)
+   ),
+   Message create_order__v(
+      label(),
+      active(true),
+      default_value('Create Order'),
+      system_managed(true)
+   ),
+   Message create_stage__v(
+      label(),
+      active(true),
+      default_value('Create Stage'),
+      system_managed(true)
+   ),
+   Message criteria__v(
+      label(),
+      active(true),
+      default_value('Criteria for the translated field'),
+      system_managed(true)
+   ),
+   Message criteria_admin_object_type_generic_error__v(
+      label(),
+      active(true),
+      default_value('Unexpected error. Please review the configuration and try again.'),
+      system_managed(true)
+   ),
+   Message criteria_admin_object_type_label__v(
+      label(),
+      active(true),
+      default_value('Transactional Object Type'),
+      system_managed(true)
+   ),
+   Message criteria_admin_object_type_no_object__v(
+      label(),
+      active(true),
+      default_value('Please select a transactional object first.'),
+      system_managed(true)
+   ),
+   Message deep_copy_create_order_and_stage_error__v(
+      label(),
+      active(true),
+      default_value('Order must be increasing across stages.'),
+      system_managed(true)
+   ),
+   Message deep_copy_event_action_error__v(
+      label(),
+      active(true),
+      default_value('The ''${deepCopyActionLabel}'' action is not allowed as an event action.'),
+      system_managed(true)
+   ),
+   Message deep_copy_haccp_plan_copy_object_label__v(
+      label(),
+      active(true),
+      default_value('HACCP Plan Copy Object'),
+      system_managed(true)
+   ),
+   Message deep_copy_haccp_plan_dialog_banner__v(
+      label(),
+      active(true),
+      default_value('HACCP Plan copy is in progress, you will receive a notification when completed.'),
+      system_managed(true)
+   ),
+   Message deep_copy_haccp_plan_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Create HACCP Plan'),
+      system_managed(true)
+   ),
+   Message deep_copy_haccp_plan_event_action_error__v(
+      label(),
+      active(true),
+      default_value('The Deep Copy HACCP Plan action is not allowed as an event action.'),
+      system_managed(true)
+   ),
+   Message deep_copy_invalid_permission_error__v(
+      label(),
+      active(true),
+      default_value('The user doesn''t have permission. Please contact a System Administrator.'),
+      system_managed(true)
+   ),
+   Message deep_copy_self_reference_field_error__v(
+      label(),
+      active(true),
+      default_value('The Self Reference Field must refer to the object specified in the object attribute.'),
+      system_managed(true)
+   ),
+   Message deep_copy_swap_reference_field_error__v(
+      label(),
+      active(true),
+      default_value('Field must be an object reference when Copy Behaviour is set to Swap Value.'),
+      system_managed(true)
+   ),
+   Message deep_copy_user_action_failed__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to complete the deep copy action which might result in creating a HACCP Plan record without the complete copy. Please remove the HACCP Plan record if not needed.'),
+      system_managed(true)
+   ),
+   Message enable_app_control_on_section__v(
+      label(),
+      active(true),
+      default_value('Enable App Control on Section'),
+      system_managed(true)
+   ),
+   Message export_trans_plan_action_banner__v(
+      label(),
+      active(true),
+      default_value('Vault is exporting strings and will notify you when it’s ready.'),
+      system_managed(true)
+   ),
+   Message field__v(
+      label(),
+      active(true),
+      default_value('Field'),
+      system_managed(true)
+   ),
+   Message field_does_not_refer_master_data_object__v(
+      label(),
+      active(true),
+      default_value('This field does not reference a master data object.'),
+      system_managed(true)
+   ),
+   Message field_does_not_refer_parent_object__v(
+      label(),
+      active(true),
+      default_value('This field does not reference a parent object.'),
+      system_managed(true)
+   ),
+   Message field_not_supported_error__v(
+      label(),
+      active(true),
+      default_value('This field does not support localization.'),
+      system_managed(true)
+   ),
+   Message field_required_for_child_md_object__v(
+      label(),
+      active(true),
+      default_value('This field is required when the Master Data Object is a child object.'),
+      system_managed(true)
+   ),
+   Message gen_trans_copy_action_banner__v(
+      label(),
+      active(true),
+      default_value('Vault is generating your copy and will notify you when it’s ready.'),
+      system_managed(true)
+   ),
+   Message gen_trans_copy_duplicate_language__v(
+      label(),
+      active(true),
+      default_value('There is already a translated ${haccpPlanObjectLabel} in this ${languageObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message haccp_app_controls_for_related_section__v(
+      label(),
+      active(true),
+      default_value('HACCP App Controls for Related Section'),
+      system_managed(true)
+   ),
+   Message haccp_app_controls_for_related_sections__v(
+      label(),
+      active(true),
+      default_value('HACCP App Controls for Related Sections'),
+      system_managed(true)
+   ),
+   Message haccp_localization_no_trans_source__v(
+      label(),
+      active(true),
+      default_value('The associated ${haccpPlanObjectLabel} record is not a translation copy.'),
+      system_managed(true)
+   ),
+   Message haccp_master_data_object__v(
+      label(),
+      active(true),
+      default_value('HACCP Master Data Object'),
+      system_managed(true)
+   ),
+   Message haccp_master_data_objects__v(
+      label(),
+      active(true),
+      default_value('HACCP Master Data Objects'),
+      system_managed(true)
+   ),
+   Message haccp_plan_copy_object_field__v(
+      label(),
+      active(true),
+      default_value('HACCP Plan Copy Object Field'),
+      system_managed(true)
+   ),
+   Message haccp_plan_copy_object_fields__v(
+      label(),
+      active(true),
+      default_value('HACCP Plan Copy Object Fields'),
+      system_managed(true)
+   ),
+   Message haccp_plan_copy_objects__v(
+      label(),
+      active(true),
+      default_value('HACCP Plan Copy Objects'),
+      system_managed(true)
+   ),
+   Message haccp_plan_design_from_haccp_plan_design__v(
+      label(),
+      active(true),
+      default_value('Create HACCP Plan Design from Design'),
+      system_managed(true)
+   ),
+   Message haccp_plan_from_haccp_plan_design__v(
+      label(),
+      active(true),
+      default_value('Create HACCP Plan from Design'),
+      system_managed(true)
+   ),
+   Message haccp_related_object_i18n_app_control__v(
+      label(),
+      active(true),
+      default_value('HACCP Related Object Translation App Control'),
+      system_managed(true)
+   ),
+   Message haccp_related_object_i18n_app_controls__v(
+      label(),
+      active(true),
+      default_value('HACCP Related Object Translation App Controls'),
+      system_managed(true)
+   ),
+   Message haccp_related_object_section__v(
+      label(),
+      active(true),
+      default_value('HACCP Related Object Section'),
+      system_managed(true)
+   ),
+   Message haccp_related_object_sections__v(
+      label(),
+      active(true),
+      default_value('HACCP Related Object Sections'),
+      system_managed(true)
+   ),
+   Message haccp_translated_field_criteria__v(
+      label(),
+      active(true),
+      default_value('HACCP Translated Field Criteria'),
+      system_managed(true)
+   ),
+   Message hppsc_missing_either_handle_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot complete the action because either input or output handle position is empty.'),
+      system_managed(true)
+   ),
+   Message hppsc_non_standard_handle_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot complete the action because the handle position is not supported. Contact your System Administrator for more details.'),
+      system_managed(true)
+   ),
+   Message hppsc_position_diagonal_line_error__v(
+      label(),
+      active(true),
+      default_value('diagonal lines are not supported'),
+      system_managed(true)
+   ),
+   Message htfc_ot_should_be_active__v(
+      label(),
+      active(true),
+      default_value('The object type of transactional_object_type must be an active type.'),
+      system_managed(true)
+   ),
+   Message htfc_ot_should_be_from_trans_obj__v(
+      label(),
+      active(true),
+      default_value('The object type of transactional_object_type must belong to the selected transactional_object.'),
+      system_managed(true)
+   ),
+   Message htfc_ot_should_not_be_base__v(
+      label(),
+      active(true),
+      default_value('The object type of transactional_object_type cannot be the base__v type.'),
+      system_managed(true)
+   ),
+   Message htfc_tof_does_not_support_translation__v(
+      label(),
+      active(true),
+      default_value('The object reference of translated_object_field must support translation.'),
+      system_managed(true)
+   ),
+   Message htfc_tof_type_is_invalid__v(
+      label(),
+      active(true),
+      default_value('The type of translated_object_field must be object reference or parent object reference.'),
+      system_managed(true)
+   ),
+   Message imp_json_duplicate_object__v(
+      label(),
+      active(true),
+      default_value('Vault cannot import the file because the ${object_name} object is duplicated at line ${line_number}.'),
+      system_managed(true)
+   ),
+   Message imp_json_empty_file__v(
+      label(),
+      active(true),
+      default_value('Vault cannot import the file because it is empty.'),
+      system_managed(true)
+   ),
+   Message imp_json_invalid_field_metadata__v(
+      label(),
+      active(true),
+      default_value('Vault cannot import the file. Line ${line_number} contains invalid metadata for the ${field_name} field on the ${object_name} object.'),
+      system_managed(true)
+   ),
+   Message imp_json_invalid_syntax_context__v(
+      label(),
+      active(true),
+      default_value('Vault cannot import the file due to invalid JSON syntax for ${context} at line ${line_number}.'),
+      system_managed(true)
+   ),
+   Message imp_json_invalid_syntax_no_context__v(
+      label(),
+      active(true),
+      default_value('Vault cannot import the file due to invalid JSON syntax at line ${line_number}.'),
+      system_managed(true)
+   ),
+   Message imp_json_missing_attribute_context__v(
+      label(),
+      active(true),
+      default_value('Vault cannot import the file due to a missing ${attribute_name} attribute for ${context} at line ${line_number}.'),
+      system_managed(true)
+   ),
+   Message imp_json_missing_attribute_no_context__v(
+      label(),
+      active(true),
+      default_value('Vault cannot import the file due to a missing ${attribute_name} attribute at line ${line_number}.'),
+      system_managed(true)
+   ),
+   Message imp_json_unexpected_attribute_context__v(
+      label(),
+      active(true),
+      default_value('Vault cannot import the file due to an unexpected ${attribute_name} attribute for ${context} at line ${line_number}.'),
+      system_managed(true)
+   ),
+   Message imp_json_unexpected_attribute_no_context__v(
+      label(),
+      active(true),
+      default_value('Vault cannot import the file due to an unexpected ${attribute_name} attribute at line ${line_number}.'),
+      system_managed(true)
+   ),
+   Message imp_json_wrong_file_type__v(
+      label(),
+      active(true),
+      default_value('Vault cannot import the uploaded file because it is not in JSON format.'),
+      system_managed(true)
+   ),
+   Message imp_json_wrong_token_type_context__v(
+      label(),
+      active(true),
+      default_value('Vault cannot import the file. ${token_types} token types were expected for ${context} at line ${line_number} instead of the ${token_type} type.'),
+      system_managed(true)
+   ),
+   Message imp_json_wrong_token_type_no_context__v(
+      label(),
+      active(true),
+      default_value('Vault cannot import the file. ${token_types} token types were expected at line ${line_number} instead of the ${token_type} type.'),
+      system_managed(true)
+   ),
+   Message imp_trans_fields_action_banner__v(
+      label(),
+      active(true),
+      default_value('Vault is importing strings and will notify you when it’s ready.'),
+      system_managed(true)
+   ),
+   Message imp_trans_fields_invalid_json_format__v(
+      label(),
+      active(true),
+      default_value('Failed to import JSON file due to invalid format.'),
+      system_managed(true)
+   ),
+   Message imp_trans_fields_missing_json_file__v(
+      label(),
+      active(true),
+      default_value('Failed to import JSON due to missing file.'),
+      system_managed(true)
+   ),
+   Message incorrect_level_field_criteria__v(
+      label(),
+      active(true),
+      default_value('The HACCP Translation Field Criteria object type configuration does not match the criteria defined for the object or object type.  Please contact your System Administrator.'),
+      system_managed(true)
+   ),
+   Message invalid_configuration_error__v(
+      label(),
+      active(true),
+      default_value('Please complete your configuration before enabling app controls.'),
+      system_managed(true)
+   ),
+   Message invalid_deep_copy_source_object_type__v(
+      label(),
+      active(true),
+      default_value('Operation is not allowed. Vault only allows creating a copy from ${objectTypePluralLabel}.'),
+      system_managed(true)
+   ),
+   Message invalid_hppsc_position_format_error__v(
+      label(),
+      active(true),
+      default_value('expected format is (number,number),(number,number),...'),
+      system_managed(true)
+   ),
+   Message invalid_hppsc_position_range_error__v(
+      label(),
+      active(true),
+      default_value('expected range is [${hppsc_position_range_minimum}, ${hppsc_position_range_maximum}]'),
+      system_managed(true)
+   ),
+   Message invalid_record_action_permission_error__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to execute this record action. Please contact your System Administrator.'),
+      system_managed(true)
+   ),
+   Message join_field__v(
+      label(),
+      active(true),
+      default_value('Join Field'),
+      system_managed(true)
+   ),
+   Message join_not_the_same_haccp_plan__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to save a record because the ${left_join_object_record_name} and ${right_join_object_record_name} are not from the same HACCP Plan.'),
+      system_managed(true)
+   ),
+   Message layout_processing_unexpected_error__v(
+      label(),
+      active(true),
+      default_value('Encountered an error when processing page layout markup for ${haccp_object_name}.'),
+      system_managed(true)
+   ),
+   Message list_view_validation_error__v(
+      label(),
+      active(true),
+      default_value('This is not a list view. Cannot enable control on this view.'),
+      system_managed(true)
+   ),
+   Message localization_create_translation_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to save this record. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message localization_object_type_error__v(
+      label(),
+      active(true),
+      default_value('Unable to save record. This record''s Object Type must match with ${translation_source_record_name}.'),
+      system_managed(true)
+   ),
+   Message localization_populate_backchannel_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to save this record because the corresponding translation record can not be found. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message master_data_object__v(
+      label(),
+      active(true),
+      default_value('Master Data Object'),
+      system_managed(true)
+   ),
+   Message master_data_object_type_error__v(
+      label(),
+      active(true),
+      default_value('Unable to save record. Could not find a matching Object Type on ${translation_companion_object_label}.'),
+      system_managed(true)
+   ),
+   Message max_child_object_limit_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot complete the action because a ${haccpObjectLabel} cannot contain more than ${limit} ${haccpObjectPluralLabel}.'),
+      system_managed(true)
+   ),
+   Message max_copy_per_transaction_limit_error__v(
+      label(),
+      active(true),
+      default_value('Maximum number of records allowed to copy is reached.'),
+      system_managed(true)
+   ),
+   Message max_groups_assigned_reached_error__v(
+      label(),
+      active(true),
+      default_value('Vault encountered an error because ${haccpObjectLabel} is being assigned to more than ${limit} ${haccpObjectPluralLabel}.'),
+      system_managed(true)
+   ),
+   Message max_nodes_per_group_reached_error__v(
+      label(),
+      active(true),
+      default_value('Vault encountered an error because more than ${limit} ${haccpObjectPluralLabel} are being added to ${haccpObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message max_pha_related_records_delete_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot delete related ${pha_related_object_plural_label} for these ${pha_label} because they are associated with more than ${limit} ${pha_related_object_label} records.'),
+      system_managed(true)
+   ),
+   Message missing_haccp_translation_field_criteria__v(
+      label(),
+      active(true),
+      default_value('Missing HACCP Translation Field Criteria detected. Please contact your System Administrator.'),
+      system_managed(true)
+   ),
+   Message no_existing_related_section_error__v(
+      label(),
+      active(true),
+      default_value('Unable to add application controls to the related object section for this object. Please ensure related objects have been added to the page layout.'),
+      system_managed(true)
+   ),
+   Message object__v(
+      label(),
+      active(true),
+      default_value('Object'),
+      system_managed(true)
+   ),
+   Message object_name_already_exist__v(
+      label(),
+      active(true),
+      default_value('Vault cannot create the translation companion object. An existing object already uses the following Name value: ${object_name}. Enter a unique Name value and try again.'),
+      system_managed(true)
+   ),
+   Message parent_object_reference__v(
+      label(),
+      active(true),
+      default_value('Parent Object Reference'),
+      system_managed(true)
+   ),
+   Message pha_cannot_assigned_to_hppsg_error__v(
+      label(),
+      active(true),
+      default_value('${pha_label} cannot be assigned to ${hppsg_label} ${hppsg_record_name} because it is currently assigned to one or more ${hpps_label} record(s).'),
+      system_managed(true)
+   ),
+   Message pha_cannot_associate_haccp_plan__v(
+      label(),
+      active(true),
+      default_value('You cannot modify this field value because the ${pha_label} is already associated with a ${haccp_plan_label}.'),
+      system_managed(true)
+   ),
+   Message pha_cannot_associated_with_hppsg_hpps__v(
+      label(),
+      active(true),
+      default_value('Vault cannot complete the action because ${pha_label} is already assigned to a Process Step Group.'),
+      system_managed(true)
+   ),
+   Message pha_cannot_associated_with_multiple_hp__v(
+      label(),
+      active(true),
+      default_value('Vault cannot complete the action because ${pha_label} can only be associated with one HACCP Plan.'),
+      system_managed(true)
+   ),
+   Message populate_haccp_obj_field_map_mismatch__v(
+      label(),
+      active(true),
+      default_value('When populating ${haccpObjectLabel} values using field mapping, fields ${fieldDifference} cannot be found in destination object ${targetObjectFullName}.'),
+      system_managed(true)
+   ),
+   Message populate_proc_step_inactive_obj_type__v(
+      label(),
+      active(true),
+      default_value('Cannot populate ${haccpPlanProcessStepObjectLabel} because the object type "${targetObjectTypeLabel}" is inactive.'),
+      system_managed(true)
+   ),
+   Message proc_step_diff_haccp_plan_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to save a record because the ${inputStepLabel} and ${outputStepLabel} are not from the same HACCP Plan.'),
+      system_managed(true)
+   ),
+   Message proc_step_diff_process_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to save a record because the ${inputStepLabel} and ${outputStepLabel} are not from the same Process.'),
+      system_managed(true)
+   ),
+   Message proc_step_dup_record_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to save the record because duplicate connections are not allowed.'),
+      system_managed(true)
+   ),
+   Message proc_step_self_ref_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to save the record because the input step and output step cannot be the same.'),
+      system_managed(true)
+   ),
+   Message reference_field__v(
+      label(),
+      active(true),
+      default_value('Reference Field'),
+      system_managed(true)
+   ),
+   Message related_object__v(
+      label(),
+      active(true),
+      default_value('Related Object'),
+      system_managed(true)
+   ),
+   Message section_cannot_be_configured_error__v(
+      label(),
+      active(true),
+      default_value('The related section cannot be configured on this object.'),
+      system_managed(true)
+   ),
+   Message select_custom_object__v(
+      label(),
+      active(true),
+      default_value('Please select a custom object.'),
+      system_managed(true)
+   ),
+   Message self_reference_field__v(
+      label(),
+      active(true),
+      default_value('Self Reference Field'),
+      system_managed(true)
+   ),
+   Message source_already_associated_to_target__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to create the record because the ${source_label} is already associated to the ${associated_object_label}.'),
+      system_managed(true)
+   ),
+   Message source_associated_to_target_update__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to update the record because the ${source_label} is already associated to the ${associated_object_label}.'),
+      system_managed(true)
+   ),
+   Message source_object_missing_required_reference__v(
+      label(),
+      active(true),
+      default_value('Vault cannot complete the action because the ${source_label} is not associated with a ${required_reference_label}.'),
+      system_managed(true)
+   ),
+   Message sub_step_cannot_create_current_step__v(
+      label(),
+      active(true),
+      default_value('Vault cannot create ${pha_subsequent_step_label} because ${hpps_pha_label} associates ${hpps_label} with ${pha_label}.'),
+      system_managed(true)
+   ),
+   Message sync_translation_records_error__v(
+      label(),
+      active(true),
+      default_value('Vault cannot update ${list_of_field_names} for ${master_data_object_label} and its associated ${translation_object_label} records. Please contact your Admin for assistance.'),
+      system_managed(true)
+   ),
+   Message transactional_object__v(
+      label(),
+      active(true),
+      default_value('Transactional Object'),
+      system_managed(true)
+   ),
+   Message transactional_object_type__v(
+      label(),
+      active(true),
+      default_value('Transactional Object Type'),
+      system_managed(true)
+   ),
+   Message translated_object_field__v(
+      label(),
+      active(true),
+      default_value('Object field using criteria'),
+      system_managed(true)
+   ),
+   Message translation_companion_object__v(
+      label(),
+      active(true),
+      default_value('Translation Companion Object'),
+      system_managed(true)
+   ),
+   Message unmatched_related_object_error__v(
+      label(),
+      active(true),
+      default_value('This object must match the parent object configuration.'),
+      system_managed(true)
+   ),
+   Message update_in_related_object_section_error__v(
+      label(),
+      active(true),
+      default_value('Vault is unable to save the record. Note that you cannot edit the ${field_label} value from a related object section if it contains non-blank values in one or more dependent fields within the same record. Click "Continue" to navigate to the record detail page and update the ${field_label} value from there if ${field_label} is a controlling field.'),
+      system_managed(true)
+   )
+);

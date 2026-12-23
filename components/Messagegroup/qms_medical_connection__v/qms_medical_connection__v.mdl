@@ -1,0 +1,58 @@
+RECREATE Messagegroup qms_medical_connection__v (
+   label('QMS Medical Connection'),
+   active(true),
+   Message action_config_copy_attachments_label__v(
+      label(),
+      active(true),
+      default_value('Copy Attachments'),
+      system_managed(true)
+   ),
+   Message action_config_object_label__v(
+      label(),
+      active(true),
+      default_value('Object'),
+      system_managed(true)
+   ),
+   Message action_config_object_type_label__v(
+      label(),
+      active(true),
+      default_value('Object Type'),
+      system_managed(true)
+   ),
+   Message action_config_split_batch_label__v(
+      label(),
+      active(true),
+      default_value('Split By Batch'),
+      system_managed(true)
+   ),
+   Message config_event_action_not_allowed__v(
+      label(),
+      active(true),
+      default_value('The Promote to Complaint Record Action cannot be used as an Event Action.'),
+      system_managed(true)
+   ),
+   Message error_do_not_split_by_batch__v(
+      label(),
+      active(true),
+      default_value('Complaint(s) have already been created from this Complaint Intake Record. Please ensure all Reported Product Batches are associated to the appropriate Complaint(s), and create new complaint record(s) with the appropriate Reported Product information and associated Batches.'),
+      system_managed(true)
+   ),
+   Message error_split_by_batch__v(
+      label(),
+      active(true),
+      default_value('Complaint(s) have already been created from this Complaint Intake Record. Please create new Complaint Record(s) with the appropriate Reported Product information and associated Complaint Batches.'),
+      system_managed(true)
+   ),
+   Message prevent_medical_ci_deletion__v(
+      label(),
+      active(true),
+      default_value('This Complaint Intake Record is referenced by a connected Medical Vault and cannot be deleted.'),
+      system_managed(true)
+   ),
+   Message promote_to_complaint_action_name__v(
+      label(),
+      active(true),
+      default_value('Promote to Complaint'),
+      system_managed(true)
+   )
+);

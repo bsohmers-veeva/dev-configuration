@@ -1,0 +1,8 @@
+RECREATE Adverseeventreportconfiguration other__v (
+   label('Other'),
+   active(true),
+   aer_type('Objecttype.adverse_event_report__v.other__v'),
+   block_transitive_field_edits(false),
+   description(),
+   use_rpa()
+);

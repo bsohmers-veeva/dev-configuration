@@ -1,0 +1,8 @@
+RECREATE Pagelayout quality_event_sent_notification_detail_p__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Quality Event Sent Notification Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

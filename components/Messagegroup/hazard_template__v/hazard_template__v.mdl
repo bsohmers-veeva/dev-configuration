@@ -1,0 +1,118 @@
+RECREATE Messagegroup hazard_template__v (
+   label('Hazard Template Message'),
+   active(true),
+   Message action_config_match_field_empty_error__v(
+      label(),
+      active(true),
+      default_value('At least one of the matching fields is empty.'),
+      system_managed(true)
+   ),
+   Message config_proc_conn_without_step_error__v(
+      label(),
+      active(true),
+      default_value('When Process Step Connection is included in automation, Process Step has to be also included.'),
+      system_managed(true)
+   ),
+   Message config_without_default_value_error__v(
+      label(),
+      active(true),
+      default_value('Ensure that the Ingredient for the Ingredient Template Matching field and Process Step for Process Step Template Matching field are included.'),
+      system_managed(true)
+   ),
+   Message include_object_param_label__v(
+      label(),
+      active(true),
+      default_value('Object(s) included in Automation'),
+      system_managed(true)
+   ),
+   Message ingred_template_matching_param_label__v(
+      label(),
+      active(true),
+      default_value('Ingredient Template Matching field(s)'),
+      system_managed(true)
+   ),
+   Message more_than_one_template_found_error__v(
+      label(),
+      active(true),
+      default_value('More than one Approved ${hazard_template_label} was found'),
+      system_managed(true)
+   ),
+   Message populate_action_config_error_incl_obj__v(
+      label(),
+      active(true),
+      default_value('Object(s) Included in Automation'),
+      system_managed(true)
+   ),
+   Message populate_action_config_error_prefix__v(
+      label(),
+      active(true),
+      default_value('Ingredient or Process Step Template Matching field'),
+      system_managed(true)
+   ),
+   Message populate_action_config_facility__v(
+      label(),
+      active(true),
+      default_value('Facility'),
+      system_managed(true)
+   ),
+   Message populate_action_config_finished_prod__v(
+      label(),
+      active(true),
+      default_value('Finished Product'),
+      system_managed(true)
+   ),
+   Message populate_action_config_haccp_ingredient__v(
+      label(),
+      active(true),
+      default_value('Ingredient'),
+      system_managed(true)
+   ),
+   Message populate_action_config_haccp_proc_conn__v(
+      label(),
+      active(true),
+      default_value('Process Step Connection'),
+      system_managed(true)
+   ),
+   Message populate_action_config_haccp_proc_step__v(
+      label(),
+      active(true),
+      default_value('Process Step'),
+      system_managed(true)
+   ),
+   Message populate_action_config_ingrd_hazard__v(
+      label(),
+      active(true),
+      default_value('Ingredient Hazard'),
+      system_managed(true)
+   ),
+   Message populate_action_config_ingredient__v(
+      label(),
+      active(true),
+      default_value('Ingredient'),
+      system_managed(true)
+   ),
+   Message populate_action_config_proc_hazard__v(
+      label(),
+      active(true),
+      default_value('Process Hazard'),
+      system_managed(true)
+   ),
+   Message populate_action_config_process_step__v(
+      label(),
+      active(true),
+      default_value('Process Step'),
+      system_managed(true)
+   ),
+   Message populate_haccp_plan_details_job_label__v(
+      label(),
+      active(true),
+      default_value('Populate HACCP Plan Details Job'),
+      system_managed(true)
+   ),
+   Message process_template_matching_param_label__v(
+      label(),
+      active(true),
+      default_value('Process Step Template Matching field(s)'),
+      system_managed(true)
+   )
+);

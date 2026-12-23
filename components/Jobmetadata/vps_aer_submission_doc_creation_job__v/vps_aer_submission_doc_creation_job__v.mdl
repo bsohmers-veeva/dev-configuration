@@ -1,0 +1,12 @@
+RECREATE Jobmetadata vps_aer_submission_doc_creation_job__v (
+   label('VPS: AER Submission Document(s) Creation'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Generates the VPS submission document(s)'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.surveillance.submission.documentgeneration.jobs.SubmissionDocumentsCreationJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

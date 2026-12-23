@@ -1,0 +1,16 @@
+RECREATE Picklist crosslink_source_type__sys (
+   label('CrossLink Source Type'),
+   active(true),
+   Picklistentry rendition__sys(
+      value('Rendition'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry source_file_and_rendition__sys(
+      value('Source File and Rendition'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,14 @@
+RECREATE Permissionset qdocs_external_collaborator__v (
+   label('QDocs: External Collaborator'),
+   active(true),
+   description('This permission set is used by Quality Automation to grant the appropriate rights to users automatically created for QualityDocs External Collaboration.'),
+   object.doc_lifecycle_state_stage__sys.field_actions('read'),
+   object.doc_lifecycle_state_stage__sys.object_actions('read'),
+   object.edl_item__v.add_matched_documents_control__v.controls('view'),
+   tab.home__v.tab_actions('view'),
+   vault_actions.document('download_document'),
+   vault_actions.search('suggest'),
+   vault_actions.user('view_user_identities',
+      'view_user_profile'),
+   vault_actions.workflow('e_sig')
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata val_create_activity_from_source_job__v (
+   label('VAL: Create Activity From Source'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Create a Validation Activity from a Template Activity or an existing Validation Activity'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.val.jobs.activity.CreateActivityFromSourceJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

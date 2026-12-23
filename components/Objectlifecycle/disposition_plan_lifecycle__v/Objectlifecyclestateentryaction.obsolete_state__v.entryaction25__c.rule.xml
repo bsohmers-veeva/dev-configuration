@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.disposition_plan__v.effective_end_date__v</targetField>
+            <expression>Now()</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+    </actions>
+</rule>

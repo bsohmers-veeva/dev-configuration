@@ -1,0 +1,31 @@
+RECREATE Picklist permalink_target_type__v (
+   label('Permalink Target Type'),
+   active(true),
+   Picklistentry bookmark__v(
+      value('Bookmark'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry destination__v(
+      value('Destination'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry page__v(
+      value('Page'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry note__v(
+      value('Note'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry document__v(
+      value('Document'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

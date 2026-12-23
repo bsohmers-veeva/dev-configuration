@@ -1,0 +1,108 @@
+RECREATE Objectlifecycle vault_membership_lifecycle__sys (
+   label('Vault Membership'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.active_state__sys'),
+   description(),
+   Objectlifecyclestate active_state__sys(
+      label('Active'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__sys(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate pending_state__sys(
+      label('Pending'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateuseraction active_state__sys.change_state_to_inactive_useraction__sys(
+      label('Make User Inactive'),
+      rule(@Objectlifecyclestateuseraction.active_state__sys.change_state_to_inactive_useraction__sys.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction inactive_state__sys.change_state_to_active_useraction__sys(
+      label('Make User Active'),
+      rule(@Objectlifecyclestateuseraction.inactive_state__sys.change_state_to_active_useraction__sys.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction pending_state__sys.change_state_to_active_useraction__sys(
+      label('Make User Active'),
+      rule(@Objectlifecyclestateuseraction.pending_state__sys.change_state_to_active_useraction__sys.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction pending_state__sys.change_state_to_inactive_useraction__sys(
+      label('Make User Inactive'),
+      rule(@Objectlifecyclestateuseraction.pending_state__sys.change_state_to_inactive_useraction__sys.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.active_state__sys',
+         'Objectlifecyclestate.inactive_state__sys',
+         'Objectlifecyclestate.pending_state__sys'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.active_state__sys',
+         'Objectlifecyclestate.inactive_state__sys',
+         'Objectlifecyclestate.pending_state__sys'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.active_state__sys',
+         'Objectlifecyclestate.inactive_state__sys',
+         'Objectlifecyclestate.pending_state__sys'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.active_state__sys',
+         'Objectlifecyclestate.inactive_state__sys',
+         'Objectlifecyclestate.pending_state__sys'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.active_state__sys',
+         'Objectlifecyclestate.inactive_state__sys',
+         'Objectlifecyclestate.pending_state__sys'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

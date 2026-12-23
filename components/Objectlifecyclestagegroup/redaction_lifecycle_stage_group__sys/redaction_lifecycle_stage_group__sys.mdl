@@ -1,0 +1,28 @@
+RECREATE Objectlifecyclestagegroup redaction_lifecycle_stage_group__sys (
+   label('Redaction Lifecycle Stage Group'),
+   active(true),
+   description(),
+   object_lifecycle('Objectlifecycle.redaction_lifecycle__sys'),
+   object_type('Objecttype.redaction__sys.base__v'),
+   Objectlifecyclestage complete__sys(
+      label('Complete'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.complete__sys'),
+      order(3)
+   ),
+   Objectlifecyclestage generating_redacted_copy__sys(
+      label('Generating Redacted Copy'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.generating_redacted_copy__sys'),
+      order(2)
+   ),
+   Objectlifecyclestage redacting_source__sys(
+      label('Redacting Source'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.redacting_source__sys'),
+      order(1)
+   )
+);

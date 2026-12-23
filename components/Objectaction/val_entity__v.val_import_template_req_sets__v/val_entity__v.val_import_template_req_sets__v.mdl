@@ -1,0 +1,8 @@
+RECREATE Objectaction val_entity__v.val_import_template_req_sets__v (
+   label('Import Template Requirement Sets'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.entity.ImportTemplateRequirementSetsAction'),
+   active(true),
+   available_all_states(false)
+);

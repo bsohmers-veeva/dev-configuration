@@ -1,0 +1,162 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.lab_investigation__v.out_of_specification__v">
+    <vault:page label="Responsible People and Tasks" name="responsible_people_tasks_page__c">
+        <vault:section title="Help Section" name="help_content_section_control__c" reference="help_content_section_control__sys">
+            <vault:bind property="content" value="&lt;p&gt;&lt;span data-sheets-root=&quot;1&quot; data-sheets-value='{&quot;1&quot;:2,&quot;2&quot;:&quot;Users that will participate in the Lab Investigation process and timeline of their tasks performed to date&quot;}' data-sheets-userformat='{&quot;2&quot;:769,&quot;3&quot;:{&quot;1&quot;:0},&quot;11&quot;:4,&quot;12&quot;:0}'&gt;&lt;span style=&quot;font-size: 10pt; font-family: Arial;&quot;&gt;Users that will participate in the &lt;span data-sheets-root=&quot;1&quot; data-sheets-value='{&quot;1&quot;:2,&quot;2&quot;:&quot;Users that will participate in the Lab Investigation process and timeline of their tasks performed to date&quot;}' data-sheets-userformat='{&quot;2&quot;:769,&quot;3&quot;:{&quot;1&quot;:0},&quot;11&quot;:4,&quot;12&quot;:0}'&gt;&lt;span style=&quot;font-size: 10pt; font-family: Arial;&quot;&gt;Lab Investigation&amp;nbsp;&lt;/span&gt;&lt;/span&gt;process and timeline of their tasks performed to date&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;" />
+            <vault:bind property="displayOnCreate" value="false" />
+        </vault:section>
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+        <vault:section title="Quality Team" name="team__c">
+            <vault:uiwidget name="quality_team_widget__v" />
+        </vault:section>
+        <vault:section title="Lab Investigation Owner" name="lab_investigation_owner__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="owner__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Lab Investigation Details" name="lab_inv_details_page__c">
+        <vault:section title="Lab Investigation Details" name="lab_investigation_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="object_type__v" />
+                <vault:field reference="title__v" />
+                <vault:field reference="description__v" />
+                <vault:field reference="date_occurred__v" />
+                <vault:field reference="sample_type__v" />
+                <vault:field reference="product_type__v" />
+                <vault:field reference="owning_facility__v" />
+                <vault:field reference="department__v" />
+                <vault:field reference="due_date__v" />
+                <vault:field reference="comments__v" />
+                <vault:field reference="cancellation_reason_justification__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Scope" name="scope_page__c">
+        <vault:section title="Materials" name="materials__c">
+            <vault:relatedObject relationship="lab_investigation_materials__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="material__vr.name__v" width="200px" />
+                <vault:field reference="material__vr.object_type__v" width="200px" />
+                <vault:field reference="material__vr.description__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Batches" name="batches__c">
+            <vault:relatedObject relationship="lab_investigation_batches__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="quality_batch__vr.name__v" width="200px" />
+                <vault:field reference="quality_batch__vr.material__v" width="200px" />
+                <vault:field reference="quality_batch__vr.product_variant__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Assets" name="assets__c">
+            <vault:relatedObject relationship="lab_investigation_assets__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="asset__vr.name__v" width="200px" />
+                <vault:field reference="asset__vr.asset_family__v" width="200px" />
+                <vault:field reference="asset__vr.description__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Impacted Organizations" name="organizations__c">
+            <vault:relatedObject relationship="lab_investigation_organizations__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="organization__vr.name__v" width="200px" />
+                <vault:field reference="organization__vr.object_type__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Investigations &amp; Root Causes" name="investigations_root_causes_page__c">
+        <vault:section title="Preliminary Investigation" name="preliminary_investigation__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="method_number__v" />
+                <vault:field reference="correct_raw_data__v" />
+                <vault:field reference="correct_sample1__v" />
+                <vault:field reference="correct_procedure__v" />
+                <vault:field reference="correct_calculations__v" />
+                <vault:field reference="instrument_performed_to_specification__v" />
+                <vault:field reference="trend_review__v" />
+                <vault:field reference="initial_investigation_results_summary__v" />
+                <vault:field reference="sample_comment__v" />
+                <vault:field reference="procedure_comment__v" />
+                <vault:field reference="calculation_comment__v" />
+                <vault:field reference="instrument_comment__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Investigations" name="investigations__c">
+            <vault:relatedObject relationship="investigations__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="type__qdm" width="200px" />
+                <vault:field reference="department__qdm" width="200px" />
+                <vault:field reference="due_date__qdm" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Test Plans" name="test_plans__c">
+            <vault:relatedObject relationship="test_plans__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="due_date__v" width="200px" />
+                <vault:field reference="lab_investigation__v" width="200px" />
+                <vault:field reference="test_plan_type__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Root Cause Analyses" name="root_cause_analyses__c">
+            <vault:relatedObject relationship="root_cause_analyses__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="problem__v" width="200px" />
+                <vault:field reference="due_date__v" width="200px" />
+                <vault:field reference="completed_date__v" width="200px" />
+                <vault:field reference="object_type__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Root Causes" name="root_causes__c">
+            <vault:relatedObject relationship="root_causes__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="root_cause_type__qdm" width="200px" />
+                <vault:field reference="category__v" width="200px" />
+                <vault:field reference="subcategory__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Events" name="related_events_li__c">
+        <vault:section title="Related Events" name="re_app_section_lab_inv__c" reference="re_app_section_lab_investigation__v" />
+    </vault:page>
+    <vault:page label="Summary &amp; Conclusion" name="summary_conclusion_page__c">
+        <vault:section title="Summary and Conclusion" name="details1__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="impact__v" />
+                <vault:field reference="impact_analysis__v" />
+                <vault:field reference="impacted_areas__v" />
+                <vault:field reference="phase_ii_classification__v" />
+                <vault:field reference="phase_2_investigation_results_summary__v" />
+                <vault:field reference="require_deviation__v" />
+                <vault:field reference="preliminary_assessment__v" />
+                <vault:field reference="hypothesis_assessment__v" />
+                <vault:field reference="related_lab_deviation__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Extension Requests" name="extension_requests__c">
+            <vault:relatedObject relationship="extension_requests__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'extension_request_lab_investigation__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="date_requested__qdm" width="200px" />
+                <vault:field reference="date_granted__qdm" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Attachments &amp; References" name="attachment_references_page__c">
+        <vault:section title="Attachments" name="attachments__v">
+            <vault:attachments />
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information_page__c">
+        <vault:section title="System Details" name="system_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="original_due_date__v" />
+                <vault:field reference="date_closed__v" />
+                <vault:field reference="amendment_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

@@ -1,0 +1,14 @@
+RECREATE Page ehs_event_intake_form__v (
+   label('EHS Event Intake Form Page'),
+   active(true),
+   client_distribution(),
+   default_client_code('ehs_event_intake_form__v'),
+   description('EHS Event Intake Form Page'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.quality.ehs.incidentmanagement.page.EhsEventIntakeFormPageController'),
+   url_path_name('ehs-event-intake')
+);

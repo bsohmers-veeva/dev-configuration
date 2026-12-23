@@ -1,0 +1,8 @@
+RECREATE Objectaction lims_test__v.lims_reopen_test__v (
+   label('Reopen Test'),
+   description('Reopens a Lab Test so the results and inputs can be reviewed and changed as needed.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.lims.retesting.actions.ReopenTest'),
+   active(true),
+   available_all_states(false)
+);

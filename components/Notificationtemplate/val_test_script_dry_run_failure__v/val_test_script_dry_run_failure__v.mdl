@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate val_test_script_dry_run_failure__v (
+   label('Val: Test Script Dry Run Copy Failure'),
+   active(true),
+   description('The notification is sent to a user after a unsuccessful dry run copy of a given test script.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.val_test_script_svo__v'),
+   subject('Notification: Unable to copy dry run(s) of test script ${Custom.ValTriggeringTestScriptName}'),
+   notification('<p>Please note that an error occurred while attempting to copy dry run(s) of ${Custom.ValTriggeringTestScriptName}</p> <p>For the complete list of the errors, please refer to the notification sent to your email.</p>'),
+   email_body('<p>Please note that an error occurred while attempting to copy dry run(s) of ${Custom.ValTriggeringTestScriptName}</p> <p>${Custom.DryRunTestScriptErrorMsgSummary}</p> '),
+   entity_type('object'),
+   notification_category('none__sys')
+);

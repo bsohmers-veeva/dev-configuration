@@ -1,0 +1,26 @@
+RECREATE Notificationtemplate qms_create_proposed_audit_job_result__v (
+   label('QMS Create Proposed Audit Job Result'),
+   active(true),
+   description('Notification sent to the executing user of the Create Proposed Audits action containing the results of the action.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Create Proposed Audits Job Result'),
+   notification('
+       <p>The job you requested to Create Proposed Audits has completed.</p>
+       <ul>
+           <li>${Custom.recordsCreatedCount} successes</li>
+           <li>${Custom.recordsSkipped} records skipped</li>
+       </ul>
+       ${Custom.recordFailures}
+    '),
+   email_body('
+       <p>The job you requested to Create Proposed Audits has completed.</p>
+       <ul>
+           <li>${Custom.recordsCreatedCount} successes</li>
+           <li>${Custom.recordsSkipped} records skipped</li>
+       </ul>
+       ${Custom.recordFailures}
+    '),
+   entity_type('object'),
+   notification_category('none__sys')
+);

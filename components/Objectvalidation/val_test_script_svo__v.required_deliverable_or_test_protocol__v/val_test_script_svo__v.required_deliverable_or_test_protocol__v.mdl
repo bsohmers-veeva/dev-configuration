@@ -1,0 +1,9 @@
+RECREATE Objectvalidation val_test_script_svo__v.required_deliverable_or_test_protocol__v (
+   label('Required Deliverable or Test Protocol'),
+   active(true),
+   expression('Or(Not(isBlank(test_protocol__v)),Not(isBlank(deliverable__v)),test_script_dry_run__v, is_template__v)'),
+   description('This validation rule ensures that either Deliverable or Test Protocol is filled.'),
+   error_message('You must select a parent Validation Deliverable or Test Protocol for this Test Script.'),
+   error_location('test_protocol__v',
+      'deliverable__v')
+);

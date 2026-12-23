@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation apqr_program_templ_complete_state2__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.apqr_program_template_org_lifecycle__v'),
+   object_lifecycle_state(),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

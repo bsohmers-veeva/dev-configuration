@@ -1,0 +1,8 @@
+RECREATE Objectvalidation val_rtm_svo__v.required_validation_inventory_item__v (
+   label('Required Validation Inventory Item'),
+   active(true),
+   expression('Not(isBlank(validation_inventory_item__v))'),
+   description('This validation rule ensures that Validation Inventory Item is populated.'),
+   error_message('This field is required.'),
+   error_location('validation_inventory_item__v')
+);

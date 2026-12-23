@@ -1,0 +1,121 @@
+RECREATE Objecttype lims_test_definition_result__v.base__v (
+   label('Base Lab Test Definition Result'),
+   label_plural('Base Lab Test Definition Results'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield calculation_formula__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield data_entry_method__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lims_data_class__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield notation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield order__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield picklist__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield precision_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield precision_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield prior_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield prior_version_parent__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield required__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield rounding_rule__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield test_definition__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield test_definition_step__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield trace_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unit_of_measure__v(
+      source('standard'),
+      required(false)
+   )
+);

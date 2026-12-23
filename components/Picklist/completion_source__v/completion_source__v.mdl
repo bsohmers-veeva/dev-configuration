@@ -1,0 +1,51 @@
+RECREATE Picklist completion_source__v (
+   label('Completion Source'),
+   active(true),
+   Picklistentry facilitated_training__v(
+      value('Facilitated Training'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry substitute__v(
+      value('Substitute'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry exemption__v(
+      value('Exemption'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry cross_sponsor_transfer__v(
+      value('Cross-Sponsor Transfer'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry equivalent__v(
+      value('Equivalent'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry document_participant_credit__v(
+      value('Document Participant Credit'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry cross_study_autocompletion__v(
+      value('Cross-Study Autocompletion'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry recognize_prior_completion__v(
+      value('Recognize Prior Completion'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry pre_quiz__v(
+      value('Pre-Quiz'),
+      order(8),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

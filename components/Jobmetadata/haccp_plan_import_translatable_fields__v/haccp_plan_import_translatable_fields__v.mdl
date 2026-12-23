@@ -1,0 +1,12 @@
+RECREATE Jobmetadata haccp_plan_import_translatable_fields__v (
+   label('Import Translatable Fields'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Import Translatable Fields from JSON file.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.haccp.haccpplanlocalization.importfields.jobs.HaccpPlanImportTranslatableFieldsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

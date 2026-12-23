@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="report_object__c.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="report_object__c.external__c" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="report_object__c.google_text__c" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="report_object__c.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

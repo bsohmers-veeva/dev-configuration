@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype proposed_apqr_approved__v (
+   label('Approved'),
+   active(true),
+   description('Approved State Type is utilized for automation to auto create APQRs from Proposed APQRs'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('Specific'),
+   lifecycle_type('Object'),
+   object_lifecycle('Objectlifecycle.proposed_apqr_lifecycle__v'),
+   state_required(true)
+);

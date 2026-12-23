@@ -1,0 +1,16 @@
+RECREATE Picklist restricted_lost_time_type__v (
+   label('Restricted/Lost Time Type'),
+   active(true),
+   Picklistentry restricted_work__v(
+      value('Restricted Work'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry lost_time__v(
+      value('Lost Time'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

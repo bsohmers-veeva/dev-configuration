@@ -1,0 +1,12 @@
+RECREATE Jobmetadata pull_learngxp_content__v (
+   label('VT: Pull LearnGxP Content'),
+   active(true),
+   chunk_size(20),
+   continue_on_error(true),
+   description('Job that will pull new or updated LearnGxP courses'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.learngxp.job.PullLearnGxPContentJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

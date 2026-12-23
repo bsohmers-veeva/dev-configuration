@@ -1,0 +1,141 @@
+RECREATE Objecttype quality_event__qdm.internal_finding__qdm (
+   label('Internal Finding'),
+   label_plural('Internal Findings'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield audit__qdm(
+      source('custom'),
+      required(true)
+   ),
+   Typefield audit_checklist__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield audit_checklist_display_order__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield audit_checklist_question__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield audit_checklist_response__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield audit_checklist_section__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield audit_response__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield capa_due_date__qdm(
+      source('custom'),
+      required(false)
+   ),
+   Typefield capa_recommendations__qdm(
+      source('custom'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_closed__qdm(
+      source('custom'),
+      required(false)
+   ),
+   Typefield department__qdm(
+      source('custom'),
+      required(false)
+   ),
+   Typefield due_date__qdm(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield internal_finding_owner__qdm(
+      source('custom'),
+      required(false)
+   ),
+   Typefield justification__qdm(
+      source('custom'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reason_for_change_capture__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_check_result__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield record_check_result_state__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield response_due_date__qdm(
+      source('custom'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

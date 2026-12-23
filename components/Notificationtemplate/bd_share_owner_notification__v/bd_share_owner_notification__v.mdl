@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate bd_share_owner_notification__v (
+   label('BD Share Owner Notification'),
+   active(true),
+   description('Notifies the Disposition owner when a Disposition is shared'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.batch_disposition__v'),
+   subject('Batch Disposition - ${Custom.dispositionName} was shared.'),
+   notification('<a href = "${Custom.dispositionLink}">${Custom.dispositionName}</a> was shared with: ${Custom.personList}'),
+   email_body('${notificationMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,14 @@
+RECREATE Jobmetadata qual_lims_documents_inbound_job__v (
+   label('Quality/LIMS Documents Inbound'),
+   active(true),
+   chunk_size(300),
+   continue_on_error(true),
+   description('Responsible for creating crosslinks from documents in the LIMS Vault that are part of the connection.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.qualitydocs.connections.limsintegration.jobs.QualityLimsDocumentTransferInboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

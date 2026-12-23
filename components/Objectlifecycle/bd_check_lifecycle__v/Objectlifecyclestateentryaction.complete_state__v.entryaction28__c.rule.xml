@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.batch_disposition_check__v.completion_date__v</targetField>
+            <expression>Now()</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+        <action type="objectLifecycleEntryAction.Quality.siblingRecordsCheck">
+            <fieldConstraintField />
+            <fieldConstraintOperator />
+            <fieldConstraintValue />
+            <siblingStateOperator>all_records_in</siblingStateOperator>
+            <siblingStateLifecycleState>Objectlifecycle.bd_check_lifecycle__v.complete_state__v</siblingStateLifecycleState>
+            <targetObjectField>Object.batch_disposition_check__v.disposition__v</targetObjectField>
+            <targetObjectLifecycleState>Objectlifecycle.batch_disposition_lifecycle__v.ready_for_review_state__c</targetObjectLifecycleState>
+        </action>
+    </actions>
+</rule>

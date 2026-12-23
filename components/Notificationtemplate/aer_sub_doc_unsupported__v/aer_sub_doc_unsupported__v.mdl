@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate aer_sub_doc_unsupported__v (
+   label('AER Document(s) Generation Unsupported'),
+   active(true),
+   description('The notification sent to a user if the action to generate submission document(s) is not supported for a given object type'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.adverse_event_report__v'),
+   subject('Submission Document(s) Generation is not supported for Adverse Event Report ${Custom.AdverseEventReportName}'),
+   notification('<p>Please note that ${Custom.DocumentGenerationActionLabel} is not supported for Adverse Event Report ${Custom.AdverseEventReportType} ${Custom.AdverseEventReportLink}.</p>'),
+   email_body('<p>Please note that ${Custom.DocumentGenerationActionLabel} is not supported for Adverse Event Report ${Custom.AdverseEventReportType} ${Custom.AdverseEventReportLink}.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

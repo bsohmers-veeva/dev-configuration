@@ -1,0 +1,26 @@
+RECREATE Picklist risk_matrix_dimensions__v (
+   label('Dimensions'),
+   active(true),
+   Picklistentry severity__v(
+      value('Severity'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry severity_occurrence__v(
+      value('Severity, Occurrence'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry severity_occurrence_detectability__v(
+      value('Severity, Occurrence, Detectability'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry severity_probability_occurrence__v(
+      value('Severity, Probability, Occurrence'),
+      order(3),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,7 @@
+RECREATE Checklisttype qual_asset_qual_chklst_type__v (
+   label('Asset Qualification Checklist Type'),
+   active(true),
+   target_object('Object.qms_org_qualification__v'),
+   target_object_type('Objecttype.qms_org_qualification__v.asset_qualification__v'),
+   version_controlled(false)
+);

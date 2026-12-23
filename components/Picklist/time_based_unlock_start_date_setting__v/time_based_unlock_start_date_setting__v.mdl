@@ -1,0 +1,11 @@
+RECREATE Picklist time_based_unlock_start_date_setting__v (
+   label('Time Based Unlock Start Date Setting'),
+   active(true),
+   Picklistentry learner_activation_date__v(
+      value('Learner Activation Date'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

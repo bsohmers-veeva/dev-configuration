@@ -1,0 +1,8 @@
+RECREATE Objectaction val_requirement_svo__v.val_create_requirement_version__v (
+   label('Create Validation Requirement Version'),
+   description('Used to allow users to create new versions of Requirements without worrying about the minutia of duplicating values and record creation.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.quality.val.actions.CreateValidationRequirementVersionSvoAction'),
+   active(true),
+   available_all_states(false)
+);

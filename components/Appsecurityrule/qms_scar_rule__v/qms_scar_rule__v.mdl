@@ -1,0 +1,15 @@
+RECREATE Appsecurityrule qms_scar_rule__v (
+   label(),
+   active(true),
+   allow_custom_objects(true),
+   description(),
+   help_content(),
+   Appsecurityfield qms_scar_asf__v(
+      label(),
+      active(true),
+      multi_value(false),
+      object('Object.qms_scar__v'),
+      picklist(),
+      type('OBJECT')
+   )
+);

@@ -1,0 +1,11 @@
+RECREATE Vsmentity assessment_risk_mitigation_history__v (
+   label('Assessment Risk Mitigation History'),
+   active(true),
+   description('Historical record of risk mitigation actions and changes associated with assessments. This object tracks the evolution of risk mitigation strategies over time, capturing how risks identified during assessments have been addressed, modified, or resolved. It serves as an audit trail for compliance and governance purposes, allowing stakeholders to review past mitigation decisions and demonstrate due diligence in risk management workflows.'),
+   synonyms('risk mitigation history',
+      'mitigation history',
+      'assessment mitigation log',
+      'risk control history'),
+   target('Object.assessment_risk_mitigation_history__v'),
+   target_label('Assessment Risk Mitigation History')
+);

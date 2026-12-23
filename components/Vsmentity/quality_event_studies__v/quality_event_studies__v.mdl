@@ -1,0 +1,38 @@
+RECREATE Vsmentity quality_event_studies__v (
+   label('Quality Event-Study'),
+   active(false),
+   description('Represents the association between a Quality Event and a Study (clinical trial or research study) within the quality management system. This junction object captures which studies are implicated in or related to a given quality event, enabling traceability between quality issues and the clinical or research activities they affect. Common queries involve identifying all studies linked to a specific quality event or finding all quality events associated with a particular study.'),
+   synonyms('study linkage',
+      'related studies',
+      'impacted studies'),
+   target('Object.quality_event_studies__v'),
+   target_label('Quality Event-Study'),
+   Vsmfield quality_event__v(
+      label('Quality Event'),
+      active(false),
+      description('Reference to the parent Quality Event associated with this junction record. Use this field to identify which quality event is linked to a given study, or to retrieve all quality events tied to a specific study relationship.'),
+      example_values(),
+      synonyms('QE',
+         'quality issue',
+         'linked event',
+         'associated event'),
+      target('quality_event__v'),
+      target_label('Quality Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield study__v(
+      label('Study'),
+      active(false),
+      description('Reference to the clinical study associated with this junction record. Use this field to identify which study is impacted by or related to a quality event, supporting cross-functional traceability between quality management and study operations.'),
+      example_values(),
+      synonyms('clinical study',
+         'trial',
+         'linked study',
+         'associated study'),
+      target('study__v'),
+      target_label('Study'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

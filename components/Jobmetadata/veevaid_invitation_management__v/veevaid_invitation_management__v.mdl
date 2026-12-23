@@ -1,0 +1,12 @@
+RECREATE Jobmetadata veevaid_invitation_management__v (
+   label('VeevaID Invitation Management'),
+   active(true),
+   chunk_size(50),
+   continue_on_error(true),
+   description('Job that manages requests for VeevaID registration invitations and registration status.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.beyondquality.veevaidregistration.job.VeevaIdInvitationManagementJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

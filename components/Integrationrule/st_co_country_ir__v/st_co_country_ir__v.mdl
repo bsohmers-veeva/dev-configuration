@@ -1,0 +1,37 @@
+RECREATE Integrationrule st_co_country_ir__v (
+   label('Study Training ClinOps: Country'),
+   active(true),
+   connection('study_training_to_clinops_connection__v'),
+   integration_point('st_co_country_inbound_ip__v'),
+   primary_query_object('country__v'),
+   Fieldrule country_code__v(
+      label('Country Code'),
+      active(true),
+      query_object('country__v'),
+      query_field('code__sys'),
+      target_object('Object.country__v'),
+      target_object_field('Field.code__sys'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type(),
+      target_field_lookup()
+   ),
+   Fieldrule country_name__v(
+      label('Country Name'),
+      active(true),
+      query_object('country__v'),
+      query_field('name__v'),
+      target_object('Object.country__v'),
+      target_object_field('Field.name__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type(),
+      target_field_lookup()
+   )
+);

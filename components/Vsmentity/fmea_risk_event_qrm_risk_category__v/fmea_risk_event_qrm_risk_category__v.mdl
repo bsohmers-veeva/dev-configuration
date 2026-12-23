@@ -1,0 +1,11 @@
+RECREATE Vsmentity fmea_risk_event_qrm_risk_category__v (
+   label('Assessment Risk - QRM Risk Category'),
+   active(true),
+   description('A join or classification object that links assessment risks to QRM (Quality Risk Management) risk categories. This object supports risk assessment workflows by categorizing identified risk events according to standardized QRM taxonomy, enabling consistent risk classification across quality processes. It is typically used by quality and risk management teams to organize and report on risk events within a structured risk framework.'),
+   synonyms('QRM risk category',
+      'risk category',
+      'FMEA risk category',
+      'quality risk category'),
+   target('Object.fmea_risk_event_qrm_risk_category__v'),
+   target_label('FMEA Risk Event - QRM Risk Category')
+);

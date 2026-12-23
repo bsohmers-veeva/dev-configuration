@@ -1,0 +1,12 @@
+RECREATE Jobmetadata v2_matrix_builder_migration__v (
+   label('Study Training: V2 Matrix Builder Migration'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description(),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.quality.training.beyondquality.studytraining.matrixconversion.job.V2MatrixBuilderMigrationJob'),
+   queue(),
+   single_instance_states('running'),
+   timeout_duration()
+);

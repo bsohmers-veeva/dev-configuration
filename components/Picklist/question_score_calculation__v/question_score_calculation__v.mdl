@@ -1,0 +1,21 @@
+RECREATE Picklist question_score_calculation__v (
+   label('Question Score Calculation'),
+   active(true),
+   Picklistentry sum_of_answer_scores__v(
+      value('Sum of Answer Scores'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry individual_question_points__v(
+      value('Individual Question Points'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry same_question_points__v(
+      value('Same Question Points'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);
